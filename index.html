@@ -21,6 +21,10 @@
 <div id="ara"></div>
 <div id="yukle"><div class="yk"><p class="yk1">Troya</p><div class="kt"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="yk2" role="status">Tepe kuruluyor</p></div></div>
 <noscript>Bu sayfa JavaScript gerektiriyor.</noscript>
-<script type="module" src="src/ana.js"></script>
+<script>
+// bir kod dosyasi inmezse (gecici sunucu hatasi) sayfa en cok uc kez kendini yeniler
+window.TROYA_YENILE=function(){try{var k=+(sessionStorage.getItem('troya_yenile')||0);if(k>=3)return;sessionStorage.setItem('troya_yenile',k+1);setTimeout(function(){location.reload();},900*(k+1));}catch(e){}};
+</script>
+<script type="module" src="src/ana.js" onerror="TROYA_YENILE()"></script>
 </body>
 </html>

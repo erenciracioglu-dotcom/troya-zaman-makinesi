@@ -93,7 +93,7 @@ async function basla(){
     hizDurum:()=>({kare:sayac,olcek,gpu:gpuO}),kareCiz(n=2,dt=.016){for(let i=0;i<n;i++){zorla=Math.max(zorla,1);ilerlet(dt);ciz(dt);}gl.finish();etiketler();},
     olc(n=60,dt=.016){const px=new Uint8Array(4),t0=performance.now();for(let i=0;i<n;i++){ilerlet(dt);ciz(dt);gl.readPixels(0,0,1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);}return (performance.now()-t0)/n;}};
   const bk=SOR.get('mod');kam.kur(bk==='yuru'?{mod:'yuru',...araYer(9372,10728),yaw:Math.PI,pit:0}:{mod:'kus',hx:6,hz:4,u:300,yaw:.62,pit:.46,fov:48},true);
-  await ilerle(.97);zamanKur(D.yil);arazi.pisir(rend);rend.compile(sahne,kam.kam);zorla=3;ciz(.016);await ilerle(1);yk.classList.add('bitti');setTimeout(()=>yk.remove(),1300);ui.guncelle(true);window.TROYA.hazir=true;requestAnimationFrame(kare);
+  await ilerle(.97);zamanKur(D.yil);arazi.pisir(rend);rend.compile(sahne,kam.kam);zorla=3;ciz(.016);await ilerle(1);yk.classList.add('bitti');setTimeout(()=>yk.remove(),1300);ui.guncelle(true);window.TROYA.hazir=true;try{sessionStorage.removeItem('troya_yenile');}catch{}requestAnimationFrame(kare);
   function araYer(r,h){const p=yer(r,h);return {x:p[0],z:p[1]};}
 }
 function hendekKur(arazi,yapilar){const U=arazi.hendekU;let n=0;for(const h of yapilar.hendekler)for(let i=0;i<h.P.length-1&&n<80;i++){const a=h.P[i],b=h.P[i+1];U.uHendek.value[n].set(a[0],a[1],b[0],b[1]);U.uHendekZ.value[n].set(h.w,0,h.z.yapim[1],h.z.son?h.z.son[1]:9999);n++;}U.uHendekN.value=n;
