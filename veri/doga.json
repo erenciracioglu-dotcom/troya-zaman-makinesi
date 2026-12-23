@@ -298,6 +298,36 @@
     "tr": "otlak",
     "en": "pasture"
    }
+  },
+  "donem": {
+   "I,II,III": {
+    "k": "riehl2014",
+    "y": "s. 745",
+    "urun": {
+     "1": {
+      "tr": "arpa",
+      "en": "barley"
+     },
+     "2": {
+      "tr": "gernik ve siyez buğdayı",
+      "en": "emmer and einkorn"
+     },
+     "3": {
+      "tr": "nadas",
+      "en": "fallow"
+     },
+     "4": {
+      "tr": "baklagil",
+      "en": "pulses"
+     },
+     "5": {
+      "tr": "otlak",
+      "en": "pasture"
+     }
+    },
+    "tr": "Tarlaların yeri ve sınırı hayalidir. Ürünler değil: en çok gernik ve siyez buğdayı ekiliyordu; ardından incir, üzüm ve baklagiller geliyordu.",
+    "en": "The fields and their edges are placed by imagination. The crops are not: emmer and einkorn wheat were grown most, followed by figs, grapes and pulses."
+   }
   }
  },
  "orman": {
@@ -309,6 +339,14 @@
   "ad": {
    "tr": "Ağaçlık",
    "en": "Woodland"
+  },
+  "donem": {
+   "I,II,III": {
+    "k": "riehl2014",
+    "y": "s. 741–742",
+    "tr": "Ağaçların yeri hayalidir. Odun kömürlerinde yaprak döken meşe baskındır; tepenin çevresi bu dönemde sonrakinden daha ormanlıktı.",
+    "en": "The trees are placed by imagination. Deciduous oak dominates the charcoal; the country around the hill was more wooded in this period than later."
+   }
   }
  },
  "yasam": {
@@ -330,7 +368,23 @@
     ]
    ],
    "tr": "Okunan kaynaklarda Troya VI giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: binlerce ağırşak ve dokuma ağırlığı, bir de kırılmış dikenli salyangoz yığınları. Burada kumaş dokunuyor, belki mora boyanıyordu.",
-   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple."
+   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "rutter",
+       "Early Troy I"
+      ],
+      [
+       "riehl2014",
+       "s. 745–746"
+      ]
+     ],
+     "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları ve bakır iğneler. Evlerde ip eğriliyor, kumaş dokunuyordu.",
+     "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights and copper pins. Thread was spun and cloth woven in the houses."
+    }
+   }
   },
   "genc": {
    "ad": {
@@ -350,7 +404,23 @@
     ]
    ],
    "tr": "Okunan kaynaklarda Troya VI giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: binlerce ağırşak ve dokuma ağırlığı, bir de kırılmış dikenli salyangoz yığınları. Burada kumaş dokunuyor, belki mora boyanıyordu.",
-   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple."
+   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "rutter",
+       "Early Troy I"
+      ],
+      [
+       "riehl2014",
+       "s. 745–746"
+      ]
+     ],
+     "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları ve bakır iğneler. Evlerde ip eğriliyor, kumaş dokunuyordu.",
+     "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights and copper pins. Thread was spun and cloth woven in the houses."
+    }
+   }
   },
   "ihtiyar": {
    "ad": {
@@ -370,7 +440,23 @@
     ]
    ],
    "tr": "Okunan kaynaklarda Troya VI giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: binlerce ağırşak ve dokuma ağırlığı, bir de kırılmış dikenli salyangoz yığınları. Burada kumaş dokunuyor, belki mora boyanıyordu.",
-   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple."
+   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "rutter",
+       "Early Troy I"
+      ],
+      [
+       "riehl2014",
+       "s. 745–746"
+      ]
+     ],
+     "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları ve bakır iğneler. Evlerde ip eğriliyor, kumaş dokunuyordu.",
+     "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights and copper pins. Thread was spun and cloth woven in the houses."
+    }
+   }
   },
   "kadin": {
    "ad": {
@@ -390,7 +476,23 @@
     ]
    ],
    "tr": "Okunan kaynaklarda Troya VI giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: binlerce ağırşak ve dokuma ağırlığı, bir de kırılmış dikenli salyangoz yığınları. Burada kumaş dokunuyor, belki mora boyanıyordu.",
-   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple."
+   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "rutter",
+       "Early Troy I"
+      ],
+      [
+       "riehl2014",
+       "s. 745–746"
+      ]
+     ],
+     "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları ve bakır iğneler. Evlerde ip eğriliyor, kumaş dokunuyordu.",
+     "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights and copper pins. Thread was spun and cloth woven in the houses."
+    }
+   }
   },
   "ortulu": {
    "ad": {
@@ -410,7 +512,23 @@
     ]
    ],
    "tr": "Okunan kaynaklarda Troya VI giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: binlerce ağırşak ve dokuma ağırlığı, bir de kırılmış dikenli salyangoz yığınları. Burada kumaş dokunuyor, belki mora boyanıyordu.",
-   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple."
+   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "rutter",
+       "Early Troy I"
+      ],
+      [
+       "riehl2014",
+       "s. 745–746"
+      ]
+     ],
+     "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları ve bakır iğneler. Evlerde ip eğriliyor, kumaş dokunuyordu.",
+     "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights and copper pins. Thread was spun and cloth woven in the houses."
+    }
+   }
   },
   "isci": {
    "ad": {
@@ -430,7 +548,23 @@
     ]
    ],
    "tr": "Okunan kaynaklarda Troya VI giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: binlerce ağırşak ve dokuma ağırlığı, bir de kırılmış dikenli salyangoz yığınları. Burada kumaş dokunuyor, belki mora boyanıyordu.",
-   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple."
+   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "rutter",
+       "Early Troy I"
+      ],
+      [
+       "riehl2014",
+       "s. 745–746"
+      ]
+     ],
+     "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları ve bakır iğneler. Evlerde ip eğriliyor, kumaş dokunuyordu.",
+     "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights and copper pins. Thread was spun and cloth woven in the houses."
+    }
+   }
   },
   "yuklu": {
    "ad": {
@@ -450,7 +584,14 @@
     ]
    ],
    "tr": "Yükü ve kılığı hayalidir. Okunan kaynaklarda yükün nasıl taşındığına dair bilgi yok.",
-   "en": "The load and the dress are imagined. The sources read say nothing about how goods were carried."
+   "en": "The load and the dress are imagined. The sources read say nothing about how goods were carried.",
+   "donem": {
+    "I,II,III": {
+     "k": [],
+     "tr": "Yükü ve kılığı hayalidir. Bu dönemde yükün nasıl taşındığına dair okunan kaynaklarda bilgi yok.",
+     "en": "The load and the dress are imagined. The sources read say nothing about how goods were carried in this period."
+    }
+   }
   },
   "testili": {
    "ad": {
@@ -470,7 +611,19 @@
     ]
    ],
    "tr": "Kadın hayalidir, suyun yeri değil. Kalenin güneybatısında, yaklaşık 200 m ötede bir kaynak vardı; kuzeydoğu kulesinin içinde de derin bir kuyu bulundu.",
-   "en": "The woman is imagined, the water is not. A spring lay about 200 m south-west of the citadel, and a deep well was found inside the north-east tower."
+   "en": "The woman is imagined, the water is not. A spring lay about 200 m south-west of the citadel, and a deep well was found inside the north-east tower.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "jablonkarose2004",
+       "s. 619"
+      ]
+     ],
+     "tr": "Kadın hayalidir. Tepenin güneybatısında, yaklaşık 200 m ötede bir kaynak vardı; suyun oradan geldiği tahmin.",
+     "en": "The woman is imagined. There was a spring about 200 m south-west of the hill; that the water came from there is a guess."
+    }
+   }
   },
   "muhafiz": {
    "ad": {
@@ -481,7 +634,14 @@
    "tur_g": "HAYALİ",
    "k": [],
    "tr": "Kapıda nöbet tutulduğu akla yakın, ama okunan kaynaklarda bunu gösteren bir şey yok. Mızrak ve kalkan da hayalidir.",
-   "en": "A guard at the gate seems likely, but nothing in the sources read shows one. The spear and the shield are imagined too."
+   "en": "A guard at the gate seems likely, but nothing in the sources read shows one. The spear and the shield are imagined too.",
+   "donem": {
+    "I,II,III": {
+     "k": [],
+     "tr": "Kapıda nöbet tutulduğu akla yakın, ama bunu gösteren bir şey yok. Mızrak ve kalkan da hayalidir.",
+     "en": "A guard at the gate seems likely, but nothing shows one. The spear and the shield are imagined too."
+    }
+   }
   },
   "koyun": {
    "ad": {
@@ -497,7 +657,19 @@
     ]
    ],
    "tr": "Bu koyun hayalidir, koyun beslendiği değil. Troya VI’da etin temeli sığır, koyun, keçi ve domuzdu.",
-   "en": "This sheep is imagined; sheep-keeping is not. Cattle, sheep, goats and pigs were the basis of the meat supply in Troy VI."
+   "en": "This sheep is imagined; sheep-keeping is not. Cattle, sheep, goats and pigs were the basis of the meat supply in Troy VI.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "riehl2014",
+       "s. 746"
+      ]
+     ],
+     "tr": "Bu koyun hayalidir, koyun beslendiği değil. Koyun ve keçi tepenin arkasındaki dik vadilerde otlatılıyordu.",
+     "en": "This sheep is imagined; sheep-keeping is not. Sheep and goats grazed the steep valleys behind the hill."
+    }
+   }
   },
   "keci": {
    "ad": {
@@ -513,7 +685,19 @@
     ]
    ],
    "tr": "Bu keçi hayalidir, keçi beslendiği değil. Daha eski evrelerde de koyun ve keçi, Troya’nın arkasındaki dik vadilerde otlatılıyordu.",
-   "en": "This goat is imagined; goat-keeping is not. In the earlier phases, too, sheep and goats grazed the steep valleys behind Troy."
+   "en": "This goat is imagined; goat-keeping is not. In the earlier phases, too, sheep and goats grazed the steep valleys behind Troy.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "riehl2014",
+       "s. 746"
+      ]
+     ],
+     "tr": "Bu keçi hayalidir, keçi beslendiği değil. Koyun ve keçi tepenin arkasındaki dik vadilerde otlatılıyordu.",
+     "en": "This goat is imagined; goat-keeping is not. Sheep and goats grazed the steep valleys behind the hill."
+    }
+   }
   },
   "okuz": {
    "ad": {
@@ -533,7 +717,19 @@
     ]
    ],
    "tr": "Bu hayvan hayalidir, sığır beslendiği değil. Troya VI’da bolca sığır kemiği bulundu.",
-   "en": "This animal is imagined; cattle-keeping is not. Cattle bones are plentiful in Troy VI."
+   "en": "This animal is imagined; cattle-keeping is not. Cattle bones are plentiful in Troy VI.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "riehl2014",
+       "s. 746"
+      ]
+     ],
+     "tr": "Bu hayvan hayalidir, sığır beslendiği değil. Erken Tunç Çağı’nda sığır, sofranın önemli bir bölümünü sağlıyordu.",
+     "en": "This animal is imagined; cattle-keeping is not. In the Early Bronze Age cattle supplied an important share of the food."
+    }
+   }
   },
   "at": {
    "ad": {
@@ -569,7 +765,19 @@
     ]
    ],
    "tr": "Bu domuz hayalidir, domuz beslendiği değil. Daha eski evrelerde domuzların meşe palamuduyla semirtildiği düşünülüyor.",
-   "en": "This pig is imagined; pig-keeping is not. In the earlier phases pigs are thought to have been fattened on acorns."
+   "en": "This pig is imagined; pig-keeping is not. In the earlier phases pigs are thought to have been fattened on acorns.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "riehl2014",
+       "s. 741, 745"
+      ]
+     ],
+     "tr": "Bu domuz hayalidir. Kemikleri ise ilk evrelerde çok: domuzların çevredeki meşe ormanlarında palamutla semirtildiği düşünülüyor.",
+     "en": "This pig is imagined. Its bones, though, are plentiful in the first phases: pigs are thought to have been fattened on acorns in the oak woods around."
+    }
+   }
   },
   "geyik": {
    "ad": {
@@ -585,7 +793,19 @@
     ]
    ],
    "tr": "Bu geyik hayalidir. Kemikleri ise Troya VI ve VIIa’da dikkat çekecek kadar çok. Bunu açlığa değil, beylerin avına ve belki kurbana bağlıyorlar.",
-   "en": "This deer is imagined. Its bones, though, are strikingly common in Troy VI and VIIa. They are put down not to hunger but to lordly hunting, and perhaps to sacrifice."
+   "en": "This deer is imagined. Its bones, though, are strikingly common in Troy VI and VIIa. They are put down not to hunger but to lordly hunting, and perhaps to sacrifice.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "riehl2014",
+       "s. 744–745"
+      ]
+     ],
+     "tr": "Bu geyik hayalidir. Alageyik, Troya’dan önceki köylerde sofranın önemli bir parçasıydı; sonra payı azaldı. Troya I için ayrı bir sayı bulamadık.",
+     "en": "This deer is imagined. Fallow deer had been an important part of the diet in the villages before Troy, and their share then fell. We found no separate figure for Troy I."
+    }
+   }
   },
   "esek": {
    "ad": {
@@ -617,7 +837,14 @@
     ]
    ],
    "tr": "Okunan kaynaklarda Troya VI için köpek kemiği anılmıyor. Blum, çöpe atılmış kemiklerin tipik işareti olarak köpek dişi izlerini sayar.",
-   "en": "The sources read mention no dog bones for Troy VI. Blum lists dog gnaw marks as the typical sign of bones thrown away as refuse."
+   "en": "The sources read mention no dog bones for Troy VI. Blum lists dog gnaw marks as the typical sign of bones thrown away as refuse.",
+   "donem": {
+    "I,II,III": {
+     "k": [],
+     "tr": "Köpek hayalidir. Okunan kaynaklarda bu dönem için köpek kemiği anılmıyor.",
+     "en": "The dog is imagined. The sources read mention no dog bones for this period."
+    }
+   }
   },
   "tekne": {
    "ad": {
@@ -637,7 +864,19 @@
     ]
    ],
    "tr": "Okunan kaynaklarda Troya’dan bir tekne buluntusu yok. Ege’de 10–15 m boyunda, yirmi kadar kürekçili küçük kadırgalar kullanılıyordu; küçük gemiler düz kumsala çekilebiliyordu. Taş iskele aramak gerekmiyor. Boyunu 15 m aldık.",
-   "en": "The sources read mention no boat finds from Troy. In the Aegean small galleys of 10–15 m with some twenty rowers were in use, and small ships could be drawn up on a flat beach, so no stone quay need be assumed. We made this one 15 m long."
+   "en": "The sources read mention no boat finds from Troy. In the Aegean small galleys of 10–15 m with some twenty rowers were in use, and small ships could be drawn up on a flat beach, so no stone quay need be assumed. We made this one 15 m long.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "jablonka2014b",
+       "s. 246"
+      ]
+     ],
+     "tr": "Okunan kaynaklarda Troya’dan bir tekne buluntusu yok; biçimi hayalidir. Ama buradakilerin açık denizde de balık tuttuğu biliniyor, demek ki tekneleri vardı. Yelken kullanıp kullanmadıklarını bilmediğimiz için kürekli bir kayık koyduk.",
+     "en": "The sources read mention no boat finds from Troy, and the shape is imagined. But the people here are known to have fished in the open sea too, so they had boats. We do not know whether they used sails, so this one is paddled."
+    }
+   }
   },
   "kus": {
    "ad": {
@@ -664,7 +903,19 @@
     ]
    ],
    "tr": "Dumanın yeri hayalidir. Ocak yakıldığı ise kesin: VI A’nın salonunda kalın bir kül tabakası bulundu.",
-   "en": "Where the smoke rises is imagined. That hearths burned is certain: a thick layer of ash was found in the hall of VI A."
+   "en": "Where the smoke rises is imagined. That hearths burned is certain: a thick layer of ash was found in the hall of VI A.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 48–49"
+      ]
+     ],
+     "tr": "Dumanın yeri hayalidir. Evlerin arasında yemek artıkları ve küçük odun kömürü parçaları bulundu: ocak yakılıyordu.",
+     "en": "Where the smoke rises is imagined. Remains of meals and small bits of charcoal were found between the houses: hearths burned here."
+    }
+   }
   },
   "mese": {
    "ad": {
@@ -680,7 +931,19 @@
     ]
    ],
    "tr": "Bu ağacın yeri hayalidir. Türü değil: Troya VI’ya kadar odun kömürlerinde yaprak döken meşe baskındır.",
-   "en": "This tree is placed by imagination. Its species is not: deciduous oak dominates the charcoal up to and including Troy VI."
+   "en": "This tree is placed by imagination. Its species is not: deciduous oak dominates the charcoal up to and including Troy VI.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "riehl2014",
+       "s. 741–742"
+      ]
+     ],
+     "tr": "Bu ağacın yeri hayalidir. Türü değil: ilk evrelerin odun kömürlerinde yaprak döken meşe baskındır. Orman Troya I’den III’e doğru azalır.",
+     "en": "This tree is placed by imagination. Its species is not: deciduous oak dominates the charcoal of the first phases. The woodland shrinks from Troy I to III."
+    }
+   }
   },
   "zeytin": {
    "ad": {
@@ -696,7 +959,19 @@
     ]
    ],
    "tr": "Bu ağacın yeri hayalidir. Zeytin çekirdekleri Troya’da II. evreden beri biliniyor ve Geç Tunç Çağı bitki listesinde de yer alıyor; ne kadar yetiştirildiği belli değil.",
-   "en": "This tree is placed by imagination. Olive stones are known at Troy from phase II and the olive is on the Late Bronze Age plant list; how much was grown is not clear."
+   "en": "This tree is placed by imagination. Olive stones are known at Troy from phase II and the olive is on the Late Bronze Age plant list; how much was grown is not clear.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "riehl2014",
+       "s. 745"
+      ]
+     ],
+     "tr": "Bu ağacın yeri hayalidir. Zeytin çekirdekleri Troya’da ilk kez IIa evresinde görülür; ne kadar yetiştirildiği belli değil.",
+     "en": "This tree is placed by imagination. Olive stones first appear at Troy in phase IIa; how much was grown is not clear."
+    }
+   }
   },
   "sogut": {
    "ad": {
@@ -712,7 +987,19 @@
     ]
    ],
    "tr": "Bu ağacın yeri hayalidir. Irmak boyunda söğüt, kavak ve ılgın yetiştiği odun kömürlerinden biliniyor; ırmak boyu ağaçları Troya VI kömürlerinde de var.",
-   "en": "This tree is placed by imagination. Willow, poplar and tamarisk along the rivers are known from charcoal; riverside trees occur in the charcoal of Troy VI too."
+   "en": "This tree is placed by imagination. Willow, poplar and tamarisk along the rivers are known from charcoal; riverside trees occur in the charcoal of Troy VI too.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "riehl2014",
+       "s. 742, 746"
+      ]
+     ],
+     "tr": "Bu ağacın yeri hayalidir. Irmak boylarında söğüt, kavak ve ılgın yetiştiği bitki kalıntılarından biliniyor.",
+     "en": "This tree is placed by imagination. Plant remains show that willow, poplar and tamarisk grew along the rivers."
+    }
+   }
   },
   "cali": {
    "ad": {
@@ -728,7 +1015,19 @@
     ]
    ],
    "tr": "Bu çalının yeri hayalidir. Troya IV’ten başlayarak odun kömürlerinde maki bitkileri, özellikle her dem yeşil meşe ve laden artar; Troya VI’da tablo benzerdir.",
-   "en": "This bush is placed by imagination. From Troy IV on, maquis plants, above all evergreen oak and rock rose, increase in the charcoal; Troy VI looks similar."
+   "en": "This bush is placed by imagination. From Troy IV on, maquis plants, above all evergreen oak and rock rose, increase in the charcoal; Troy VI looks similar.",
+   "donem": {
+    "I,II,III": {
+     "k": [
+      [
+       "riehl2014",
+       "s. 741"
+      ]
+     ],
+     "tr": "Bu çalının yeri hayalidir. Troya I–III’te açık alan ve maki bitkileri azdı; çevre daha çok ormanlıktı.",
+     "en": "This bush is placed by imagination. In Troy I–III plants of open ground and scrub were few; the surroundings were mostly wooded."
+    }
+   }
   }
  }
 }

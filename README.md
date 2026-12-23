@@ -6,7 +6,7 @@
 
 Tarayıcıda gezilen bir Troya: aynı tepe, yaklaşık 3500 yıl. Zaman çubuğunu çektikçe surlar yükselir, şehir yanar, üstüne yenisi kurulur ve deniz geri çekilir. Herhangi bir duvara tıklayınca nereden bilindiği ve ne kadar emin olunduğu çıkar.
 
-**Şu anki durum:** Troya II, VI, VIIa ve VIIb son hâlinde. Öteki evreler (I, III–V, VIII, IX, bugün) gezilebilir ama taslak; üzerlerinde çalışılıyor. Ayrıntı: [DURUM.md](DURUM.md).
+**Şu anki durum:** Troya I, II, VI, VIIa ve VIIb son hâlinde. Öteki evreler (III–V, VIII, IX, bugün) gezilebilir ama taslak; üzerlerinde çalışılıyor. Ayrıntı: [DURUM.md](DURUM.md).
 
 | | |
 |---|---|

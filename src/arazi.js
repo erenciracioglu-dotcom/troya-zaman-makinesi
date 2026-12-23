@@ -28,7 +28,7 @@ export class Arazi{
     this.u={uCek:{value:yt(H.cek.h,A.cekirdek.n,this.katman.length)},uOrta:{value:yt(H.orta.h,A.orta.n)},uUzak:{value:yt(H.uzak.h,A.uzak.n)},uOva:{value:yt(H.ova.h,A.kiyi.n)},uKiyi:{value:yt(H.kiyi.h,A.kiyi.n,A.kiyi.dilim)},uCekK:{value:new T.Vector4(0,0,0,this.kayma)},uKiyiK:{value:new T.Vector4(0,1,0,0)},uOvaK:{value:new T.Vector4(v.kiyi.ova_egimi.d,0,A.egim,0)},uMaskeC:{value:null},uMaskeO:{value:null},uMaskeC2:{value:null},uMaskeO2:{value:null},uIrmak:{value:null},uEvreZ:{value:new T.Vector4(60,0,0,0)},uYC:{value:null},uYO:{value:null},uYU:{value:null},uOC:{value:null},uOO:{value:null},uOU:{value:null}};
     this.ort=ort; this.gorus='kayan'; this.yil=-1330; this.ek=[]; this.surum=0; this.nC=320; this.nO=256; this._iz='';
     // yuzey takvimi: [yil, katman]; ayni yuzeyin durdugu araliklar duz kalir
-    const k=a=>this.katman.indexOf(a); this.takvim=[[-3000,k('dogal')],[-2925,k('dogal')],[-2900,k('I')],[-2504,k('I')],...(k('IIa')<0?[[-2480,k('II')]]:[[-2490,k('IIa')],[-2459,k('IIa')],[-2451,k('IIb')],[-2404,k('IIb')],[-2395,k('II')]]),[-2352,k('II')],[-2325,k('III')],[-2180,k('III')],[-2120,k('IV')],[-1980,k('IV')],[-1920,k('V')],[-1770,k('V')],[-1560,k('VI')],[-1300,k('VI')],[-1275,k('VIIa')],[-1180,k('VIIa')],[-1110,k('VIIb')],[-1000,k('VIIb')],[-700,k('VIII')],[-245,k('VIII')],[-228,k('IX')],[480,k('IX')],[1200,k('1870')],[1871,k('1870')],[1900,k('bugun')],[2100,k('bugun')]];
+    const k=a=>this.katman.indexOf(a); this.takvim=[[-3000,k('dogal')],[-2925,k('dogal')],...(k('Io')<0?[[-2900,k('I')]]:[[-2900,k('Io')],[-2612,k('Io')],[-2600,k('Io'),k('I'),.28],[-2557,k('Io'),k('I'),.28],[-2549,k('Io'),k('I'),.55],[-2531,k('Io'),k('I'),.55],[-2525,k('I')]]),[-2504,k('I')],...(k('IIa')<0?[[-2480,k('II')]]:[[-2490,k('IIa')],[-2459,k('IIa')],[-2451,k('IIb')],[-2404,k('IIb')],[-2395,k('II')]]),[-2352,k('II')],[-2325,k('III')],[-2180,k('III')],[-2120,k('IV')],[-1980,k('IV')],[-1920,k('V')],[-1770,k('V')],[-1560,k('VI')],[-1300,k('VI')],[-1275,k('VIIa')],[-1180,k('VIIa')],[-1110,k('VIIb')],[-1000,k('VIIb')],[-700,k('VIII')],[-245,k('VIII')],[-228,k('IX')],[480,k('IX')],[1200,k('1870')],[1871,k('1870')],[1900,k('bugun')],[2100,k('bugun')]];
     this.zamanla(this.yil);
   }
   // yer haritalarini ekran kartinda pisirir; takim: karsilastirma icin iki ayri kopya
@@ -40,8 +40,10 @@ export class Arazi{
     const [c,o,u]=t.r,U=this.u;U.uYC.value=c.textures[0];U.uYO.value=o.textures[0];U.uYU.value=u.textures[0];U.uOC.value=c.textures[1];U.uOO.value=o.textures[1];U.uOU.value=u.textures[1];
   }
   bul(L,y){let i=0;while(i<L.length-2&&L[i+1][0]<=y)i++;const a=L[i],b=L[i+1];const f=Math.min(1,Math.max(0,(y-a[0])/(b[0]-a[0])));return [a[1],b[1],a[1]===b[1]?0:f*f*(3-2*f),f];}
+  // zemin takvimi: girdi [yil,katman] ya da ara durum [yil,altKatman,ustKatman,pay]
+  yerAt(y){const L=this.takvim;let i=0;while(i<L.length-2&&L[i+1][0]<=y)i++;const a=L[i],b=L[i+1];if(a.length<3&&b.length<3)return this.bul(L,y);const f=Math.min(1,Math.max(0,(y-a[0])/(b[0]-a[0]))),s=f*f*(3-2*f),m=a.length>2?a:b,q0=a.length>2?a[3]:0,q1=b.length>2?b[3]:1;return [m[1],m[2],q0+(q1-q0)*s,f];}
   zamanla(y){
-    this.yil=y; const c=this.bul(this.takvim,y); this.u.uCekK.value.set(c[0],c[1],c[2],this.kayma);
+    this.yil=y; const c=this.yerAt(y); this.u.uCekK.value.set(c[0],c[1],c[2],this.kayma);
     const kj=this.v.kiyi,yol=kj.yollar[this.gorus].map(i=>[kj.dilimler[i].yil,i]); const d=this.bul(yol,Math.min(y,1950)); const dz=this.bul(kj.deniz_duzeyi.noktalar,y); const nk=kj.deniz_duzeyi.noktalar; let j=0;while(j<nk.length-2&&nk[j+1][0]<=y)j++; const f=Math.min(1,Math.max(0,(y-nk[j][0])/(nk[j+1][0]-nk[j][0])));
     this.deniz=nk[j][1]+(nk[j+1][1]-nk[j][1])*f; this.u.uKiyiK.value.set(d[0],d[1],d[3],this.deniz); const b=Math.min(1,Math.max(0,(y+50)/1900)); this.u.uOvaK.value.y=b*b*(3-2*b); const iz=[c[0],c[1],c[2].toFixed(3),d[0],d[1],d[3].toFixed(2),this.deniz.toFixed(2)].join(); if(iz!==this._iz){this._iz=iz;this.surum++;}
   }
@@ -79,15 +81,15 @@ export class Arazi{
       in vec3 vP;in vec3 vN;in float vU;layout(location=0) out vec4 o;
       uniform vec4 uHendek[80];uniform vec4 uHendekZ[80];uniform int uHendekN;uniform sampler2D uHenD;uniform vec4 uHenB;uniform sampler2D uMaskeC,uMaskeC2;uniform vec4 uEvreZ;
       vec3 dalgaN(vec2 p,float t,float u,float gen){vec2 g=vec2(0);float a=1.,l=.55;vec2 kr=vec2(vg2(p*.07),vg2(p*.07+9.))*4.;for(int i=0;i<5;i++){float an=float(i)*1.9+atan(uRuzgar.y,uRuzgar.x)*.6;vec2 d=vec2(cos(an),sin(an));float w=l*(1.+float(i)*.72);float f=dot(p,d)*w+t*sqrt(9.8*w)*.62;g+=d*w*a*cos(f+kr.x+float(i)*kr.y)*.055;a*=.62;}vec2 q=vec2(vg2(p*1.7+t*.5)-.5,vg2(p*1.7-t*.4+31.)-.5);vec2 q2=vec2(vg2(p*5.1-t*.9)-.5,vg2(p*5.1+t*.8+13.)-.5);g=g*gen+q*.17+q2*.10;float s=1./(1.+u*u*1.6e-6);return normalize(vec3(-g.x*s,1.,-g.y*s));}
-      vec4 su(vec3 P,float der,float gen,vec3 dipR){
+      vec4 su(vec3 P,float der,float gen,vec3 dipR,float kd){
         vec3 V=normalize(uGoz-P);vec3 N=dalgaN(P.xz,uSaniye,vU,gen);float nv=max(dot(N,V),.02);float ry=min(.32,.035+vU*2.2e-5);float F=.02+.98*pow(1.-nv,5.)*(1.-ry);vec3 R=reflect(-V,N);R.y=max(R.y,.015)+ry*.35;R=normalize(R);
         float gl=vU<uGolgeS.z?golge(P,vec3(0,1,0)):1.;vec3 yan=gokRengi(R);vec3 H=normalize(V+uGunes);float a=max(ry*ry,.0009)*6.;float nh=doygun(dot(N,H));float D=a/(PI*kare(nh*nh*(a-1.)+1.));vec3 gun=uGunesR*min(D*.25,60.)*F*gl*smoothstep(0.,.06,uGunes.y)*.9;
         vec3 E=ortam(vec3(0,1,0))+uGunesR*max(uGunes.y,0.)*.30*gl;float x=max(der,0.);vec3 T=exp(-x*vec3(.62,.23,.17)*1.7);vec3 ic=dipR*E*T+E*mix(vec3(.050,.066,.044),vec3(.016,.060,.066),gen)*(1.-exp(-x*.9));
-        float kp=gen*smoothstep(.5,0.,abs(der-.16-.10*sin(uSaniye*.55+P.x*.05+vg2(P.xz*.06)*5.)))*smoothstep(.42,.72,vg2(P.xz*.9+uSaniye*.12));vec3 c=mix(ic,yan,F)+gun;c=mix(c,E*.75,kp*.55*smoothstep(900.,200.,vU));return vec4(c,.55);}
+        /* kopuk: kiyi cizgisi boyunca dar serit (derinlige degil uzakliga bagli; yatik koyda derinlik seridi onlarca metre olur) */float kq=uSaniye*.5+vg2(P.xz*.045)*7.,ks=kd-1.0-.9*sin(kq);float kp=gen*smoothstep(1.1,0.,abs(ks))*smoothstep(.40,.74,vg2(P.xz*2.3+uSaniye*.10)*.65+vg2(P.xz*7.1-uSaniye*.2)*.35);vec3 c=mix(ic,yan,F)+gun;c=mix(c,E*.75,kp*.55*smoothstep(900.,200.,vU));return vec4(c,.55);}
       float hendekD(vec2 p){float m=1e9;for(int i=0;i<uHendekN;i++){vec4 s=uHendek[i];vec4 z=uHendekZ[i];if(uYil<z.z||uYil>z.w)continue;vec2 a=s.xy,b=s.zw-s.xy;float t=clamp(dot(p-a,b)/dot(b,b),0.,1.);m=min(m,length(p-a-b*t)-z.x);}return m;}
       void main(){
         vec3 P=vP;if(kesildi(P))discard;vec2 p=P.xz;vec4 yq=yerOku(p);vec3 z=vec3(yq.r+20.,yq.gb);float ds=uKiyiK.w;
-        if(z.x<ds){vec4 c=su(P,ds-z.x,1.,vec3(.30,.26,.17));o=vec4(sis(c.rgb,P),c.a);return;}
+        if(z.x<ds){vec4 c=su(P,ds-z.x,1.,vec3(.30,.26,.17),max(z.z,0.));o=vec4(sis(c.rgb,P),c.a);return;}
         float hd=1e9;if(uHendekN>0&&vU<1600.){vec2 hu=(p-uHenB.xy)/uHenB.zw;if(hu.x>0.&&hu.y>0.&&hu.x<1.&&hu.y<1.&&texture(uHenD,hu).r<.13)hd=hendekD(p);}if(hd<0.)discard;
         vec3 N=normalize(vN),N0=N;float eg=1.-N.y;
 #if KALITE>1
@@ -97,7 +99,7 @@ export class Arazi{
 #endif
         
         float irx=yq.a;float kiy=max(-z.z,0.);
-        if(z.y>.5&&irx<0.){float der=min(-irx*.16,.9);vec4 c=su(P,der,.12,vec3(.20,.17,.11));o=vec4(sis(c.rgb,P),c.a);return;}
+        if(z.y>.5&&irx<0.){float der=min(-irx*.16,.9);vec4 c=su(P,der,.12,vec3(.20,.17,.11),99.);o=vec4(sis(c.rgb,P),c.a);return;}
         vec4 or=ortu(p);float g2=fbmB(p*.021+7.),g3=vg2(p*.16),g4=fbmC(p*.55),gu=fbm2(p*.0011+3.);
         vec3 rk=otRengi(p,or.w);float ru=.95,ao=1.;
         vec3 cali=mix(vec3(.070,.085,.032),vec3(.125,.125,.052),g3);rk=mix(rk,cali,or.z*.86);

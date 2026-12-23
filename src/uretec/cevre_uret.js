@@ -57,11 +57,12 @@ export function canliUret(C,id,E){
   cal(S.geyik||0,620,1700,.40,(x,z)=>{for(let j=0;j<6;j++){const R=Math.sqrt(r.r())*11,a=r.r()*6.28;hay(j?'geyik':'boynuzlu',{x:x+Math.cos(a)*R,z:z+Math.sin(a)*R,yaw:r.r()*6.28,mera:[x,z,15],bek:r.a(2,20),hiz:r.a(.5,.9),bez2:[1,0,0]});}});
   for(const [p,m] of S.at||[]){const c=V(p);for(let j=0;j<m;j++)hay('at',{x:c[0]+r.s_()*7,z:c[1]+r.s_()*7,yaw:r.r()*6.28,mera:[c[0],c[1],9],bek:r.a(2,15),hiz:.55});}
   for(let k=0;k<(S.kopek||0);k++){const h=ev[k*9%Math.max(1,ev.length)];if(!h)continue;const c=V([h.c[0]+h.l*.5+1.4,h.c[1]+h.w*.5+1]);hay('kopek',{x:c[0],z:c[1],yaw:r.r()*6.28,dur:0,yavas:1});}
+  for(const [t,p,b,dr] of S.duran||[]){const c=V(p),f=b*Math.PI/180,u=V([p[0]+Math.cos(f),p[1]+Math.sin(f)]);ins(t,{x:c[0],z:c[1],yaw:Math.atan2(u[0]-c[0],u[1]-c[1]),dur:dr||0,yavas:1});}
   for(const [t,p] of S.ic_hayvan||[]){const c=V(p);hay(t,{x:c[0],z:c[1],yaw:r.r()*6.28,dur:0,yavas:1});}
   return {A,YL};
 }
 // evlerin ocagi: [x,y,z,buyukluk]
 export function dumanUret(C,id){const q=C.cevre.al(id),r=new Rast('duman'+(id==='VI'?'':id)),S=[],az=C.arazi;if(!q.yasam)return S;const or=q.yasam.duman??[.48,.055];
-  for(const e of C.v.yapilar){if(!['ev','ev_basit','kulube'].includes(e.tur)||e.zaman.yapim[0]>q.yil||(e.zaman.son&&q.yil>=e.zaman.son[0]))continue;if(r.r()>or[0])continue;const P=e.cati||(e.dik?[e.dik.c]:null);if(!P)continue;const m=V(P.reduce((a,p)=>[a[0]+p[0]/P.length,a[1]+p[1]/P.length],[0,0])),tb=typeof e.taban==='number'?e.taban:az.yukseklik(m[0],m[1]);S.push([m[0]+r.s_()*2,tb+(e.olcu.yukseklik?.d||3)+.75,m[1]+r.s_()*2,r.a(.6,1.15)]);}
+  for(const e of C.v.yapilar){if(!['ev','ev_basit','kulube'].includes(e.tur)||e.zaman.yapim[0]>q.yil||(e.zaman.son&&q.yil>=e.zaman.son[0]))continue;if(e.odalar&&e.evre==='I'){for(const o of e.odalar){if(o.acik||r.r()>or[0]*1.1)continue;const m=V(o.p.reduce((a,p)=>[a[0]+p[0]/o.p.length,a[1]+p[1]/o.p.length],[0,0]));S.push([m[0]+r.s_()*2,e.taban+(e.olcu.yukseklik?.d||3)+(o.dh||0)+.7,m[1]+r.s_()*1.2,r.a(.6,1.1)]);}continue;}if(r.r()>or[0])continue;const P=e.cati||(e.dik?[e.dik.c]:null);if(!P)continue;const m=V(P.reduce((a,p)=>[a[0]+p[0]/P.length,a[1]+p[1]/P.length],[0,0])),tb=typeof e.taban==='number'?e.taban:az.yukseklik(m[0],m[1]);S.push([m[0]+r.s_()*2,tb+(e.olcu.yukseklik?.d||3)+.75,m[1]+r.s_()*2,r.a(.6,1.15)]);}
   for(const h of q.evler){if(r.r()>or[1])continue;const c=V(h.c);S.push([c[0]+r.s_(),az.yukseklik(c[0],c[1])+h.h+.9,c[1]+r.s_(),r.a(.5,1.1)]);}
   return S;}

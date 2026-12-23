@@ -17,17 +17,282 @@
    "y": "s. 789",
    "durak": -2700,
    "son_neden": {
-    "tr": "Büyük bir yangın izi yok. Dörpfeld nedenin bilinmediğini yazar.",
-    "en": "No trace of a great fire. Dörpfeld states that the cause is unknown."
+    "tr": "Bütün yerleşmeyi saran bir yangın izi yok. Dörpfeld düşman eline geçmiş ya da terk edilmiş olabileceğini yazar. Yeni kazılarda en üstteki evler yavaş yavaş Troya II’ye dönüşür.",
+    "en": "There is no trace of a fire across the whole settlement. Dörpfeld writes that it may have been taken by an enemy or abandoned. In the newer excavations the topmost houses pass gradually into Troy II."
    },
    "son_k": "dorpfeld1902",
-   "son_y": "s. 48–49",
+   "son_y": "s. 48–49; Ünlüsoy s. 139–144",
    "son_tur": "bilinmiyor",
-   "taslak": true,
    "cevre": {
     "kale": [
-     "I.sur"
-    ]
+     "I.sur.guney",
+     [
+      9296.0,
+      10700.6
+     ],
+     "I.sur.guneydogu",
+     "I.sur.kuzey.dogu",
+     "I.sur.kuzey.m",
+     "I.sur.kuzey.bati",
+     "I.sur.bati"
+    ],
+    "basla": -2784,
+    "yasam_bas": -2758,
+    "yasam_son": -2612.5,
+    "gecis": 8,
+    "yasam": {
+     "yaya": [
+      12,
+      16,
+      30
+     ],
+     "esek": [],
+     "sohbet": 0,
+     "sohbet_ic": 7,
+     "bicen": 3,
+     "suru": 4,
+     "suru_yakin": 140,
+     "domuz": 5,
+     "geyik": 7,
+     "kopek": 0,
+     "at": [],
+     "duman": [
+      0.42,
+      0
+     ],
+     "bez": [
+      [
+       0.5,
+       0.42,
+       0.31
+      ],
+      [
+       0.4,
+       0.32,
+       0.22
+      ],
+      [
+       0.58,
+       0.51,
+       0.4
+      ],
+      [
+       0.3,
+       0.22,
+       0.15
+      ],
+      [
+       0.44,
+       0.35,
+       0.22
+      ],
+      [
+       0.35,
+       0.29,
+       0.2
+      ],
+      [
+       0.52,
+       0.44,
+       0.3
+      ],
+      [
+       0.24,
+       0.17,
+       0.11
+      ],
+      [
+       0.37,
+       0.24,
+       0.14
+      ],
+      [
+       0.46,
+       0.4,
+       0.31
+      ]
+     ],
+     "nobet": [
+      [
+       [
+        9295.2,
+        10695.4
+       ],
+       [
+        9295.6,
+        10684
+       ]
+      ],
+      [
+       [
+        9248.8,
+        10711.6
+       ],
+       [
+        9240,
+        10708
+       ]
+      ]
+     ],
+     "duran": [
+      [
+       "erkek",
+       [
+        9057.9,
+        11055.0
+       ],
+       28,
+       2
+      ],
+      [
+       "genc",
+       [
+        9050.9,
+        11059.4
+       ],
+       210,
+       4
+      ],
+      [
+       "kadin",
+       [
+        9063.9,
+        11061.4
+       ],
+       210,
+       2
+      ],
+      [
+       "ihtiyar",
+       [
+        9068.9,
+        11058.6
+       ],
+       240,
+       0
+      ],
+      [
+       "erkek",
+       [
+        9070.1,
+        11051.8
+       ],
+       298,
+       4
+      ]
+     ],
+     "ic_hayvan": [
+      [
+       "koyun",
+       [
+        9268.6,
+        10713.0
+       ]
+      ],
+      [
+       "koyun",
+       [
+        9270.0,
+        10711.6
+       ]
+      ],
+      [
+       "keci",
+       [
+        9271.6,
+        10713.4
+       ]
+      ],
+      [
+       "keci",
+       [
+        9274.0,
+        10711.2
+       ]
+      ],
+      [
+       "koyun",
+       [
+        9266.0,
+        10711.8
+       ]
+      ],
+      [
+       "okuz",
+       [
+        9280.6,
+        10711.4
+       ]
+      ],
+      [
+       "domuz",
+       [
+        9327.4,
+        10729.0
+       ]
+      ],
+      [
+       "domuz",
+       [
+        9326.2,
+        10727.6
+       ]
+      ],
+      [
+       "kopek",
+       [
+        9293.4,
+        10709.2
+       ]
+      ],
+      [
+       "kopek",
+       [
+        9283.0,
+        10733.4
+       ]
+      ]
+     ]
+    }
+   },
+   "bicim": {
+    "blok": {
+     "h": [
+      0.055,
+      0.125
+     ],
+     "l": [
+      0.14,
+      0.33
+     ],
+     "kaba": 1,
+     "iri": 0.015
+    },
+    "tas": [
+     0.45,
+     0.78
+    ],
+    "kerpic": 1,
+    "siva": [
+     "SIVA",
+     "SIVATAS",
+     "SIVA",
+     "KERPIC"
+    ],
+    "sur": [
+     "SIVATAS",
+     "SIVA",
+     "KERPIC"
+    ],
+    "ev": 0.6,
+    "korkuluk": 0,
+    "kanat": "ic",
+    "tahmin": 1.22,
+    "harc": {
+     "d": 0.5,
+     "t": 0.5,
+     "ao": 0.74
+    }
    }
   },
   {
@@ -1278,6 +1543,16 @@
  ],
  "olaylar": [
   {
+   "yil": -2558,
+   "tur": "yangin",
+   "sure": 2
+  },
+  {
+   "yil": -2530,
+   "tur": "yangin",
+   "sure": 1.5
+  },
+  {
    "yil": -2480,
    "tur": "yangin",
    "sure": 1.5
@@ -1344,11 +1619,15 @@
    ],
    [
     -2920,
-    300
+    250
    ],
    [
     -2850,
-    1300
+    650
+   ],
+   [
+    -2560,
+    900
    ],
    [
     -2500,
@@ -1430,10 +1709,18 @@
   "orman": [
    [
     -3000,
-    1.7
+    2.2
    ],
    [
-    -2500,
+    -2900,
+    2.1
+   ],
+   [
+    -2560,
+    1.85
+   ],
+   [
+    -2490,
     1.5
    ],
    [
@@ -1480,6 +1767,812 @@
  },
  "bicim_aciklama": "bicim: son kaliteye cikan evrenin yapi dili (tas boylari, tas temel yuksekligi, siva katmanlari, ince ev duvari, korkuluklu dam orani). Olculu degerler kayitlardadir; bunlar gorunus icindir (HAYALI). tahmin: tahmini duvarlarda tas boyu carpani (kare hizi icin)",
  "altevreler": [
+  {
+   "id": "Ib",
+   "ust": "I",
+   "bas": -2920,
+   "son": -2785,
+   "durak": -2840,
+   "ad": {
+    "tr": "Troya Ib",
+    "en": "Troy Ib"
+   },
+   "alt": {
+    "tr": "Koyun kıyısında ilk evler",
+    "en": "The first houses by the bay"
+   },
+   "son_neden": {
+    "tr": "Yerleşme güneye doğru büyüdü: ilk duvarın 7 m önüne yeni bir sur yapıldı.",
+    "en": "The settlement grew southwards: a new wall went up 7 m in front of the first."
+   },
+   "son_k": "dorpfeld1902",
+   "son_y": "s. 44–45",
+   "son_tur": "yeniden_kurulus",
+   "cevre": {
+    "kale": [
+     "I.sur.ilk.bati",
+     "I.sur.ilk.guney",
+     "I.sur.ilk.dogu1",
+     "I.sur.ilk.dogu2",
+     [
+      9304.6,
+      10748.4
+     ],
+     [
+      9293.0,
+      10752.6
+     ],
+     [
+      9276.0,
+      10753.0
+     ],
+     [
+      9267.6,
+      10755.6
+     ],
+     [
+      9246.4,
+      10755.4
+     ]
+    ],
+    "basla": -2916,
+    "yasam_bas": -2908,
+    "yasam_son": -2785.5,
+    "gecis": 8,
+    "yasam": {
+     "yaya": [
+      12,
+      16,
+      30
+     ],
+     "esek": [],
+     "sohbet": 0,
+     "sohbet_ic": 5,
+     "bicen": 3,
+     "suru": 4,
+     "suru_yakin": 140,
+     "domuz": 5,
+     "geyik": 7,
+     "kopek": 0,
+     "at": [],
+     "duman": [
+      0.42,
+      0
+     ],
+     "bez": [
+      [
+       0.5,
+       0.42,
+       0.31
+      ],
+      [
+       0.4,
+       0.32,
+       0.22
+      ],
+      [
+       0.58,
+       0.51,
+       0.4
+      ],
+      [
+       0.3,
+       0.22,
+       0.15
+      ],
+      [
+       0.44,
+       0.35,
+       0.22
+      ],
+      [
+       0.35,
+       0.29,
+       0.2
+      ],
+      [
+       0.52,
+       0.44,
+       0.3
+      ],
+      [
+       0.24,
+       0.17,
+       0.11
+      ],
+      [
+       0.37,
+       0.24,
+       0.14
+      ],
+      [
+       0.46,
+       0.4,
+       0.31
+      ]
+     ],
+     "duran": [
+      [
+       "erkek",
+       [
+        9068.8,
+        11032.0
+       ],
+       28,
+       2
+      ],
+      [
+       "genc",
+       [
+        9061.8,
+        11036.4
+       ],
+       210,
+       4
+      ],
+      [
+       "kadin",
+       [
+        9074.8,
+        11038.4
+       ],
+       210,
+       2
+      ],
+      [
+       "ihtiyar",
+       [
+        9079.8,
+        11035.6
+       ],
+       240,
+       0
+      ],
+      [
+       "erkek",
+       [
+        9081.0,
+        11028.8
+       ],
+       298,
+       4
+      ]
+     ],
+     "ic_hayvan": [
+      [
+       "koyun",
+       [
+        9296.0,
+        10717.2
+       ]
+      ],
+      [
+       "koyun",
+       [
+        9297.6,
+        10718.0
+       ]
+      ],
+      [
+       "keci",
+       [
+        9270.0,
+        10717.0
+       ]
+      ],
+      [
+       "keci",
+       [
+        9286.6,
+        10743.4
+       ]
+      ],
+      [
+       "kopek",
+       [
+        9262.6,
+        10742.8
+       ]
+      ],
+      [
+       "domuz",
+       [
+        9299.6,
+        10743.6
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "Ij",
+   "ust": "I",
+   "bas": -2612,
+   "son": -2558,
+   "durak": -2578,
+   "ad": {
+    "tr": "Troya Ij",
+    "en": "Troy Ij"
+   },
+   "alt": {
+    "tr": "Buğday ambarı ve yangın",
+    "en": "The granary and the fire"
+   },
+   "son_neden": {
+    "tr": "Yangın. Ambar içindeki buğdayla birlikte yandı; yanık toprak sonra yayılıp düzlendi. Kimin çıkardığı bilinmiyor.",
+    "en": "Fire. The granary burned with the wheat inside it, and the burnt earth was later spread out and levelled. Nobody knows who started it."
+   },
+   "son_k": "unlusoy2010",
+   "son_y": "s. 51, 69, 139",
+   "son_tur": "yangin",
+   "cevre": {
+    "kale": [
+     "I.sur.gec.set",
+     [
+      9296.0,
+      10697.0
+     ],
+     "I.sur.guneydogu",
+     "I.sur.gec.kuzey",
+     "I.sur.bati"
+    ],
+    "basla": -2606,
+    "yasam_bas": -2580,
+    "yasam_son": -2560.6,
+    "gecis": 8,
+    "yasam": {
+     "yaya": [
+      12,
+      16,
+      30
+     ],
+     "esek": [],
+     "sohbet": 0,
+     "sohbet_ic": 7,
+     "bicen": 3,
+     "suru": 4,
+     "suru_yakin": 140,
+     "domuz": 5,
+     "geyik": 7,
+     "kopek": 0,
+     "at": [],
+     "duman": [
+      0.42,
+      0
+     ],
+     "bez": [
+      [
+       0.5,
+       0.42,
+       0.31
+      ],
+      [
+       0.4,
+       0.32,
+       0.22
+      ],
+      [
+       0.58,
+       0.51,
+       0.4
+      ],
+      [
+       0.3,
+       0.22,
+       0.15
+      ],
+      [
+       0.44,
+       0.35,
+       0.22
+      ],
+      [
+       0.35,
+       0.29,
+       0.2
+      ],
+      [
+       0.52,
+       0.44,
+       0.3
+      ],
+      [
+       0.24,
+       0.17,
+       0.11
+      ],
+      [
+       0.37,
+       0.24,
+       0.14
+      ],
+      [
+       0.46,
+       0.4,
+       0.31
+      ]
+     ],
+     "nobet": [
+      [
+       [
+        9295.2,
+        10695.4
+       ],
+       [
+        9295.6,
+        10684
+       ]
+      ]
+     ],
+     "duran": [
+      [
+       "erkek",
+       [
+        9033.8,
+        11091.0
+       ],
+       28,
+       2
+      ],
+      [
+       "genc",
+       [
+        9026.8,
+        11095.4
+       ],
+       210,
+       4
+      ],
+      [
+       "kadin",
+       [
+        9039.8,
+        11097.4
+       ],
+       210,
+       2
+      ],
+      [
+       "ihtiyar",
+       [
+        9044.8,
+        11094.6
+       ],
+       240,
+       0
+      ],
+      [
+       "erkek",
+       [
+        9046.0,
+        11087.8
+       ],
+       298,
+       4
+      ]
+     ],
+     "ic_hayvan": [
+      [
+       "koyun",
+       [
+        9268.0,
+        10711.0
+       ]
+      ],
+      [
+       "keci",
+       [
+        9281.0,
+        10712.0
+       ]
+      ],
+      [
+       "kopek",
+       [
+        9298.6,
+        10715.0
+       ]
+      ],
+      [
+       "domuz",
+       [
+        9262.0,
+        10742.0
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "Im",
+   "ust": "I",
+   "bas": -2558,
+   "son": -2530,
+   "durak": -2538,
+   "ad": {
+    "tr": "Troya Im",
+    "en": "Troy Im"
+   },
+   "alt": {
+    "tr": "Küllerin üstünde ilk büyük salon",
+    "en": "The first great hall, built on the ashes"
+   },
+   "son_neden": {
+    "tr": "Büyük salon yandı. Yerine aynı planda, bu kez kerpiçten bir yenisi yapıldı.",
+    "en": "The great hall burned. A new one was built in its place on the same plan, this time of mudbrick."
+   },
+   "son_k": "unlusoy2010",
+   "son_y": "s. 54, 142",
+   "son_tur": "yangin",
+   "cevre": {
+    "kale": [
+     "I.sur.gec.set",
+     [
+      9296.0,
+      10697.0
+     ],
+     "I.sur.guneydogu",
+     "I.sur.gec.kuzey",
+     "I.sur.bati"
+    ],
+    "basla": -2556,
+    "yasam_bas": -2545,
+    "yasam_son": -2532.4,
+    "gecis": 6,
+    "yasam": {
+     "yaya": [
+      12,
+      16,
+      30
+     ],
+     "esek": [],
+     "sohbet": 0,
+     "sohbet_ic": 6,
+     "bicen": 3,
+     "suru": 4,
+     "suru_yakin": 140,
+     "domuz": 5,
+     "geyik": 7,
+     "kopek": 0,
+     "at": [],
+     "duman": [
+      0.42,
+      0
+     ],
+     "bez": [
+      [
+       0.5,
+       0.42,
+       0.31
+      ],
+      [
+       0.4,
+       0.32,
+       0.22
+      ],
+      [
+       0.58,
+       0.51,
+       0.4
+      ],
+      [
+       0.3,
+       0.22,
+       0.15
+      ],
+      [
+       0.44,
+       0.35,
+       0.22
+      ],
+      [
+       0.35,
+       0.29,
+       0.2
+      ],
+      [
+       0.52,
+       0.44,
+       0.3
+      ],
+      [
+       0.24,
+       0.17,
+       0.11
+      ],
+      [
+       0.37,
+       0.24,
+       0.14
+      ],
+      [
+       0.46,
+       0.4,
+       0.31
+      ]
+     ],
+     "duran": [
+      [
+       "erkek",
+       [
+        9033.8,
+        11091.0
+       ],
+       28,
+       2
+      ],
+      [
+       "genc",
+       [
+        9026.8,
+        11095.4
+       ],
+       210,
+       4
+      ],
+      [
+       "kadin",
+       [
+        9039.8,
+        11097.4
+       ],
+       210,
+       2
+      ],
+      [
+       "ihtiyar",
+       [
+        9044.8,
+        11094.6
+       ],
+       240,
+       0
+      ],
+      [
+       "erkek",
+       [
+        9046.0,
+        11087.8
+       ],
+       298,
+       4
+      ]
+     ],
+     "ic_hayvan": [
+      [
+       "koyun",
+       [
+        9268.0,
+        10711.0
+       ]
+      ],
+      [
+       "keci",
+       [
+        9281.0,
+        10712.0
+       ]
+      ],
+      [
+       "kopek",
+       [
+        9297.6,
+        10716.0
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "In",
+   "ust": "I",
+   "bas": -2530,
+   "son": -2500,
+   "durak": -2512,
+   "ad": {
+    "tr": "Troya In",
+    "en": "Troy In"
+   },
+   "alt": {
+    "tr": "Troya II’ye doğru",
+    "en": "On the way to Troy II"
+   },
+   "son_neden": {
+    "tr": "Büyük salonun önce damı, sonra duvarları çöktü. Yerine Troya II’nin ilk yapıları kuruldu.",
+    "en": "The roof of the great hall fell in, then its walls. The first buildings of Troy II rose in its place."
+   },
+   "son_k": "unlusoy2010",
+   "son_y": "s. 56, 144",
+   "son_tur": "yeniden_kurulus",
+   "cevre": {
+    "kale": [
+     "I.sur.gec.set",
+     [
+      9296.0,
+      10697.0
+     ],
+     "I.sur.guneydogu",
+     "I.sur.gec.kuzey",
+     "I.sur.bati"
+    ],
+    "basla": -2529,
+    "yasam_bas": -2519,
+    "yasam_son": -2503,
+    "gecis": 6,
+    "yasam": {
+     "yaya": [
+      12,
+      16,
+      30
+     ],
+     "esek": [],
+     "sohbet": 0,
+     "sohbet_ic": 7,
+     "bicen": 3,
+     "suru": 4,
+     "suru_yakin": 140,
+     "domuz": 5,
+     "geyik": 7,
+     "kopek": 0,
+     "at": [],
+     "duman": [
+      0.42,
+      0
+     ],
+     "bez": [
+      [
+       0.5,
+       0.42,
+       0.31
+      ],
+      [
+       0.4,
+       0.32,
+       0.22
+      ],
+      [
+       0.58,
+       0.51,
+       0.4
+      ],
+      [
+       0.3,
+       0.22,
+       0.15
+      ],
+      [
+       0.44,
+       0.35,
+       0.22
+      ],
+      [
+       0.35,
+       0.29,
+       0.2
+      ],
+      [
+       0.52,
+       0.44,
+       0.3
+      ],
+      [
+       0.24,
+       0.17,
+       0.11
+      ],
+      [
+       0.37,
+       0.24,
+       0.14
+      ],
+      [
+       0.46,
+       0.4,
+       0.31
+      ]
+     ],
+     "nobet": [
+      [
+       [
+        9295.2,
+        10695.4
+       ],
+       [
+        9295.6,
+        10684
+       ]
+      ]
+     ],
+     "duran": [
+      [
+       "erkek",
+       [
+        9033.8,
+        11091.0
+       ],
+       28,
+       2
+      ],
+      [
+       "genc",
+       [
+        9026.8,
+        11095.4
+       ],
+       210,
+       4
+      ],
+      [
+       "kadin",
+       [
+        9039.8,
+        11097.4
+       ],
+       210,
+       2
+      ],
+      [
+       "ihtiyar",
+       [
+        9044.8,
+        11094.6
+       ],
+       240,
+       0
+      ],
+      [
+       "erkek",
+       [
+        9046.0,
+        11087.8
+       ],
+       298,
+       4
+      ]
+     ],
+     "ic_hayvan": [
+      [
+       "koyun",
+       [
+        9268.0,
+        10711.0
+       ]
+      ],
+      [
+       "koyun",
+       [
+        9269.6,
+        10710.2
+       ]
+      ],
+      [
+       "keci",
+       [
+        9281.0,
+        10711.0
+       ]
+      ],
+      [
+       "kopek",
+       [
+        9299.0,
+        10729.4
+       ]
+      ],
+      [
+       "domuz",
+       [
+        9324.6,
+        10729.0
+       ]
+      ]
+     ]
+    }
+   }
+  },
   {
    "id": "IIa",
    "ust": "II",

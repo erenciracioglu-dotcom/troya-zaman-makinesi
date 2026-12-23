@@ -77,7 +77,7 @@
    "kisa": "Riehl vd. 2014",
    "tam": "S. Riehl – E. Marinova – H.-P. Uerpmann, Landschaftsgeschichte der Troas. Bioarchäologische Forschungen. Studia Troica Monographien 5 (2014) 732–769.",
    "lisans": "açık erişim (Tübingen)",
-   "erisim": "Troya VI–VIIa ile ilgili bölümler",
+   "erisim": "s. 733–756: bitki, orman ve hayvan bölümleri",
    "doi": "10.15496/publikation-14984",
    "url": "https://doi.org/10.15496/publikation-14984",
    "kisa_en": "Riehl et al. 2014"
@@ -232,6 +232,29 @@
    "lisans": "açık erişim (Tübingen)",
    "erisim": "Band I, s. 19–28, 57–178, 183–185, 213; Band II, Plan 4–13, Taf. 99–120. Dosyalar Internet Archive kopyasından okundu. İçinde aktarılan yayınlar (Easton 2002, Mansfeld 2001, Sazcı 2005, Jablonka 2001, Blegen vd. 1950) ayrıca okunmadı.",
    "kisa_en": "Ünlüsoy 2010"
+  },
+  "rutter": {
+   "kisa": "Rutter, ders 7",
+   "kisa_en": "Rutter, lesson 7",
+   "tam": "J. B. Rutter, Aegean Prehistoric Archaeology, Lesson 7. Dartmouth College (çevrimiçi ders).",
+   "tam_en": "J. B. Rutter, Aegean Prehistoric Archaeology, Lesson 7. Dartmouth College (online course).",
+   "url": "https://sites.dartmouth.edu/aegean-prehistory/?p=624",
+   "lisans": "",
+   "erisim": "Troya I bölümü okundu. Sayfa numarası olmadığı için atıflar bölüm başlığıyla verildi. Blegen’in 1950 cildini özetler; o cilde kendimiz ulaşamadık."
+  },
+  "sahoglu2020": {
+   "kisa": "Şahoğlu 2020",
+   "tam": "V. Şahoğlu, PRT 203 ders notları, 10. ders: Troia I. Ankara Üniversitesi Açık Ders Malzemeleri, 2020.",
+   "url": "https://acikders.ankara.edu.tr/mod/resource/view.php?id=144645",
+   "lisans": "",
+   "erisim": "Troia I a–d bölümleri okundu. Blegen ile Korfmann kazılarını özetler; asıl yayınlar ayrıca okunmadı."
+  },
+  "ivanova2013": {
+   "kisa": "Ivanova 2013",
+   "tam": "M. Ivanova, Domestic architecture in the Early Bronze Age of western Anatolia: the row-houses of Troy I. Anatolian Studies 63 (2013) 17–33.",
+   "url": "https://doi.org/10.1017/S0066154613000021",
+   "lisans": "",
+   "erisim": "yalnız özet"
   }
  },
  "ulasilamayan": [
@@ -346,6 +369,48 @@
    "neden": "Dörpfeld eğimli bir istinat duvarına bakarak burada bir rampa ile kapı olabileceğini yazar, ama kapının izini bulmadı. Sahnede yalnız duvar var.",
    "k": "dorpfeld1902",
    "y": "s. 59"
+  },
+  {
+   "evre": "I",
+   "ad": "Duvar h",
+   "neden": "Schliemann döneminin planlarında görünen küçük ara duvar. Dörpfeld onu Fig. 7’ye koydu ama gerçekten var olduğundan emin değildi.",
+   "k": "dorpfeld1902",
+   "y": "s. 44"
+  },
+  {
+   "evre": "I",
+   "ad": "Duvar b",
+   "neden": "İki sur arasındaki çok ince duvar. Yalnız birkaç taşı görülmüştü; Dörpfeld hakkında bir şey söyleyemediğini yazar.",
+   "k": "dorpfeld1902",
+   "y": "s. 45"
+  },
+  {
+   "evre": "I",
+   "ad": "Kuzey yamacındaki n, o, p, q, r parçaları",
+   "neden": "Yaşları ve ne işe yaradıkları bilinmiyor; çok küçük parçalar.",
+   "k": "dorpfeld1902",
+   "y": "s. 45"
+  },
+  {
+   "evre": "I",
+   "ad": "Ev 129",
+   "neden": "Kuzeydeki D 2 alanında bulunan evin yalnız doğu duvarının dibi biliniyor (24,40 m). Sahnedeki yamaca nasıl oturduğunu çözemedik.",
+   "k": "unlusoy2010",
+   "y": "s. 51"
+  },
+  {
+   "evre": "I",
+   "ad": "E 4 alanındaki taş oluk (386)",
+   "neden": "Troya I’in en son evresinden. Öteki yapılarla bağlantısı kurulamadığı ve yeri verilmediği için konmadı.",
+   "k": "unlusoy2010",
+   "y": "s. 144"
+  },
+  {
+   "evre": "I",
+   "ad": "Ib’nin öteki evleri",
+   "neden": "Kaynak bu bölümde yedi ev bulunduğunu yazar; hepsinin planını veren Blegen cildine ulaşamadık. Sahnede yalnız 102 numara ile yarmadaki duvarlar kayıttan geliyor.",
+   "k": "sahoglu2020",
+   "y": "ders 10, Troia I b"
   }
  ]
 }

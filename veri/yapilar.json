@@ -7,1002 +7,14085 @@
 },
 "yapilar": [
 {
-"id": "I.sur",
+"id": "I.sur.ilk.guney",
 "evre": "I",
+"dilim": "Ib",
 "tur": "sur",
 "ad": {
-"tr": "Troya I kale duvarı",
-"en": "Troy I citadel wall"
+"tr": "İlk çevre duvarı (Dörpfeld c)",
+"en": "First enclosure wall (Dörpfeld c)"
 },
 "zaman": {
 "yapim": [
--2920,
--2880
+-2893,
+-2881
 ],
 "son": [
--2520,
--2500
-]
+-2779,
+-2775
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
 },
 "parca": {
 "alt": {
-"g": "ÇIKARIM",
+"g": "KANITLI",
 "k": "dorpfeld1902",
-"y": "s. 42–49; Fig. 7; Levha VIII",
-"tr": "Duvar yalnız Schliemann'ın büyük yarmasında, güney ve kuzeyde birkaç metre görüldü. Halka biçimindeki tamamı tahmindir; Dörpfeld de yerleşmenin Troya II'den küçük olması gerektiğini söyler (s. 44).",
-"en": "The wall was only seen for a few metres in Schliemann's great trench. The full ring is an estimate; Dörpfeld argues the settlement must have been smaller than Troy II (p. 44)."
+"y": "s. 44–45; Fig. 7",
+"tr": "Yerleşmeyi saran ilk duvar. Yaklaşık 2,5 m kalındı, dış yüzü eğimliydi ve aşağı doğru kalınlaşıyordu. Batı ucunun kıvrıldığı görüldü. Kuzeyde de bir duvar olup olmadığı bilinmiyor.",
+"en": "The first wall around the settlement. It was about 2.5 m thick, its outer face sloped, and it widened towards the bottom. Its west end was seen to curve. Whether there was a wall on the north too is unknown."
 },
 "ust": {
-"g": "ÇIKARIM",
+"g": "HAYALİ",
 "k": "dorpfeld1902",
-"y": "s. 40",
-"tr": "Kerpiç üst duvar korunmadı.",
-"en": "The mudbrick superstructure is not preserved."
+"y": "s. 44–45",
+"tr": "Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş.",
+"en": "What stood on top of the stone base is unknown. A low mudbrick wall has been added, just high enough to shelter behind."
 }
 },
 "hat": {
 "n": [
 [
-9296,
-10752
+9263.8,
+10712.85
 ],
 [
-9278,
-10756
+9275.6,
+10712.65
+]
+],
+"ic": [
+[
+9263.84,
+10715.35
 ],
 [
-9258,
-10752
-],
-[
-9244,
-10741
-],
-[
-9238,
-10726
-],
-[
-9243,
-10711
-],
-[
-9256,
-10700.5
-],
-[
-9272,
-10697.5
-],
-[
-9288,
-10700
-],
-[
-9301,
-10709
-],
-[
-9308,
-10723
-],
-[
-9306,
-10739
-],
-[
-9296,
-10752
+9275.64,
+10715.15
 ]
 ],
 "k": "dorpfeld1902",
-"y": "Fig. 7; Levha VIII",
+"y": "Fig. 7",
+"g": "KANITLI",
+"pm": 0.8
+},
+"olcu": {
+"kalinlik": {
+"d": 2.5,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 45",
+"g": "KANITLI",
+"n": "yaklaşık 2,50 m (1882’deki kalıntıya göre)"
+},
+"sev": {
+"d": 0.3,
+"b": "m/m",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
 "g": "ÇIKARIM",
-"pm": 8
+"n": "eğimli olduğu yazılı, oranı yazılı değil"
+},
+"alt_yukseklik": {
+"d": 1.85,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 44",
+"g": "ÇIKARIM"
+},
+"ust_yukseklik": {
+"d": 1.5,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": [
+24.95,
+24.95
+],
+"tepe": [
+26.8,
+26.8
+],
+"ic": 1,
+"malzeme": "moloz tas, camur harc; ustu kerpic",
+"doku": {
+"alt": "moloz",
+"ust": "kerpic"
+},
+"ucsuz": [
+0,
+1
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2774.75
+},
+{
+"id": "I.sur.ilk.bati",
+"evre": "I",
+"dilim": "Ib",
+"tur": "sur",
+"ad": {
+"tr": "İlk çevre duvarı, batı",
+"en": "First enclosure wall, west"
+},
+"zaman": {
+"yapim": [
+-2893,
+-2881
+],
+"son": [
+-2779,
+-2775
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"alt": {
+"g": "ÇIKARIM",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Yerleşmeyi saran ilk duvar. Yaklaşık 2,5 m kalındı, dış yüzü eğimliydi ve aşağı doğru kalınlaşıyordu. Bu parça bulunmadı; bulunan parçanın devamı sayıldı.",
+"en": "The first wall around the settlement. It was about 2.5 m thick, its outer face sloped, and it widened towards the bottom. This stretch was not found; it is drawn as the continuation of the piece that was."
+},
+"ust": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş.",
+"en": "What stood on top of the stone base is unknown. A low mudbrick wall has been added, just high enough to shelter behind."
+}
+},
+"hat": {
+"n": [
+[
+9244.0,
+10736.6
+],
+[
+9246.8,
+10724.8
+],
+[
+9253.8,
+10716.0
+],
+[
+9263.8,
+10712.85
+]
+],
+"ic": [
+[
+9246.34,
+10737.15
+],
+[
+9249.01,
+10725.88
+],
+[
+9255.22,
+10718.07
+],
+[
+9264.52,
+10715.14
+]
+],
+"k": "dorpfeld1902",
+"y": "Fig. 7",
+"g": "ÇIKARIM",
+"pm": 5
+},
+"olcu": {
+"kalinlik": {
+"d": 2.4,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 45",
+"g": "ÇIKARIM"
+},
+"sev": {
+"d": 0.3,
+"b": "m/m",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"g": "ÇIKARIM",
+"n": "eğimli olduğu yazılı, oranı yazılı değil"
+},
+"alt_yukseklik": {
+"d": 2.3,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 44",
+"g": "ÇIKARIM"
+},
+"ust_yukseklik": {
+"d": 1.5,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": [
+23.7,
+24.3,
+24.8,
+24.95
+],
+"tepe": [
+26.4,
+26.6,
+26.7,
+26.8
+],
+"ic": 1,
+"malzeme": "moloz tas, camur harc; ustu kerpic",
+"doku": {
+"alt": "moloz",
+"ust": "kerpic"
+},
+"ucsuz": [
+1
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2774.75
+},
+{
+"id": "I.sur.ilk.dogu1",
+"evre": "I",
+"dilim": "Ib",
+"tur": "sur",
+"ad": {
+"tr": "İlk çevre duvarı, güneydoğu",
+"en": "First enclosure wall, south-east"
+},
+"zaman": {
+"yapim": [
+-2893,
+-2881
+],
+"son": [
+-2779,
+-2775
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"alt": {
+"g": "ÇIKARIM",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Yerleşmeyi saran ilk duvar. Yaklaşık 2,5 m kalındı, dış yüzü eğimliydi ve aşağı doğru kalınlaşıyordu. Bu parça bulunmadı; bulunan parçanın devamı sayıldı.",
+"en": "The first wall around the settlement. It was about 2.5 m thick, its outer face sloped, and it widened towards the bottom. This stretch was not found; it is drawn as the continuation of the piece that was."
+},
+"ust": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş.",
+"en": "What stood on top of the stone base is unknown. A low mudbrick wall has been added, just high enough to shelter behind."
+}
+},
+"hat": {
+"n": [
+[
+9275.6,
+10712.65
+],
+[
+9282.6,
+10713.0
+]
+],
+"ic": [
+[
+9275.48,
+10715.05
+],
+[
+9282.48,
+10715.4
+]
+],
+"k": "dorpfeld1902",
+"y": "Fig. 7",
+"g": "ÇIKARIM",
+"pm": 5
+},
+"olcu": {
+"kalinlik": {
+"d": 2.4,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 45",
+"g": "ÇIKARIM"
+},
+"sev": {
+"d": 0.3,
+"b": "m/m",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"g": "ÇIKARIM",
+"n": "eğimli olduğu yazılı, oranı yazılı değil"
+},
+"alt_yukseklik": {
+"d": 1.85,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 44",
+"g": "ÇIKARIM"
+},
+"ust_yukseklik": {
+"d": 1.5,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": [
+24.95,
+25.0
+],
+"tepe": [
+26.8,
+26.8
+],
+"ic": 1,
+"malzeme": "moloz tas, camur harc; ustu kerpic",
+"doku": {
+"alt": "moloz",
+"ust": "kerpic"
+},
+"ucsuz": [
+0
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2774.75
+},
+{
+"id": "I.sur.ilk.dogu2",
+"evre": "I",
+"dilim": "Ib",
+"tur": "sur",
+"ad": {
+"tr": "İlk çevre duvarı, doğu",
+"en": "First enclosure wall, east"
+},
+"zaman": {
+"yapim": [
+-2893,
+-2881
+],
+"son": [
+-2779,
+-2775
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"alt": {
+"g": "ÇIKARIM",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Yerleşmeyi saran ilk duvar. Yaklaşık 2,5 m kalındı, dış yüzü eğimliydi ve aşağı doğru kalınlaşıyordu. Bu parça bulunmadı; bulunan parçanın devamı sayıldı.",
+"en": "The first wall around the settlement. It was about 2.5 m thick, its outer face sloped, and it widened towards the bottom. This stretch was not found; it is drawn as the continuation of the piece that was."
+},
+"ust": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş.",
+"en": "What stood on top of the stone base is unknown. A low mudbrick wall has been added, just high enough to shelter behind."
+}
+},
+"hat": {
+"n": [
+[
+9285.0,
+10713.2
+],
+[
+9295.8,
+10714.4
+],
+[
+9304.4,
+10719.6
+],
+[
+9309.0,
+10728.6
+],
+[
+9309.6,
+10738.6
+]
+],
+"ic": [
+[
+9284.73,
+10715.59
+],
+[
+9295.01,
+10716.73
+],
+[
+9302.57,
+10721.3
+],
+[
+9306.63,
+10729.25
+],
+[
+9307.2,
+10738.74
+]
+],
+"k": "dorpfeld1902",
+"y": "Fig. 7",
+"g": "ÇIKARIM",
+"pm": 5
+},
+"olcu": {
+"kalinlik": {
+"d": 2.4,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 45",
+"g": "ÇIKARIM"
+},
+"sev": {
+"d": 0.3,
+"b": "m/m",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"g": "ÇIKARIM",
+"n": "eğimli olduğu yazılı, oranı yazılı değil"
+},
+"alt_yukseklik": {
+"d": 1.8,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 44",
+"g": "ÇIKARIM"
+},
+"ust_yukseklik": {
+"d": 1.5,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": [
+25.0,
+25.1,
+25.1,
+25.0,
+24.7
+],
+"tepe": [
+26.8,
+26.8,
+26.8,
+26.8,
+26.7
+],
+"ic": 1,
+"malzeme": "moloz tas, camur harc; ustu kerpic",
+"doku": {
+"alt": "moloz",
+"ust": "kerpic"
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2774.75
+},
+{
+"id": "I.sur.guney",
+"evre": "I",
+"tur": "sur",
+"ad": {
+"tr": "Troya I suru, güney (IW)",
+"en": "Wall of Troy I, south (IW)"
+},
+"zaman": {
+"yapim": [
+-2785,
+-2769
+],
+"son": [
+-2504,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I d; Dörpfeld s. 44–45, duvar a",
+"tr": "Yerleşme güneye doğru büyüyünce ilk duvarın 7 m önüne yapılan ikinci sur. Blegen’in “IW” dediği bu duvar bugün de yer yer 3,5 m yükseklikte duruyor. Yassı taşlarla örülmüş: altta iri, üstte küçük taşlar.",
+"en": "The second wall, built 7 m in front of the first when the settlement grew southwards. Blegen called it “IW”, and in places it still stands 3.5 m high. It is laid in flat stones, large below and small above."
+},
+"ust": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş.",
+"en": "What stood on top of the stone base is unknown. A low mudbrick wall has been added, just high enough to shelter behind.",
+"zaman": {
+"son": [
+-2596,
+-2592
+]
+}
+}
+},
+"hat": {
+"n": [
+[
+9255.3,
+10712.5
+],
+[
+9259.0,
+10707.8
+],
+[
+9279.5,
+10705.0
+],
+[
+9289.6,
+10703.0
+],
+[
+9294.3,
+10702.3
+]
+],
+"ic": [
+[
+9257.66,
+10714.36
+],
+[
+9260.61,
+10710.61
+],
+[
+9279.99,
+10707.96
+],
+[
+9290.11,
+10705.96
+],
+[
+9294.74,
+10705.27
+]
+],
+"k": "unlusoy2010",
+"y": "Plan 6; Dörpfeld Fig. 7",
+"g": "KANITLI",
+"pm": 0.8
 },
 "olcu": {
 "kalinlik": {
 "d": 3.0,
 "b": "m",
 "k": "dorpfeld1902",
-"y": "s. 45–46",
+"y": "s. 45",
 "g": "KANITLI",
-"n": "genç duvar a; eski duvar c ~2,50 m"
+"n": "yaklaşık 3 m"
 },
 "sev": {
-"d": 0.5,
+"d": 0.36,
 "b": "m/m",
-"k": "dorpfeld1902",
-"y": "Fig. 7; s. 44",
+"k": "unlusoy2010",
+"y": "Plan 6",
 "g": "ÇIKARIM",
-"n": "şevli olduğu kesin, eğimi ölçülmedi"
+"n": "plandaki üst ve alt kenardan okundu"
 },
 "alt_yukseklik": {
-"d": 2.5,
+"d": 3.4,
 "b": "m",
-"k": "dorpfeld1902",
-"y": "s. 44",
-"g": "ÇIKARIM",
-"n": "en çok 1 m korunmuş"
+"k": "sahoglu2020",
+"y": "ders 10, Troia I d",
+"g": "KANITLI",
+"n": "3,50 m’ye kadar ayakta"
 },
 "ust_yukseklik": {
-"d": 2.5,
+"d": 1.6,
 "b": "m",
 "k": "dorpfeld1902",
-"y": "s. 40",
-"g": "ÇIKARIM"
+"y": "s. 48",
+"g": "HAYALİ"
 }
 },
-"taban": 25.4,
-"malzeme": "moloz tas + kerpic",
+"taban": [
+24.6,
+24.6,
+24.55,
+24.6,
+24.7
+],
+"tepe": [
+28.0,
+28.0,
+28.0,
+28.05,
+28.05
+],
+"ic": 1,
+"malzeme": "moloz tas, camur harc; ustu kerpic",
 "doku": {
 "alt": "moloz",
 "ust": "kerpic"
-}
+},
+"ucsuz": [
+0,
+1
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
 },
 {
-"id": "I.duvar.j",
+"id": "I.sur.guneydogu",
 "evre": "I",
-"tur": "duvar",
+"tur": "sur",
 "ad": {
-"tr": "Troya I duvarı j",
-"en": "Troy I wall j"
+"tr": "Troya I suru, güneydoğu",
+"en": "Wall of Troy I, south-east"
 },
 "zaman": {
 "yapim": [
--2920,
--2880
+-2785,
+-2769
 ],
 "son": [
--2520,
+-2504,
 -2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"tr": "Güneydoğuda ve doğuda bulunan surun izleri. Ünlüsoy planı geç Troya I için çizer; duvar sahnede orta dönemde de ayakta.",
+"en": "Traces of the wall found on the south-east and east. Ünlüsoy draws them for late Troy I; in the scene the wall already stands in the middle period."
+},
+"ust": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş.",
+"en": "What stood on top of the stone base is unknown. A low mudbrick wall has been added, just high enough to shelter behind."
+}
+},
+"hat": {
+"n": [
+[
+9297.6,
+10701.6
+],
+[
+9302.8,
+10702.5
+],
+[
+9314.0,
+10707.9
+],
+[
+9332.0,
+10716.8
+],
+[
+9332.9,
+10720.0
+],
+[
+9333.7,
+10731.0
+],
+[
+9333.7,
+10737.1
 ]
+],
+"ic": [
+[
+9297.09,
+10704.56
+],
+[
+9301.87,
+10705.38
+],
+[
+9312.68,
+10710.6
+],
+[
+9329.47,
+10718.9
+],
+[
+9329.93,
+10720.52
+],
+[
+9330.7,
+10731.11
+],
+[
+9330.7,
+10737.1
+]
+],
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "KANITLI",
+"pm": 0.8
+},
+"olcu": {
+"kalinlik": {
+"d": 3.0,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 45",
+"g": "ÇIKARIM"
+},
+"sev": {
+"d": 0.36,
+"b": "m/m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM",
+"n": "plandaki üst ve alt kenardan okundu"
+},
+"alt_yukseklik": {
+"d": 3.3,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"ust_yukseklik": {
+"d": 1.6,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": [
+24.7,
+24.8,
+25.2,
+25.8,
+25.8,
+25.0,
+24.4
+],
+"tepe": [
+28.1,
+28.1,
+28.5,
+28.9,
+28.9,
+28.5,
+28.2
+],
+"ic": 1,
+"malzeme": "moloz tas, camur harc; ustu kerpic",
+"doku": {
+"alt": "moloz",
+"ust": "kerpic"
+},
+"ucsuz": [
+0,
+1
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.sur.kuzey.m",
+"evre": "I",
+"tur": "sur",
+"ad": {
+"tr": "Troya I suru, kuzeydeki parça (Dörpfeld m)",
+"en": "Wall of Troy I, the northern piece (Dörpfeld m)"
+},
+"zaman": {
+"yapim": [
+-2784,
+-2768
+],
+"son": [
+-2607,
+-2603
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"k": "dorpfeld1902",
+"y": "s. 44–45; Levha VIII",
+"tr": "Yerleşmenin kuzey sınırı. Duvar kayanın değil, daha eski evlerin yıkıntısının üstünde duruyor; Dörpfeld bu yüzden onu ikinci surla aynı döneme verir.",
+"en": "The northern edge of the settlement. The wall stands not on the rock but on the debris of older houses, so Dörpfeld gives it to the same period as the second wall."
+},
+"ust": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş.",
+"en": "What stood on top of the stone base is unknown. A low mudbrick wall has been added, just high enough to shelter behind."
+}
+},
+"hat": {
+"n": [
+[
+9275.3,
+10749.1
+],
+[
+9271.6,
+10749.5
+]
+],
+"ic": [
+[
+9275.13,
+10747.51
+],
+[
+9271.43,
+10747.91
+]
+],
+"k": "dorpfeld1902",
+"y": "Fig. 7; Levha VIII",
+"g": "KANITLI",
+"pm": 0.8
+},
+"olcu": {
+"kalinlik": {
+"d": 1.6,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "Fig. 7",
+"g": "ÇIKARIM",
+"n": "çizimden okundu"
+},
+"sev": {
+"d": 0.16,
+"b": "m/m",
+"k": "dorpfeld1902",
+"y": "Levha VIII",
+"g": "ÇIKARIM",
+"n": "kesitten okundu"
+},
+"alt_yukseklik": {
+"d": 2.24,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "Levha VIII",
+"g": "KANITLI",
+"n": "üst kotu 27,19 m"
+},
+"ust_yukseklik": {
+"d": 1.6,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": [
+24.95,
+24.95
+],
+"tepe": [
+27.19,
+27.19
+],
+"ic": 1,
+"malzeme": "moloz tas, camur harc; ustu kerpic",
+"doku": {
+"alt": "moloz",
+"ust": "kerpic"
+},
+"ucsuz": [
+0,
+1
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2602.75
+},
+{
+"id": "I.sur.kuzey.dogu",
+"evre": "I",
+"tur": "sur",
+"ad": {
+"tr": "Troya I suru, kuzeydoğu",
+"en": "Wall of Troy I, north-east"
+},
+"zaman": {
+"yapim": [
+-2784,
+-2768
+],
+"son": [
+-2607,
+-2603
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"alt": {
+"g": "ÇIKARIM",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Surun bu bölümü bulunmadı. Kuzeyde yalnız kısa bir parça görüldü (Dörpfeld’in m duvarı); çizgi oradan iki yana uzatıldı.",
+"en": "This part of the wall was not found. Only a short piece was seen on the north (Dörpfeld’s wall m); the line has been drawn out from it on both sides."
+},
+"ust": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş.",
+"en": "What stood on top of the stone base is unknown. A low mudbrick wall has been added, just high enough to shelter behind."
+}
+},
+"hat": {
+"n": [
+[
+9333.4,
+10739.6
+],
+[
+9331.2,
+10744.2
+],
+[
+9324.0,
+10746.8
+],
+[
+9314.0,
+10748.6
+],
+[
+9304.0,
+10749.8
+],
+[
+9290.0,
+10750.0
+],
+[
+9275.3,
+10749.1
+]
+],
+"ic": [
+[
+9331.78,
+10738.82
+],
+[
+9329.89,
+10742.76
+],
+[
+9323.53,
+10745.06
+],
+[
+9313.73,
+10746.82
+],
+[
+9303.88,
+10748.0
+],
+[
+9290.04,
+10748.2
+],
+[
+9275.41,
+10747.3
+]
+],
+"k": "dorpfeld1902",
+"y": "Fig. 7",
+"g": "ÇIKARIM",
+"pm": 5
+},
+"olcu": {
+"kalinlik": {
+"d": 1.8,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "Fig. 7",
+"g": "ÇIKARIM"
+},
+"sev": {
+"d": 0.16,
+"b": "m/m",
+"k": "dorpfeld1902",
+"y": "Levha VIII",
+"g": "ÇIKARIM",
+"n": "kesitten okundu"
+},
+"alt_yukseklik": {
+"d": 3.3,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "Levha VIII",
+"g": "ÇIKARIM"
+},
+"ust_yukseklik": {
+"d": 1.6,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": [
+24.0,
+23.5,
+23.6,
+24.0,
+24.2,
+24.6,
+24.95
+],
+"tepe": [
+28.0,
+27.6,
+27.4,
+27.3,
+27.2,
+27.2,
+27.19
+],
+"ic": 1,
+"malzeme": "moloz tas, camur harc; ustu kerpic",
+"doku": {
+"alt": "moloz",
+"ust": "kerpic"
+},
+"ucsuz": [
+0,
+1
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2602.75
+},
+{
+"id": "I.sur.kuzey.bati",
+"evre": "I",
+"tur": "sur",
+"ad": {
+"tr": "Troya I suru, kuzeybatı",
+"en": "Wall of Troy I, north-west"
+},
+"zaman": {
+"yapim": [
+-2784,
+-2768
+],
+"son": [
+-2607,
+-2603
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"alt": {
+"g": "ÇIKARIM",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Surun bu bölümü bulunmadı. Kuzeyde yalnız kısa bir parça görüldü (Dörpfeld’in m duvarı); çizgi oradan iki yana uzatıldı.",
+"en": "This part of the wall was not found. Only a short piece was seen on the north (Dörpfeld’s wall m); the line has been drawn out from it on both sides."
+},
+"ust": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş.",
+"en": "What stood on top of the stone base is unknown. A low mudbrick wall has been added, just high enough to shelter behind."
+}
+},
+"hat": {
+"n": [
+[
+9271.6,
+10749.5
+],
+[
+9262.0,
+10748.9
+],
+[
+9252.0,
+10746.0
+],
+[
+9245.6,
+10740.6
+]
+],
+"ic": [
+[
+9271.71,
+10747.7
+],
+[
+9262.31,
+10747.12
+],
+[
+9252.87,
+10744.38
+],
+[
+9246.76,
+10739.22
+]
+],
+"k": "dorpfeld1902",
+"y": "Fig. 7",
+"g": "ÇIKARIM",
+"pm": 5
+},
+"olcu": {
+"kalinlik": {
+"d": 1.8,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "Fig. 7",
+"g": "ÇIKARIM"
+},
+"sev": {
+"d": 0.16,
+"b": "m/m",
+"k": "dorpfeld1902",
+"y": "Levha VIII",
+"g": "ÇIKARIM",
+"n": "kesitten okundu"
+},
+"alt_yukseklik": {
+"d": 3.0,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "Levha VIII",
+"g": "ÇIKARIM"
+},
+"ust_yukseklik": {
+"d": 1.6,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": [
+24.95,
+24.6,
+24.0,
+23.4
+],
+"tepe": [
+27.19,
+27.1,
+27.0,
+26.9
+],
+"ic": 1,
+"malzeme": "moloz tas, camur harc; ustu kerpic",
+"doku": {
+"alt": "moloz",
+"ust": "kerpic"
+},
+"ucsuz": [
+0,
+1
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2602.75
+},
+{
+"id": "I.sur.bati",
+"evre": "I",
+"tur": "sur",
+"ad": {
+"tr": "Troya I suru, batı",
+"en": "Wall of Troy I, west"
+},
+"zaman": {
+"yapim": [
+-2785,
+-2769
+],
+"son": [
+-2504,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"alt": {
+"g": "ÇIKARIM",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"tr": "Batıdaki sur bulunmadı. Ünlüsoy onu planında kesik çizgiyle tamamlar; sahne o çizgiyi izliyor.",
+"en": "The western wall was not found. Ünlüsoy completes it with a dashed line on her plan, and the scene follows that line."
+},
+"ust": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş.",
+"en": "What stood on top of the stone base is unknown. A low mudbrick wall has been added, just high enough to shelter behind."
+}
+},
+"hat": {
+"n": [
+[
+9245.6,
+10740.6
+],
+[
+9244.6,
+10733.0
+],
+[
+9247.6,
+10725.4
+],
+[
+9251.9,
+10717.5
+]
+],
+"ic": [
+[
+9248.38,
+10740.23
+],
+[
+9247.47,
+10733.35
+],
+[
+9250.14,
+10726.59
+],
+[
+9254.36,
+10718.84
+]
+],
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM",
+"pm": 5
+},
+"olcu": {
+"kalinlik": {
+"d": 2.8,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"sev": {
+"d": 0.36,
+"b": "m/m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM",
+"n": "plandaki üst ve alt kenardan okundu"
+},
+"alt_yukseklik": {
+"d": 4.7,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"ust_yukseklik": {
+"d": 1.6,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": [
+22.8,
+22.9,
+23.4,
+24.0
+],
+"tepe": [
+27.6,
+27.6,
+27.8,
+28.0
+],
+"ic": 1,
+"malzeme": "moloz tas, camur harc; ustu kerpic",
+"doku": {
+"alt": "moloz",
+"ust": "kerpic"
+},
+"ucsuz": [
+0,
+1
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.sur.gec.kuzey",
+"evre": "I",
+"dilim": "Ij",
+"tur": "sur",
+"ad": {
+"tr": "Genişletilen surun kuzey hattı",
+"en": "Northern line of the enlarged wall"
+},
+"zaman": {
+"yapim": [
+-2606,
+-2594
+],
+"son": [
+-2502,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"alt": {
+"g": "ÇIKARIM",
+"k": "unlusoy2010",
+"y": "Plan 6; s. 131",
+"tr": "Geç dönemde yerleşme dışarı doğru büyüdü, ama kuzeyde surun hiçbir parçası bulunmadı. Ünlüsoy’un planı hattı 7–10 m daha kuzeyden geçirir; sahnede gerçek yamaca uyacak biçimde içeri alındı.",
+"en": "In the late period the settlement grew outwards, but no piece of the wall was found on the north. Ünlüsoy’s plan runs the line 7–10 m further out; in the scene it is drawn in to fit the real slope."
+},
+"ust": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş.",
+"en": "What stood on top of the stone base is unknown. A low mudbrick wall has been added, just high enough to shelter behind."
+}
+},
+"hat": {
+"n": [
+[
+9333.4,
+10739.6
+],
+[
+9331.2,
+10748.4
+],
+[
+9323.6,
+10757.4
+],
+[
+9313.0,
+10763.6
+],
+[
+9296.0,
+10766.2
+],
+[
+9271.4,
+10765.6
+],
+[
+9257.0,
+10760.6
+],
+[
+9248.8,
+10752.4
+],
+[
+9245.6,
+10740.6
+]
+],
+"ic": [
+[
+9330.68,
+10738.92
+],
+[
+9328.64,
+10747.09
+],
+[
+9321.77,
+10755.23
+],
+[
+9312.05,
+10760.91
+],
+[
+9295.82,
+10763.39
+],
+[
+9271.91,
+10762.81
+],
+[
+9258.53,
+10758.17
+],
+[
+9251.31,
+10750.95
+],
+[
+9248.3,
+10739.87
+]
+],
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM",
+"pm": 10
+},
+"olcu": {
+"kalinlik": {
+"d": 2.8,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"sev": {
+"d": 0.36,
+"b": "m/m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM",
+"n": "plandaki üst ve alt kenardan okundu"
+},
+"alt_yukseklik": {
+"d": 7.6,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"ust_yukseklik": {
+"d": 1.6,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": [
+23.6,
+21.8,
+19.8,
+18.5,
+17.6,
+17.1,
+17.7,
+19.4,
+21.6
+],
+"tepe": [
+28.2,
+27.8,
+27.4,
+27.0,
+26.6,
+26.2,
+26.2,
+26.6,
+27.6
+],
+"ic": 1,
+"malzeme": "moloz tas, camur harc; ustu kerpic",
+"doku": {
+"alt": "moloz",
+"ust": "kerpic"
+},
+"ucsuz": [
+0,
+1
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.sur.gec.set",
+"evre": "I",
+"dilim": "Ij",
+"tur": "sur",
+"ad": {
+"tr": "Taş kaplı toprak set",
+"en": "Stone-faced earth rampart"
+},
+"zaman": {
+"yapim": [
+-2606,
+-2592
+],
+"son": [
+-2502,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"k": "rutter",
+"y": "Late Troy I; Dörpfeld s. 45, parça s",
+"tr": "Geç dönemde eski surun önüne toprak yığıldı ve çok eğimli yüzü tek sıra taşla kaplandı. Bazı yerlerde yerleşme böylece 5 m kadar dışarı taştı. Dörpfeld bunun gerçek bir sur mu, yoksa yamacı koruyan bir kaplama mı olduğuna karar verememişti.",
+"en": "In the late period earth was heaped in front of the old wall, and its steep face was covered with a single layer of stones. In places this pushed the edge out by as much as 5 m. Dörpfeld could not decide whether it was a real wall or a paving to protect the slope."
+},
+"ust": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş.",
+"en": "What stood on top of the stone base is unknown. A low mudbrick wall has been added, just high enough to shelter behind."
+}
+},
+"hat": {
+"n": [
+[
+9253.9,
+10710.9
+],
+[
+9255.8,
+10706.2
+],
+[
+9257.8,
+10704.1
+],
+[
+9266.5,
+10701.6
+],
+[
+9287.9,
+10697.7
+]
+],
+"ic": [
+[
+9255.5,
+10712.3
+],
+[
+9259.3,
+10708.1
+],
+[
+9259.7,
+10707.8
+],
+[
+9268.0,
+10706.7
+],
+[
+9288.4,
+10703.3
+]
+],
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "KANITLI",
+"pm": 0.8
+},
+"olcu": {
+"kalinlik": {
+"d": 4.8,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"sev": {
+"d": 0.55,
+"b": "m/m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM",
+"n": "plandaki üst ve alt kenardan okundu"
+},
+"alt_yukseklik": {
+"d": 3.8,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"ust_yukseklik": {
+"d": 1.6,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": [
+24.5,
+24.5,
+24.5,
+24.5,
+24.6
+],
+"tepe": [
+28.3,
+28.3,
+28.3,
+28.3,
+28.3
+],
+"ic": 1,
+"malzeme": "moloz tas, camur harc; ustu kerpic",
+"doku": {
+"alt": "moloz",
+"ust": "kerpic"
+},
+"ucsuz": [
+0,
+1
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.kule.M",
+"evre": "I",
+"tur": "kule_basit",
+"ad": {
+"tr": "Kapının batı kulesi (M)",
+"en": "West tower of the gate (M)"
+},
+"zaman": {
+"yapim": [
+-2783,
+-2766
+],
+"son": [
+-2504,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I d; Ünlüsoy Plan 6",
+"tr": "Kapının batı yanındaki kule. Yassı taşlarla, eğimli bir yüz halinde yükseltilmiş.",
+"en": "The tower on the west side of the gate, raised in flat stones with a sloping face."
+},
+"ust": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş.",
+"en": "What stood on top of the stone base is unknown. A low mudbrick wall has been added, just high enough to shelter behind."
+}
+},
+"dik": {
+"c": [
+9292.05,
+10700.35
+],
+"l": 5.2,
+"w": 5.7,
+"a": -90,
+"yan": [
+1,
+0
+]
+},
+"olcu": {
+"l": {
+"d": 5.2,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "KANITLI"
+},
+"w": {
+"d": 5.7,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "KANITLI"
+},
+"sev": {
+"d": 0.3,
+"b": "m/m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"alt_yukseklik": {
+"d": 4.1,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"ust_yukseklik": {
+"d": 1.7,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 24.6,
+"malzeme": "moloz tas kaide, kerpic",
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.kule.R",
+"evre": "I",
+"tur": "kule_basit",
+"ad": {
+"tr": "Kapının doğu kulesi (R)",
+"en": "East tower of the gate (R)"
+},
+"zaman": {
+"yapim": [
+-2783,
+-2766
+],
+"son": [
+-2504,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I d; Ünlüsoy Plan 6",
+"tr": "Kapının doğu yanındaki kule. Ne kule ne de sur ana kayaya oturuyor; altlarında dolgu toprak var.",
+"en": "The tower on the east side of the gate. Neither the tower nor the wall rests on bedrock; there is made ground beneath them."
+},
+"ust": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş.",
+"en": "What stood on top of the stone base is unknown. A low mudbrick wall has been added, just high enough to shelter behind."
+}
+},
+"dik": {
+"c": [
+9300.75,
+10700.35
+],
+"l": 4.4,
+"w": 7.2,
+"a": -87,
+"yan": [
+0,
+1
+]
+},
+"olcu": {
+"l": {
+"d": 4.4,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "KANITLI"
+},
+"w": {
+"d": 7.2,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "KANITLI"
+},
+"sev": {
+"d": 0.3,
+"b": "m/m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"alt_yukseklik": {
+"d": 4.1,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"ust_yukseklik": {
+"d": 1.7,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 24.7,
+"malzeme": "moloz tas kaide, kerpic",
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.kule.GD",
+"evre": "I",
+"tur": "kule_basit",
+"ad": {
+"tr": "Güneydoğu burcu",
+"en": "South-east tower"
+},
+"zaman": {
+"yapim": [
+-2783,
+-2766
+],
+"son": [
+-2504,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"alt": {
+"g": "ÇIKARIM",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"tr": "Surun güneydoğu köşesinde dışarı çıkan burç. Üst kenarı planda kesik çizgiyle gösterilmiş.",
+"en": "A tower standing out at the south-east corner of the wall. The plan shows its upper edge with a dashed line."
+},
+"ust": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş.",
+"en": "What stood on top of the stone base is unknown. A low mudbrick wall has been added, just high enough to shelter behind."
+}
+},
+"dik": {
+"c": [
+9323.5,
+10707.7
+],
+"l": 8.8,
+"w": 6.1,
+"a": -64
+},
+"olcu": {
+"sev": {
+"d": 0.3,
+"b": "m/m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"alt_yukseklik": {
+"d": 3.8,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"ust_yukseklik": {
+"d": 1.7,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 25.3,
+"malzeme": "moloz tas kaide, kerpic",
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.kapi.guney",
+"evre": "I",
+"tur": "kapi_yapi",
+"ad": {
+"tr": "Güney kapısı",
+"en": "South gate"
+},
+"zaman": {
+"yapim": [
+-2783,
+-2766
+],
+"son": [
+-2504,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
 },
 "parca": {
 "tas": {
 "g": "KANITLI",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I d; Ünlüsoy Plan 6",
+"tr": "Yerleşmenin ana kapısı: 1,97 m genişliğinde bir yol iki kulenin arasından geçip evlere çıkıyordu. Güney kapısının yeri Troya II’de de değişmedi.",
+"en": "The main gate: a passage 1.97 m wide ran between two towers up to the houses. The south gate stayed in the same place in Troy II."
+},
+"govde": {
+"g": "HAYALİ",
 "k": "dorpfeld1902",
-"y": "s. 43–44, Fig. 7",
-"tr": "Büyük yarmanın dibinde bulunan doğu-batı yönlü taş duvar. Bugün çoğu yıkılmış.",
-"en": "East–west stone wall found at the bottom of the great trench. Largely collapsed today."
+"y": "s. 48",
+"tr": "Kapının üstünün örtülü olup olmadığı bilinmiyor. Geçidin iç ucuna küçük bir dam konmuş.",
+"en": "Whether the gate was roofed is unknown. A small roof has been put over the inner end of the passage."
+},
+"kanat": {
+"g": "ÇIKARIM",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I d",
+"tr": "Kapının ahşap kanatları olmalı; izine rastlanmadı.",
+"en": "The gate must have had wooden leaves; no trace of them was found."
 }
 },
 "duvarlar": [
 {
-"ad": "j",
+"ad": "batı",
 "a": [
-9262.5,
-10738.5
+9294.52,
+10701.9
 ],
 "b": [
-9272.5,
-10738.3
+9294.52,
+10706.2
 ],
-"k": 0.75,
+"k": 0.9,
 "g": "KANITLI"
-}
-],
-"olcu": {
-"kalinlik": {
-"d": 0.75,
-"b": "m",
-"k": "dorpfeld1902",
-"y": "s. 47",
-"g": "KANITLI",
-"n": "ev duvarları 0,60–0,90 m"
-},
-"korunan": {
-"d": 0.9,
-"b": "m",
-"k": "dorpfeld1902",
-"y": "s. 44",
-"g": "KANITLI",
-"n": "en çok 1 m"
-}
-},
-"taban": 25.4,
-"malzeme": "moloz tas, kil harc",
-"konum_pm": 1.5
 },
 {
-"id": "I.duvar.k",
+"ad": "doğu",
+"a": [
+9297.39,
+10701.9
+],
+"b": [
+9297.39,
+10706.2
+],
+"k": 0.9,
+"g": "KANITLI"
+},
+{
+"ad": "eşik",
+"a": [
+9294.52,
+10704.4
+],
+"b": [
+9297.39,
+10704.4
+],
+"k": 0.6,
+"g": "ÇIKARIM",
+"kapi": {
+"t": 0.5,
+"w": 1.4,
+"g": "ÇIKARIM",
+"h": 2.3
+}
+}
+],
+"cati": [
+[
+9294.1,
+10702.5
+],
+[
+9294.1,
+10706.3
+],
+[
+9297.9,
+10706.3
+],
+[
+9297.9,
+10702.5
+]
+],
+"yon": 90,
+"olcu": {
+"yol": {
+"d": 1.97,
+"b": "m",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I d",
+"g": "KANITLI",
+"n": "Ünlüsoy’un planında 2,20 m"
+},
+"korunan": {
+"d": 1.4,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"yukseklik": {
+"d": 3.5,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 25.25,
+"malzeme": "moloz tas, kerpic, duz toprak dam",
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.kapi.dogu",
 "evre": "I",
-"tur": "duvar",
+"tur": "kapi_yapi",
 "ad": {
-"tr": "Troya I duvarı k",
-"en": "Troy I wall k"
+"tr": "Doğu kapısı",
+"en": "East gate"
 },
 "zaman": {
 "yapim": [
--2920,
--2880
+-2783,
+-2766
 ],
 "son": [
--2520,
+-2504,
 -2500
-]
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
 },
 "parca": {
 "tas": {
-"g": "KANITLI",
+"g": "ÇIKARIM",
+"k": "rutter",
+"y": "Middle Troy I; Ünlüsoy Plan 6",
+"tr": "Doğuda, planı güney kapısına benzeyen ikinci bir kapı olduğu düşünülüyor. Yeri Ünlüsoy’un planından.",
+"en": "A second gate, similar in plan to the southern one, is thought to have stood on the east. Its place is taken from Ünlüsoy’s plan."
+},
+"govde": {
+"g": "HAYALİ",
 "k": "dorpfeld1902",
-"y": "s. 43–44, Fig. 7",
-"tr": "Büyük yarmanın dibinde bulunan doğu-batı yönlü taş duvar. Bugün çoğu yıkılmış.",
-"en": "East–west stone wall found at the bottom of the great trench. Largely collapsed today."
+"y": "s. 48",
+"tr": "Kapının üstünün örtülü olup olmadığı bilinmiyor. Geçidin iç ucuna küçük bir dam konmuş.",
+"en": "Whether the gate was roofed is unknown. A small roof has been put over the inner end of the passage."
+},
+"kanat": {
+"g": "ÇIKARIM",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I d",
+"tr": "Kapının ahşap kanatları olmalı; izine rastlanmadı.",
+"en": "The gate must have had wooden leaves; no trace of them was found."
 }
 },
 "duvarlar": [
 {
-"ad": "k",
+"ad": "güney",
 "a": [
-9263,
-10731.5
+9329.9,
+10736.85
 ],
 "b": [
-9272.5,
-10731.6
+9334.4,
+10737.75
 ],
-"k": 0.75,
-"g": "KANITLI"
-}
-],
-"olcu": {
-"kalinlik": {
-"d": 0.75,
-"b": "m",
-"k": "dorpfeld1902",
-"y": "s. 47",
-"g": "KANITLI",
-"n": "ev duvarları 0,60–0,90 m"
-},
-"korunan": {
-"d": 0.9,
-"b": "m",
-"k": "dorpfeld1902",
-"y": "s. 44",
-"g": "KANITLI",
-"n": "en çok 1 m"
-}
-},
-"taban": 25.4,
-"malzeme": "moloz tas, kil harc",
-"konum_pm": 1.5
+"k": 0.9,
+"g": "ÇIKARIM"
 },
 {
-"id": "I.duvar.g",
+"ad": "kuzey",
+"a": [
+9329.9,
+10739.7
+],
+"b": [
+9334.4,
+10740.6
+],
+"k": 0.9,
+"g": "ÇIKARIM"
+},
+{
+"ad": "eşik",
+"a": [
+9331.0,
+10737.07
+],
+"b": [
+9331.0,
+10739.92
+],
+"k": 0.6,
+"g": "ÇIKARIM",
+"kapi": {
+"t": 0.5,
+"w": 1.4,
+"g": "ÇIKARIM",
+"h": 2.3
+}
+}
+],
+"cati": [
+[
+9329.7,
+10736.4
+],
+[
+9329.7,
+10740.2
+],
+[
+9333.6,
+10741.0
+],
+[
+9333.6,
+10737.2
+]
+],
+"yon": 180,
+"olcu": {
+"yol": {
+"d": 1.97,
+"b": "m",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I d",
+"g": "ÇIKARIM",
+"n": "güney kapısı kadar"
+},
+"korunan": {
+"d": 0.8,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"yukseklik": {
+"d": 3.4,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 25.35,
+"malzeme": "moloz tas, kerpic, duz toprak dam",
+"profil": {
+"w": 2.0,
+"n": [
+[
+9329.0,
+10738.4,
+25.33
+],
+[
+9333.6,
+10739.3,
+25.3
+],
+[
+9338.6,
+10740.2,
+24.7
+],
+[
+9345.0,
+10741.6,
+24.3
+]
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.kule.D1",
 "evre": "I",
-"tur": "duvar",
+"tur": "kule_basit",
 "ad": {
-"tr": "Troya I duvarı g",
-"en": "Troy I wall g"
+"tr": "Doğu kapısının güney kulesi",
+"en": "South tower of the east gate"
 },
 "zaman": {
 "yapim": [
--2920,
--2880
+-2783,
+-2766
 ],
 "son": [
--2520,
+-2504,
 -2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"alt": {
+"g": "ÇIKARIM",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"tr": "Ünlüsoy’un planında doğu kapısının iki yanında birer kule var. Üst kenarları kesik çizgi, yani tahmin.",
+"en": "Ünlüsoy’s plan shows a tower on either side of the east gate. Their upper edges are dashed, that is, conjectural."
+},
+"ust": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş.",
+"en": "What stood on top of the stone base is unknown. A low mudbrick wall has been added, just high enough to shelter behind."
+}
+},
+"dik": {
+"c": [
+9336.0,
+10734.2
+],
+"l": 3.6,
+"w": 6.2,
+"a": 2,
+"yan": [
+1,
+0.35
 ]
+},
+"olcu": {
+"sev": {
+"d": 0.28,
+"b": "m/m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"alt_yukseklik": {
+"d": 4.0,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"ust_yukseklik": {
+"d": 1.7,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 24.2,
+"malzeme": "moloz tas kaide, kerpic",
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.kule.D2",
+"evre": "I",
+"tur": "kule_basit",
+"ad": {
+"tr": "Doğu kapısının kuzey kulesi",
+"en": "North tower of the east gate"
+},
+"zaman": {
+"yapim": [
+-2783,
+-2766
+],
+"son": [
+-2504,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"alt": {
+"g": "ÇIKARIM",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"tr": "Ünlüsoy’un planında doğu kapısının iki yanında birer kule var. Üst kenarları kesik çizgi, yani tahmin.",
+"en": "Ünlüsoy’s plan shows a tower on either side of the east gate. Their upper edges are dashed, that is, conjectural."
+},
+"ust": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44–45",
+"tr": "Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş.",
+"en": "What stood on top of the stone base is unknown. A low mudbrick wall has been added, just high enough to shelter behind."
+}
+},
+"dik": {
+"c": [
+9334.9,
+10744.6
+],
+"l": 3.6,
+"w": 6.0,
+"a": 8,
+"yan": [
+0.35,
+1
+]
+},
+"olcu": {
+"sev": {
+"d": 0.28,
+"b": "m/m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"alt_yukseklik": {
+"d": 4.4,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"ust_yukseklik": {
+"d": 1.7,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 23.6,
+"malzeme": "moloz tas kaide, kerpic",
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.kapi.bati",
+"evre": "I",
+"tur": "kapi_yapi",
+"ad": {
+"tr": "Batı kapısı",
+"en": "West gate"
+},
+"zaman": {
+"yapim": [
+-2783,
+-2766
+],
+"son": [
+-2504,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
 },
 "parca": {
 "tas": {
-"g": "KANITLI",
+"g": "ÇIKARIM",
+"k": "unlusoy2010",
+"y": "Plan 6; s. 46",
+"tr": "Batıda da bir kapı olduğu düşünülüyor: Troya II’nin batı kapısı FL aynı yerdeydi ve kapıların yeri pek değişmedi.",
+"en": "There was probably a gate on the west as well: gate FL of Troy II stood at the same spot, and the gates hardly moved."
+},
+"govde": {
+"g": "HAYALİ",
 "k": "dorpfeld1902",
-"y": "s. 43–44, Fig. 7",
-"tr": "Büyük yarmanın dibinde bulunan doğu-batı yönlü taş duvar. Bugün çoğu yıkılmış.",
-"en": "East–west stone wall found at the bottom of the great trench. Largely collapsed today."
+"y": "s. 48",
+"tr": "Kapının üstünün örtülü olup olmadığı bilinmiyor. Geçidin iç ucuna küçük bir dam konmuş.",
+"en": "Whether the gate was roofed is unknown. A small roof has been put over the inner end of the passage."
+},
+"kanat": {
+"g": "ÇIKARIM",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I d",
+"tr": "Kapının ahşap kanatları olmalı; izine rastlanmadı.",
+"en": "The gate must have had wooden leaves; no trace of them was found."
 }
 },
 "duvarlar": [
 {
-"ad": "g",
+"ad": "güney",
 "a": [
-9262.8,
-10725
+9252.91,
+10712.87
 ],
 "b": [
-9273.5,
-10724.4
+9257.14,
+10714.93
 ],
-"k": 0.75,
-"g": "KANITLI"
-}
-],
-"olcu": {
-"kalinlik": {
-"d": 0.75,
-"b": "m",
-"k": "dorpfeld1902",
-"y": "s. 47",
-"g": "KANITLI",
-"n": "ev duvarları 0,60–0,90 m"
-},
-"korunan": {
-"d": 0.9,
-"b": "m",
-"k": "dorpfeld1902",
-"y": "s. 44",
-"g": "KANITLI",
-"n": "en çok 1 m"
-}
-},
-"taban": 25.4,
-"malzeme": "moloz tas, kil harc",
-"konum_pm": 1.5
+"k": 1.0,
+"g": "ÇIKARIM"
 },
 {
-"id": "I.duvar.e",
+"ad": "kuzey",
+"a": [
+9251.61,
+10715.53
+],
+"b": [
+9255.84,
+10717.59
+],
+"k": 1.0,
+"g": "ÇIKARIM"
+},
+{
+"ad": "eşik",
+"a": [
+9256.06,
+10714.4
+],
+"b": [
+9254.76,
+10717.06
+],
+"k": 0.6,
+"g": "ÇIKARIM",
+"kapi": {
+"t": 0.5,
+"w": 1.4,
+"g": "ÇIKARIM",
+"h": 2.3
+}
+}
+],
+"cati": [
+[
+9253.5,
+10712.58
+],
+[
+9251.74,
+10716.17
+],
+[
+9255.52,
+10718.01
+],
+[
+9257.27,
+10714.42
+]
+],
+"yon": 26,
+"olcu": {
+"yol": {
+"d": 1.96,
+"b": "m",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I d",
+"g": "ÇIKARIM",
+"n": "güney kapısı kadar"
+},
+"korunan": {
+"d": 0.8,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM"
+},
+"yukseklik": {
+"d": 3.4,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 25.1,
+"malzeme": "moloz tas, kerpic, duz toprak dam",
+"profil": {
+"w": 2.0,
+"n": [
+[
+9258.19,
+10717.09,
+25.3
+],
+[
+9254.24,
+10715.16,
+25.06
+],
+[
+9250.46,
+10713.32,
+24.4
+],
+[
+9245.97,
+10711.13,
+23.4
+]
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.stel",
 "evre": "I",
-"tur": "duvar",
+"tur": "stel",
 "ad": {
-"tr": "Troya I duvarı e",
-"en": "Troy I wall e"
+"tr": "Kabartmalı dikit",
+"en": "Carved standing stone"
 },
 "zaman": {
 "yapim": [
--2920,
--2880
+-2766,
+-2764
 ],
 "son": [
--2520,
+-2502,
 -2500
-]
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"tas": {
+"g": "ÇIKARIM",
+"k": "rutter",
+"y": "Middle Troy I",
+"tr": "Orta dönemden kalma büyük bir taş dikit bulundu; üstünde alçak kabartma halinde bir insan başı ve gövdesi var. Anadolu’da ve Ege’de bu boyda bilinen en eski heykel sayılıyor. Kabartmanın ayrıntıları ve kapının önündeki yeri bizim tahminimiz.",
+"en": "A large standing stone of the middle period was found, carved in low relief with a human head and upper body. It is counted as the earliest sculpture on this scale in Anatolia or the Aegean. The details of the carving and its place before the gate are our guess."
+}
+},
+"c": [
+9299.3,
+10695.7
+],
+"a": -88,
+"olcu": {
+"yukseklik": {
+"d": 1.15,
+"b": "m",
+"k": "rutter",
+"y": "Middle Troy I",
+"g": "HAYALİ",
+"n": "kaynak ölçü vermez"
+},
+"genislik": {
+"d": 0.72,
+"b": "m",
+"k": "rutter",
+"y": "Middle Troy I",
+"g": "HAYALİ",
+"n": "kaynak ölçü vermez"
+},
+"kalinlik": {
+"d": 0.2,
+"b": "m",
+"k": "rutter",
+"y": "Middle Troy I",
+"g": "HAYALİ",
+"n": "kaynak ölçü vermez"
+}
+},
+"malzeme": "kirectasi",
+"konum_pm": 4,
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.ev.103",
+"evre": "I",
+"dilim": "Ib",
+"tur": "ev",
+"ad": {
+"tr": "Yuvarlak uçlu ev (103)",
+"en": "House with a rounded end (103)"
+},
+"zaman": {
+"yapim": [
+-2918,
+-2911
+],
+"son": [
+-2899,
+-2896
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
 },
 "parca": {
 "tas": {
 "g": "KANITLI",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I a",
+"tr": "Tepede bulunan en eski evlerden biri; bir ucu yarım daire biçiminde. Yuvarlak uç öteki duvarlardan küçük taşlarla örülmüştü. Bu ilk evrede sur izine rastlanmadı. Yuvarlak ucun hangi yöne baktığı okuduğumuz kaynakta yazmıyor; sahnede batıda.",
+"en": "One of the oldest houses found on the hill, with one end shaped as a half circle. The rounded end was built of smaller stones than the other walls. No trace of a fortification was found in this first phase. The source we read does not say which way the rounded end faced; in the scene it is on the west."
+},
+"govde": {
+"g": "ÇIKARIM",
 "k": "dorpfeld1902",
-"y": "s. 43–44, Fig. 7",
-"tr": "Büyük yarmanın dibinde bulunan doğu-batı yönlü taş duvar. Bugün çoğu yıkılmış.",
-"en": "East–west stone wall found at the bottom of the great trench. Largely collapsed today."
+"y": "s. 48, 50",
+"tr": "Taş temelin üstü ayakta kalmadı. Blegen’in ekibi üst duvarların kerpiç olduğunu söyler, Dörpfeld taş olduğunu yazar. Sahnede çamur sıvalı kerpiç ve düz toprak dam var; yükseklik tahmin.",
+"en": "Nothing above the stone footing survives. Blegen’s team says the upper walls were of mudbrick; Dörpfeld writes that they were of stone. The scene shows mudbrick under mud plaster with a flat earth roof; the height is a guess."
+},
+"ocak": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 48–49",
+"tr": "Ocağın yeri hayalidir. Evlerin arasında küçük odun kömürü parçaları bulundu.",
+"en": "Where the hearth stood is imaginary. Small bits of charcoal were found among the houses."
 }
 },
 "duvarlar": [
 {
-"ad": "e",
+"ad": "güney",
 "a": [
-9264.5,
-10718.5
+9251.93,
+10746.29
 ],
 "b": [
-9274.5,
-10718.2
+9263.67,
+10746.7
 ],
-"k": 0.75,
+"k": 0.55,
 "g": "KANITLI"
+},
+{
+"ad": "kuzey",
+"a": [
+9251.77,
+10750.78
+],
+"b": [
+9263.52,
+10751.19
+],
+"k": 0.55,
+"g": "KANITLI"
+},
+{
+"ad": "ara",
+"a": [
+9261.08,
+10746.6
+],
+"b": [
+9260.92,
+10751.1
+],
+"k": 0.5,
+"g": "ÇIKARIM",
+"kapi": {
+"t": 0.5,
+"w": 0.95,
+"g": "ÇIKARIM"
 }
+},
+{
+"ad": "apsis 1",
+"a": [
+9251.77,
+10750.78
+],
+"b": [
+9251.01,
+10750.62
+],
+"k": 0.5,
+"g": "KANITLI",
+"blok": {
+"h": [
+0.05,
+0.1
+],
+"l": [
+0.1,
+0.22
+]
+}
+},
+{
+"ad": "apsis 2",
+"a": [
+9251.01,
+10750.62
+],
+"b": [
+9250.35,
+10750.21
+],
+"k": 0.5,
+"g": "KANITLI",
+"blok": {
+"h": [
+0.05,
+0.1
+],
+"l": [
+0.1,
+0.22
+]
+}
+},
+{
+"ad": "apsis 3",
+"a": [
+9250.35,
+10750.21
+],
+"b": [
+9249.87,
+10749.59
+],
+"k": 0.5,
+"g": "KANITLI",
+"blok": {
+"h": [
+0.05,
+0.1
+],
+"l": [
+0.1,
+0.22
+]
+}
+},
+{
+"ad": "apsis 4",
+"a": [
+9249.87,
+10749.59
+],
+"b": [
+9249.62,
+10748.85
+],
+"k": 0.5,
+"g": "KANITLI",
+"blok": {
+"h": [
+0.05,
+0.1
+],
+"l": [
+0.1,
+0.22
+]
+}
+},
+{
+"ad": "apsis 5",
+"a": [
+9249.62,
+10748.85
+],
+"b": [
+9249.65,
+10748.07
+],
+"k": 0.5,
+"g": "KANITLI",
+"blok": {
+"h": [
+0.05,
+0.1
+],
+"l": [
+0.1,
+0.22
+]
+}
+},
+{
+"ad": "apsis 6",
+"a": [
+9249.65,
+10748.07
+],
+"b": [
+9249.94,
+10747.34
+],
+"k": 0.5,
+"g": "KANITLI",
+"blok": {
+"h": [
+0.05,
+0.1
+],
+"l": [
+0.1,
+0.22
+]
+}
+},
+{
+"ad": "apsis 7",
+"a": [
+9249.94,
+10747.34
+],
+"b": [
+9250.47,
+10746.76
+],
+"k": 0.5,
+"g": "KANITLI",
+"blok": {
+"h": [
+0.05,
+0.1
+],
+"l": [
+0.1,
+0.22
+]
+}
+},
+{
+"ad": "apsis 8",
+"a": [
+9250.47,
+10746.76
+],
+"b": [
+9251.16,
+10746.39
+],
+"k": 0.5,
+"g": "KANITLI",
+"blok": {
+"h": [
+0.05,
+0.1
+],
+"l": [
+0.1,
+0.22
+]
+}
+},
+{
+"ad": "apsis 9",
+"a": [
+9251.16,
+10746.39
+],
+"b": [
+9251.93,
+10746.29
+],
+"k": 0.5,
+"g": "KANITLI",
+"blok": {
+"h": [
+0.05,
+0.1
+],
+"l": [
+0.1,
+0.22
+]
+}
+}
+],
+"cati": [
+[
+9251.93,
+10746.29
+],
+[
+9263.67,
+10746.7
+],
+[
+9263.52,
+10751.19
+],
+[
+9251.77,
+10750.78
+],
+[
+9251.01,
+10750.62
+],
+[
+9250.35,
+10750.21
+],
+[
+9249.87,
+10749.59
+],
+[
+9249.62,
+10748.85
+],
+[
+9249.65,
+10748.07
+],
+[
+9249.94,
+10747.34
+],
+[
+9250.47,
+10746.76
+],
+[
+9251.16,
+10746.39
+],
+[
+9251.93,
+10746.29
+]
 ],
 "olcu": {
 "kalinlik": {
-"d": 0.75,
+"d": 0.5,
 "b": "m",
-"k": "dorpfeld1902",
-"y": "s. 47",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I a",
 "g": "KANITLI",
-"n": "ev duvarları 0,60–0,90 m"
+"n": "güney duvarı 0,50–0,60 m"
 },
 "korunan": {
-"d": 0.9,
+"d": 0.5,
+"b": "m",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I a",
+"g": "KANITLI"
+},
+"yukseklik": {
+"d": 2.6,
 "b": "m",
 "k": "dorpfeld1902",
-"y": "s. 44",
+"y": "s. 48",
+"g": "HAYALİ"
+},
+"uzunluk": {
+"d": 14.2,
+"b": "m",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I a",
 "g": "KANITLI",
-"n": "en çok 1 m"
+"n": "yaklaşık"
+},
+"genislik": {
+"d": 5.0,
+"b": "m",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I a",
+"g": "KANITLI",
+"n": "yaklaşık"
 }
 },
-"taban": 25.4,
-"malzeme": "moloz tas, kil harc",
-"konum_pm": 1.5
+"taban": 25.3,
+"kat": 1,
+"malzeme": "tas temel, kerpic, camur siva, duz toprak dam",
+"pay": [
+0.5,
+0.55,
+0.5,
+0.5,
+0.5,
+0.5,
+0.5,
+0.5,
+0.5,
+0.5,
+0.5,
+0.5,
+0.5
+],
+"cephe": {
+"a": [
+9263.67,
+10746.7
+],
+"b": [
+9263.52,
+10751.19
+]
+},
+"konum_pm": 3,
+"ocak": {
+"c": [
+9255.99,
+10748.88
+],
+"cap": {
+"d": 0.9,
+"b": "m",
+"k": "sahoglu2020",
+"y": "ders 10",
+"g": "HAYALİ"
+},
+"h": {
+"d": 0.08,
+"b": "m",
+"k": "sahoglu2020",
+"y": "ders 10",
+"g": "HAYALİ"
+}
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2895.75
 },
 {
-"id": "I.duvar.d",
+"id": "I.ev.118",
 "evre": "I",
-"tur": "duvar",
+"dilim": "Ib",
+"tur": "ev",
 "ad": {
-"tr": "Troya I duvarı d",
-"en": "Troy I wall d"
+"tr": "Kuzeydeki ev (118)",
+"en": "The northern house (118)"
 },
 "zaman": {
 "yapim": [
--2920,
--2880
+-2917,
+-2910
 ],
 "son": [
--2520,
--2500
+-2899,
+-2896
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I a",
+"tr": "103 numaralı evin hemen kuzeyinde ikinci bir ev vardı. Güney duvarının yalnız küçük bir parçası görüldü; evin gerisi tahmin.",
+"en": "A second house stood just north of house 103. Only a small piece of its south wall was seen; the rest is a guess."
+},
+"govde": {
+"g": "ÇIKARIM",
+"k": "dorpfeld1902",
+"y": "s. 48, 50",
+"tr": "Taş temelin üstü ayakta kalmadı. Blegen’in ekibi üst duvarların kerpiç olduğunu söyler, Dörpfeld taş olduğunu yazar. Sahnede çamur sıvalı kerpiç ve düz toprak dam var; yükseklik tahmin.",
+"en": "Nothing above the stone footing survives. Blegen’s team says the upper walls were of mudbrick; Dörpfeld writes that they were of stone. The scene shows mudbrick under mud plaster with a flat earth roof; the height is a guess."
+}
+},
+"duvarlar": [
+{
+"ad": "güney 1",
+"a": [
+9252.28,
+10753.24
+],
+"b": [
+9255.48,
+10753.35
+],
+"k": 0.55,
+"g": "ÇIKARIM"
+},
+{
+"ad": "güney 2",
+"a": [
+9255.48,
+10753.35
+],
+"b": [
+9257.88,
+10753.44
+],
+"k": 0.55,
+"g": "KANITLI"
+},
+{
+"ad": "güney 3",
+"a": [
+9257.88,
+10753.44
+],
+"b": [
+9261.47,
+10753.56
+],
+"k": 0.55,
+"g": "ÇIKARIM"
+},
+{
+"ad": "kuzey",
+"a": [
+9252.13,
+10757.64
+],
+"b": [
+9261.32,
+10757.96
+],
+"k": 0.55,
+"g": "ÇIKARIM"
+},
+{
+"ad": "batı",
+"a": [
+9252.28,
+10753.24
+],
+"b": [
+9252.13,
+10757.64
+],
+"k": 0.55,
+"g": "ÇIKARIM"
+},
+{
+"ad": "ara",
+"a": [
+9259.28,
+10753.49
+],
+"b": [
+9259.12,
+10757.88
+],
+"k": 0.5,
+"g": "ÇIKARIM",
+"kapi": {
+"t": 0.5,
+"w": 0.95,
+"g": "ÇIKARIM"
+}
+}
+],
+"cati": [
+[
+9252.28,
+10753.24
+],
+[
+9261.47,
+10753.56
+],
+[
+9261.32,
+10757.96
+],
+[
+9252.13,
+10757.64
 ]
+],
+"olcu": {
+"kalinlik": {
+"d": 0.55,
+"b": "m",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I a",
+"g": "ÇIKARIM"
+},
+"korunan": {
+"d": 0.4,
+"b": "m",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I a",
+"g": "ÇIKARIM"
+},
+"yukseklik": {
+"d": 2.5,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 25.1,
+"kat": 1,
+"malzeme": "tas temel, kerpic, camur siva, duz toprak dam",
+"pay": [
+0.5,
+0.5,
+0.5,
+0.5
+],
+"cephe": {
+"a": [
+9261.47,
+10753.56
+],
+"b": [
+9261.32,
+10757.96
+]
+},
+"konum_pm": 4,
+"son_tur": "yeniden_kurulus",
+"ayakta": -2895.75
+},
+{
+"id": "I.ev.102",
+"evre": "I",
+"dilim": "Ib",
+"tur": "ev",
+"ad": {
+"tr": "Ev 102",
+"en": "House 102"
+},
+"zaman": {
+"yapim": [
+-2894,
+-2885
+],
+"son": [
+-2791,
+-2787
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I b; Rutter, Early Troy I",
+"tr": "Doğu-batı yönünde uzanan büyük bir ev. Duvarları içten ve dıştan çamurla sıvalıydı. Tabanının altında ve hemen kuzeyinde altı bebek mezarı bulundu; dördü küplerin içindeydi. Blegen evin tek başına durduğunu düşündü, Korfmann ise bitişik evler dizisinin bir parçası saydı. Sahnedeki yeri yaklaşık.",
+"en": "A large house running east–west. Its walls were plastered with mud inside and out. Six infants were buried under its floor and just north of it, four of them inside jars. Blegen thought the house stood alone; Korfmann saw it as one of a row. Its position in the scene is approximate."
+},
+"govde": {
+"g": "ÇIKARIM",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I b",
+"tr": "Evin üstü korunmadı. Sundurmanın hangi uçta olduğu ve ocağın yeri okuduğumuz kaynaklarda yazmıyor; ikisi de tahmin.",
+"en": "The upper part does not survive. The sources we read do not say at which end the porch was or where the hearth lay; both are guesses."
+},
+"ocak": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 48–49",
+"tr": "Ocağın yeri hayalidir. Evlerin arasında küçük odun kömürü parçaları bulundu.",
+"en": "Where the hearth stood is imaginary. Small bits of charcoal were found among the houses."
+}
+},
+"duvarlar": [
+{
+"ad": "güney",
+"a": [
+9248.15,
+10746.1
+],
+"b": [
+9266.07,
+10746.72
+],
+"k": 0.82,
+"g": "KANITLI"
+},
+{
+"ad": "kuzey",
+"a": [
+9247.93,
+10752.28
+],
+"b": [
+9265.85,
+10752.9
+],
+"k": 0.82,
+"g": "KANITLI"
+},
+{
+"ad": "doğu",
+"a": [
+9266.07,
+10746.72
+],
+"b": [
+9265.85,
+10752.9
+],
+"k": 0.82,
+"g": "KANITLI"
+},
+{
+"ad": "ara",
+"a": [
+9251.71,
+10746.22
+],
+"b": [
+9251.5,
+10752.4
+],
+"k": 0.8,
+"g": "KANITLI",
+"kapi": {
+"t": 0.5,
+"w": 1.1,
+"g": "ÇIKARIM"
+}
+}
+],
+"cati": [
+[
+9248.15,
+10746.1
+],
+[
+9266.07,
+10746.72
+],
+[
+9265.85,
+10752.9
+],
+[
+9247.93,
+10752.28
+]
+],
+"olcu": {
+"kalinlik": {
+"d": 0.82,
+"b": "m",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I b",
+"g": "KANITLI",
+"n": "0,75–0,90 m"
+},
+"korunan": {
+"d": 0.6,
+"b": "m",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I b",
+"g": "KANITLI"
+},
+"yukseklik": {
+"d": 2.9,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+},
+"uzunluk": {
+"d": 18.75,
+"b": "m",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I b",
+"g": "KANITLI"
+},
+"genislik": {
+"d": 7.0,
+"b": "m",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I b",
+"g": "KANITLI"
+},
+"gomu": {
+"d": 6,
+"b": "bebek mezarı",
+"k": "rutter",
+"y": "Early Troy I",
+"g": "KANITLI",
+"n": "dördü küp içinde"
+}
+},
+"taban": 25.35,
+"kat": 1,
+"malzeme": "tas temel, kerpic, camur siva, duz toprak dam",
+"blok": {
+"balik": 1,
+"sirah": 0.17
+},
+"pay": [
+0.6,
+0.6,
+0.6,
+0.7
+],
+"cephe": {
+"a": [
+9248.15,
+10746.1
+],
+"b": [
+9247.93,
+10752.28
+],
+"direk": [
+0.5
+]
+},
+"konum_pm": 3,
+"ocak": {
+"c": [
+9258.2,
+10749.54
+],
+"cap": {
+"d": 1.3,
+"b": "m",
+"k": "sahoglu2020",
+"y": "ders 10",
+"g": "HAYALİ"
+},
+"h": {
+"d": 0.1,
+"b": "m",
+"k": "sahoglu2020",
+"y": "ders 10",
+"g": "HAYALİ"
+}
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2786.75
+},
+{
+"id": "I.sira",
+"evre": "I",
+"tur": "ev",
+"ad": {
+"tr": "Yan yana uzun evler",
+"en": "Long houses in a row"
+},
+"zaman": {
+"yapim": [
+-2893,
+-2884
+],
+"son": [
+-2612,
+-2608
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
 },
 "parca": {
 "tas": {
 "g": "KANITLI",
 "k": "dorpfeld1902",
-"y": "s. 43–44, Fig. 7",
-"tr": "Büyük yarmanın dibinde bulunan doğu-batı yönlü taş duvar. Bugün çoğu yıkılmış.",
-"en": "East–west stone wall found at the bottom of the great trench. Largely collapsed today."
+"y": "s. 44–48; Fig. 7–9",
+"tr": "Yan yana uzanan uzun evlerin duvarları; komşu evler aynı duvarı paylaşıyordu. Kapı izine rastlanmadı, belki daha doğudaydılar. İçeride çamur sıva, yemek artıkları ve gündelik eşya bulundu: burada oturuluyordu. Bir duvarın taşları balıksırtı dizilmişti.",
+"en": "Walls of long houses lying side by side; neighbours shared a wall. No doorways were seen, perhaps because they lay further east. Mud plaster, remains of meals and everyday objects were found inside: people lived here. One wall was laid in a herringbone pattern."
+},
+"govde": {
+"g": "ÇIKARIM",
+"k": "ivanova2013",
+"y": "özet",
+"tr": "Evlerin üstü korunmadı. Ivanova bunları, yan duvarlarını paylaşan düz damlı uzun evler sırası olarak yorumlar. Doğu yarısı ve sundurmalar tahmin.",
+"en": "The upper part does not survive. Ivanova reads these as a row of flat-roofed long houses with shared side walls. The eastern half and the porches are guesses."
 }
 },
 "duvarlar": [
 {
 "ad": "d",
 "a": [
-9264,
-10715
+9263.85,
+10718.95
 ],
 "b": [
-9274.7,
-10713.8
+9275.4,
+10717.55
+],
+"k": 0.9,
+"g": "KANITLI"
+},
+{
+"ad": "d doğu",
+"a": [
+9275.4,
+10717.55
+],
+"b": [
+9281.6,
+10716.8
+],
+"k": 0.8,
+"g": "ÇIKARIM"
+},
+{
+"ad": "e",
+"a": [
+9264.1,
+10722.25
+],
+"b": [
+9275.2,
+10721.9
+],
+"k": 0.6,
+"g": "KANITLI"
+},
+{
+"ad": "e doğu",
+"a": [
+9275.2,
+10721.9
+],
+"b": [
+9281.6,
+10721.7
+],
+"k": 0.6,
+"g": "ÇIKARIM"
+},
+{
+"ad": "g",
+"a": [
+9262.15,
+10727.95
+],
+"b": [
+9274.6,
+10727.5
+],
+"k": 0.65,
+"g": "KANITLI",
+"blok": {
+"balik": 1,
+"sirah": 0.16
+}
+},
+{
+"ad": "g doğu",
+"a": [
+9274.6,
+10727.5
+],
+"b": [
+9281.6,
+10727.25
+],
+"k": 0.65,
+"g": "ÇIKARIM",
+"blok": {
+"balik": 1,
+"sirah": 0.2
+}
+},
+{
+"ad": "g batı",
+"a": [
+9261.45,
+10728.0
+],
+"b": [
+9262.15,
+10727.95
+],
+"k": 0.65,
+"g": "ÇIKARIM"
+},
+{
+"ad": "k",
+"a": [
+9261.85,
+10733.75
+],
+"b": [
+9272.7,
+10733.75
+],
+"k": 0.6,
+"g": "KANITLI"
+},
+{
+"ad": "k doğu",
+"a": [
+9272.7,
+10733.75
+],
+"b": [
+9281.6,
+10733.75
+],
+"k": 0.6,
+"g": "ÇIKARIM"
+},
+{
+"ad": "k batı",
+"a": [
+9259.35,
+10733.75
+],
+"b": [
+9261.85,
+10733.75
+],
+"k": 0.6,
+"g": "ÇIKARIM"
+},
+{
+"ad": "l",
+"a": [
+9262.0,
+10740.1
+],
+"b": [
+9272.15,
+10740.1
+],
+"k": 0.65,
+"g": "KANITLI"
+},
+{
+"ad": "l doğu",
+"a": [
+9272.15,
+10740.1
+],
+"b": [
+9281.6,
+10740.1
+],
+"k": 0.65,
+"g": "ÇIKARIM"
+},
+{
+"ad": "l batı",
+"a": [
+9259.35,
+10740.1
+],
+"b": [
+9262.0,
+10740.1
+],
+"k": 0.65,
+"g": "ÇIKARIM"
+},
+{
+"ad": "f güney",
+"a": [
+9263.85,
+10718.95
+],
+"b": [
+9263.65,
+10722.4
+],
+"k": 0.9,
+"g": "KANITLI"
+},
+{
+"ad": "f kuzey",
+"a": [
+9263.65,
+10722.4
+],
+"b": [
+9260.4,
+10730.75
+],
+"k": 0.9,
+"g": "KANITLI"
+},
+{
+"ad": "f devamı",
+"a": [
+9260.4,
+10730.75
+],
+"b": [
+9259.35,
+10733.75
+],
+"k": 0.8,
+"g": "ÇIKARIM"
+},
+{
+"ad": "batı",
+"a": [
+9259.35,
+10733.75
+],
+"b": [
+9259.35,
+10740.1
+],
+"k": 0.7,
+"g": "ÇIKARIM"
+},
+{
+"ad": "ara 1",
+"a": [
+9278.81,
+10717.14
+],
+"b": [
+9279.17,
+10721.78
+],
+"k": 0.6,
+"g": "ÇIKARIM",
+"kapi": {
+"t": 0.5,
+"w": 1.0,
+"g": "ÇIKARIM"
+}
+},
+{
+"ad": "ara 2",
+"a": [
+9278.72,
+10721.79
+],
+"b": [
+9278.94,
+10727.34
+],
+"k": 0.6,
+"g": "ÇIKARIM",
+"kapi": {
+"t": 0.42,
+"w": 1.0,
+"g": "ÇIKARIM"
+}
+},
+{
+"ad": "ara 3",
+"a": [
+9278.45,
+10727.36
+],
+"b": [
+9278.22,
+10733.75
+],
+"k": 0.6,
+"g": "ÇIKARIM",
+"kapi": {
+"t": 0.58,
+"w": 1.0,
+"g": "ÇIKARIM"
+}
+},
+{
+"ad": "ara 4",
+"a": [
+9277.6,
+10733.75
+],
+"b": [
+9278.01,
+10740.1
+],
+"k": 0.6,
+"g": "ÇIKARIM",
+"kapi": {
+"t": 0.46,
+"w": 1.0,
+"g": "ÇIKARIM"
+}
+}
+],
+"cati": [
+[
+9263.85,
+10718.95
+],
+[
+9281.6,
+10716.8
+],
+[
+9281.6,
+10740.1
+],
+[
+9259.35,
+10740.1
+],
+[
+9259.35,
+10733.75
+],
+[
+9260.4,
+10730.75
+]
+],
+"olcu": {
+"kalinlik": {
+"d": 0.65,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 45–46",
+"g": "KANITLI",
+"n": "0,60–0,90 m"
+},
+"korunan": {
+"d": 0.85,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "Levha VIII",
+"g": "KANITLI"
+},
+"yukseklik": {
+"d": 2.75,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+},
+"taban": {
+"d": 25.4,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "Levha VIII",
+"g": "ÇIKARIM",
+"n": "kesitten okundu"
+}
+},
+"taban": 25.4,
+"kat": 1,
+"malzeme": "tas temel, kerpic, camur siva, duz toprak dam",
+"odalar": [
+{
+"ad": "1",
+"p": [
+[
+9263.85,
+10718.95
+],
+[
+9281.6,
+10716.8
+],
+[
+9281.6,
+10721.7
+],
+[
+9264.1,
+10722.25
+],
+[
+9263.65,
+10722.4
+]
+],
+"dh": -0.15
+},
+{
+"ad": "2",
+"p": [
+[
+9263.65,
+10722.4
+],
+[
+9264.1,
+10722.25
+],
+[
+9281.6,
+10721.7
+],
+[
+9281.6,
+10727.25
+],
+[
+9262.15,
+10727.95
+],
+[
+9261.45,
+10728.0
+]
+],
+"dh": 0.0
+},
+{
+"ad": "3",
+"p": [
+[
+9261.45,
+10728.0
+],
+[
+9262.15,
+10727.95
+],
+[
+9281.6,
+10727.25
+],
+[
+9281.6,
+10733.75
+],
+[
+9259.35,
+10733.75
+],
+[
+9260.4,
+10730.75
+]
+],
+"dh": 0.12
+},
+{
+"ad": "4",
+"p": [
+[
+9259.35,
+10733.75
+],
+[
+9281.6,
+10733.75
+],
+[
+9281.6,
+10740.1
+],
+[
+9259.35,
+10740.1
+]
+],
+"dh": 0.02
+}
+],
+"cepheler": [
+{
+"a": [
+9281.6,
+10716.8
+],
+"b": [
+9281.6,
+10721.7
+],
+"dh": -0.15
+},
+{
+"a": [
+9281.6,
+10721.7
+],
+"b": [
+9281.6,
+10727.25
+]
+},
+{
+"a": [
+9281.6,
+10727.25
+],
+"b": [
+9281.6,
+10733.75
+],
+"direk": [
+0.5
+],
+"dh": 0.12
+},
+{
+"a": [
+9281.6,
+10733.75
+],
+"b": [
+9281.6,
+10740.1
+],
+"direk": [
+0.5
+],
+"dh": 0.02
+}
+],
+"konum_pm": 0.6,
+"kazi": {
+"yil": 1872,
+"bugun": true
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2607.75
+},
+{
+"id": "I.sira.dogu",
+"evre": "I",
+"tur": "ev",
+"ad": {
+"tr": "Uzun evler sırası",
+"en": "Row of long houses"
+},
+"zaman": {
+"yapim": [
+-2892,
+-2884
+],
+"son": [
+-2612,
+-2608
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9301.38,
+10740.52
+],
+"b": [
+9285.99,
+10741.06
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9301.19,
+10735.13
+],
+"b": [
+9285.8,
+10735.67
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 3",
+"a": [
+9301.0,
+10729.63
+],
+"b": [
+9285.6,
+10730.17
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 4",
+"a": [
+9300.8,
+10724.13
+],
+"b": [
+9285.41,
+10724.67
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 5",
+"a": [
+9300.61,
+10718.64
+],
+"b": [
+9285.22,
+10719.18
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka 1",
+"a": [
+9301.38,
+10740.52
+],
+"b": [
+9301.19,
+10735.13
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara 1",
+"a": [
+9288.68,
+10740.97
+],
+"b": [
+9288.49,
+10735.57
+],
+"k": 0.55,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.54,
+"w": 1.0,
+"g": "HAYALİ"
+}
+},
+{
+"ad": "arka 2",
+"a": [
+9301.19,
+10735.13
+],
+"b": [
+9301.0,
+10729.63
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara 2",
+"a": [
+9288.49,
+10735.57
+],
+"b": [
+9288.3,
+10730.07
+],
+"k": 0.55,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.4,
+"w": 1.0,
+"g": "HAYALİ"
+}
+},
+{
+"ad": "arka 3",
+"a": [
+9301.0,
+10729.63
+],
+"b": [
+9300.8,
+10724.13
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara 3",
+"a": [
+9288.3,
+10730.07
+],
+"b": [
+9288.11,
+10724.58
+],
+"k": 0.55,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.55,
+"w": 1.0,
+"g": "HAYALİ"
+}
+},
+{
+"ad": "arka 4",
+"a": [
+9300.8,
+10724.13
+],
+"b": [
+9300.61,
+10718.64
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara 4",
+"a": [
+9288.11,
+10724.58
+],
+"b": [
+9287.92,
+10719.08
+],
+"k": 0.55,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.39,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9301.38,
+10740.52
+],
+[
+9285.99,
+10741.06
+],
+[
+9285.22,
+10719.18
+],
+[
+9300.61,
+10718.64
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.75,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 25.45,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"odalar": [
+{
+"ad": "1",
+"p": [
+[
+9301.38,
+10740.52
+],
+[
+9285.99,
+10741.06
+],
+[
+9285.8,
+10735.67
+],
+[
+9301.19,
+10735.13
+]
+],
+"dh": 0.09
+},
+{
+"ad": "2",
+"p": [
+[
+9301.19,
+10735.13
+],
+[
+9285.8,
+10735.67
+],
+[
+9285.6,
+10730.17
+],
+[
+9301.0,
+10729.63
+]
+],
+"dh": 0.12
+},
+{
+"ad": "3",
+"p": [
+[
+9301.0,
+10729.63
+],
+[
+9285.6,
+10730.17
+],
+[
+9285.41,
+10724.67
+],
+[
+9300.8,
+10724.13
+]
+],
+"dh": 0.08
+},
+{
+"ad": "4",
+"p": [
+[
+9300.8,
+10724.13
+],
+[
+9285.41,
+10724.67
+],
+[
+9285.22,
+10719.18
+],
+[
+9300.61,
+10718.64
+]
+],
+"dh": -0.01
+}
+],
+"cepheler": [
+{
+"a": [
+9285.99,
+10741.06
+],
+"b": [
+9285.8,
+10735.67
+],
+"dh": 0.09
+},
+{
+"a": [
+9285.8,
+10735.67
+],
+"b": [
+9285.6,
+10730.17
+],
+"dh": 0.12
+},
+{
+"a": [
+9285.6,
+10730.17
+],
+"b": [
+9285.41,
+10724.67
+],
+"dh": 0.08
+},
+{
+"a": [
+9285.41,
+10724.67
+],
+"b": [
+9285.22,
+10719.18
+],
+"dh": -0.01
+}
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2607.75
+},
+{
+"id": "I.sira.bati",
+"evre": "I",
+"tur": "ev",
+"ad": {
+"tr": "Uzun evler sırası",
+"en": "Row of long houses"
+},
+"zaman": {
+"yapim": [
+-2891,
+-2883
+],
+"son": [
+-2611,
+-2607
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9251.45,
+10724.53
+],
+"b": [
+9258.88,
+10726.11
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9250.49,
+10729.03
+],
+"b": [
+9257.92,
+10730.61
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 3",
+"a": [
+9249.53,
+10733.53
+],
+"b": [
+9256.97,
+10735.11
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 4",
+"a": [
+9248.58,
+10738.03
+],
+"b": [
+9256.01,
+10739.61
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka 1",
+"a": [
+9251.45,
+10724.53
+],
+"b": [
+9250.49,
+10729.03
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara 1",
+"a": [
+9256.24,
+10725.55
+],
+"b": [
+9255.28,
+10730.05
+],
+"k": 0.55,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.5,
+"w": 1.0,
+"g": "HAYALİ"
+}
+},
+{
+"ad": "arka 2",
+"a": [
+9250.49,
+10729.03
+],
+"b": [
+9249.53,
+10733.53
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara 2",
+"a": [
+9255.28,
+10730.05
+],
+"b": [
+9254.33,
+10734.55
+],
+"k": 0.55,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.44,
+"w": 1.0,
+"g": "HAYALİ"
+}
+},
+{
+"ad": "arka 3",
+"a": [
+9249.53,
+10733.53
+],
+"b": [
+9248.58,
+10738.03
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara 3",
+"a": [
+9254.33,
+10734.55
+],
+"b": [
+9253.37,
+10739.05
+],
+"k": 0.55,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.56,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9251.45,
+10724.53
+],
+[
+9258.88,
+10726.11
+],
+[
+9256.01,
+10739.61
+],
+[
+9248.58,
+10738.03
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.6,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 25.05,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"odalar": [
+{
+"ad": "1",
+"p": [
+[
+9251.45,
+10724.53
+],
+[
+9258.88,
+10726.11
+],
+[
+9257.92,
+10730.61
+],
+[
+9250.49,
+10729.03
+]
+],
+"dh": 0.04
+},
+{
+"ad": "2",
+"p": [
+[
+9250.49,
+10729.03
+],
+[
+9257.92,
+10730.61
+],
+[
+9256.97,
+10735.11
+],
+[
+9249.53,
+10733.53
+]
+],
+"dh": 0.11
+},
+{
+"ad": "3",
+"p": [
+[
+9249.53,
+10733.53
+],
+[
+9256.97,
+10735.11
+],
+[
+9256.01,
+10739.61
+],
+[
+9248.58,
+10738.03
+]
+],
+"dh": 0.1
+}
+],
+"cepheler": [
+{
+"a": [
+9258.88,
+10726.11
+],
+"b": [
+9257.92,
+10730.61
+],
+"dh": 0.04
+},
+{
+"a": [
+9257.92,
+10730.61
+],
+"b": [
+9256.97,
+10735.11
+],
+"dh": 0.11
+},
+{
+"a": [
+9256.97,
+10735.11
+],
+"b": [
+9256.01,
+10739.61
+],
+"dh": 0.1
+}
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2606.75
+},
+{
+"id": "I.ev.k1",
+"evre": "I",
+"dilim": "Ib",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2888,
+-2880
+],
+"son": [
+-2790,
+-2787
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9269.85,
+10742.87
+],
+"b": [
+9280.93,
+10742.85
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9269.91,
+10747.52
+],
+"b": [
+9280.9,
+10747.59
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9269.85,
+10742.87
+],
+"b": [
+9269.91,
+10747.52
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9278.31,
+10742.85
+],
+"b": [
+9278.3,
+10747.57
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.5449769767027007,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9269.85,
+10742.87
+],
+[
+9280.93,
+10742.85
+],
+[
+9280.9,
+10747.59
+],
+[
+9269.91,
+10747.52
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.61,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 25.3,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.7,
+0.55,
+0.57,
+0.57
+],
+"cephe": {
+"a": [
+9280.93,
+10742.85
+],
+"b": [
+9280.9,
+10747.59
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2786.75
+},
+{
+"id": "I.ev.k2",
+"evre": "I",
+"dilim": "Ib",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2887,
+-2879
+],
+"son": [
+-2790,
+-2787
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9300.4,
+10749.6
+],
+"b": [
+9286.23,
+10749.92
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9300.14,
+10744.27
+],
+"b": [
+9286.0,
+10744.93
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9300.4,
+10749.6
+],
+"b": [
+9300.14,
+10744.27
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9288.86,
+10749.86
+],
+"b": [
+9288.63,
+10744.81
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.6038698120604007,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9300.4,
+10749.6
+],
+[
+9286.23,
+10749.92
+],
+[
+9286.0,
+10744.93
+],
+[
+9300.14,
+10744.27
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.62,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 25.25,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.75,
+0.55,
+0.66,
+0.73
+],
+"cephe": {
+"a": [
+9286.23,
+10749.92
+],
+"b": [
+9286.0,
+10744.93
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2786.75
+},
+{
+"id": "I.sira.dogu2",
+"evre": "I",
+"tur": "ev",
+"ad": {
+"tr": "Uzun evler sırası",
+"en": "Row of long houses"
+},
+"zaman": {
+"yapim": [
+-2764,
+-2756
+],
+"son": [
+-2612,
+-2608
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9321.5,
+10740.54
+],
+"b": [
+9306.64,
+10738.45
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9322.28,
+10734.99
+],
+"b": [
+9307.42,
+10732.9
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 3",
+"a": [
+9323.05,
+10729.45
+],
+"b": [
+9308.2,
+10727.36
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 4",
+"a": [
+9323.82,
+10724.0
+],
+"b": [
+9308.97,
+10721.91
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 5",
+"a": [
+9324.59,
+10718.55
+],
+"b": [
+9309.73,
+10716.47
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka 1",
+"a": [
+9321.5,
+10740.54
+],
+"b": [
+9322.28,
+10734.99
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara 1",
+"a": [
+9309.32,
+10738.82
+],
+"b": [
+9310.1,
+10733.28
+],
+"k": 0.55,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.59,
+"w": 1.0,
+"g": "HAYALİ"
+}
+},
+{
+"ad": "arka 2",
+"a": [
+9322.28,
+10734.99
+],
+"b": [
+9323.05,
+10729.45
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara 2",
+"a": [
+9310.1,
+10733.28
+],
+"b": [
+9310.87,
+10727.73
+],
+"k": 0.55,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.6,
+"w": 1.0,
+"g": "HAYALİ"
+}
+},
+{
+"ad": "arka 3",
+"a": [
+9323.05,
+10729.45
+],
+"b": [
+9323.82,
+10724.0
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara 3",
+"a": [
+9310.87,
+10727.73
+],
+"b": [
+9311.64,
+10722.29
+],
+"k": 0.55,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.61,
+"w": 1.0,
+"g": "HAYALİ"
+}
+},
+{
+"ad": "arka 4",
+"a": [
+9323.82,
+10724.0
+],
+"b": [
+9324.59,
+10718.55
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara 4",
+"a": [
+9311.64,
+10722.29
+],
+"b": [
+9312.41,
+10716.84
+],
+"k": 0.55,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.48,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9321.5,
+10740.54
+],
+[
+9306.64,
+10738.45
+],
+[
+9309.73,
+10716.47
+],
+[
+9324.59,
+10718.55
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.75,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 25.7,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"odalar": [
+{
+"ad": "1",
+"p": [
+[
+9321.5,
+10740.54
+],
+[
+9306.64,
+10738.45
+],
+[
+9307.42,
+10732.9
+],
+[
+9322.28,
+10734.99
+]
+],
+"dh": -0.11
+},
+{
+"ad": "2",
+"p": [
+[
+9322.28,
+10734.99
+],
+[
+9307.42,
+10732.9
+],
+[
+9308.2,
+10727.36
+],
+[
+9323.05,
+10729.45
+]
+],
+"dh": 0.15
+},
+{
+"ad": "3",
+"p": [
+[
+9323.05,
+10729.45
+],
+[
+9308.2,
+10727.36
+],
+[
+9308.97,
+10721.91
+],
+[
+9323.82,
+10724.0
+]
+],
+"dh": -0.09
+},
+{
+"ad": "4",
+"p": [
+[
+9323.82,
+10724.0
+],
+[
+9308.97,
+10721.91
+],
+[
+9309.73,
+10716.47
+],
+[
+9324.59,
+10718.55
+]
+],
+"dh": -0.04
+}
+],
+"cepheler": [
+{
+"a": [
+9306.64,
+10738.45
+],
+"b": [
+9307.42,
+10732.9
+],
+"dh": -0.11
+},
+{
+"a": [
+9307.42,
+10732.9
+],
+"b": [
+9308.2,
+10727.36
+],
+"dh": 0.15
+},
+{
+"a": [
+9308.2,
+10727.36
+],
+"b": [
+9308.97,
+10721.91
+],
+"dh": -0.09
+},
+{
+"a": [
+9308.97,
+10721.91
+],
+"b": [
+9309.73,
+10716.47
+],
+"dh": -0.04
+}
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2607.75
+},
+{
+"id": "I.ev.o1",
+"evre": "I",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2764,
+-2756
+],
+"son": [
+-2612,
+-2608
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9318.07,
+10746.39
+],
+"b": [
+9306.97,
+10745.87
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9318.29,
+10742.1
+],
+"b": [
+9307.29,
+10741.55
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9318.07,
+10746.39
+],
+"b": [
+9318.29,
+10742.1
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9309.59,
+10745.99
+],
+"b": [
+9309.89,
+10741.68
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.5664634269093944,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9318.07,
+10746.39
+],
+[
+9306.97,
+10745.87
+],
+[
+9307.29,
+10741.55
+],
+[
+9318.29,
+10742.1
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.48,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 25.45,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.51,
+0.55,
+0.72,
+0.58
+],
+"cephe": {
+"a": [
+9306.97,
+10745.87
+],
+"b": [
+9307.29,
+10741.55
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2607.75
+},
+{
+"id": "I.ev.o2",
+"evre": "I",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2763,
+-2755
+],
+"son": [
+-2611,
+-2607
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9294.94,
+10748.03
+],
+"b": [
+9282.67,
+10747.65
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9294.97,
+10743.56
+],
+"b": [
+9282.5,
+10743.24
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9294.94,
+10748.03
+],
+"b": [
+9294.97,
+10743.56
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9285.24,
+10747.73
+],
+"b": [
+9285.11,
+10743.31
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.5430443533242064,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9294.94,
+10748.03
+],
+[
+9282.67,
+10747.65
+],
+[
+9282.5,
+10743.24
+],
+[
+9294.97,
+10743.56
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.7,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 25.35,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.59,
+0.55,
+0.61,
+0.71
+],
+"cephe": {
+"a": [
+9282.67,
+10747.65
+],
+"b": [
+9282.5,
+10743.24
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2606.75
+},
+{
+"id": "I.ev.o3",
+"evre": "I",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2762,
+-2754
+],
+"son": [
+-2610,
+-2606
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9275.59,
+10747.44
+],
+"b": [
+9263.35,
+10747.16
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9275.64,
+10743.13
+],
+"b": [
+9263.23,
+10742.77
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9275.59,
+10747.44
+],
+"b": [
+9275.64,
+10743.13
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9265.96,
+10747.22
+],
+"b": [
+9265.87,
+10742.85
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.4543577543395419,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9275.59,
+10747.44
+],
+[
+9263.35,
+10747.16
+],
+[
+9263.23,
+10742.77
+],
+[
+9275.64,
+10743.13
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.56,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 25.35,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.64,
+0.55,
+0.56,
+0.51
+],
+"cephe": {
+"a": [
+9263.35,
+10747.16
+],
+"b": [
+9263.23,
+10742.77
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2605.75
+},
+{
+"id": "I.j.8",
+"evre": "I",
+"dilim": "Ij",
+"tur": "ev",
+"ad": {
+"tr": "Buğday ambarı (Yapı 8)",
+"en": "The wheat store (Building 8)"
+},
+"zaman": {
+"yapim": [
+-2590,
+-2581
+],
+"son": [
+-2560,
+-2558
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"k": "unlusoy2010",
+"y": "s. 67–69, 141; Plan 4",
+"tr": "En az dört odalı bir yapı. Batıdaki iki oda küçük taşlarla döşeliydi. Taşların üstünde, 20 cm’yi bulan kömürleşmiş odun yığınının içinde yanmış buğday duruyordu: Blegen burayı ambar saydı. Yangında yıkıldı. Kapısı bulunmadı.",
+"en": "A building with at least four rooms. The two western ones were paved with small stones. On the paving lay burnt wheat, on heaps of charred wood up to 20 cm high: Blegen took it for a granary. It was destroyed by fire. No doorway was found."
+},
+"govde": {
+"g": "ÇIKARIM",
+"k": "dorpfeld1902",
+"y": "s. 48, 50",
+"tr": "Taş temelin üstü ayakta kalmadı. Blegen’in ekibi üst duvarların kerpiç olduğunu söyler, Dörpfeld taş olduğunu yazar. Sahnede çamur sıvalı kerpiç ve düz toprak dam var; yükseklik tahmin.",
+"en": "Nothing above the stone footing survives. Blegen’s team says the upper walls were of mudbrick; Dörpfeld writes that they were of stone. The scene shows mudbrick under mud plaster with a flat earth roof; the height is a guess."
+},
+"doseme": {
+"g": "KANITLI",
+"k": "unlusoy2010",
+"y": "s. 68–69",
+"tr": "Batı odalarının küçük taşlardan döşemesi.",
+"en": "The small-stone paving of the western rooms."
+}
+},
+"duvarlar": [
+{
+"ad": "110",
+"a": [
+9305.95,
+10752.77
+],
+"b": [
+9311.45,
+10755.61
+],
+"k": 0.9,
+"g": "KANITLI"
+},
+{
+"ad": "110 batı",
+"a": [
+9303.64,
+10751.57
+],
+"b": [
+9305.95,
+10752.77
+],
+"k": 0.9,
+"g": "ÇIKARIM"
+},
+{
+"ad": "110 doğu",
+"a": [
+9311.45,
+10755.61
+],
+"b": [
+9312.43,
+10756.11
+],
+"k": 0.9,
+"g": "ÇIKARIM"
+},
+{
+"ad": "112",
+"a": [
+9307.79,
+10748.32
+],
+"b": [
+9312.77,
+10750.89
+],
+"k": 0.9,
+"g": "KANITLI"
+},
+{
+"ad": "112 batı",
+"a": [
+9305.84,
+10747.31
+],
+"b": [
+9307.79,
+10748.32
+],
+"k": 0.9,
+"g": "ÇIKARIM"
+},
+{
+"ad": "112 doğu",
+"a": [
+9312.77,
+10750.89
+],
+"b": [
+9314.63,
+10751.85
+],
+"k": 0.9,
+"g": "ÇIKARIM"
+},
+{
+"ad": "111",
+"a": [
+9311.7,
+10750.33
+],
+"b": [
+9309.5,
+10754.6
+],
+"k": 0.75,
+"g": "KANITLI",
+"kapi": {
+"t": 0.5,
+"w": 0.95,
+"g": "HAYALİ"
+}
+},
+{
+"ad": "113",
+"a": [
+9309.63,
+10754.67
+],
+"b": [
+9308.44,
+10756.98
+],
+"k": 0.75,
+"g": "KANITLI"
+},
+{
+"ad": "113 kuzey",
+"a": [
+9308.44,
+10756.98
+],
+"b": [
+9308.21,
+10757.42
+],
+"k": 0.75,
+"g": "ÇIKARIM"
+},
+{
+"ad": "batı",
+"a": [
+9305.84,
+10747.31
+],
+"b": [
+9302.21,
+10754.33
+],
+"k": 0.8,
+"g": "ÇIKARIM",
+"kapi": {
+"t": 0.3,
+"w": 1.0,
+"g": "HAYALİ"
+}
+},
+{
+"ad": "doğu",
+"a": [
+9314.63,
+10751.85
+],
+"b": [
+9311.01,
+10758.87
+],
+"k": 0.8,
+"g": "ÇIKARIM"
+},
+{
+"ad": "kuzey",
+"a": [
+9302.21,
+10754.33
+],
+"b": [
+9311.01,
+10758.87
+],
+"k": 0.8,
+"g": "ÇIKARIM"
+}
+],
+"cati": [
+[
+9305.84,
+10747.31
+],
+[
+9314.63,
+10751.85
+],
+[
+9311.01,
+10758.87
+],
+[
+9302.21,
+10754.33
+]
+],
+"olcu": {
+"kalinlik": {
+"d": 0.9,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 68",
+"g": "KANITLI",
+"n": "0,90 m; ara duvarlar 0,75 m"
+},
+"korunan": {
+"d": 0.55,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 68",
+"g": "KANITLI"
+},
+"yukseklik": {
+"d": 2.7,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+},
+"oda": {
+"d": 4,
+"b": "oda",
+"k": "unlusoy2010",
+"y": "s. 68",
+"g": "KANITLI",
+"n": "en az",
+"en_az": 1
+},
+"oda_genislik": {
+"d": 3.9,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 68",
+"g": "KANITLI",
+"n": "iki koşut duvarın arası"
+}
+},
+"taban": 26.0,
+"kat": 1,
+"malzeme": "tas temel, kerpic, camur siva, duz toprak dam",
+"odalar": [
+{
+"ad": "gb",
+"p": [
+[
+9305.84,
+10747.31
+],
+[
+9311.7,
+10750.33
+],
+[
+9309.5,
+10754.6
+],
+[
+9303.64,
+10751.57
+]
+]
+},
+{
+"ad": "gd",
+"p": [
+[
+9311.7,
+10750.33
+],
+[
+9314.63,
+10751.85
+],
+[
+9312.43,
+10756.11
+],
+[
+9309.5,
+10754.6
+]
+],
+"dh": 0.1
+},
+{
+"ad": "kb",
+"p": [
+[
+9303.64,
+10751.57
+],
+[
+9309.5,
+10754.6
+],
+[
+9308.21,
+10757.42
+],
+[
+9302.21,
+10754.33
+]
+],
+"dh": -0.2
+},
+{
+"ad": "kd",
+"p": [
+[
+9309.5,
+10754.6
+],
+[
+9312.43,
+10756.11
+],
+[
+9311.01,
+10758.87
+],
+[
+9308.21,
+10757.42
+]
+],
+"dh": -0.12
+}
+],
+"konum_pm": 0.6,
+"icdoseme": {
+"p": [
+[
+9306.05,
+10747.98
+],
+[
+9311.07,
+10750.57
+],
+[
+9309.33,
+10753.95
+],
+[
+9304.31,
+10751.36
+]
+],
+"s": 0.34
+},
+"son_tur": "yangin",
+"ayakta": -2557.75
+},
+{
+"id": "I.j.084",
+"evre": "I",
+"dilim": "Ij",
+"tur": "duvar",
+"ad": {
+"tr": "Yanık tabakanın altındaki duvar (BB)",
+"en": "Wall beneath the burnt layer (BB)"
+},
+"zaman": {
+"yapim": [
+-2592,
+-2583
+],
+"son": [
+-2560,
+-2558
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"k": "unlusoy2010",
+"y": "s. 51, 139",
+"tr": "Bir evin doğu duvarı olabilir. On sıra taşıyla 1,50 m yükseklikte ayakta kaldı. Üstünü en az 1 m kalınlığında yanık toprak örtüyordu; Blegen bunun yangından sonra başka yerden getirilip düzlemek için serildiğini düşündü.",
+"en": "Perhaps the east wall of a house. Ten courses of stone survived to a height of 1.50 m. At least a metre of burnt earth covered it; Blegen thought this was brought from elsewhere after the fire to level the ground."
+}
+},
+"duvarlar": [
+{
+"ad": "BB",
+"a": [
+9278.6,
+10746.4
+],
+"b": [
+9278.2,
+10751.2
+],
+"k": 0.8,
+"g": "KANITLI"
+}
+],
+"olcu": {
+"kalinlik": {
+"d": 0.8,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 51",
+"g": "KANITLI"
+},
+"uzunluk": {
+"d": 4.8,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 51",
+"g": "KANITLI"
+},
+"korunan": {
+"d": 1.5,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 51",
+"g": "KANITLI",
+"n": "25,20–26,70 m"
+}
+},
+"taban": 25.2,
+"malzeme": "moloz tas, camur harc",
+"ust": {
+"h": 1.4,
+"g": "ÇIKARIM"
+},
+"konum_pm": 3,
+"son_tur": "yangin",
+"ayakta": -2557.75
+},
+{
+"id": "I.j.ev1",
+"evre": "I",
+"dilim": "Ij",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2590,
+-2582
+],
+"son": [
+-2559,
+-2556
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9268.84,
+10753.57
+],
+"b": [
+9269.66,
+10741.26
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9274.69,
+10754.11
+],
+"b": [
+9275.53,
+10741.56
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9268.84,
+10753.57
+],
+"b": [
+9274.69,
+10754.11
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9269.49,
+10743.84
+],
+"b": [
+9275.35,
+10744.19
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.5712833015754998,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9268.84,
+10753.57
+],
+[
+9269.66,
+10741.26
+],
+[
+9275.53,
+10741.56
+],
+[
+9274.69,
+10754.11
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.62,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 26.05,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.69,
+0.55,
+0.58,
+0.63
+],
+"cephe": {
+"a": [
+9269.66,
+10741.26
+],
+"b": [
+9275.53,
+10741.56
+],
+"direk": [
+0.5
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2555.75
+},
+{
+"id": "I.j.ev2",
+"evre": "I",
+"dilim": "Ij",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2589,
+-2581
+],
+"son": [
+-2560,
+-2558
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9286.69,
+10752.66
+],
+"b": [
+9291.16,
+10740.52
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9292.02,
+10754.63
+],
+"b": [
+9296.48,
+10742.56
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9286.69,
+10752.66
+],
+"b": [
+9292.02,
+10754.63
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9290.27,
+10742.95
+],
+"b": [
+9295.59,
+10744.97
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.5843817687748347,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9286.69,
+10752.66
+],
+[
+9291.16,
+10740.52
+],
+[
+9296.48,
+10742.56
+],
+[
+9292.02,
+10754.63
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.69,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 26.1,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.52,
+0.55,
+0.63,
+0.59
+],
+"cephe": {
+"a": [
+9291.16,
+10740.52
+],
+"b": [
+9296.48,
+10742.56
+],
+"direk": [
+0.5
+]
+},
+"son_tur": "yangin",
+"ayakta": -2557.75
+},
+{
+"id": "I.j.ev3",
+"evre": "I",
+"dilim": "Ij",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2588,
+-2580
+],
+"son": [
+-2559,
+-2556
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9261.17,
+10730.97
+],
+"b": [
+9273.13,
+10725.54
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9263.77,
+10736.37
+],
+"b": [
+9275.49,
+10731.2
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9261.17,
+10730.97
+],
+"b": [
+9263.77,
+10736.37
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9270.74,
+10726.63
+],
+"b": [
+9273.15,
+10732.23
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.5165093761406281,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9261.17,
+10730.97
+],
+[
+9273.13,
+10725.54
+],
+[
+9275.49,
+10731.2
+],
+[
+9263.77,
+10736.37
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.84,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 26.15,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.69,
+0.55,
+0.66,
+0.57
+],
+"cephe": {
+"a": [
+9273.13,
+10725.54
+],
+"b": [
+9275.49,
+10731.2
+],
+"direk": [
+0.5
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2555.75
+},
+{
+"id": "I.j.ev4",
+"evre": "I",
+"dilim": "Ij",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2587,
+-2579
+],
+"son": [
+-2560,
+-2558
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9276.59,
+10730.76
+],
+"b": [
+9287.04,
+10723.7
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9279.64,
+10735.53
+],
+"b": [
+9290.22,
+10728.65
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9276.59,
+10730.76
+],
+"b": [
+9279.64,
+10735.53
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9284.88,
+10725.16
+],
+"b": [
+9288.04,
+10730.07
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.42968631413528396,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9276.59,
+10730.76
+],
+[
+9287.04,
+10723.7
+],
+[
+9290.22,
+10728.65
+],
+[
+9279.64,
+10735.53
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.75,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 26.2,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.61,
+0.55,
+0.55,
+0.72
+],
+"cephe": {
+"a": [
+9287.04,
+10723.7
+],
+"b": [
+9290.22,
+10728.65
+],
+"direk": [
+0.5
+]
+},
+"son_tur": "yangin",
+"ayakta": -2557.75
+},
+{
+"id": "I.j.ev5",
+"evre": "I",
+"dilim": "Ij",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2590,
+-2582
+],
+"son": [
+-2560,
+-2558
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9293.98,
+10738.57
+],
+"b": [
+9300.33,
+10728.44
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9298.9,
+10741.61
+],
+"b": [
+9305.1,
+10731.38
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9293.98,
+10738.57
+],
+"b": [
+9298.9,
+10741.61
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9298.95,
+10730.63
+],
+"b": [
+9303.76,
+10733.6
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.54395473075211,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9293.98,
+10738.57
+],
+[
+9300.33,
+10728.44
+],
+[
+9305.1,
+10731.38
+],
+[
+9298.9,
+10741.61
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.81,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 26.1,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.57,
+0.55,
+0.5,
+0.71
+],
+"cephe": {
+"a": [
+9300.33,
+10728.44
+],
+"b": [
+9305.1,
+10731.38
+]
+},
+"son_tur": "yangin",
+"ayakta": -2557.75
+},
+{
+"id": "I.j.ev6",
+"evre": "I",
+"dilim": "Ij",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2589,
+-2581
+],
+"son": [
+-2558,
+-2555
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9250.12,
+10743.15
+],
+"b": [
+9255.55,
+10733.56
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9254.67,
+10745.68
+],
+"b": [
+9260.19,
+10736.17
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9250.12,
+10743.15
+],
+"b": [
+9254.67,
+10745.68
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9254.27,
+10735.83
+],
+"b": [
+9258.89,
+10738.42
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.5907661926922149,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9250.12,
+10743.15
+],
+[
+9255.55,
+10733.56
+],
+[
+9260.19,
+10736.17
+],
+[
+9254.67,
+10745.68
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.58,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 25.9,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.65,
+0.55,
+0.51,
+0.66
+],
+"cephe": {
+"a": [
+9255.55,
+10733.56
+],
+"b": [
+9260.19,
+10736.17
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2554.75
+},
+{
+"id": "I.j.ev7",
+"evre": "I",
+"dilim": "Ij",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2588,
+-2580
+],
+"son": [
+-2560,
+-2558
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9263.8,
+10716.26
+],
+"b": [
+9276.98,
+10713.33
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9264.88,
+10721.66
+],
+"b": [
+9278.09,
+10718.9
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9263.8,
+10716.26
+],
+"b": [
+9264.88,
+10721.66
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9274.42,
+10713.9
+],
+"b": [
+9275.53,
+10719.44
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.4933543123723878,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9263.8,
+10716.26
+],
+[
+9276.98,
+10713.33
+],
+[
+9278.09,
+10718.9
+],
+[
+9264.88,
+10721.66
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.76,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 26.1,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.74,
+0.55,
+0.56,
+0.56
+],
+"cephe": {
+"a": [
+9276.98,
+10713.33
+],
+"b": [
+9278.09,
+10718.9
+]
+},
+"son_tur": "yangin",
+"ayakta": -2557.75
+},
+{
+"id": "I.j.ev8",
+"evre": "I",
+"dilim": "Ij",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2587,
+-2579
+],
+"son": [
+-2558,
+-2555
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9311.26,
+10743.01
+],
+"b": [
+9314.67,
+10730.47
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9316.38,
+10744.54
+],
+"b": [
+9319.97,
+10732.16
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9311.26,
+10743.01
+],
+"b": [
+9316.38,
+10744.54
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9313.99,
+10732.98
+],
+"b": [
+9319.25,
+10734.64
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.40453397400658325,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9311.26,
+10743.01
+],
+[
+9314.67,
+10730.47
+],
+[
+9319.97,
+10732.16
+],
+[
+9316.38,
+10744.54
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.58,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 26.2,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.68,
+0.55,
+0.75,
+0.53
+],
+"cephe": {
+"a": [
+9314.67,
+10730.47
+],
+"b": [
+9319.97,
+10732.16
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2554.75
+},
+{
+"id": "I.j.ev9",
+"evre": "I",
+"dilim": "Ij",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2590,
+-2582
+],
+"son": [
+-2559,
+-2556
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9302.13,
+10713.91
+],
+"b": [
+9313.22,
+10718.81
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9300.15,
+10718.75
+],
+"b": [
+9310.86,
+10723.76
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9302.13,
+10713.91
+],
+"b": [
+9300.15,
+10718.75
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9310.82,
+10717.75
+],
+"b": [
+9308.54,
+10722.67
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.4986915967217107,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9302.13,
+10713.91
+],
+[
+9313.22,
+10718.81
+],
+[
+9310.86,
+10723.76
+],
+[
+9300.15,
+10718.75
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.63,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 26.2,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.69,
+0.55,
+0.66,
+0.57
+],
+"cephe": {
+"a": [
+9313.22,
+10718.81
+],
+"b": [
+9310.86,
+10723.76
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2555.75
+},
+{
+"id": "I.j.ev10",
+"evre": "I",
+"dilim": "Ij",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2589,
+-2581
+],
+"son": [
+-2558,
+-2555
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9316.9,
+10727.3
+],
+"b": [
+9321.2,
+10717.29
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9321.62,
+10729.47
+],
+"b": [
+9325.95,
+10719.5
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9316.9,
+10727.3
+],
+"b": [
+9321.62,
+10729.47
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9320.18,
+10719.66
+],
+"b": [
+9324.93,
+10721.86
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.4458330223035962,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9316.9,
+10727.3
+],
+[
+9321.2,
+10717.29
+],
+[
+9325.95,
+10719.5
+],
+[
+9321.62,
+10729.47
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.65,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 26.3,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.71,
+0.55,
+0.64,
+0.7
+],
+"cephe": {
+"a": [
+9321.2,
+10717.29
+],
+"b": [
+9325.95,
+10719.5
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2554.75
+},
+{
+"id": "I.j.ev11",
+"evre": "I",
+"dilim": "Ij",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2588,
+-2580
+],
+"son": [
+-2559,
+-2556
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9282.36,
+10714.7
+],
+"b": [
+9293.79,
+10712.72
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9283.25,
+10719.95
+],
+"b": [
+9294.81,
+10718.06
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9282.36,
+10714.7
+],
+"b": [
+9283.25,
+10719.95
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9291.23,
+10713.16
+],
+"b": [
+9292.22,
+10718.48
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.5320873475840547,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9282.36,
+10714.7
+],
+[
+9293.79,
+10712.72
+],
+[
+9294.81,
+10718.06
+],
+[
+9283.25,
+10719.95
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.77,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 26.15,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.54,
+0.55,
+0.51,
+0.59
+],
+"cephe": {
+"a": [
+9293.79,
+10712.72
+],
+"b": [
+9294.81,
+10718.06
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2555.75
+},
+{
+"id": "I.m.022",
+"evre": "I",
+"dilim": "Im",
+"tur": "duvar",
+"ad": {
+"tr": "Yangından sonraki ilk evler (022, 038)",
+"en": "The first houses after the fire (022, 038)"
+},
+"zaman": {
+"yapim": [
+-2555,
+-2551
+],
+"son": [
+-2543,
+-2541
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"k": "unlusoy2010",
+"y": "s. 52–53, 140; Plan 4",
+"tr": "Yanık toprağın üstüne kurulan, dip dibe iki evden kalan duvarlar. Birinin tabanı 27,30 metrede bulundu. Schliemann’ın kazısı kuzeylerini götürdü.",
+"en": "Walls of two houses set close together on the burnt earth. The floor of one was found at 27.30 m. Schliemann’s digging took away their northern part."
+}
+},
+"duvarlar": [
+{
+"ad": "022",
+"a": [
+9281.7,
+10754.6
+],
+"b": [
+9281.9,
+10750.9
+],
+"k": 1.7,
+"g": "KANITLI"
+},
+{
+"ad": "022 doğu",
+"a": [
+9281.9,
+10750.95
+],
+"b": [
+9285.2,
+10750.95
+],
+"k": 1.6,
+"g": "KANITLI"
+},
+{
+"ad": "038",
+"a": [
+9288.7,
+10754.2
+],
+"b": [
+9288.95,
+10750.9
+],
+"k": 1.4,
+"g": "KANITLI"
+}
+],
+"olcu": {
+"kalinlik": {
+"d": 1.7,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 140; Plan 4",
+"g": "KANITLI",
+"n": "aynı kaynak s. 52’de 0,80 m der"
+},
+"korunan": {
+"d": 0.3,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 52",
+"g": "KANITLI"
+}
+},
+"taban": 26.6,
+"malzeme": "moloz tas, camur harc",
+"ust": {
+"h": 1.7,
+"g": "ÇIKARIM"
+},
+"konum_pm": 0.6,
+"son_tur": "yeniden_kurulus",
+"ayakta": -2540.75
+},
+{
+"id": "I.m.2",
+"evre": "I",
+"dilim": "Im",
+"tur": "ev",
+"ad": {
+"tr": "Kalın duvarlı büyük salon (Yapı 2)",
+"en": "The great thick-walled hall (Building 2)"
+},
+"zaman": {
+"yapim": [
+-2540,
+-2535
+],
+"son": [
+-2532,
+-2530
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"k": "unlusoy2010",
+"y": "s. 53–54, 142; Plan 5",
+"tr": "Taş temelleri 1,80 m kalın, 1,20 m yüksek ve altı sıraydı: o güne kadar görülmemiş bir kalınlık. Taşla kerpicin arasına ahşap yatırılmıştı. Yangında yıkıldı.",
+"en": "Its stone footings were 1.80 m thick, 1.20 m high and six courses deep: thicker than anything before. Timbers were laid between the stone and the mudbrick. It was destroyed by fire."
+},
+"govde": {
+"g": "ÇIKARIM",
+"k": "dorpfeld1902",
+"y": "s. 48, 50",
+"tr": "Taş temelin üstü ayakta kalmadı. Blegen’in ekibi üst duvarların kerpiç olduğunu söyler, Dörpfeld taş olduğunu yazar. Sahnede çamur sıvalı kerpiç ve düz toprak dam var; yükseklik tahmin.",
+"en": "Nothing above the stone footing survives. Blegen’s team says the upper walls were of mudbrick; Dörpfeld writes that they were of stone. The scene shows mudbrick under mud plaster with a flat earth roof; the height is a guess."
+},
+"hatil": {
+"g": "KANITLI",
+"k": "unlusoy2010",
+"y": "s. 53–54",
+"tr": "Taş temelin üstüne yatırılan ahşabın beyaz ve kömürleşmiş izi bulundu.",
+"en": "White and charred traces of the timber laid on the stone footing were found."
+}
+},
+"duvarlar": [
+{
+"ad": "batı kuzey",
+"a": [
+9283.13,
+10758.09
+],
+"b": [
+9286.0,
+10752.6
+],
+"k": 1.8,
+"g": "ÇIKARIM"
+},
+{
+"ad": "batı",
+"a": [
+9286.0,
+10752.6
+],
+"b": [
+9291.1,
+10742.85
+],
+"k": 1.8,
+"g": "KANITLI"
+},
+{
+"ad": "batı güney",
+"a": [
+9291.1,
+10742.85
+],
+"b": [
+9292.58,
+10740.02
+],
+"k": 1.8,
+"g": "ÇIKARIM"
+},
+{
+"ad": "doğu kuzey",
+"a": [
+9291.96,
+10758.31
+],
+"b": [
+9294.55,
+10753.35
+],
+"k": 1.8,
+"g": "ÇIKARIM"
+},
+{
+"ad": "doğu",
+"a": [
+9294.55,
+10753.35
+],
+"b": [
+9300.02,
+10742.89
+],
+"k": 1.8,
+"g": "KANITLI"
+},
+{
+"ad": "doğu güney",
+"a": [
+9300.02,
+10742.89
+],
+"b": [
+9301.5,
+10740.06
+],
+"k": 1.8,
+"g": "ÇIKARIM"
+},
+{
+"ad": "arka",
+"a": [
+9283.13,
+10758.09
+],
+"b": [
+9291.96,
+10758.31
+],
+"k": 1.4400000000000002,
+"g": "ÇIKARIM"
+},
+{
+"ad": "ara",
+"a": [
+9291.05,
+10742.94
+],
+"b": [
+9299.79,
+10743.34
+],
+"k": 1.0,
+"g": "ÇIKARIM",
+"kapi": {
+"t": 0.45,
+"w": 1.5,
+"g": "ÇIKARIM",
+"h": 2.4
+}
+}
+],
+"cati": [
+[
+9283.13,
+10758.09
+],
+[
+9292.58,
+10740.02
+],
+[
+9301.5,
+10740.06
+],
+[
+9291.96,
+10758.31
+]
+],
+"olcu": {
+"kalinlik": {
+"d": 1.8,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 53",
+"g": "KANITLI",
+"n": "yaklaşık 1,80 m"
+},
+"korunan": {
+"d": 1.2,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 53",
+"g": "KANITLI"
+},
+"yukseklik": {
+"d": 3.1,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+},
+"uzunluk": {
+"d": 11,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 142",
+"g": "KANITLI",
+"n": "en az",
+"en_az": 1
+},
+"salon_genislik": {
+"d": 6.2,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 55, 142",
+"g": "KANITLI",
+"n": "iki duvarın arası"
+},
+"taban": {
+"d": 27.0,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 54",
+"g": "KANITLI"
+}
+},
+"taban": 27.0,
+"kat": 1,
+"malzeme": "tas temel, kerpic, camur siva, duz toprak dam",
+"pay": [
+1.1,
+0.75,
+1.1,
+1.0
+],
+"cephe": {
+"a": [
+9292.58,
+10740.02
+],
+"b": [
+9301.5,
+10740.06
+],
+"direk": [
+0.36,
+0.64
+]
+},
+"konum_pm": 0.5,
+"hatil": 1,
+"son_tur": "yangin",
+"ayakta": -2529.75
+},
+{
+"id": "I.n.3",
+"evre": "I",
+"dilim": "In",
+"tur": "ev",
+"ad": {
+"tr": "Yeniden yapılan büyük salon (Yapı 3)",
+"en": "The great hall rebuilt (Building 3)"
+},
+"zaman": {
+"yapim": [
+-2527,
+-2519
+],
+"son": [
+-2503,
+-2501
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"k": "unlusoy2010",
+"y": "s. 54–56, 142–143; Plan 6",
+"tr": "Yanan salonun yerine, bu kez baştan aşağı kerpiçten yapılan yenisi. Önce 1,30 m kalınlığında kerpiç dolguyla bir düzlük kuruldu. Duvarda beyaz kireç sıva kalmıştı. Sonunda önce damı, sonra duvarı çöktü. Troya II’nin büyük yapıları bu geleneği sürdürür.",
+"en": "The successor of the burnt hall, this time built of mudbrick throughout. First a level platform was made with 1.30 m of brick fill. White lime plaster survived on the wall. In the end the roof fell in, then the wall. The great buildings of Troy II carry on this tradition."
+},
+"govde": {
+"g": "ÇIKARIM",
+"k": "dorpfeld1902",
+"y": "s. 48, 50",
+"tr": "Taş temelin üstü ayakta kalmadı. Blegen’in ekibi üst duvarların kerpiç olduğunu söyler, Dörpfeld taş olduğunu yazar. Sahnede çamur sıvalı kerpiç ve düz toprak dam var; yükseklik tahmin.",
+"en": "Nothing above the stone footing survives. Blegen’s team says the upper walls were of mudbrick; Dörpfeld writes that they were of stone. The scene shows mudbrick under mud plaster with a flat earth roof; the height is a guess."
+}
+},
+"duvarlar": [
+{
+"ad": "batı kuzey",
+"a": [
+9283.13,
+10758.09
+],
+"b": [
+9286.0,
+10752.6
+],
+"k": 1.7,
+"g": "ÇIKARIM"
+},
+{
+"ad": "batı",
+"a": [
+9286.0,
+10752.6
+],
+"b": [
+9291.1,
+10742.85
+],
+"k": 1.7,
+"g": "KANITLI"
+},
+{
+"ad": "batı güney",
+"a": [
+9291.1,
+10742.85
+],
+"b": [
+9292.58,
+10740.02
+],
+"k": 1.7,
+"g": "ÇIKARIM"
+},
+{
+"ad": "doğu kuzey",
+"a": [
+9291.96,
+10758.31
+],
+"b": [
+9294.55,
+10753.35
+],
+"k": 1.7,
+"g": "ÇIKARIM"
+},
+{
+"ad": "doğu",
+"a": [
+9294.55,
+10753.35
+],
+"b": [
+9300.02,
+10742.89
+],
+"k": 1.7,
+"g": "KANITLI"
+},
+{
+"ad": "doğu güney",
+"a": [
+9300.02,
+10742.89
+],
+"b": [
+9301.5,
+10740.06
+],
+"k": 1.7,
+"g": "KANITLI"
+},
+{
+"ad": "arka",
+"a": [
+9283.13,
+10758.09
+],
+"b": [
+9291.96,
+10758.31
+],
+"k": 1.36,
+"g": "ÇIKARIM"
+},
+{
+"ad": "ara",
+"a": [
+9291.05,
+10742.94
+],
+"b": [
+9299.79,
+10743.34
+],
+"k": 1.0,
+"g": "KANITLI",
+"kapi": {
+"t": 0.45,
+"w": 1.5,
+"g": "ÇIKARIM",
+"h": 2.4
+}
+}
+],
+"cati": [
+[
+9283.13,
+10758.09
+],
+[
+9292.58,
+10740.02
+],
+[
+9301.5,
+10740.06
+],
+[
+9291.96,
+10758.31
+]
+],
+"olcu": {
+"kalinlik": {
+"d": 1.7,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 55",
+"g": "KANITLI",
+"n": "yaklaşık 1,70 m"
+},
+"korunan": {
+"d": 0.36,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 54",
+"g": "KANITLI"
+},
+"yukseklik": {
+"d": 3.2,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+},
+"uzunluk": {
+"d": 10,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 55",
+"g": "KANITLI",
+"n": "en az",
+"en_az": 1
+},
+"salon_genislik": {
+"d": 6.2,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 55",
+"g": "KANITLI",
+"n": "iki duvarın arası"
+},
+"taban": {
+"d": 28.5,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 142",
+"g": "KANITLI"
+}
+},
+"taban": 28.5,
+"kat": 1,
+"malzeme": "kerpic, kirec siva, duz toprak dam",
+"pay": [
+1.1,
+0.75,
+1.1,
+1.0
+],
+"cephe": {
+"a": [
+9292.58,
+10740.02
+],
+"b": [
+9301.5,
+10740.06
+],
+"direk": [
+0.36,
+0.64
+]
+},
+"konum_pm": 0.5,
+"siva": [
+"SIVA"
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2500.75
+},
+{
+"id": "I.n.platform",
+"evre": "I",
+"dilim": "In",
+"tur": "platform",
+"ad": {
+"tr": "Salonun oturduğu kerpiç düzlük",
+"en": "The brick platform beneath the hall"
+},
+"zaman": {
+"yapim": [
+-2529,
+-2526
+],
+"son": [
+-2503,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"dolgu": {
+"g": "KANITLI",
+"k": "unlusoy2010",
+"y": "s. 54–55, 142",
+"tr": "Çukuru doldurmak ve düz bir zemin elde etmek için serilen kerpiç ve kerpiç kırığı. Üstü 28,00–28,10 metredeydi. Kenarlarının nerede bittiği bilinmiyor.",
+"en": "Mudbricks and broken brick laid to fill the hollow and make a level floor. Its top lay at 28.00–28.10 m. Where its edges ran is unknown."
+}
+},
+"alan": [
+[
+9279.98,
+10758.93
+],
+[
+9291.56,
+10736.78
+],
+[
+9304.74,
+10739.04
+],
+[
+9293.06,
+10761.37
+]
+],
+"olcu": {
+"ust": {
+"d": 28.05,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 54, 142",
+"g": "KANITLI",
+"n": "28,00–28,10"
+},
+"kalinlik": {
+"d": 1.3,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 142",
+"g": "KANITLI"
+}
+},
+"taban": 28.05,
+"malzeme": "kerpic",
+"konum_pm": 3,
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.n.9",
+"evre": "I",
+"dilim": "In",
+"tur": "ev",
+"ad": {
+"tr": "Kalın duvarlı ev (Yapı 9)",
+"en": "The thick-walled house (Building 9)"
+},
+"zaman": {
+"yapim": [
+-2528,
+-2520
+],
+"son": [
+-2503,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"k": "unlusoy2010",
+"y": "s. 69–70, 143–144; Plan 6",
+"tr": "En az dört odalı, 1,60 m kalın duvarlı sağlam bir ev. İki odasını 1,40 m genişliğinde bir kapı bağlıyordu. Yanan ambarın külleri üstüne kuruldu.",
+"en": "A solid house with at least four rooms and walls 1.60 m thick. A doorway 1.40 m wide joined two of them. It was built on the ashes of the burnt granary."
+},
+"govde": {
+"g": "ÇIKARIM",
+"k": "dorpfeld1902",
+"y": "s. 48, 50",
+"tr": "Taş temelin üstü ayakta kalmadı. Blegen’in ekibi üst duvarların kerpiç olduğunu söyler, Dörpfeld taş olduğunu yazar. Sahnede çamur sıvalı kerpiç ve düz toprak dam var; yükseklik tahmin.",
+"en": "Nothing above the stone footing survives. Blegen’s team says the upper walls were of mudbrick; Dörpfeld writes that they were of stone. The scene shows mudbrick under mud plaster with a flat earth roof; the height is a guess."
+}
+},
+"duvarlar": [
+{
+"ad": "119",
+"a": [
+9307.72,
+10747.86
+],
+"b": [
+9313.82,
+10750.12
+],
+"k": 1.6,
+"g": "KANITLI"
+},
+{
+"ad": "119 batı",
+"a": [
+9304.25,
+10746.58
+],
+"b": [
+9307.72,
+10747.86
+],
+"k": 1.6,
+"g": "ÇIKARIM"
+},
+{
+"ad": "119 doğu",
+"a": [
+9313.82,
+10750.12
+],
+"b": [
+9314.85,
+10750.5
+],
+"k": 1.6,
+"g": "ÇIKARIM"
+},
+{
+"ad": "120",
+"a": [
+9304.96,
+10753.02
+],
+"b": [
+9311.15,
+10755.31
+],
+"k": 1.6,
+"g": "KANITLI"
+},
+{
+"ad": "120 batı",
+"a": [
+9302.24,
+10752.02
+],
+"b": [
+9304.96,
+10753.02
+],
+"k": 1.6,
+"g": "ÇIKARIM"
+},
+{
+"ad": "120 doğu",
+"a": [
+9311.15,
+10755.31
+],
+"b": [
+9312.84,
+10755.94
+],
+"k": 1.6,
+"g": "ÇIKARIM"
+},
+{
+"ad": "ara",
+"a": [
+9309.5,
+10748.52
+],
+"b": [
+9307.49,
+10753.96
+],
+"k": 1.4,
+"g": "KANITLI",
+"kapi": {
+"t": 0.52,
+"w": 1.4,
+"g": "KANITLI"
+}
+},
+{
+"ad": "ara güney",
+"a": [
+9311.81,
+10743.88
+],
+"b": [
+9310.02,
+10748.71
+],
+"k": 1.4,
+"g": "ÇIKARIM",
+"kapi": {
+"t": 0.45,
+"w": 1.2,
+"g": "ÇIKARIM"
+}
+},
+{
+"ad": "batı",
+"a": [
+9306.04,
+10741.75
+],
+"b": [
+9302.24,
+10752.02
+],
+"k": 1.2,
+"g": "ÇIKARIM",
+"kapi": {
+"t": 0.74,
+"w": 1.2,
+"g": "HAYALİ"
+}
+},
+{
+"ad": "doğu",
+"a": [
+9316.64,
+10745.67
+],
+"b": [
+9312.84,
+10755.94
+],
+"k": 1.2,
+"g": "ÇIKARIM",
+"kapi": {
+"t": 0.25,
+"w": 1.1,
+"g": "HAYALİ"
+}
+},
+{
+"ad": "güney",
+"a": [
+9306.04,
+10741.75
+],
+"b": [
+9316.64,
+10745.67
+],
+"k": 1.3,
+"g": "ÇIKARIM"
+}
+],
+"cati": [
+[
+9306.04,
+10741.75
+],
+[
+9316.64,
+10745.67
+],
+[
+9312.84,
+10755.94
+],
+[
+9302.24,
+10752.02
+]
+],
+"olcu": {
+"kalinlik": {
+"d": 1.6,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 70",
+"g": "KANITLI",
+"n": "1,60 m"
+},
+"korunan": {
+"d": 0.55,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 70",
+"g": "KANITLI"
+},
+"yukseklik": {
+"d": 2.9,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+},
+"uzunluk": {
+"d": 5.5,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 69",
+"g": "KANITLI",
+"n": "en az",
+"en_az": 1
+},
+"oda_genislik": {
+"d": 4.3,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 70",
+"g": "KANITLI",
+"n": "iki duvarın arası"
+},
+"kapi": {
+"d": 1.4,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 70",
+"g": "KANITLI"
+}
+},
+"taban": 26.35,
+"kat": 1,
+"malzeme": "tas temel, kerpic, camur siva, duz toprak dam",
+"odalar": [
+{
+"ad": "kb",
+"p": [
+[
+9304.25,
+10746.58
+],
+[
+9309.5,
+10748.52
+],
+[
+9307.49,
+10753.96
+],
+[
+9302.24,
+10752.02
+]
+]
+},
+{
+"ad": "kd",
+"p": [
+[
+9309.5,
+10748.52
+],
+[
+9314.85,
+10750.5
+],
+[
+9312.84,
+10755.94
+],
+[
+9307.49,
+10753.96
+]
+],
+"dh": 0.12
+},
+{
+"ad": "gb",
+"p": [
+[
+9306.04,
+10741.75
+],
+[
+9311.81,
+10743.88
+],
+[
+9310.02,
+10748.71
+],
+[
+9304.25,
+10746.58
+]
+],
+"dh": 0.3
+},
+{
+"ad": "gd",
+"p": [
+[
+9311.81,
+10743.88
+],
+[
+9316.64,
+10745.67
+],
+[
+9314.85,
+10750.5
+],
+[
+9310.02,
+10748.71
+]
+],
+"dh": 0.2
+}
+],
+"konum_pm": 0.5,
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.n.oluk",
+"evre": "I",
+"dilim": "In",
+"tur": "oluk",
+"ad": {
+"tr": "Taş su oluğu",
+"en": "Stone drain"
+},
+"zaman": {
+"yapim": [
+-2526,
+-2520
+],
+"son": [
+-2502,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"k": "unlusoy2010",
+"y": "s. 66, 70, 144",
+"tr": "Kalın duvarlı evin kuzey yanı boyunca giden, dik konmuş taşlardan yapılmış su oluğu. Bu yüzden orada bir sokak olduğu sanılıyor. Aynısından biri E 4 alanında da bulundu.",
+"en": "A drain of upright stones running along the north side of the thick-walled house. It suggests that there was a street here. Another like it was found in area E 4."
+}
+},
+"hat": {
+"n": [
+[
+9300.71,
+10753.27
+],
+[
+9305.95,
+10755.25
+],
+[
+9313.23,
+10758.05
+]
+],
+"k": "unlusoy2010",
+"y": "s. 70",
+"g": "KANITLI"
+},
+"olcu": {
+"genislik": {
+"d": 0.3,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 70",
+"g": "HAYALİ",
+"n": "kaynak ölçü vermez"
+}
+},
+"malzeme": "kirectasi",
+"konum_pm": 0.8,
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.n.186",
+"evre": "I",
+"dilim": "In",
+"tur": "duvar",
+"ad": {
+"tr": "Teras duvarı 186",
+"en": "Terrace wall 186"
+},
+"zaman": {
+"yapim": [
+-2522,
+-2519
+],
+"son": [
+-2501,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"k": "unlusoy2010",
+"y": "s. 144; Plan 6",
+"tr": "En az 14 m uzunluğunda ince bir duvar. Belki büyük salonun durduğu düzlüğü tutuyordu, belki kuzeydoğudaki bir kapıya giden yolun kenarıydı. Troya II’nin başında hâlâ ayaktaydı.",
+"en": "A thin wall at least 14 m long. Perhaps it held up the level ground of the great hall, perhaps it edged a road to a gate in the north-east. It was still standing when Troy II began."
+}
+},
+"duvarlar": [
+{
+"ad": "186",
+"a": [
+9295.45,
+10731.75
+],
+"b": [
+9309.6,
+10736.55
 ],
 "k": 0.75,
 "g": "KANITLI"
 }
 ],
 "olcu": {
+"uzunluk": {
+"d": 14,
+"b": "m",
+"k": "unlusoy2010",
+"y": "s. 144",
+"g": "KANITLI",
+"n": "en az",
+"en_az": 1
+},
 "kalinlik": {
 "d": 0.75,
 "b": "m",
-"k": "dorpfeld1902",
-"y": "s. 47",
-"g": "KANITLI",
-"n": "ev duvarları 0,60–0,90 m"
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM",
+"n": "plandan okundu"
 },
 "korunan": {
-"d": 0.9,
+"d": 0.8,
 "b": "m",
-"k": "dorpfeld1902",
-"y": "s. 44",
-"g": "KANITLI",
-"n": "en çok 1 m"
+"k": "unlusoy2010",
+"y": "s. 144",
+"g": "ÇIKARIM"
 }
 },
-"taban": 25.4,
-"malzeme": "moloz tas, kil harc",
-"konum_pm": 1.5
+"taban": 27.6,
+"malzeme": "moloz tas, camur harc",
+"konum_pm": 0.5,
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
 },
 {
-"id": "I.duvar.f",
+"id": "I.n.i",
 "evre": "I",
-"tur": "duvar",
+"dilim": "In",
+"tur": "ev",
 "ad": {
-"tr": "Troya I duvarı f",
-"en": "Troy I wall f"
+"tr": "Eski evlerin üstünden geçen duvar (Dörpfeld i)",
+"en": "The wall across the old houses (Dörpfeld i)"
 },
 "zaman": {
 "yapim": [
--2920,
--2880
+-2529,
+-2521
 ],
 "son": [
--2520,
+-2502,
 -2500
-]
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
 },
 "parca": {
 "tas": {
 "g": "KANITLI",
 "k": "dorpfeld1902",
-"y": "s. 43–44, Fig. 7",
-"tr": "Büyük yarmanın dibinde bulunan doğu-batı yönlü taş duvar. Bugün çoğu yıkılmış.",
-"en": "East–west stone wall found at the bottom of the great trench. Largely collapsed today."
+"y": "s. 45; Fig. 7–8",
+"tr": "Yarmadaki uzun evlerin duvarlarını kesip geçen kalın bir duvar: onlar yıkıldıktan sonra yapılmış. Hangi yapıya ait olduğu bilinmiyor; evin gerisi tahmin.",
+"en": "A thick wall that runs across the walls of the long houses in the trench, so it was built after they had fallen. Which building it belonged to is unknown; the rest of the house is a guess."
+},
+"govde": {
+"g": "ÇIKARIM",
+"k": "dorpfeld1902",
+"y": "s. 48, 50",
+"tr": "Taş temelin üstü ayakta kalmadı. Blegen’in ekibi üst duvarların kerpiç olduğunu söyler, Dörpfeld taş olduğunu yazar. Sahnede çamur sıvalı kerpiç ve düz toprak dam var; yükseklik tahmin.",
+"en": "Nothing above the stone footing survives. Blegen’s team says the upper walls were of mudbrick; Dörpfeld writes that they were of stone. The scene shows mudbrick under mud plaster with a flat earth roof; the height is a guess."
 }
 },
 "duvarlar": [
 {
-"ad": "f",
+"ad": "i",
 "a": [
-9264.6,
-10730
+9258.49,
+10733.41
 ],
 "b": [
-9264.3,
-10715
+9262.41,
+10730.99
 ],
-"k": 0.75,
+"k": 1.8,
 "g": "KANITLI"
+},
+{
+"ad": "i batı",
+"a": [
+9256.02,
+10734.92
+],
+"b": [
+9258.49,
+10733.41
+],
+"k": 1.7,
+"g": "ÇIKARIM"
+},
+{
+"ad": "i doğu",
+"a": [
+9262.41,
+10730.99
+],
+"b": [
+9265.05,
+10729.37
+],
+"k": 1.7,
+"g": "ÇIKARIM"
+},
+{
+"ad": "güney",
+"a": [
+9252.67,
+10729.47
+],
+"b": [
+9261.7,
+10723.92
+],
+"k": 1.5,
+"g": "ÇIKARIM"
+},
+{
+"ad": "arka",
+"a": [
+9252.67,
+10729.47
+],
+"b": [
+9256.02,
+10734.92
+],
+"k": 1.4,
+"g": "ÇIKARIM"
+},
+{
+"ad": "ara",
+"a": [
+9259.48,
+10725.28
+],
+"b": [
+9262.83,
+10730.73
+],
+"k": 1.0,
+"g": "ÇIKARIM",
+"kapi": {
+"t": 0.5,
+"w": 1.2,
+"g": "ÇIKARIM"
 }
+}
+],
+"cati": [
+[
+9252.67,
+10729.47
+],
+[
+9261.7,
+10723.92
+],
+[
+9265.05,
+10729.37
+],
+[
+9256.02,
+10734.92
+]
 ],
 "olcu": {
 "kalinlik": {
-"d": 0.75,
+"d": 1.8,
 "b": "m",
 "k": "dorpfeld1902",
-"y": "s. 47",
-"g": "KANITLI",
-"n": "ev duvarları 0,60–0,90 m"
+"y": "Fig. 7",
+"g": "ÇIKARIM",
+"n": "çizimden okundu"
 },
 "korunan": {
-"d": 0.9,
+"d": 0.6,
 "b": "m",
 "k": "dorpfeld1902",
-"y": "s. 44",
-"g": "KANITLI",
-"n": "en çok 1 m"
-}
+"y": "s. 45; Fig. 7–8",
+"g": "ÇIKARIM"
 },
-"taban": 25.4,
-"malzeme": "moloz tas, kil harc",
-"konum_pm": 1.5
-},
-{
-"id": "I.ev.1",
-"evre": "I",
-"tur": "ev_basit",
-"ad": {
-"tr": "Troya I uzun evi 1",
-"en": "Troy I long house 1"
-},
-"zaman": {
-"yapim": [
--2920,
--2880
-],
-"son": [
--2520,
--2500
-]
-},
-"parca": {
-"govde": {
-"g": "ÇIKARIM",
-"k": "dorpfeld1902",
-"y": "s. 44",
-"tr": "Yarmadaki paralel duvarlardan sıra evler tahmin edilir; bu evin kendisi kazılmadı.",
-"en": "Parallel walls in the trench suggest rows of houses; this particular house was not excavated."
-}
-},
-"dik": {
-"c": [
-9283,
-10738
-],
-"l": 15,
-"w": 6.2,
-"a": -6
-},
-"olcu": {
 "yukseklik": {
-"d": 2.8,
+"d": 2.9,
 "b": "m",
 "k": "dorpfeld1902",
-"y": "s. 41",
+"y": "s. 48",
 "g": "HAYALİ"
 }
 },
-"taban": 25.5,
-"malzeme": "tas temel, kerpic, duz dam"
+"taban": 27.15,
+"kat": 1,
+"malzeme": "tas temel, kerpic, camur siva, duz toprak dam",
+"pay": [
+1.0,
+0.6,
+1.1,
+0.9
+],
+"cephe": {
+"a": [
+9261.7,
+10723.92
+],
+"b": [
+9265.05,
+10729.37
+],
+"direk": [
+0.5
+]
+},
+"konum_pm": 0.7,
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
 },
 {
-"id": "I.ev.2",
+"id": "I.m.ev1",
 "evre": "I",
-"tur": "ev_basit",
+"dilim": "Im",
+"tur": "ev",
 "ad": {
-"tr": "Troya I uzun evi 2",
-"en": "Troy I long house 2"
+"tr": "Uzun ev",
+"en": "Long house"
 },
 "zaman": {
 "yapim": [
--2920,
--2880
+-2554,
+-2547
 ],
 "son": [
--2520,
--2500
-]
-},
-"parca": {
-"govde": {
-"g": "ÇIKARIM",
-"k": "dorpfeld1902",
-"y": "s. 44",
-"tr": "Yarmadaki paralel duvarlardan sıra evler tahmin edilir; bu evin kendisi kazılmadı.",
-"en": "Parallel walls in the trench suggest rows of houses; this particular house was not excavated."
-}
-},
-"dik": {
-"c": [
-9284,
-10729.5
+-2533,
+-2530
 ],
-"l": 16,
-"w": 6.2,
-"a": -4
-},
-"olcu": {
-"yukseklik": {
-"d": 2.8,
-"b": "m",
-"k": "dorpfeld1902",
-"y": "s. 41",
-"g": "HAYALİ"
-}
-},
-"taban": 25.5,
-"malzeme": "tas temel, kerpic, duz dam"
-},
-{
-"id": "I.ev.3",
-"evre": "I",
-"tur": "ev_basit",
-"ad": {
-"tr": "Troya I uzun evi 3",
-"en": "Troy I long house 3"
-},
-"zaman": {
-"yapim": [
--2920,
--2880
-],
-"son": [
--2520,
--2500
-]
-},
-"parca": {
-"govde": {
-"g": "ÇIKARIM",
-"k": "dorpfeld1902",
-"y": "s. 44",
-"tr": "Yarmadaki paralel duvarlardan sıra evler tahmin edilir; bu evin kendisi kazılmadı.",
-"en": "Parallel walls in the trench suggest rows of houses; this particular house was not excavated."
-}
-},
-"dik": {
-"c": [
-9284,
-10721.5
-],
-"l": 16,
-"w": 6,
-"a": -3
-},
-"olcu": {
-"yukseklik": {
-"d": 2.8,
-"b": "m",
-"k": "dorpfeld1902",
-"y": "s. 41",
-"g": "HAYALİ"
-}
-},
-"taban": 25.5,
-"malzeme": "tas temel, kerpic, duz dam"
-},
-{
-"id": "I.ev.4",
-"evre": "I",
-"tur": "ev_basit",
-"ad": {
-"tr": "Troya I uzun evi 4",
-"en": "Troy I long house 4"
-},
-"zaman": {
-"yapim": [
--2920,
--2880
-],
-"son": [
--2520,
--2500
-]
-},
-"parca": {
-"govde": {
-"g": "ÇIKARIM",
-"k": "dorpfeld1902",
-"y": "s. 44",
-"tr": "Yarmadaki paralel duvarlardan sıra evler tahmin edilir; bu evin kendisi kazılmadı.",
-"en": "Parallel walls in the trench suggest rows of houses; this particular house was not excavated."
-}
-},
-"dik": {
-"c": [
-9281,
-10713.5
-],
-"l": 13,
-"w": 5.6,
-"a": -3
-},
-"olcu": {
-"yukseklik": {
-"d": 2.8,
-"b": "m",
-"k": "dorpfeld1902",
-"y": "s. 41",
-"g": "HAYALİ"
-}
-},
-"taban": 25.5,
-"malzeme": "tas temel, kerpic, duz dam"
-},
-{
-"id": "I.ev.5",
-"evre": "I",
-"tur": "ev_basit",
-"ad": {
-"tr": "Troya I uzun evi 5",
-"en": "Troy I long house 5"
-},
-"zaman": {
-"yapim": [
--2920,
--2880
-],
-"son": [
--2520,
--2500
-]
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
 },
 "parca": {
 "govde": {
 "g": "HAYALİ",
 "k": "dorpfeld1902",
-"y": "s. 44",
-"tr": "Yarmadaki paralel duvarlardan sıra evler tahmin edilir; bu evin kendisi kazılmadı.",
-"en": "Parallel walls in the trench suggest rows of houses; this particular house was not excavated."
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
 }
 },
-"dik": {
-"c": [
-9253.5,
-10736
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9267.95,
+10750.46
 ],
-"l": 12,
-"w": 5.8,
-"a": -10
+"b": [
+9273.83,
+10739.43
+],
+"k": 0.62,
+"g": "HAYALİ"
 },
+{
+"ad": "yan 2",
+"a": [
+9272.91,
+10753.16
+],
+"b": [
+9278.89,
+10741.89
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9267.95,
+10750.46
+],
+"b": [
+9272.91,
+10753.16
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9272.62,
+10741.71
+],
+"b": [
+9277.66,
+10744.22
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.3910050154541428,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9267.95,
+10750.46
+],
+[
+9273.83,
+10739.43
+],
+[
+9278.89,
+10741.89
+],
+[
+9272.91,
+10753.16
+]
+],
 "olcu": {
 "yukseklik": {
-"d": 2.8,
+"d": 2.73,
 "b": "m",
 "k": "dorpfeld1902",
-"y": "s. 41",
+"y": "s. 48",
 "g": "HAYALİ"
 }
 },
-"taban": 25.5,
-"malzeme": "tas temel, kerpic, duz dam"
+"taban": 26.65,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.62,
+0.55,
+0.7,
+0.54
+],
+"cephe": {
+"a": [
+9273.83,
+10739.43
+],
+"b": [
+9278.89,
+10741.89
+],
+"direk": [
+0.5
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2529.75
 },
 {
-"id": "I.ev.6",
+"id": "I.m.ev2",
 "evre": "I",
-"tur": "ev_basit",
+"dilim": "Im",
+"tur": "ev",
 "ad": {
-"tr": "Troya I uzun evi 6",
-"en": "Troy I long house 6"
+"tr": "Uzun ev",
+"en": "Long house"
 },
 "zaman": {
 "yapim": [
--2920,
--2880
+-2553,
+-2546
 ],
 "son": [
--2520,
--2500
-]
+-2532,
+-2529
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
 },
 "parca": {
 "govde": {
 "g": "HAYALİ",
 "k": "dorpfeld1902",
-"y": "s. 44",
-"tr": "Yarmadaki paralel duvarlardan sıra evler tahmin edilir; bu evin kendisi kazılmadı.",
-"en": "Parallel walls in the trench suggest rows of houses; this particular house was not excavated."
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
 }
 },
-"dik": {
-"c": [
-9252.5,
-10727
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9255.32,
+10736.68
 ],
-"l": 12,
-"w": 5.8,
-"a": -6
+"b": [
+9265.42,
+10729.92
+],
+"k": 0.62,
+"g": "HAYALİ"
 },
+{
+"ad": "yan 2",
+"a": [
+9258.7,
+10741.23
+],
+"b": [
+9268.55,
+10734.64
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9255.32,
+10736.68
+],
+"b": [
+9258.7,
+10741.23
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9263.23,
+10731.38
+],
+"b": [
+9266.42,
+10736.07
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.4465093069564133,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9255.32,
+10736.68
+],
+[
+9265.42,
+10729.92
+],
+[
+9268.55,
+10734.64
+],
+[
+9258.7,
+10741.23
+]
+],
 "olcu": {
 "yukseklik": {
-"d": 2.8,
+"d": 2.78,
 "b": "m",
 "k": "dorpfeld1902",
-"y": "s. 41",
+"y": "s. 48",
 "g": "HAYALİ"
 }
 },
-"taban": 25.5,
-"malzeme": "tas temel, kerpic, duz dam"
+"taban": 26.45,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.58,
+0.55,
+0.6,
+0.52
+],
+"cephe": {
+"a": [
+9265.42,
+10729.92
+],
+"b": [
+9268.55,
+10734.64
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2528.75
 },
 {
-"id": "I.ev.7",
+"id": "I.m.ev3",
 "evre": "I",
-"tur": "ev_basit",
+"dilim": "Im",
+"tur": "ev",
 "ad": {
-"tr": "Troya I uzun evi 7",
-"en": "Troy I long house 7"
+"tr": "Uzun ev",
+"en": "Long house"
 },
 "zaman": {
 "yapim": [
--2920,
--2880
+-2552,
+-2545
 ],
 "son": [
--2520,
--2500
-]
+-2531,
+-2528
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
 },
 "parca": {
 "govde": {
 "g": "HAYALİ",
 "k": "dorpfeld1902",
-"y": "s. 44",
-"tr": "Yarmadaki paralel duvarlardan sıra evler tahmin edilir; bu evin kendisi kazılmadı.",
-"en": "Parallel walls in the trench suggest rows of houses; this particular house was not excavated."
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
 }
 },
-"dik": {
-"c": [
-9252.5,
-10717.5
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9274.78,
+10728.51
 ],
-"l": 12,
-"w": 5.8,
-"a": -2
+"b": [
+9285.32,
+10722.01
+],
+"k": 0.62,
+"g": "HAYALİ"
 },
+{
+"ad": "yan 2",
+"a": [
+9277.96,
+10733.6
+],
+"b": [
+9288.26,
+10726.96
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9274.78,
+10728.51
+],
+"b": [
+9277.96,
+10733.6
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9283.07,
+10723.4
+],
+"b": [
+9286.06,
+10728.38
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.4932741380616883,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9274.78,
+10728.51
+],
+[
+9285.32,
+10722.01
+],
+[
+9288.26,
+10726.96
+],
+[
+9277.96,
+10733.6
+]
+],
 "olcu": {
 "yukseklik": {
-"d": 2.8,
+"d": 2.89,
 "b": "m",
 "k": "dorpfeld1902",
-"y": "s. 41",
+"y": "s. 48",
 "g": "HAYALİ"
 }
 },
-"taban": 25.5,
-"malzeme": "tas temel, kerpic, duz dam"
+"taban": 26.9,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.55,
+0.55,
+0.6,
+0.61
+],
+"cephe": {
+"a": [
+9285.32,
+10722.01
+],
+"b": [
+9288.26,
+10726.96
+],
+"direk": [
+0.5
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2527.75
 },
 {
-"id": "I.ev.8",
+"id": "I.m.ev4",
 "evre": "I",
-"tur": "ev_basit",
+"dilim": "Im",
+"tur": "ev",
 "ad": {
-"tr": "Troya I uzun evi 8",
-"en": "Troy I long house 8"
+"tr": "Uzun ev",
+"en": "Long house"
 },
 "zaman": {
 "yapim": [
--2920,
--2880
+-2551,
+-2544
 ],
 "son": [
--2520,
--2500
-]
+-2533,
+-2530
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
 },
 "parca": {
 "govde": {
 "g": "HAYALİ",
 "k": "dorpfeld1902",
-"y": "s. 44",
-"tr": "Yarmadaki paralel duvarlardan sıra evler tahmin edilir; bu evin kendisi kazılmadı.",
-"en": "Parallel walls in the trench suggest rows of houses; this particular house was not excavated."
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
 }
 },
-"dik": {
-"c": [
-9258.5,
-10708
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9296.06,
+10721.12
 ],
-"l": 12,
-"w": 5.4,
-"a": 8
+"b": [
+9307.66,
+10724.92
+],
+"k": 0.62,
+"g": "HAYALİ"
 },
+{
+"ad": "yan 2",
+"a": [
+9294.36,
+10726.3
+],
+"b": [
+9305.98,
+10730.28
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9296.06,
+10721.12
+],
+"b": [
+9294.36,
+10726.3
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9305.19,
+10724.11
+],
+"b": [
+9303.5,
+10729.43
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.5838762284365546,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9296.06,
+10721.12
+],
+[
+9307.66,
+10724.92
+],
+[
+9305.98,
+10730.28
+],
+[
+9294.36,
+10726.3
+]
+],
 "olcu": {
 "yukseklik": {
-"d": 2.8,
+"d": 2.76,
 "b": "m",
 "k": "dorpfeld1902",
-"y": "s. 41",
+"y": "s. 48",
 "g": "HAYALİ"
 }
 },
-"taban": 25.5,
-"malzeme": "tas temel, kerpic, duz dam"
+"taban": 26.95,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.58,
+0.55,
+0.52,
+0.62
+],
+"cephe": {
+"a": [
+9307.66,
+10724.92
+],
+"b": [
+9305.98,
+10730.28
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2529.75
 },
 {
-"id": "I.ev.9",
+"id": "I.m.ev5",
 "evre": "I",
-"tur": "ev_basit",
+"dilim": "Im",
+"tur": "ev",
 "ad": {
-"tr": "Troya I uzun evi 9",
-"en": "Troy I long house 9"
+"tr": "Uzun ev",
+"en": "Long house"
 },
 "zaman": {
 "yapim": [
--2920,
--2880
+-2554,
+-2547
 ],
 "son": [
--2520,
--2500
-]
+-2532,
+-2529
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
 },
 "parca": {
 "govde": {
 "g": "HAYALİ",
 "k": "dorpfeld1902",
-"y": "s. 44",
-"tr": "Yarmadaki paralel duvarlardan sıra evler tahmin edilir; bu evin kendisi kazılmadı.",
-"en": "Parallel walls in the trench suggest rows of houses; this particular house was not excavated."
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
 }
 },
-"dik": {
-"c": [
-9290.5,
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9309.7,
+10726.93
+],
+"b": [
+9321.46,
+10728.32
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9308.98,
+10732.49
+],
+"b": [
+9320.71,
+10734.03
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9309.7,
+10726.93
+],
+"b": [
+9308.98,
+10732.49
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9318.91,
+10728.02
+],
+"b": [
+9318.17,
+10733.7
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.5446550720007532,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9309.7,
+10726.93
+],
+[
+9321.46,
+10728.32
+],
+[
+9320.71,
+10734.03
+],
+[
+9308.98,
+10732.49
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.79,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 26.75,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.7,
+0.55,
+0.72,
+0.58
+],
+"cephe": {
+"a": [
+9321.46,
+10728.32
+],
+"b": [
+9320.71,
+10734.03
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2528.75
+},
+{
+"id": "I.m.ev6",
+"evre": "I",
+"dilim": "Im",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2553,
+-2546
+],
+"son": [
+-2531,
+-2528
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9264.28,
+10717.69
+],
+"b": [
+9276.72,
+10713.55
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9266.12,
+10722.8
+],
+"b": [
+9278.35,
+10718.89
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9264.28,
+10717.69
+],
+"b": [
+9266.12,
+10722.8
+],
+"k": 0.62,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9274.23,
+10714.38
+],
+"b": [
+9275.9,
+10719.67
+],
+"k": 0.62,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.5786096146916367,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9264.28,
+10717.69
+],
+[
+9276.72,
+10713.55
+],
+[
+9278.35,
+10718.89
+],
+[
+9266.12,
+10722.8
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.73,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 26.6,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.68,
+0.55,
+0.73,
+0.52
+],
+"cephe": {
+"a": [
+9276.72,
+10713.55
+],
+"b": [
+9278.35,
+10718.89
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2527.75
+},
+{
+"id": "I.n.ev1",
+"evre": "I",
+"dilim": "In",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2529,
+-2522
+],
+"son": [
+-2505,
+-2502
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9266.82,
+10750.32
+],
+"b": [
+9273.0,
+10737.74
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9272.55,
+10752.92
+],
+"b": [
+9278.57,
+10740.45
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9266.82,
+10750.32
+],
+"b": [
+9272.55,
+10752.92
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9271.85,
+10740.08
+],
+"b": [
+9277.45,
+10742.77
+],
+"k": 0.72,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.4759509390090689,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9266.82,
+10750.32
+],
+[
+9273.0,
+10737.74
+],
+[
+9278.57,
+10740.45
+],
+[
+9272.55,
+10752.92
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.83,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 27.2,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.55,
+0.55,
+0.51,
+0.57
+],
+"cephe": {
+"a": [
+9273.0,
+10737.74
+],
+"b": [
+9278.57,
+10740.45
+],
+"direk": [
+0.5
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2501.75
+},
+{
+"id": "I.n.ev2",
+"evre": "I",
+"dilim": "In",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2528,
+-2521
+],
+"son": [
+-2504,
+-2501
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9251.76,
+10750.05
+],
+"b": [
+9258.98,
+10740.98
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9256.19,
+10753.5
+],
+"b": [
+9263.41,
+10744.49
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9251.76,
+10750.05
+],
+"b": [
+9256.19,
+10753.5
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9257.36,
+10743.01
+],
+"b": [
+9261.79,
+10746.51
+],
+"k": 0.72,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.4092016698648205,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9251.76,
+10750.05
+],
+[
+9258.98,
+10740.98
+],
+[
+9263.41,
+10744.49
+],
+[
+9256.19,
+10753.5
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.66,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 26.2,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.55,
+0.55,
+0.66,
+0.56
+],
+"cephe": {
+"a": [
+9258.98,
+10740.98
+],
+"b": [
+9263.41,
+10744.49
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2500.75
+},
+{
+"id": "I.n.ev3",
+"evre": "I",
+"dilim": "In",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2527,
+-2520
+],
+"son": [
+-2503,
+-2502
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9266.51,
+10733.59
+],
+"b": [
+9275.75,
+10726.89
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9270.19,
+10738.36
+],
+"b": [
+9279.25,
+10731.61
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9266.51,
+10733.59
+],
+"b": [
+9270.19,
+10738.36
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9273.64,
+10728.42
+],
+"b": [
+9277.18,
+10733.15
+],
+"k": 0.72,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.6132570798056027,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9266.51,
+10733.59
+],
+[
+9275.75,
+10726.89
+],
+[
+9279.25,
+10731.61
+],
+[
+9270.19,
+10738.36
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.71,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 27.5,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.64,
+0.55,
+0.62,
+0.64
+],
+"cephe": {
+"a": [
+9275.75,
+10726.89
+],
+"b": [
+9279.25,
+10731.61
+],
+"direk": [
+0.5
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2501.75
+},
+{
+"id": "I.n.ev4",
+"evre": "I",
+"dilim": "In",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2526,
+-2519
+],
+"son": [
+-2505,
+-2501
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9263.92,
+10717.28
+],
+"b": [
+9275.56,
+10713.0
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9265.89,
+10722.58
+],
+"b": [
+9277.58,
+10718.21
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9263.92,
+10717.28
+],
+"b": [
+9265.89,
+10722.58
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9273.12,
+10713.9
+],
+"b": [
+9275.13,
+10719.13
+],
+"k": 0.72,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.5858149704951265,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9263.92,
+10717.28
+],
+[
+9275.56,
+10713.0
+],
+[
+9277.58,
+10718.21
+],
+[
+9265.89,
+10722.58
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.77,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 27.15,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.74,
+0.55,
+0.51,
+0.67
+],
+"cephe": {
+"a": [
+9275.56,
+10713.0
+],
+"b": [
+9277.58,
+10718.21
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2500.75
+},
+{
+"id": "I.n.ev5",
+"evre": "I",
+"dilim": "In",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2525,
+-2518
+],
+"son": [
+-2504,
+-2502
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9279.48,
+10716.03
+],
+"b": [
+9291.79,
+10713.11
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9281.06,
+10721.61
+],
+"b": [
+9293.28,
+10718.73
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9279.48,
+10716.03
+],
+"b": [
+9281.06,
+10721.61
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9289.25,
+10713.71
+],
+"b": [
+9290.76,
+10719.32
+],
+"k": 0.72,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.566039065130955,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9279.48,
+10716.03
+],
+[
+9291.79,
+10713.11
+],
+[
+9293.28,
+10718.73
+],
+[
+9281.06,
+10721.61
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.82,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 27.15,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.59,
+0.55,
+0.71,
+0.53
+],
+"cephe": {
+"a": [
+9291.79,
+10713.11
+],
+"b": [
+9293.28,
+10718.73
+],
+"direk": [
+0.5
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2501.75
+},
+{
+"id": "I.n.ev6",
+"evre": "I",
+"dilim": "In",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2529,
+-2522
+],
+"son": [
+-2503,
+-2501
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9280.76,
+10728.9
+],
+"b": [
+9289.45,
+10723.06
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9283.75,
+10733.49
+],
+"b": [
+9292.53,
+10727.68
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9280.76,
+10728.9
+],
+"b": [
+9283.75,
+10733.49
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9287.28,
+10724.52
+],
+"b": [
+9290.34,
+10729.13
+],
+"k": 0.72,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.5110043764919276,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9280.76,
+10728.9
+],
+[
+9289.45,
+10723.06
+],
+[
+9292.53,
+10727.68
+],
+[
+9283.75,
+10733.49
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.91,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 27.75,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.62,
+0.55,
+0.5,
+0.69
+],
+"cephe": {
+"a": [
+9289.45,
+10723.06
+],
+"b": [
+9292.53,
+10727.68
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2500.75
+},
+{
+"id": "I.n.ev7",
+"evre": "I",
+"dilim": "In",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2528,
+-2521
+],
+"son": [
+-2505,
+-2502
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9298.93,
+10717.77
+],
+"b": [
+9310.47,
+10722.43
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9296.74,
+10722.89
+],
+"b": [
+9308.22,
+10727.54
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9298.93,
+10717.77
+],
+"b": [
+9296.74,
+10722.89
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9308.05,
+10721.45
+],
+"b": [
+9305.81,
+10726.57
+],
+"k": 0.72,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.47854456281807195,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9298.93,
+10717.77
+],
+[
+9310.47,
+10722.43
+],
+[
+9308.22,
+10727.54
+],
+[
+9296.74,
+10722.89
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.73,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 27.6,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.73,
+0.55,
+0.55,
+0.54
+],
+"cephe": {
+"a": [
+9310.47,
+10722.43
+],
+"b": [
+9308.22,
+10727.54
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2501.75
+},
+{
+"id": "I.n.ev8",
+"evre": "I",
+"dilim": "In",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2527,
+-2520
+],
+"son": [
+-2504,
+-2501
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9313.7,
+10718.38
+],
+"b": [
+9325.56,
+10723.76
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9311.39,
+10723.58
+],
+"b": [
+9323.16,
+10728.86
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9313.7,
+10718.38
+],
+"b": [
+9311.39,
+10723.58
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9323.19,
+10722.68
+],
+"b": [
+9320.81,
+10727.8
+],
+"k": 0.72,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.40030171192095765,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9313.7,
+10718.38
+],
+[
+9325.56,
+10723.76
+],
+[
+9323.16,
+10728.86
+],
+[
+9311.39,
+10723.58
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.91,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 27.7,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.74,
+0.55,
+0.53,
+0.52
+],
+"cephe": {
+"a": [
+9325.56,
+10723.76
+],
+"b": [
+9323.16,
+10728.86
+],
+"direk": [
+0.5
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2500.75
+},
+{
+"id": "I.n.ev9",
+"evre": "I",
+"dilim": "In",
+"tur": "ev",
+"ad": {
+"tr": "Uzun ev",
+"en": "Long house"
+},
+"zaman": {
+"yapim": [
+-2526,
+-2519
+],
+"son": [
+-2503,
+-2502
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"govde": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 44, 48",
+"tr": "Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş.",
+"en": "This house was never excavated. It fills a gap and copies the long houses found at the bottom of the trench."
+}
+},
+"duvarlar": [
+{
+"ad": "yan 1",
+"a": [
+9271.24,
+10755.62
+],
+"b": [
+9280.9,
+10754.21
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "yan 2",
+"a": [
+9272.14,
+10760.58
+],
+"b": [
+9281.55,
+10759.28
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "arka",
+"a": [
+9271.24,
+10755.62
+],
+"b": [
+9272.14,
+10760.58
+],
+"k": 0.72,
+"g": "HAYALİ"
+},
+{
+"ad": "ara",
+"a": [
+9278.28,
+10754.59
+],
+"b": [
+9279.0,
+10759.63
+],
+"k": 0.72,
+"g": "HAYALİ",
+"kapi": {
+"t": 0.41857882027328003,
+"w": 1.0,
+"g": "HAYALİ"
+}
+}
+],
+"cati": [
+[
+9271.24,
+10755.62
+],
+[
+9280.9,
+10754.21
+],
+[
+9281.55,
+10759.28
+],
+[
+9272.14,
+10760.58
+]
+],
+"olcu": {
+"yukseklik": {
+"d": 2.52,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"g": "HAYALİ"
+}
+},
+"taban": 25.7,
+"kat": 1,
+"malzeme": "kerpic, duz toprak dam (hayali)",
+"pay": [
+0.75,
+0.55,
+0.52,
+0.52
+],
+"cephe": {
+"a": [
+9280.9,
+10754.21
+],
+"b": [
+9281.55,
+10759.28
+]
+},
+"son_tur": "yeniden_kurulus",
+"ayakta": -2501.75
+},
+{
+"id": "I.yol.dis",
+"evre": "I",
+"tur": "yol",
+"ad": {
+"tr": "Tarlalara ve kıyıya giden yollar",
+"en": "Paths to the fields and the shore"
+},
+"zaman": {
+"yapim": [
+-2764,
+-2756
+],
+"son": [
+-2502,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"yol": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"tr": "Yolların uçları bellidir: kapılar, tarlalar, kıyı. Aradaki güzergâhlar hayalidir.",
+"en": "Only the ends of the paths are known: the gates, the fields, the shore. The routes between are imaginary."
+}
+},
+"olcu": {},
+"yollar": [
+{
+"n": [
+[
+9251.6,
+10713.8
+],
+[
+9246.0,
+10711.2
+],
+[
+9238,
+10714
+],
+[
+9226,
+10724
+],
+[
+9210,
+10744
+],
+[
+9192,
+10776
+],
+[
+9172,
+10820
+],
+[
+9154,
+10868
+],
+[
+9134,
+10916
+],
+[
+9112,
+10964
+],
+[
+9092,
+11004
+],
+[
+9076,
+11030
+],
+[
+9066,
+11043
+],
+[
+9061.6,
+11048
+]
+],
+"w": 2.2
+},
+{
+"n": [
+[
+9295.95,
+10699.0
+],
+[
+9295.9,
+10694.0
+],
+[
+9296.4,
+10684
+],
+[
+9300,
+10664
+],
+[
+9308,
+10636
+],
+[
+9322,
+10600
+],
+[
+9338,
+10556
+],
+[
+9352,
+10500
+],
+[
+9372,
+10430
+],
+[
+9400,
+10340
+],
+[
+9430,
+10250
+]
+],
+"w": 2.4
+},
+{
+"n": [
+[
+9334.6,
+10739.4
+],
+[
+9338.6,
+10740.2
+],
+[
+9346,
+10742.2
+],
+[
+9358,
+10741
+],
+[
+9376,
+10734
+],
+[
+9398,
+10726
+],
+[
+9430,
+10716
+],
+[
+9480,
+10700
+],
+[
+9560,
+10680
+]
+],
+"w": 2.0
+},
+{
+"n": [
+[
+9300,
+10664
+],
+[
+9280,
+10650
+],
+[
+9256,
+10640
+],
+[
+9226,
+10634
+],
+[
+9190,
+10628
+],
+[
+9140,
+10610
+],
+[
+9070,
+10580
+],
+[
+8980,
+10560
+]
+],
+"w": 1.8
+},
+{
+"n": [
+[
+9238,
+10714
+],
+[
+9228,
+10706
+],
+[
+9218,
+10694
+],
+[
+9214,
+10672
+],
+[
+9222,
+10650
+],
+[
+9256,
+10640
+]
+],
+"w": 1.6
+}
+],
+"malzeme": "toprak",
+"son_tur": "terk",
+"ayakta": -2499.75
+},
+{
+"id": "I.n.yol.dis",
+"evre": "I",
+"dilim": "In",
+"tur": "yol",
+"ad": {
+"tr": "Tarlalara ve kıyıya giden yollar",
+"en": "Paths to the fields and the shore"
+},
+"zaman": {
+"yapim": [
+-2596,
+-2588
+],
+"son": [
+-2504,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"yol": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"tr": "Yolların uçları bellidir: kapılar, tarlalar, kıyı. Aradaki güzergâhlar hayalidir.",
+"en": "Only the ends of the paths are known: the gates, the fields, the shore. The routes between are imaginary."
+}
+},
+"olcu": {},
+"yollar": [
+{
+"n": [
+[
+9063,
+11047
+],
+[
+9050,
+11066
+],
+[
+9039.5,
+11082
+]
+],
+"w": 1.8
+}
+],
+"malzeme": "toprak",
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.b.yol.dis",
+"evre": "I",
+"dilim": "Ib",
+"tur": "yol",
+"ad": {
+"tr": "Tarlalara ve kıyıya giden yollar",
+"en": "Paths to the fields and the shore"
+},
+"zaman": {
+"yapim": [
+-2890,
+-2882
+],
+"son": [
+-2766,
+-2764
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"yol": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"tr": "Yolların uçları bellidir: kapılar, tarlalar, kıyı. Aradaki güzergâhlar hayalidir.",
+"en": "Only the ends of the paths are known: the gates, the fields, the shore. The routes between are imaginary."
+}
+},
+"olcu": {},
+"yollar": [
+{
+"n": [
+[
+9283.7,
+10712.0
+],
+[
+9284.0,
+10702
+],
+[
+9287,
+10686
+],
+[
+9294,
+10664
+],
+[
+9306,
+10636
+],
+[
+9322,
+10600
+],
+[
+9338,
+10556
+],
+[
+9352,
+10500
+],
+[
+9372,
+10430
+],
+[
+9400,
+10340
+]
+],
+"w": 2.2
+},
+{
+"n": [
+[
+9243.6,
+10741.4
+],
+[
+9238,
 10746
 ],
-"l": 11,
-"w": 5.2,
-"a": -12
-},
-"olcu": {
-"yukseklik": {
-"d": 2.8,
-"b": "m",
-"k": "dorpfeld1902",
-"y": "s. 41",
-"g": "HAYALİ"
-}
-},
-"taban": 25.5,
-"malzeme": "tas temel, kerpic, duz dam"
+[
+9224,
+10756
+],
+[
+9206,
+10776
+],
+[
+9186,
+10808
+],
+[
+9166,
+10852
+],
+[
+9144,
+10898
+],
+[
+9120,
+10948
+],
+[
+9098,
+10990
+],
+[
+9080,
+11016
+],
+[
+9073,
+11025
+]
+],
+"w": 2.0
 },
 {
-"id": "I.ev.10",
+"n": [
+[
+9294,
+10664
+],
+[
+9278,
+10650
+],
+[
+9256,
+10640
+],
+[
+9226,
+10634
+],
+[
+9190,
+10628
+],
+[
+9140,
+10610
+],
+[
+9070,
+10580
+]
+],
+"w": 1.6
+}
+],
+"malzeme": "toprak",
+"son_tur": "yeniden_kurulus",
+"ayakta": -2763.75
+},
+{
+"id": "I.yol.ic",
 "evre": "I",
-"tur": "ev_basit",
+"tur": "yol",
 "ad": {
-"tr": "Troya I uzun evi 10",
-"en": "Troy I long house 10"
+"tr": "Evlerin arasındaki yollar",
+"en": "Ways between the houses"
 },
 "zaman": {
 "yapim": [
--2920,
+-2762,
+-2756
+],
+"son": [
+-2612,
+-2608
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"yol": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"tr": "Kapılar ve evlerin yeri belli, aralarında nereden geçildiği tahmin. Dörpfeld surla evler arasında açık bir avlu olduğunu, tehlikede hayvanların oraya alınmış olabileceğini düşünür.",
+"en": "The gates and the houses are known; how people moved between them is a guess. Dörpfeld thinks there was an open yard between wall and houses, where animals could be kept in times of danger."
+}
+},
+"olcu": {},
+"yollar": [
+{
+"n": [
+[
+9295.95,
+10703
+],
+[
+9295.7,
+10708.4
+],
+[
+9291.6,
+10711.2
+],
+[
+9284.6,
+10713.4
+],
+[
+9276.0,
+10712.4
+],
+[
+9267.0,
+10713.4
+],
+[
+9260.6,
+10715.8
+],
+[
+9256.4,
+10717.2
+]
+],
+"w": 2.2
+},
+{
+"n": [
+[
+9284.6,
+10713.4
+],
+[
+9283.6,
+10718.6
+],
+[
+9283.5,
+10727
+],
+[
+9283.5,
+10736
+],
+[
+9283.2,
+10741.8
+],
+[
+9275.6,
+10741.9
+],
+[
+9266.4,
+10741.7
+],
+[
+9258.0,
+10741.6
+],
+[
+9257.4,
+10736.4
+],
+[
+9259.1,
+10729.6
+],
+[
+9260.5,
+10722.8
+],
+[
+9261.0,
+10716.0
+]
+],
+"w": 1.8
+},
+{
+"n": [
+[
+9295.7,
+10708.4
+],
+[
+9300.6,
+10711.8
+],
+[
+9304.2,
+10717.0
+],
+[
+9304.6,
+10725
+],
+[
+9304.6,
+10733
+],
+[
+9304.2,
+10741.0
+],
+[
+9296.8,
+10742.2
+],
+[
+9283.2,
+10741.8
+]
+],
+"w": 1.9
+},
+{
+"n": [
+[
+9304.2,
+10740.6
+],
+[
+9312,
+10741.4
+],
+[
+9321.0,
+10740.6
+],
+[
+9328.0,
+10738.4
+]
+],
+"w": 1.8
+},
+{
+"n": [
+[
+9304.2,
+10717.0
+],
+[
+9313.4,
+10714.6
+],
+[
+9322.0,
+10718.0
+],
+[
+9326.4,
+10724.0
+],
+[
+9326.6,
+10732
+],
+[
+9328.0,
+10738.4
+]
+],
+"w": 1.8
+}
+],
+"malzeme": "toprak",
+"son_tur": "terk",
+"ayakta": -2607.75
+},
+{
+"id": "I.b.yol.ic",
+"evre": "I",
+"dilim": "Ib",
+"tur": "yol",
+"ad": {
+"tr": "Evlerin arasındaki yollar",
+"en": "Ways between the houses"
+},
+"zaman": {
+"yapim": [
+-2886,
 -2880
 ],
 "son": [
--2520,
--2500
-]
+-2768,
+-2764
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
 },
 "parca": {
-"govde": {
+"yol": {
 "g": "HAYALİ",
 "k": "dorpfeld1902",
-"y": "s. 44",
-"tr": "Yarmadaki paralel duvarlardan sıra evler tahmin edilir; bu evin kendisi kazılmadı.",
-"en": "Parallel walls in the trench suggest rows of houses; this particular house was not excavated."
+"y": "s. 48",
+"tr": "Kapılar ve evlerin yeri belli, aralarında nereden geçildiği tahmin. Dörpfeld surla evler arasında açık bir avlu olduğunu, tehlikede hayvanların oraya alınmış olabileceğini düşünür.",
+"en": "The gates and the houses are known; how people moved between them is a guess. Dörpfeld thinks there was an open yard between wall and houses, where animals could be kept in times of danger."
 }
 },
-"dik": {
-"c": [
-9298,
-10731.5
+"olcu": {},
+"yollar": [
+{
+"n": [
+[
+9283.7,
+10712.0
 ],
-"l": 8,
-"w": 5.4,
-"a": -8
+[
+9283.6,
+10718.6
+],
+[
+9283.5,
+10727
+],
+[
+9283.5,
+10736
+],
+[
+9283.2,
+10742.0
+],
+[
+9275.6,
+10741.6
+],
+[
+9266.4,
+10741.7
+],
+[
+9258.0,
+10741.6
+],
+[
+9257.4,
+10736.4
+],
+[
+9259.1,
+10729.6
+],
+[
+9260.5,
+10722.8
+],
+[
+9261.4,
+10717.6
+],
+[
+9268,
+10716.6
+],
+[
+9276,
+10715.6
+],
+[
+9283.6,
+10715.8
+]
+],
+"w": 1.9
 },
-"olcu": {
-"yukseklik": {
-"d": 2.8,
-"b": "m",
+{
+"n": [
+[
+9283.2,
+10742.0
+],
+[
+9292,
+10742.7
+],
+[
+9301.6,
+10742.8
+]
+],
+"w": 1.8
+},
+{
+"n": [
+[
+9258.0,
+10741.6
+],
+[
+9251,
+10742.4
+],
+[
+9243.6,
+10741.4
+]
+],
+"w": 1.8
+}
+],
+"malzeme": "toprak",
+"son_tur": "yeniden_kurulus",
+"ayakta": -2763.75
+},
+{
+"id": "I.j.yol.ic",
+"evre": "I",
+"dilim": "Ij",
+"tur": "yol",
+"ad": {
+"tr": "Evlerin arasındaki yollar",
+"en": "Ways between the houses"
+},
+"zaman": {
+"yapim": [
+-2588,
+-2582
+],
+"son": [
+-2560,
+-2558
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"yol": {
+"g": "HAYALİ",
 "k": "dorpfeld1902",
-"y": "s. 41",
-"g": "HAYALİ"
+"y": "s. 48",
+"tr": "Kapılar ve evlerin yeri belli, aralarında nereden geçildiği tahmin. Dörpfeld surla evler arasında açık bir avlu olduğunu, tehlikede hayvanların oraya alınmış olabileceğini düşünür.",
+"en": "The gates and the houses are known; how people moved between them is a guess. Dörpfeld thinks there was an open yard between wall and houses, where animals could be kept in times of danger."
 }
 },
-"taban": 25.5,
-"malzeme": "tas temel, kerpic, duz dam"
+"olcu": {},
+"yollar": [
+{
+"n": [
+[
+9295.95,
+10703
+],
+[
+9296.2,
+10708.6
+],
+[
+9297.4,
+10713.6
+],
+[
+9297.0,
+10720.6
+],
+[
+9293.4,
+10726.6
+],
+[
+9291.4,
+10734.0
+],
+[
+9285.4,
+10740.6
+],
+[
+9280.6,
+10744.6
+],
+[
+9280.6,
+10752.6
+],
+[
+9284.6,
+10757.6
+],
+[
+9295.4,
+10758.2
+],
+[
+9300.2,
+10752.6
+],
+[
+9302.4,
+10745.4
+],
+[
+9308.4,
+10741.4
+],
+[
+9309.6,
+10733.6
+],
+[
+9306.6,
+10726.8
+],
+[
+9299.6,
+10722.6
+],
+[
+9297.0,
+10720.6
+]
+],
+"w": 1.8
+},
+{
+"n": [
+[
+9296.2,
+10708.6
+],
+[
+9284.6,
+10710.6
+],
+[
+9272.4,
+10711.6
+],
+[
+9262.6,
+10713.8
+],
+[
+9257.4,
+10716.8
+],
+[
+9258.4,
+10722.4
+],
+[
+9260.8,
+10726.0
+],
+[
+9258.6,
+10731.6
+],
+[
+9262.4,
+10737.6
+],
+[
+9266.0,
+10742.6
+],
+[
+9265.4,
+10752.6
+],
+[
+9272.4,
+10757.4
+],
+[
+9284.6,
+10757.6
+]
+],
+"w": 1.8
+},
+{
+"n": [
+[
+9309.6,
+10733.6
+],
+[
+9311.6,
+10729.6
+],
+[
+9316.2,
+10728.6
+],
+[
+9322.6,
+10731.6
+],
+[
+9328.0,
+10738.4
+]
+],
+"w": 1.8
+}
+],
+"malzeme": "toprak",
+"son_tur": "yangin",
+"ayakta": -2557.75
+},
+{
+"id": "I.m.yol.ic",
+"evre": "I",
+"dilim": "Im",
+"tur": "yol",
+"ad": {
+"tr": "Evlerin arasındaki yollar",
+"en": "Ways between the houses"
+},
+"zaman": {
+"yapim": [
+-2552,
+-2548
+],
+"son": [
+-2532,
+-2530
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"yol": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"tr": "Kapılar ve evlerin yeri belli, aralarında nereden geçildiği tahmin. Dörpfeld surla evler arasında açık bir avlu olduğunu, tehlikede hayvanların oraya alınmış olabileceğini düşünür.",
+"en": "The gates and the houses are known; how people moved between them is a guess. Dörpfeld thinks there was an open yard between wall and houses, where animals could be kept in times of danger."
+}
+},
+"olcu": {},
+"yollar": [
+{
+"n": [
+[
+9295.95,
+10703
+],
+[
+9296.2,
+10708.6
+],
+[
+9294.6,
+10714.8
+],
+[
+9291.4,
+10720.4
+],
+[
+9291.0,
+10727.6
+],
+[
+9293.6,
+10733.0
+],
+[
+9298.6,
+10735.4
+],
+[
+9306.6,
+10736.4
+],
+[
+9309.6,
+10742.4
+],
+[
+9310.0,
+10750.6
+],
+[
+9304.6,
+10757.4
+],
+[
+9294.4,
+10760.9
+],
+[
+9284.2,
+10761.0
+],
+[
+9279.2,
+10758.4
+],
+[
+9278.6,
+10752.6
+]
+],
+"w": 1.8
+},
+{
+"n": [
+[
+9296.2,
+10708.6
+],
+[
+9284.6,
+10710.6
+],
+[
+9272.4,
+10711.4
+],
+[
+9262.6,
+10713.8
+],
+[
+9257.4,
+10716.8
+],
+[
+9258.0,
+10723.6
+],
+[
+9263.6,
+10727.0
+],
+[
+9271.6,
+10729.8
+],
+[
+9271.8,
+10737.0
+],
+[
+9266.4,
+10742.0
+],
+[
+9265.0,
+10751.4
+],
+[
+9270.4,
+10756.8
+],
+[
+9278.6,
+10752.6
+]
+],
+"w": 1.8
+},
+{
+"n": [
+[
+9306.6,
+10736.4
+],
+[
+9316,
+10738.2
+],
+[
+9328.0,
+10738.4
+]
+],
+"w": 1.8
+}
+],
+"malzeme": "toprak",
+"son_tur": "yeniden_kurulus",
+"ayakta": -2529.75
+},
+{
+"id": "I.n.yol.ic",
+"evre": "I",
+"dilim": "In",
+"tur": "yol",
+"ad": {
+"tr": "Evlerin arasındaki yollar",
+"en": "Ways between the houses"
+},
+"zaman": {
+"yapim": [
+-2524,
+-2520
+],
+"son": [
+-2502,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"yol": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"tr": "Kapılar ve evlerin yeri belli, aralarında nereden geçildiği tahmin. Dörpfeld surla evler arasında açık bir avlu olduğunu, tehlikede hayvanların oraya alınmış olabileceğini düşünür.",
+"en": "The gates and the houses are known; how people moved between them is a guess. Dörpfeld thinks there was an open yard between wall and houses, where animals could be kept in times of danger."
+}
+},
+"olcu": {},
+"yollar": [
+{
+"n": [
+[
+9295.95,
+10703
+],
+[
+9296.2,
+10709.0
+],
+[
+9295.0,
+10713.0
+],
+[
+9294.2,
+10722.0
+],
+[
+9296.6,
+10728.6
+],
+[
+9303.0,
+10731.2
+],
+[
+9311.4,
+10733.0
+],
+[
+9314.0,
+10730.2
+],
+[
+9323.6,
+10731.6
+],
+[
+9328.0,
+10738.4
+]
+],
+"w": 1.8
+},
+{
+"n": [
+[
+9311.4,
+10733.0
+],
+[
+9315.0,
+10736.6
+],
+[
+9317.4,
+10741.6
+],
+[
+9319.2,
+10747.0
+],
+[
+9318.0,
+10752.4
+],
+[
+9313.6,
+10758.0
+],
+[
+9306.0,
+10759.2
+],
+[
+9299.0,
+10760.4
+],
+[
+9289.6,
+10761.2
+],
+[
+9281.0,
+10761.0
+],
+[
+9270.4,
+10761.2
+]
+],
+"w": 1.8
+},
+{
+"n": [
+[
+9296.2,
+10709.0
+],
+[
+9286.0,
+10711.6
+],
+[
+9276.0,
+10711.4
+],
+[
+9264.0,
+10713.0
+],
+[
+9257.4,
+10716.8
+],
+[
+9259.6,
+10724.0
+],
+[
+9266.0,
+10726.4
+],
+[
+9267.4,
+10734.6
+],
+[
+9264.4,
+10741.0
+],
+[
+9264.8,
+10750.6
+],
+[
+9268.6,
+10755.4
+],
+[
+9270.4,
+10761.2
+]
+],
+"w": 1.8
+},
+{
+"n": [
+[
+9294.2,
+10722.0
+],
+[
+9289.4,
+10722.6
+],
+[
+9279.4,
+10724.2
+],
+[
+9272.0,
+10725.0
+],
+[
+9266.0,
+10726.4
+]
+],
+"w": 1.7
+}
+],
+"malzeme": "toprak",
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.g.yol.rampa",
+"evre": "I",
+"dilim": "Ij",
+"tur": "yol",
+"ad": {
+"tr": "Kapılardan içeri çıkan rampalar",
+"en": "Ramps rising from the gates"
+},
+"zaman": {
+"yapim": [
+-2606,
+-2598
+],
+"son": [
+-2502,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"yol": {
+"g": "ÇIKARIM",
+"k": "unlusoy2010",
+"y": "s. 54, 142; Plan 6",
+"tr": "Geç dönemde evlerin tabanı 2–3 m yükseldi, kapıların yeri ise değişmedi. Aradaki farkı rampaların kapattığı tahmin.",
+"en": "In the late period the house floors rose by 2–3 m while the gates stayed where they were. That ramps made up the difference is a guess."
+}
+},
+"olcu": {},
+"yollar": [
+{
+"n": [
+[
+9295.95,
+10692.0
+],
+[
+9295.95,
+10697.0
+],
+[
+9295.95,
+10705.6
+],
+[
+9296.05,
+10709.0
+],
+[
+9296.2,
+10715.6
+]
+],
+"w": 2.3,
+"z": [
+24.8,
+25.0,
+25.27,
+25.55,
+26.8
+]
+},
+{
+"n": [
+[
+9245.61,
+10710.95
+],
+[
+9250.28,
+10713.23
+],
+[
+9254.06,
+10715.08
+],
+[
+9256.76,
+10716.39
+],
+[
+9260.72,
+10718.77
+]
+],
+"w": 2.2,
+"z": [
+23.3,
+24.35,
+25.06,
+25.4,
+26.4
+]
+},
+{
+"n": [
+[
+9344.6,
+10741.5
+],
+[
+9338.6,
+10740.2
+],
+[
+9333.6,
+10739.3
+],
+[
+9329.0,
+10738.4
+],
+[
+9323.8,
+10736.4
+]
+],
+"w": 2.2,
+"z": [
+24.2,
+24.75,
+25.3,
+25.45,
+27.1
+]
+}
+],
+"malzeme": "toprak",
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
+},
+{
+"id": "I.esya",
+"evre": "I",
+"tur": "esyalar",
+"ad": {
+"tr": "Gündelik eşya",
+"en": "Everyday things"
+},
+"zaman": {
+"yapim": [
+-2754,
+-2750
+],
+"son": [
+-2612,
+-2608
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"esya": {
+"g": "HAYALİ",
+"k": "rutter",
+"y": "Early Troy I, Late Troy I",
+"tr": "Eşyanın yeri hayalidir. Bulunanlar: dokuma ağırlıkları, ağırşaklar, öğütme taşları, taş baltalar, bakır iğneler, kemik deliciler.",
+"en": "Where these things stand is imaginary. What was found: loom weights, spindle whorls, grinding stones, stone axes, copper pins and bone awls."
+}
+},
+"olcu": {},
+"malzeme": "cesitli",
+"esyalar": [
+[
+"odun",
+9287.6,
+10709.0,
+-8
+],
+[
+"firin",
+9273.6,
+10714.6,
+90
+],
+[
+"midye",
+9269.6,
+10710.6,
+0
+],
+[
+"ag",
+9278.6,
+10709.6,
+-6
+],
+[
+"kupler",
+9282.4,
+10716.0,
+88
+],
+[
+"ocak",
+9290.6,
+10714.6,
+0
+],
+[
+"hasir",
+9287.4,
+10714.8,
+20
+],
+[
+"yigin",
+9263.2,
+10712.2,
+0
+],
+[
+"balik",
+9300.0,
+10707.6,
+24
+],
+[
+"odun",
+9320.6,
+10744.6,
+10
+],
+[
+"kupler",
+9306.0,
+10722.6,
+98
+],
+[
+"firin",
+9326.0,
+10720.8,
+130
+],
+[
+"yigin",
+9327.8,
+10726.6,
+0
+],
+[
+"tezgah",
+9286.9,
+10734.95,
+-92,
+25.47
+],
+[
+"ocak",
+9282.9,
+10730.6,
+0
+],
+[
+"midye",
+9254.6,
+10743.4,
+0
+],
+[
+"kupler",
+9279.6,
+10743.0,
+4
+],
+[
+"odun",
+9262.4,
+10743.0,
+2
+],
+[
+"hasir",
+9303.4,
+10729.4,
+95
+],
+[
+"kerpicler",
+9325.6,
+10742.4,
+4
+],
+[
+"kereste",
+9299.6,
+10746.2,
+0
+],
+[
+"ag",
+9313.0,
+10711.4,
+26
+],
+[
+"kupler",
+9258.4,
+10725.6,
+100
+],
+[
+"sira",
+9305.9,
+10736.6,
+98
+]
+],
+"son_tur": "terk",
+"ayakta": -2607.75
+},
+{
+"id": "I.b.esya",
+"evre": "I",
+"dilim": "Ib",
+"tur": "esyalar",
+"ad": {
+"tr": "Gündelik eşya",
+"en": "Everyday things"
+},
+"zaman": {
+"yapim": [
+-2882,
+-2876
+],
+"son": [
+-2790,
+-2786
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"esya": {
+"g": "HAYALİ",
+"k": "rutter",
+"y": "Early Troy I, Late Troy I",
+"tr": "Eşyanın yeri hayalidir. Bulunanlar: dokuma ağırlıkları, ağırşaklar, öğütme taşları, taş baltalar, bakır iğneler, kemik deliciler.",
+"en": "Where these things stand is imaginary. What was found: loom weights, spindle whorls, grinding stones, stone axes, copper pins and bone awls."
+}
+},
+"olcu": {},
+"malzeme": "cesitli",
+"esyalar": [
+[
+"midye",
+9281.0,
+10748.8,
+0
+],
+[
+"ag",
+9271.8,
+10749.8,
+4
+],
+[
+"firin",
+9246.0,
+10744.4,
+40
+],
+[
+"kupler",
+9268.6,
+10743.6,
+0
+],
+[
+"ocak",
+9282.6,
+10729.4,
+0
+],
+[
+"odun",
+9285.0,
+10744.0,
+0
+],
+[
+"hasir",
+9282.8,
+10720.6,
+90
+],
+[
+"tezgah",
+9286.9,
+10734.95,
+-92,
+25.47
+],
+[
+"yigin",
+9300.6,
+10745.2,
+0
+],
+[
+"balik",
+9270.2,
+10753.6,
+0
+],
+[
+"ocak",
+9269.4,
+10744.6,
+0
+],
+[
+"kupler",
+9285.0,
+10723.6,
+90
+],
+[
+"kerpicler",
+9303.8,
+10742.2,
+0
+],
+[
+"odun",
+9262.0,
+10742.4,
+0
+],
+[
+"midye",
+9243.2,
+10745.8,
+0
+]
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2785.75
+},
+{
+"id": "I.j.esya",
+"evre": "I",
+"dilim": "Ij",
+"tur": "esyalar",
+"ad": {
+"tr": "Gündelik eşya",
+"en": "Everyday things"
+},
+"zaman": {
+"yapim": [
+-2580,
+-2578
+],
+"son": [
+-2560,
+-2558
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"esya": {
+"g": "HAYALİ",
+"k": "rutter",
+"y": "Early Troy I, Late Troy I",
+"tr": "Eşyanın yeri hayalidir. Bulunanlar: dokuma ağırlıkları, ağırşaklar, öğütme taşları, taş baltalar, bakır iğneler, kemik deliciler.",
+"en": "Where these things stand is imaginary. What was found: loom weights, spindle whorls, grinding stones, stone axes, copper pins and bone awls."
+}
+},
+"olcu": {},
+"malzeme": "cesitli",
+"esyalar": [
+[
+"kupler",
+9301.4,
+10746.6,
+60
+],
+[
+"odun",
+9287.6,
+10757.0,
+0
+],
+[
+"firin",
+9279.6,
+10756.6,
+-60
+],
+[
+"ocak",
+9296.6,
+10716.6,
+0
+],
+[
+"midye",
+9266.2,
+10756.0,
+0
+],
+[
+"ag",
+9277.4,
+10711.6,
+-6
+],
+[
+"yigin",
+9259.6,
+10714.8,
+0
+],
+[
+"kupler",
+9262.6,
+10736.0,
+55
+],
+[
+"kerpicler",
+9311.6,
+10729.4,
+0
+],
+[
+"balik",
+9303.0,
+10709.8,
+26
+],
+[
+"odun",
+9266.0,
+10740.0,
+60
+],
+[
+"hasir",
+9309.6,
+10739.0,
+110
+]
+],
+"son_tur": "yangin",
+"ayakta": -2557.75
+},
+{
+"id": "I.j.esya.ambar",
+"evre": "I",
+"dilim": "Ij",
+"tur": "esyalar",
+"ad": {
+"tr": "Ambardaki buğday",
+"en": "Wheat in the granary"
+},
+"zaman": {
+"yapim": [
+-2580,
+-2578
+],
+"son": [
+-2560,
+-2558
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"esya": {
+"g": "ÇIKARIM",
+"k": "unlusoy2010",
+"y": "s. 69",
+"tr": "Yanmış buğday gerçekten bu odalarda bulundu. Blegen onun tahta bir zemine ya da tahta kaplara konduğunu düşündü. Yığınların biçimi ve yeri tahmin.",
+"en": "The burnt wheat was really found in these rooms. Blegen thought it had been stored on a timber floor or in wooden bins. The shape and place of the heaps are guesses."
+}
+},
+"olcu": {},
+"malzeme": "cesitli",
+"esyalar": [
+[
+"bugday",
+9309.18,
+10751.73,
+27,
+26.02
+],
+[
+"bugday",
+9307.1,
+10750.1,
+27,
+26.02
+],
+[
+"bugday",
+9306.28,
+10754.74,
+27,
+26.02
+],
+[
+"kupler",
+9305.07,
+10750.97,
+117,
+26.02
+]
+],
+"son_tur": "yangin",
+"ayakta": -2557.75
+},
+{
+"id": "I.m.esya",
+"evre": "I",
+"dilim": "Im",
+"tur": "esyalar",
+"ad": {
+"tr": "Gündelik eşya",
+"en": "Everyday things"
+},
+"zaman": {
+"yapim": [
+-2546,
+-2544
+],
+"son": [
+-2532,
+-2530
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"esya": {
+"g": "HAYALİ",
+"k": "rutter",
+"y": "Early Troy I, Late Troy I",
+"tr": "Eşyanın yeri hayalidir. Bulunanlar: dokuma ağırlıkları, ağırşaklar, öğütme taşları, taş baltalar, bakır iğneler, kemik deliciler.",
+"en": "Where these things stand is imaginary. What was found: loom weights, spindle whorls, grinding stones, stone axes, copper pins and bone awls."
+}
+},
+"olcu": {},
+"malzeme": "cesitli",
+"esyalar": [
+[
+"kerpicler",
+9306.4,
+10741.6,
+-60
+],
+[
+"kereste",
+9300.6,
+10759.6,
+-20
+],
+[
+"kupler",
+9292.6,
+10731.6,
+20
+],
+[
+"odun",
+9276.4,
+10711.0,
+-6
+],
+[
+"midye",
+9262.8,
+10756.6,
+0
+],
+[
+"ag",
+9287.6,
+10709.4,
+-6
+],
+[
+"ocak",
+9296.6,
+10712.6,
+0
+],
+[
+"yigin",
+9260.4,
+10715.0,
+0
+],
+[
+"kerpicler",
+9309.4,
+10745.4,
+30
+]
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2529.75
+},
+{
+"id": "I.n.esya",
+"evre": "I",
+"dilim": "In",
+"tur": "esyalar",
+"ad": {
+"tr": "Gündelik eşya",
+"en": "Everyday things"
+},
+"zaman": {
+"yapim": [
+-2518,
+-2514
+],
+"son": [
+-2503,
+-2501
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"esya": {
+"g": "HAYALİ",
+"k": "rutter",
+"y": "Early Troy I, Late Troy I",
+"tr": "Eşyanın yeri hayalidir. Bulunanlar: dokuma ağırlıkları, ağırşaklar, öğütme taşları, taş baltalar, bakır iğneler, kemik deliciler.",
+"en": "Where these things stand is imaginary. What was found: loom weights, spindle whorls, grinding stones, stone axes, copper pins and bone awls."
+}
+},
+"olcu": {},
+"malzeme": "cesitli",
+"esyalar": [
+[
+"kupler",
+9297.6,
+10736.4,
+30
+],
+[
+"kupler",
+9309.0,
+10742.2,
+20
+],
+[
+"odun",
+9280.6,
+10762.0,
+0
+],
+[
+"firin",
+9317.0,
+10758.0,
+200
+],
+[
+"ocak",
+9296.4,
+10713.4,
+0
+],
+[
+"midye",
+9267.4,
+10760.6,
+0
+],
+[
+"ag",
+9281.0,
+10710.6,
+-6
+],
+[
+"yigin",
+9259.8,
+10714.4,
+0
+],
+[
+"kupler",
+9266.2,
+10739.0,
+70
+],
+[
+"hasir",
+9303.4,
+10729.6,
+20
+],
+[
+"balik",
+9306.4,
+10711.6,
+26
+],
+[
+"odun",
+9324.4,
+10731.0,
+0
+],
+[
+"kupler",
+9319.8,
+10744.8,
+-60
+],
+[
+"kerpicler",
+9300.6,
+10762.2,
+-10
+],
+[
+"sira",
+9269.0,
+10727.2,
+150
+],
+[
+"kereste",
+9322.8,
+10751.0,
+40
+]
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2500.75
+},
+{
+"id": "I.n.esya.salon",
+"evre": "I",
+"dilim": "In",
+"tur": "esyalar",
+"ad": {
+"tr": "Büyük salonun içi",
+"en": "Inside the great hall"
+},
+"zaman": {
+"yapim": [
+-2516,
+-2512
+],
+"son": [
+-2503,
+-2501
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"esya": {
+"g": "HAYALİ",
+"k": "unlusoy2010",
+"y": "s. 55",
+"tr": "Salonun içinde eşya bulunmadı; dolguda çanak çömlek ve kemik bile çok azdı. Sekiler, hasırlar ve ocak hayalidir.",
+"en": "No furnishings were found in the hall; even sherds and bones were scarce in the fill. The benches, mats and hearth are imaginary."
+}
+},
+"olcu": {},
+"malzeme": "cesitli",
+"esyalar": [
+[
+"bank",
+9286.99,
+10753.62,
+-62,
+28.52
+],
+[
+"bank",
+9288.93,
+10749.89,
+-62,
+28.52
+],
+[
+"bank",
+9292.64,
+10754.11,
+-62,
+28.52
+],
+[
+"bank",
+9294.58,
+10750.38,
+-62,
+28.52
+],
+[
+"ocak",
+9291.94,
+10749.78,
+0,
+28.52
+],
+[
+"hasir",
+9290.24,
+10751.68,
+28,
+28.52
+],
+[
+"hasir",
+9293.39,
+10747.87,
+-62,
+28.52
+],
+[
+"kupler",
+9287.47,
+10756.62,
+28,
+28.52
+],
+[
+"kupler",
+9289.69,
+10756.82,
+28,
+28.52
+],
+[
+"tezgah",
+9290.87,
+10745.42,
+28,
+28.52
+]
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2500.75
+},
+{
+"id": "I.b.esya.102",
+"evre": "I",
+"dilim": "Ib",
+"tur": "esyalar",
+"ad": {
+"tr": "Ev 102’nin içi",
+"en": "Inside House 102"
+},
+"zaman": {
+"yapim": [
+-2880,
+-2876
+],
+"son": [
+-2791,
+-2788
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"esya": {
+"g": "HAYALİ",
+"k": "rutter",
+"y": "Early Troy I, Late Troy I",
+"tr": "Eşyanın yeri hayalidir. Bulunanlar: dokuma ağırlıkları, ağırşaklar, öğütme taşları, taş baltalar, bakır iğneler, kemik deliciler.",
+"en": "Where these things stand is imaginary. What was found: loom weights, spindle whorls, grinding stones, stone axes, copper pins and bone awls."
+}
+},
+"olcu": {},
+"malzeme": "cesitli",
+"esyalar": [
+[
+"bank",
+9263.32,
+10751.92,
+2,
+25.37
+],
+[
+"hasir",
+9263.65,
+10748.13,
+92,
+25.37
+],
+[
+"kupler",
+9253.32,
+10751.67,
+2,
+25.37
+],
+[
+"kupler",
+9259.68,
+10747.19,
+2,
+25.37
+],
+[
+"tezgah",
+9255.49,
+10746.83,
+92,
+25.37
+],
+[
+"hasir",
+9260.37,
+10750.42,
+40,
+25.37
+]
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2787.75
+},
+{
+"id": "I.esya.sira",
+"evre": "I",
+"tur": "esyalar",
+"ad": {
+"tr": "Uzun evlerin içi",
+"en": "Inside the long houses"
+},
+"zaman": {
+"yapim": [
+-2880,
+-2874
+],
+"son": [
+-2612,
+-2608
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"esya": {
+"g": "HAYALİ",
+"k": "dorpfeld1902",
+"y": "s. 48",
+"tr": "Yarmadaki duvarların arasından yemek artıkları ve gündelik eşya çıktı, ama neyin nerede durduğu kaydedilmedi. Buradaki düzen hayalidir.",
+"en": "Remains of meals and everyday objects came from between the walls in the trench, but what stood where was not recorded. The arrangement here is imaginary."
+}
+},
+"olcu": {},
+"malzeme": "cesitli",
+"esyalar": [
+[
+"ocak",
+9271.0,
+10730.9,
+0,
+25.42
+],
+[
+"hasir",
+9268.0,
+10732.2,
+4,
+25.42
+],
+[
+"hasir",
+9273.4,
+10729.4,
+80,
+25.42
+],
+[
+"kupler",
+9264.4,
+10732.6,
+2,
+25.42
+],
+[
+"tezgah",
+9267.6,
+10728.65,
+92,
+25.42
+],
+[
+"ocak",
+9270.2,
+10737.0,
+0,
+25.42
+],
+[
+"bank",
+9263.6,
+10739.3,
+0,
+25.42
+],
+[
+"hasir",
+9274.0,
+10738.4,
+86,
+25.42
+],
+[
+"kupler",
+9272.8,
+10734.7,
+0,
+25.42
+],
+[
+"odun",
+9276.4,
+10739.0,
+2,
+25.42
+],
+[
+"ocak",
+9272.4,
+10724.9,
+0,
+25.42
+],
+[
+"hasir",
+9268.6,
+10726.2,
+0,
+25.42
+],
+[
+"kupler",
+9266.4,
+10722.9,
+0,
+25.42
+],
+[
+"sira",
+9273.4,
+10727.0,
+0,
+25.42
+],
+[
+"kupler",
+9267.6,
+10719.9,
+-6,
+25.42
+],
+[
+"hasir",
+9273.6,
+10720.4,
+-4,
+25.42
+]
+],
+"son_tur": "terk",
+"ayakta": -2607.75
+},
+{
+"id": "I.esya.kiyi",
+"evre": "I",
+"tur": "esyalar",
+"ad": {
+"tr": "Koydaki balıkçılar",
+"en": "Fishermen on the bay"
+},
+"zaman": {
+"yapim": [
+-2766,
+-2760
+],
+"son": [
+-2640,
+-2630
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"esya": {
+"g": "HAYALİ",
+"k": "jablonka2014b",
+"y": "s. 238, 246; Ünlüsoy s. 68",
+"tr": "Kıyıdaki kayıklar, ağlar ve balıklar hayalidir. Kaynaklar şunu söyler: tepe korunaklı bir koyun yanındaydı, balıkçılar açık denize de çıkıyordu; ana kayanın hemen üstünde deniz kabukları bulundu.",
+"en": "The boats, nets and fish on the shore are imaginary. The sources say this much: the hill stood beside a sheltered bay, fishermen also went out to the open sea, and shells were found right on the bedrock."
+}
+},
+"olcu": {},
+"malzeme": "cesitli",
+"esyalar": [
+[
+"kayik",
+9059.5,
+11052.0,
+118
+],
+[
+"kayik",
+9063.89,
+11055.24,
+112
+],
+[
+"kayik",
+9050.37,
+11048.73,
+124
+],
+[
+"ag",
+9071.39,
+11052.21,
+28
+],
+[
+"ag",
+9065.09,
+11046.59,
+22
+],
+[
+"balik",
+9057.94,
+11043.01,
+30
+],
+[
+"midye",
+9059.8,
+11047.18,
+0
+],
+[
+"midye",
+9070.28,
+11046.63,
+0
+],
+[
+"ocak",
+9054.54,
+11043.02,
+0
+],
+[
+"odun",
+9053.61,
+11040.49,
+20
+],
+[
+"kupler",
+9066.71,
+11049.94,
+30
+]
+],
+"basili": [
+9060.5,
+11049.1,
+24
+],
+"son_tur": "terk",
+"ayakta": -2629.75
+},
+{
+"id": "I.b.esya.kiyi",
+"evre": "I",
+"dilim": "Ib",
+"tur": "esyalar",
+"ad": {
+"tr": "Koydaki balıkçılar",
+"en": "Fishermen on the bay"
+},
+"zaman": {
+"yapim": [
+-2888,
+-2880
+],
+"son": [
+-2786,
+-2780
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"esya": {
+"g": "HAYALİ",
+"k": "jablonka2014b",
+"y": "s. 238, 246; Ünlüsoy s. 68",
+"tr": "Kıyıdaki kayıklar, ağlar ve balıklar hayalidir. Kaynaklar şunu söyler: tepe korunaklı bir koyun yanındaydı, balıkçılar açık denize de çıkıyordu; ana kayanın hemen üstünde deniz kabukları bulundu.",
+"en": "The boats, nets and fish on the shore are imaginary. The sources say this much: the hill stood beside a sheltered bay, fishermen also went out to the open sea, and shells were found right on the bedrock."
+}
+},
+"olcu": {},
+"malzeme": "cesitli",
+"esyalar": [
+[
+"kayik",
+9070.4,
+11029.0,
+118
+],
+[
+"kayik",
+9074.79,
+11032.24,
+112
+],
+[
+"kayik",
+9061.27,
+11025.73,
+124
+],
+[
+"ag",
+9082.29,
+11029.21,
+28
+],
+[
+"ag",
+9075.99,
+11023.59,
+22
+],
+[
+"balik",
+9068.84,
+11020.01,
+30
+],
+[
+"midye",
+9070.7,
+11024.18,
+0
+],
+[
+"midye",
+9081.18,
+11023.63,
+0
+],
+[
+"ocak",
+9065.44,
+11020.02,
+0
+],
+[
+"odun",
+9064.51,
+11017.49,
+20
+],
+[
+"kupler",
+9077.61,
+11026.94,
+30
+]
+],
+"basili": [
+9071.4,
+11026.1,
+24
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2779.75
+},
+{
+"id": "I.n.esya.kiyi",
+"evre": "I",
+"dilim": "In",
+"tur": "esyalar",
+"ad": {
+"tr": "Koydaki balıkçılar",
+"en": "Fishermen on the bay"
+},
+"zaman": {
+"yapim": [
+-2596,
+-2590
+],
+"son": [
+-2504,
+-2500
+],
+"n": "Alt bölümlerin sırası biliniyor, yılları bilinmiyor. Bütün dönem MÖ 2920–2500 sayılır (Blum vd. 2014, s. 789); aradaki yıllar tahmin."
+},
+"parca": {
+"esya": {
+"g": "HAYALİ",
+"k": "jablonka2014b",
+"y": "s. 238, 246; Ünlüsoy s. 68",
+"tr": "Kıyıdaki kayıklar, ağlar ve balıklar hayalidir. Kaynaklar şunu söyler: tepe korunaklı bir koyun yanındaydı, balıkçılar açık denize de çıkıyordu; ana kayanın hemen üstünde deniz kabukları bulundu.",
+"en": "The boats, nets and fish on the shore are imaginary. The sources say this much: the hill stood beside a sheltered bay, fishermen also went out to the open sea, and shells were found right on the bedrock."
+}
+},
+"olcu": {},
+"malzeme": "cesitli",
+"esyalar": [
+[
+"kayik",
+9035.4,
+11088.0,
+118
+],
+[
+"kayik",
+9039.79,
+11091.24,
+112
+],
+[
+"kayik",
+9026.27,
+11084.73,
+124
+],
+[
+"ag",
+9047.29,
+11088.21,
+28
+],
+[
+"ag",
+9040.99,
+11082.59,
+22
+],
+[
+"balik",
+9033.84,
+11079.01,
+30
+],
+[
+"midye",
+9035.7,
+11083.18,
+0
+],
+[
+"midye",
+9046.18,
+11082.63,
+0
+],
+[
+"ocak",
+9030.44,
+11079.02,
+0
+],
+[
+"odun",
+9029.51,
+11076.49,
+20
+],
+[
+"kupler",
+9042.61,
+11085.94,
+30
+]
+],
+"basili": [
+9036.4,
+11085.1,
+24
+],
+"son_tur": "yeniden_kurulus",
+"ayakta": -2499.75
 },
 {
 "id": "II.a.sur.guney",
@@ -12991,8 +26074,8 @@
 10703.56
 ],
 "b": [
-9298.19,
-10698.29
+9298.49,
+10697.94
 ],
 "k": 0.95,
 "g": "KANITLI"
@@ -13004,8 +26087,8 @@
 10706.25
 ],
 "b": [
-9301.33,
-10700.95
+9301.62,
+10700.6
 ],
 "k": 0.95,
 "g": "KANITLI"
@@ -13040,12 +26123,12 @@
 10706.25
 ],
 [
-9301.33,
-10700.95
+9301.62,
+10700.6
 ],
 [
-9298.19,
-10698.29
+9298.49,
+10697.94
 ]
 ],
 "yon": 130.7,
@@ -13121,16 +26204,16 @@
 },
 {
 "c": [
-9298.19,
-10698.29
+9298.49,
+10697.94
 ],
 "a": -49.3,
 "k": 0.95
 },
 {
 "c": [
-9301.33,
-10700.95
+9301.62,
+10700.6
 ],
 "a": -50.3,
 "k": 0.95
@@ -13149,12 +26232,12 @@
 },
 {
 "a": [
-9301.33,
-10700.95
+9301.62,
+10700.6
 ],
 "b": [
-9298.19,
-10698.29
+9298.49,
+10697.94
 ]
 }
 ]

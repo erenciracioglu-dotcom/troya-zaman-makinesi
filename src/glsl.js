@@ -62,7 +62,7 @@ vec3 brdf(vec3 N,vec3 V,vec3 L,vec3 alb,float ru,float f0){
 // dogrudan isik payini alfaya yazar: ekran uzayi golgelemesi yalniz ortam isigini karartir
 vec4 aydinlat(vec3 P,vec3 N,vec3 alb,float ru,float ao,float gl){
   vec3 V=normalize(uGoz-P); vec3 d=brdf(N,V,uGunes,alb,ru,.04)*uGunesR*gl; float mic=mix(1.,smoothstep(0.,.55,ao),.5); d*=mic;
-  ao=clamp(ao,.02,1.);vec3 aoR=pow(vec3(ao),1./(1.+alb*.9)); vec3 a=alb*ortam(N)*aoR; vec3 R=reflect(-V,N); R.y=abs(R.y); float fr=.04+.96*pow(1.-doygun(dot(N,V)),5.); a+=gokRengi(R)*fr*(1.-ru)*.5*ao;
+  ao=clamp(ao,.02,1.);vec3 aoR=pow(vec3(ao),1./(1.+alb*.9)); vec3 a=alb*ortam(N)*aoR; vec3 R=reflect(-V,N); float asa=mix(.08,1.,smoothstep(-.34,.02,R.y));/* asagi bakan yuz gogu degil yeri yansitir */ R.y=abs(R.y); float fr=.04+.96*pow(1.-doygun(dot(N,V)),5.); a+=gokRengi(R)*fr*(1.-ru)*.5*ao*asa;
   float pd=dot(d,vec3(.3,.6,.1)),pa=dot(a,vec3(.3,.6,.1)); return vec4(d+a,pd/(pd+pa+1e-5));
 }
 vec3 sis(vec3 c,vec3 P){

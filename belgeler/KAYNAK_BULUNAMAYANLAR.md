@@ -21,7 +21,16 @@ Bunlar okunmadı ve hiçbir ölçü için kaynak gösterilmedi.
 
 ### Troya I
 
-- **Troya I uzun evi 5; Troya I uzun evi 6; Troya I uzun evi 7 ve 3 kayıt daha** (gövde ve çatı): Yarmadaki paralel duvarlardan sıra evler tahmin edilir; bu evin kendisi kazılmadı. (Dörpfeld 1902, s. 44)
+- **İlk çevre duvarı (Dörpfeld c); İlk çevre duvarı, batı; İlk çevre duvarı, güneydoğu ve 14 kayıt daha** (üst duvar): Taş kaidenin üstünde ne olduğu bilinmiyor. İnsanın arkasına saklanabileceği alçak bir kerpiç duvar konmuş. (Dörpfeld 1902, s. 44–45)
+- **Güney kapısı; Doğu kapısı; Batı kapısı** (gövde ve çatı): Kapının üstünün örtülü olup olmadığı bilinmiyor. Geçidin iç ucuna küçük bir dam konmuş. (Dörpfeld 1902, s. 48)
+- **Yuvarlak uçlu ev (103); Ev 102** (ocak): Ocağın yeri hayalidir. Evlerin arasında küçük odun kömürü parçaları bulundu. (Dörpfeld 1902, s. 48–49)
+- **Uzun evler sırası; Uzun ev** (gövde ve çatı): Bu ev kazılmadı. Yarmanın dibinde bulunan uzun evlere bakılarak, boşluğu doldurmak için konmuş. (Dörpfeld 1902, s. 44, 48)
+- **Tarlalara ve kıyıya giden yollar** (yol güzergâhı): Yolların uçları bellidir: kapılar, tarlalar, kıyı. Aradaki güzergâhlar hayalidir. (Dörpfeld 1902, s. 48)
+- **Evlerin arasındaki yollar** (yol güzergâhı): Kapılar ve evlerin yeri belli, aralarında nereden geçildiği tahmin. Dörpfeld surla evler arasında açık bir avlu olduğunu, tehlikede hayvanların oraya alınmış olabileceğini düşünür. (Dörpfeld 1902, s. 48)
+- **Gündelik eşya; Ev 102’nin içi** (günlük eşya): Eşyanın yeri hayalidir. Bulunanlar: dokuma ağırlıkları, ağırşaklar, öğütme taşları, taş baltalar, bakır iğneler, kemik deliciler. (Rutter, ders 7, Early Troy I, Late Troy I)
+- **Büyük salonun içi** (günlük eşya): Salonun içinde eşya bulunmadı; dolguda çanak çömlek ve kemik bile çok azdı. Sekiler, hasırlar ve ocak hayalidir. (Ünlüsoy 2010, s. 55)
+- **Uzun evlerin içi** (günlük eşya): Yarmadaki duvarların arasından yemek artıkları ve gündelik eşya çıktı, ama neyin nerede durduğu kaydedilmedi. Buradaki düzen hayalidir. (Dörpfeld 1902, s. 48)
+- **Koydaki balıkçılar** (günlük eşya): Kıyıdaki kayıklar, ağlar ve balıklar hayalidir. Kaynaklar şunu söyler: tepe korunaklı bir koyun yanındaydı, balıkçılar açık denize de çıkıyordu; ana kayanın hemen üstünde deniz kabukları bulundu. (Jablonka 2014b, s. 238, 246; Ünlüsoy s. 68)
 
 ### Troya II
 
@@ -91,7 +100,11 @@ Kaynakta sayı verilmediği için bunlar tahmindir; kartta mavi görünür.
 
 ### Troya I
 
-- yükseklik: 2,8 m — Troya I uzun evi 1; Troya I uzun evi 2; Troya I uzun evi 3 ve 7 kayıt daha
+- üst bölümün yüksekliği: 1,5–1,7 m — İlk çevre duvarı (Dörpfeld c); İlk çevre duvarı, batı; İlk çevre duvarı, güneydoğu ve 14 kayıt daha
+- yükseklik: 2,48–3,5 m — Güney kapısı; Doğu kapısı; Batı kapısı ve 11 kayıt daha
+- yükseklik: 1,15 m (kaynak ölçü vermez) — Kabartmalı dikit
+- genişlik: 0,3–0,72 m (kaynak ölçü vermez) — Kabartmalı dikit; Taş su oluğu
+- kalınlık: 0,2 m (kaynak ölçü vermez) — Kabartmalı dikit
 
 ### Troya II
 
@@ -181,3 +194,9 @@ Bunlar için kaynak var; çelişki, belirsizlik ya da sadelik yüzünden çizilm
 - **VIIb3 (MÖ 1050’den sonrası)** (Troya VIIb): Yıkımdan sonra tepede az sayıda insan kaldı ya da geri döndü. Evleri üzerine okuyabildiğimiz bir plan yok; sahnede yerleşme bu tarihten sonra yavaşça ıssızlaşır. (Rose 2014, böl. 2, s. 45–49)
 - **Yapı II S** (Troya II): FO kapısının güneybatısındaki yanmış yapı. Dörpfeld onu Troya III’e, Blegen Troya II’nin sonuna verir; içinde ev eşyası çıkmadı. (Ünlüsoy 2010, s. 136–138)
 - **Kuzeydoğudaki olası üçüncü kapı** (Troya II): Dörpfeld eğimli bir istinat duvarına bakarak burada bir rampa ile kapı olabileceğini yazar, ama kapının izini bulmadı. Sahnede yalnız duvar var. (Dörpfeld 1902, s. 59)
+- **Duvar h** (Troya I): Schliemann döneminin planlarında görünen küçük ara duvar. Dörpfeld onu Fig. 7’ye koydu ama gerçekten var olduğundan emin değildi. (Dörpfeld 1902, s. 44)
+- **Duvar b** (Troya I): İki sur arasındaki çok ince duvar. Yalnız birkaç taşı görülmüştü; Dörpfeld hakkında bir şey söyleyemediğini yazar. (Dörpfeld 1902, s. 45)
+- **Kuzey yamacındaki n, o, p, q, r parçaları** (Troya I): Yaşları ve ne işe yaradıkları bilinmiyor; çok küçük parçalar. (Dörpfeld 1902, s. 45)
+- **Ev 129** (Troya I): Kuzeydeki D 2 alanında bulunan evin yalnız doğu duvarının dibi biliniyor (24,40 m). Sahnedeki yamaca nasıl oturduğunu çözemedik. (Ünlüsoy 2010, s. 51)
+- **E 4 alanındaki taş oluk (386)** (Troya I): Troya I’in en son evresinden. Öteki yapılarla bağlantısı kurulamadığı ve yeri verilmediği için konmadı. (Ünlüsoy 2010, s. 144)
+- **Ib’nin öteki evleri** (Troya I): Kaynak bu bölümde yedi ev bulunduğunu yazar; hepsinin planını veren Blegen cildine ulaşamadık. Sahnede yalnız 102 numara ile yarmadaki duvarlar kayıttan geliyor. (Şahoğlu 2020, ders 10, Troia I b)

@@ -39,8 +39,9 @@ def birlestir(*L):
     o=[]; [o.extend(l) for l in L]; return o
 KVI=birlestir(h('VI.sur.kuzeybati'),h('VI.sur.bati'),h('VI.sur.guneybati'),[[9325.8,10620.5],[9335.0,10622.0]],h('VI.sur.guneydogu'),h('VI.sur.dogu'),[[9389.5,10694.0]],h('VI.sur.dogukuzey')[1:],[[9391.4,10727],[9393,10733],[9390.5,10740],[9386.6,10746.5]],h('VI.sur.kuzey'))
 KII=birlestir(*[h('II.sur.'+a) for a in('guney','dogu','kuzey','kuzeybati','bati')]);KIIa=birlestir(*[h('II.a.sur.'+a) for a in('guney','dogu1','dogu2','kuzeydogu','kuzey1','kuzey2','bati')]);KIIb=birlestir(*[h('II.b.sur.'+a) for a in('guney','dogu','kuzey','kuzeybati','bati')])
+KI=birlestir(h('I.sur.gec.set'),[[9294.9,10697.6],[9304.5,10698.6]],h('I.sur.guneydogu')[1:],h('I.sur.gec.kuzey'),h('I.sur.bati')[1:]);KIo=birlestir(h('I.sur.guney'),h('I.sur.guneydogu'),h('I.sur.kuzey.dogu'),h('I.sur.kuzey.m')[1:],h('I.sur.kuzey.bati')[1:],h('I.sur.bati')[1:])
 KIX=[[9391.0,10650.2],[9294.0,10672.6],[9304.5,10757.6],[9374.0,10744.6],[9406.6,10741.0]]
-dVI,dII,dI,dIX=poli(KVI),poli(KII),poli(h('I.sur')),poli(KIX); ICDIS={'I':(dI,1.5),'II':(dII,2.0),'IIa':(poli(KIIa),1.4),'IIb':(poli(KIIb),1.5),'VI':(dVI,2.3),'VIIa':(dVI,2.3),'VIIb':(dVI,2.3),'IX':(dIX,1.2)}
+dVI,dII,dI,dIX=poli(KVI),poli(KII),poli(KI),poli(KIX); ICDIS={'I':(dI,1.4),'Io':(poli(KIo),1.0),'II':(dII,2.0),'IIa':(poli(KIIa),1.4),'IIb':(poli(KIIb),1.5),'VI':(dVI,2.3),'VIIa':(dVI,2.3),'VIIb':(dVI,2.3),'IX':(dIX,1.2)}
 def dval(d,R,H): x,y=sdk2yer(R,H); return ornek(d,CB,np.asarray(x),np.asarray(y))
 # uzak capalar: DEM (tepeden 45 m'den uzakta)
 gx_,gy_=np.meshgrid(np.arange(-186,187,24.0),np.arange(-186,187,24.0)); gr,gh=yer2sdk(gx_.ravel(),gy_.ravel()); k=dval(dVI,gr,gh)<-45; CAPA=np.c_[gr[k],gh[k],ornek(demg,CB,gx_.ravel()[k],gy_.ravel()[k])]
@@ -61,8 +62,8 @@ def basamakla(z,h,D=6.5,ic=1.15):
     s=en*isr-(ic if not h.get('ev') else .25); w=sm(D,1.2,np.abs(s))*sm(1.6 if not h.get('ev') else .7,0.0,uc); w=np.where(s>0,0.0,w) if h.get('ev') else w; hd=np.where(s>0,us,al); return z*(1-w)+hd*w   # 'ev': yuksekligi evin kendi duvari tutar, yalniz dis zemin indirilir
 def rampala(z,b):
     x,y=sdk2yer([b['a'][0],b['b'][0]],[b['a'][1],b['b'][1]]); dx,dy=x[1]-x[0],y[1]-y[0]; L=math.hypot(dx,dy); t=((X-x[0])*dx+(Y-y[0])*dy)/L/L; o=np.abs((X-x[0])*dy-(Y-y[0])*dx)/L; w=sm(b['w']/2+.9,b['w']/2-.1,o)*sm(-.12,.0,t)*sm(1.12,1.0,t); return z*(1-w)+(b['za']+(b['zb']-b['za'])*np.clip(t,0,1)-.10)*w
-SURLU={'I':('I',),'II':('II',),'IIa':('IIa',),'IIb':('IIb',),'VI':('VI',),'VIIa':('VI',),'VIIb':('VI',)}
-DL=lambda e:e.get('dilim') or e['evre']   # alt evrenin zemini kendi katmanindadir
+SURLU={'I':('I','Ij','Io'),'Io':('Io',),'II':('II',),'IIa':('IIa',),'IIb':('IIb',),'VI':('VI',),'VIIa':('VI',),'VIIb':('VI',)}
+DL=lambda e:{'Ib':'Io','In':'I'}.get(e.get('dilim'),e.get('dilim')) or ('Io' if e['evre']=='I' else e['evre'])   # alt evrenin zemini kendi katmanindadir
 def dibe_kadar(z,ad):
     """kazida olculen duvar dibi kotu zeminin ustunde kaliyorsa disariya sevli bir dolgu eklenir: duvar havada durmasin"""
     for e in YJ:
@@ -124,7 +125,7 @@ z=S['1870'].copy(); KAZI=[]
 for kz in ZJ['kazi']:
     d=poli(kz['alan']); q=np.array(kz['kot'],float); f=RBFInterpolator(q[:,:2],q[:,2],kernel='linear',neighbors=len(q)); t=f(np.c_[Rg.ravel(),Hg.ravel()]).reshape(Rg.shape); w=sm(-0.2,kz['kenar'],d); z=np.minimum(z,z*(1-w)+t*w); KAZI.append(w)
 S['bugun']=kuyu_ac(karistir(nd.gaussian_filter(z,0.7)),'VI.kuyu.Bb'); SIRA.append('bugun')
-for a in('IIa','IIb'): S[a]=yuzey(a);SIRA.append(a)          # Troya II'nin alt evreleri: sira numaralari degismesin diye sonda
+for a in('IIa','IIb','Io'): S[a]=yuzey(a);SIRA.append(a)          # Troya II'nin alt evreleri: sira numaralari degismesin diye sonda
 A=np.stack([S[a] for a in SIRA]).astype(np.float32); KAY=20.0
 (A-KAY).astype(np.float16).tofile(CIK+'cekirdek.bin')
 (O).astype(np.float16).tofile(CIK+'orta.bin'); (U).astype(np.float16).tofile(CIK+'uzak.bin')

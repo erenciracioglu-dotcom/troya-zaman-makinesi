@@ -1,6 +1,107 @@
 {
  "tartismalar": [
   {
+   "id": "i_evler",
+   "soru": {
+    "tr": "Troya I evleri tek tek mi duruyordu, bitişik miydi?",
+    "en": "Did the houses of Troy I stand alone or in rows?"
+   },
+   "evre": [
+    "I"
+   ],
+   "gorusler": [
+    {
+     "id": "blegen",
+     "ad": {
+      "tr": "Tek tek",
+      "en": "Alone"
+     },
+     "tr": "Blegen 102 numaralı evi kendi başına duran büyük bir ev saydı ve onda sonraki megaronların atasını gördü.",
+     "en": "Blegen took house 102 for a large free-standing house and saw in it the forerunner of the later megara.",
+     "k": [
+      [
+       "sahoglu2020",
+       "ders 10, Troia I b"
+      ],
+      [
+       "rutter",
+       "Early Troy I"
+      ]
+     ]
+    },
+    {
+     "id": "korfmann",
+     "ad": {
+      "tr": "Yan yana, bitişik",
+      "en": "Side by side, in rows"
+     },
+     "tr": "Korfmann ve Ivanova’ya göre yarmadaki koşut duvarlar, yan duvarlarını paylaşan uzun evlerden oluşan bir sıradır; 102 de onlardan biri olabilir.",
+     "en": "For Korfmann and Ivanova the parallel walls in the trench belong to a row of long houses sharing their side walls, and house 102 may be one of them.",
+     "k": [
+      [
+       "sahoglu2020",
+       "ders 10, Troia I b"
+      ],
+      [
+       "ivanova2013",
+       "özet"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Yarmadaki evler bitişik, 102 numara ayrı duruyor: aralarındaki bölüm kazıyla bağlanmış değil.",
+    "en": "The houses in the trench are shown in a row and house 102 stands apart: no excavated link joins them."
+   }
+  },
+  {
+   "id": "i_gecis",
+   "soru": {
+    "tr": "Troya I nerede bitiyor, Troya II nerede başlıyor?",
+    "en": "Where does Troy I end and Troy II begin?"
+   },
+   "evre": [
+    "I",
+    "II"
+   ],
+   "gorusler": [
+    {
+     "id": "blegen",
+     "ad": {
+      "tr": "Büyük yangında",
+      "en": "At the great fire"
+     },
+     "tr": "Blegen, içinde yanık kerpiç olan kalın tabakayı (Ik) dönemin sonu saydı; üstündeki evleri Troya IIa’ya verdi.",
+     "en": "Blegen took the thick layer with burnt brick (Ik) as the end of the period and gave the houses above it to Troy IIa.",
+     "k": [
+      [
+       "unlusoy2010",
+       "s. 51, 139–143"
+      ]
+     ]
+    },
+    {
+     "id": "unlusoy",
+     "ad": {
+      "tr": "Üç yapı katı daha sonra",
+      "en": "Three building levels later"
+     },
+     "tr": "Ünlüsoy yangının üstündeki Il, Im ve In katlarını da Troya I’e katar: Troya II ancak yeni surla başlar.",
+     "en": "Ünlüsoy adds the levels Il, Im and In above the fire to Troy I: Troy II begins only with the new wall.",
+     "k": [
+      [
+       "unlusoy2010",
+       "s. 139–144"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Sahne Ünlüsoy’un sıralamasını izler.",
+    "en": "The scene follows Ünlüsoy’s sequence."
+   }
+  },
+  {
    "id": "ii_sonu",
    "soru": {
     "tr": "Troya II ne zaman bitti?",
