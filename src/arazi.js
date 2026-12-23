@@ -25,7 +25,7 @@ export class Arazi{
     this.v=v; const A=v.arazi,H=v.ham; this.A=A;
     const yt=(d,n,k)=>{const t=k?new T.DataArrayTexture(d,n,n,k):new T.DataTexture(d,n,n);t.format=T.RedFormat;t.type=T.HalfFloatType;t.minFilter=t.magFilter=T.LinearFilter;t.wrapS=t.wrapT=T.ClampToEdgeWrapping;t.needsUpdate=true;return t;};
     this.katman=A.cekirdek.katman; this.kayma=A.cekirdek.kayma;
-    this.u={uCek:{value:yt(H.cek.h,A.cekirdek.n,this.katman.length)},uOrta:{value:yt(H.orta.h,A.orta.n)},uUzak:{value:yt(H.uzak.h,A.uzak.n)},uOva:{value:yt(H.ova.h,A.kiyi.n)},uKiyi:{value:yt(H.kiyi.h,A.kiyi.n,A.kiyi.dilim)},uCekK:{value:new T.Vector4(0,0,0,this.kayma)},uKiyiK:{value:new T.Vector4(0,1,0,0)},uOvaK:{value:new T.Vector4(v.kiyi.ova_egimi.d,0,A.egim,0)},uMaskeC:{value:null},uMaskeO:{value:null},uIrmak:{value:null},uEvreZ:{value:new T.Vector4(60,0,0,0)},uYC:{value:null},uYO:{value:null},uYU:{value:null},uOC:{value:null},uOO:{value:null},uOU:{value:null}};
+    this.u={uCek:{value:yt(H.cek.h,A.cekirdek.n,this.katman.length)},uOrta:{value:yt(H.orta.h,A.orta.n)},uUzak:{value:yt(H.uzak.h,A.uzak.n)},uOva:{value:yt(H.ova.h,A.kiyi.n)},uKiyi:{value:yt(H.kiyi.h,A.kiyi.n,A.kiyi.dilim)},uCekK:{value:new T.Vector4(0,0,0,this.kayma)},uKiyiK:{value:new T.Vector4(0,1,0,0)},uOvaK:{value:new T.Vector4(v.kiyi.ova_egimi.d,0,A.egim,0)},uMaskeC:{value:null},uMaskeO:{value:null},uMaskeC2:{value:null},uMaskeO2:{value:null},uIrmak:{value:null},uEvreZ:{value:new T.Vector4(60,0,0,0)},uYC:{value:null},uYO:{value:null},uYU:{value:null},uOC:{value:null},uOO:{value:null},uOU:{value:null}};
     this.ort=ort; this.gorus='kayan'; this.yil=-1330; this.ek=[]; this.surum=0; this.nC=320; this.nO=256; this._iz='';
     // yuzey takvimi: [yil, katman]; ayni yuzeyin durdugu araliklar duz kalir
     const k=a=>this.katman.indexOf(a); this.takvim=[[-3000,k('dogal')],[-2925,k('dogal')],[-2900,k('I')],[-2560,k('I')],[-2480,k('II')],[-2352,k('II')],[-2325,k('III')],[-2180,k('III')],[-2120,k('IV')],[-1980,k('IV')],[-1920,k('V')],[-1770,k('V')],[-1560,k('VI')],[-1300,k('VI')],[-1275,k('VIIa')],[-1180,k('VIIa')],[-1110,k('VIIb')],[-1000,k('VIIb')],[-700,k('VIII')],[-245,k('VIII')],[-228,k('IX')],[480,k('IX')],[1200,k('1870')],[1871,k('1870')],[1900,k('bugun')],[2100,k('bugun')]];
@@ -33,7 +33,7 @@ export class Arazi{
   }
   // yer haritalarini ekran kartinda pisirir; takim: karsilastirma icin iki ayri kopya
   pisir(rend,takim=0){
-    const E=this.u.uEvreZ.value,iz=this._iz+'|'+E.x+','+E.y+'|'+(this.maskeSurum||0);this.tk=this.tk||[];let t=this.tk[takim];
+    const iz=this._iz+'|'+(this.maskeIz||'');this.tk=this.tk||[];let t=this.tk[takim];
     if(!t){const k=this.kaliteP||1,N=k>1?[896,1024,1024]:k>0?[768,896,768]:[512,640,512];const o={type:T.HalfFloatType,minFilter:T.LinearFilter,magFilter:T.LinearFilter,depthBuffer:false,generateMipmaps:false,count:2};t=this.tk[takim]={iz:null,r:N.map((n,i)=>{const r=new T.WebGLRenderTarget(n,n,o);r.textures[1].type=T.UnsignedByteType;r.boy=[384,2560,24576][i];return r;})};}
     if(!this.pm){this.pm=new T.ShaderMaterial({glslVersion:T.GLSL3,depthTest:false,depthWrite:false,uniforms:{...this.ort,...this.u,uB:{value:new T.Vector2()}},vertexShader:'out vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:ORTAK+ZEMIN_HAM+ORTU_HAM+`in vec2 v;uniform vec2 uB;layout(location=0) out vec4 o;layout(location=1) out vec4 q;void main(){vec2 p=(v-.5)*uB.x;vec3 z=zeminHam(p);float e=max(uB.y,1.5);float hx=zeminHam(p+vec2(e,0.)).x-zeminHam(p-vec2(e,0.)).x,hz=zeminHam(p+vec2(0.,e)).x-zeminHam(p-vec2(0.,e)).x;float eg=1.-2.*e/length(vec3(hx,2.*e,hz));o=vec4(z.x-20.,z.y,z.z,irmak(p).x);q=ortuHam(p,z,eg);}`});this.ps=new T.Scene();this.pk=new T.OrthographicCamera(-1,1,1,-1,0,1);const m=new T.Mesh(new T.PlaneGeometry(2,2),this.pm);m.frustumCulled=false;this.ps.add(m);}
     if(t.iz!==iz){t.iz=iz;const e=rend.getRenderTarget();for(const r of t.r){this.pm.uniforms.uB.value.set(r.boy,r.boy/r.width);rend.setRenderTarget(r);rend.render(this.ps,this.pk);}rend.setRenderTarget(e);}
@@ -77,7 +77,7 @@ export class Arazi{
         vN=normalize(vec3(b-a,2.*e,d-c));vec3 P=vec3(p.x,h+position.y,p.y);float u=distance(P.xz,uGoz.xz);P.y-=u*u/14.86e6;vP=P;vU=u;gl_Position=projectionMatrix*viewMatrix*vec4(P,1.);}`;
     const FS=ORTAK+GOK_LUT+ISIK+ZEMIN+YERORTU+DOKU_GLSL+/* glsl */`
       in vec3 vP;in vec3 vN;in float vU;layout(location=0) out vec4 o;
-      uniform vec4 uHendek[80];uniform vec4 uHendekZ[80];uniform int uHendekN;uniform sampler2D uHenD;uniform vec4 uHenB;uniform sampler2D uMaskeC;uniform vec4 uEvreZ;
+      uniform vec4 uHendek[80];uniform vec4 uHendekZ[80];uniform int uHendekN;uniform sampler2D uHenD;uniform vec4 uHenB;uniform sampler2D uMaskeC,uMaskeC2;uniform vec4 uEvreZ;
       vec3 dalgaN(vec2 p,float t,float u,float gen){vec2 g=vec2(0);float a=1.,l=.55;vec2 kr=vec2(vg2(p*.07),vg2(p*.07+9.))*4.;for(int i=0;i<5;i++){float an=float(i)*1.9+atan(uRuzgar.y,uRuzgar.x)*.6;vec2 d=vec2(cos(an),sin(an));float w=l*(1.+float(i)*.72);float f=dot(p,d)*w+t*sqrt(9.8*w)*.62;g+=d*w*a*cos(f+kr.x+float(i)*kr.y)*.055;a*=.62;}vec2 q=vec2(vg2(p*1.7+t*.5)-.5,vg2(p*1.7-t*.4+31.)-.5);vec2 q2=vec2(vg2(p*5.1-t*.9)-.5,vg2(p*5.1+t*.8+13.)-.5);g=g*gen+q*.17+q2*.10;float s=1./(1.+u*u*1.6e-6);return normalize(vec3(-g.x*s,1.,-g.y*s));}
       vec4 su(vec3 P,float der,float gen,vec3 dipR){
         vec3 V=normalize(uGoz-P);vec3 N=dalgaN(P.xz,uSaniye,vU,gen);float nv=max(dot(N,V),.02);float ry=min(.32,.035+vU*2.2e-5);float F=.02+.98*pow(1.-nv,5.)*(1.-ry);vec3 R=reflect(-V,N);R.y=max(R.y,.015)+ry*.35;R=normalize(R);
@@ -105,7 +105,7 @@ export class Arazi{
         vec4 tr=vec4(0);float tp=0.;if(or.y>.01){tr=tarla(p);tp=or.y*smoothstep(.7,2.0,tr.y);vec3 tc=ekinRengi(tr.x,tr.w);float sy=dot(p,vec2(cos(tr.z),sin(tr.z)));float iz=.5+.5*sin(sy*(tr.x>2.5&&tr.x<3.5?7.2:4.2));tc*=1.+(iz-.5)*.34*smoothstep(170.,30.,vU);tc*=.88+.24*g4;rk=mix(rk,tc,tp);float kn=or.y*smoothstep(3.2,.4,tr.y);rk=mix(rk,mix(otRengi(p,.5),cali,smoothstep(.45,.6,g3)),kn*.8);}
         float kum=z.y*smoothstep(60.,6.,kiy);rk=mix(rk,vec3(.50,.43,.31),kum);float bat=z.y*smoothstep(560.,50.,kiy)*(1.-kum)*smoothstep(.40,.60,g2);rk=mix(rk,vec3(.135,.150,.066),bat*.85);
         float iy=z.y*smoothstep(7.,.5,irx);rk=mix(rk,vec3(.36,.30,.205),iy*.8);
-        float ts=0.;if(or.x>.01){if(max(abs(p.x),abs(p.y))<190.)ts=texture(uMaskeC,p/384.+.5).g*uEvreZ.y;
+        float ts=0.;if(or.x>.01){if(max(abs(p.x),abs(p.y))<190.)ts=mix(texture(uMaskeC,p/384.+.5).g,texture(uMaskeC2,p/384.+.5).g,uEvreZ.w);
           vec3 cb=mix(vec3(.235,.183,.126),vec3(.335,.272,.192),smoothstep(.28,.72,g2));cb*=1.-.42*smoothstep(.52,.68,fbmB(p*.061+3.));cb*=1.+.26*smoothstep(.55,.72,fbm2(p*.093+27.));cb=mix(cb,vec3(.225,.212,.192),.6*smoothstep(.57,.70,fbm2(p*.047+19.)));cb*=.80+.40*fbmC(p*.62+5.);cb=mix(cb,vec3(.37,.345,.295),ts*.6);cb=mix(cb,vec3(.52,.495,.44),smoothstep(.82,.90,ts)*.45*smoothstep(.35,.6,g4+.1));rk=mix(rk,cb,or.x);}rk*=.84+.32*g4;rk*=.90+.20*gu;
         if(yak>0.){
           Dk d;bool dik=N.y<.62;

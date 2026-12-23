@@ -19,5 +19,5 @@ export async function yukle(ilerle=()=>{}){
   ilerle(.15);
   const [cek,orta,uzak,ufuk,kb,ova]=await Promise.all(['cekirdek','orta','uzak','ufuk','kiyi','ova'].map(a=>yari(`varlik/arazi/${a}.bin`)));
   ilerle(.4);
-  return {yapilar:yapilar.yapilar,evreler:evreler.evreler,olaylar:evreler.olaylar,kiyi,kaynaklar,tartisma,arazi,doga,notEn:notEn.notlar,ham:{cek,orta,uzak,ufuk,kiyi:kb,ova}};
+  return {yapilar:yapilar.yapilar,evreler:evreler.evreler,olaylar:evreler.olaylar,cevreTakvimi:evreler.cevre_takvimi,kiyi,kaynaklar,tartisma,arazi,doga,notEn:notEn.notlar,ham:{cek,orta,uzak,ufuk,kiyi:kb,ova}};
 }

@@ -17881,7 +17881,21 @@
      9060,
      10600
     ]
-   ]
+   ],
+   "kalan": {
+    "oran": {
+     "d": 0.8,
+     "b": "pay",
+     "k": "jablonka2014a",
+     "y": "s. 172",
+     "g": "HAYALİ",
+     "n": "Güneyde iki evreli evler bulundu (VI ve VIIa); payın kendisi hayalidir."
+    },
+    "son": [
+     -1182,
+     -1178
+    ]
+   }
   },
   {
    "id": "VI.mahalle.genis",
@@ -18144,7 +18158,21 @@
      9060,
      10600
     ]
-   ]
+   ],
+   "kalan": {
+    "oran": {
+     "d": 0.8,
+     "b": "pay",
+     "k": "jablonka2014a",
+     "y": "s. 172",
+     "g": "HAYALİ",
+     "n": "Güneyde iki evreli evler bulundu (VI ve VIIa); payın kendisi hayalidir."
+    },
+    "son": [
+     -1182,
+     -1178
+    ]
+   }
   },
   {
    "id": "VIIa.alfa",

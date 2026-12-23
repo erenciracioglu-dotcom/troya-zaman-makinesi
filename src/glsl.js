@@ -114,16 +114,16 @@ vec3 ekinRengi(float t,float w){vec3 ar=mix(vec3(.13,.20,.045),vec3(.62,.475,.21
 `;
 // yalniz pisirme gecisinde: irmak yatagi ve ortu paylari
 export const ORTU_HAM = /* glsl */`
-uniform sampler2D uIrmak; uniform sampler2D uMaskeC,uMaskeO; uniform vec4 uEvreZ; // x yerlesme yaricapi, y maske acik (VI)
+uniform sampler2D uIrmak; uniform sampler2D uMaskeC,uMaskeO,uMaskeC2,uMaskeO2; uniform vec4 uEvreZ; // x tarla siniri (m), w iki evre maskesinin karisimi
 vec3 irmak(vec2 p){vec2 q=kyuv(p);if(q.x<0.||q.y<0.||q.x>1.||q.y>1.)return vec3(999.,0.,0.);vec4 t=texture(uIrmak,q);float d=abs(t.r);if(t.g>d+22.)d=t.g;return vec3(d-t.b,t.b,t.r);}
 // ortu: x ciplak/cignenmis, y tarla payi, z calilik, w nem
 vec4 ortuHam(vec2 p,vec3 z,float eg){
   float g1=fbm2(p*.0042),g2=fbmB(p*.021+7.),r0=length(p);float kiy=max(-z.z,0.),ova=z.y;
-  float cip=smoothstep(uEvreZ.x+14.,uEvreZ.x-10.,r0+22.*(g2-.5)),yas_=0.;
-  if(uEvreZ.y>.5){float m=max(abs(p.x),abs(p.y));vec4 mo=m<1270.?texture(uMaskeO,p/2560.+.5):vec4(0);if(m<191.){vec4 mc=texture(uMaskeC,p/384.+.5);mo=mix(mo,mc,smoothstep(191.,178.,m));}cip=smoothstep(.12,.72,mo.r+(g2-.5)*.34*step(.02,mo.r));yas_=mo.b;}
+  float cip=0.,yas_=0.;
+  {float m=max(abs(p.x),abs(p.y));vec4 mo=m<1270.?mix(texture(uMaskeO,p/2560.+.5),texture(uMaskeO2,p/2560.+.5),uEvreZ.w):vec4(0);if(m<191.){vec4 mc=mix(texture(uMaskeC,p/384.+.5),texture(uMaskeC2,p/384.+.5),uEvreZ.w);mo=mix(mo,mc,smoothstep(191.,178.,m));}cip=smoothstep(.12,.72,mo.r+(g2-.5)*.34*step(.02,mo.r));yas_=mo.b;}
   float nem=ova*smoothstep(1500.,150.,kiy)*.75+smoothstep(.5,.72,g1)*.25;vec3 ir=irmak(p);nem=max(nem,ova*smoothstep(130.,8.,ir.x));
   float bat=ova*smoothstep(620.,90.,kiy);
-  float tz=(1.-yas_)*smoothstep(.115,.055,eg)*(1.-smoothstep(3000.,4600.,r0))*(1.-bat)*(1.-cip);tz*=smoothstep(.62,.54,g1)*mix(1.,.8,ova);tz*=smoothstep(12.,26.,ir.x);
+  float tz=(1.-yas_)*smoothstep(.115,.055,eg)*(1.-smoothstep(uEvreZ.x*.65,uEvreZ.x+1.,r0))*(1.-bat)*(1.-cip);tz*=smoothstep(.62,.54,g1)*mix(1.,.8,ova);tz*=smoothstep(12.,26.,ir.x);
   float cal=smoothstep(.47,.62,g1+.30*(g2-.5)+smoothstep(.03,.16,eg)*.22+smoothstep(1800.,6000.,r0)*.05)*(1.-ova)*(1.-cip)*(1.-tz);
   return vec4(cip,tz,cal,doygun(nem));
 }

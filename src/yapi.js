@@ -5,6 +5,9 @@ import {ORTAK,GOK_LUT,ISIK,ZEMIN} from './glsl.js';
 import {DOKU_GLSL} from './arazi.js';
 import {uretici,paketle,merkezBul} from './uretec/ince.js';
 import {inceUret} from './uretec/isci.js';
+import {varyantKur} from './uretec/yapilar.js';
+import {Cevre} from './cevre.js';
+import {IsciBag} from './isci_bag.js';
 import {Yerlesim} from './uretec/yerlesim.js';
 const SON={bilinmiyor:0,yangin:1,yeniden_kurulus:0,deprem_tartismali:2,terk:0,savas:1,deprem:2};
 const EN=128; // parca tablosu: satir basina parca
@@ -95,8 +98,8 @@ const SANAL={
 export class Yapilar{
   constructor(v,ort,arazi,tanim){
     this.v=v;this.ort=ort;this.arazi=arazi;this.parcalar=[];this.engeller=[];this.dosemeler=[];this.kapilar=[];this.hendekler=[];this.olculer={};this.asagi='genis';this.grup=new T.Group();this.camG=new T.Group();this.telG=new T.Group();this.tanim=tanim;
-    const L=v.yapilar;L.forEach((e,i)=>{e._i=i;e._p={};});this.evreIx=Object.fromEntries(v.evreler.map((e,i)=>[e.id,i]));this.durak=Object.fromEntries(v.evreler.map(e=>[e.id,e.durak]));
-    const self=this,yer_=new Yerlesim(L,arazi);this.yerlesim=yer_;
+    const L=v.yapilar;L.forEach((e,i)=>{e._i=i;e._p={};});varyantKur(L);this.evreIx=Object.fromEntries(v.evreler.map((e,i)=>[e.id,i]));this.durak=Object.fromEntries(v.evreler.map(e=>[e.id,e.durak]));
+    const self=this,yer_=new Yerlesim(L,arazi,v.evreler);this.yerlesim=yer_;this.cevre=new Cevre(v,yer_);
     // kaba kat: butun evreler, sayfa acilirken. Ince kat evre evre, arka plandaki iscide uretilir (isci.js)
     const {U,y}=uretici({kalite:0,yerlesim:yer_,arazi,pid:(e,k)=>self.pid(e,k),sanal:(e,k,g,ad)=>self.sanal(e,k,g,ad),ek:{kayit(e,o){self.olculer[e.id]=o;if(o.tur==='ev')self.dosemeler.push({P:o.P,y:o.yt,e});else if(o.tur==='doseme')self.dosemeler.push({P:o.P,y:o.y,e});},engel(a,b,k,y0,yk,yh,pT,pU){self.engeller.push({a,b,k,y0,yk,yh,pT,pU,e:this.e});},kapiEkle:k=>self.kapilar.push(k),hendekEkle:(P,w,z)=>self.hendekler.push({P,w,z})}});
     let son=null;for(const e of L){if(e.evre!==son){arazi.zamanla(this.durak[e.evre]);son=e.evre;}try{U.uret(e);}catch(h){console.error('yapi',e.id,h);this.hata=(this.hata||[]).concat([e.id+': '+h.message]);}}
@@ -118,15 +121,16 @@ export class Yapilar{
   // --- ince ayrinti: istek, gelis, takma, birakma
   gerek(yil){const G=new Map(),kes=this.ort.uKesit.value.w>-1e8;for(const b of this.parca){if(b.grup&&b.grup!==this.asagi)continue;const e=this.v.evreler[this.evreIx[b.evre]],p=e.bas-Math.min(70,(e.son-e.bas)*.4);if(yil>=(b.kalici?b.t0-20:Math.min(p,b.t0-20))&&this.acik(b,Math.max(yil,b.t0),kes)){const k=b.evre+(b.kalici?'|k':'|g');G.set(k,b.evre);}}return G;}
   acik(b,yil,kes){return yil>=b.t0-1&&(yil<=b.t1||(b.kalici&&b.kesit&&(kes||yil>=b.kz)))&&(!b.grup||b.grup===this.asagi);}
-  isciKur(){if(this.isci!==undefined)return;try{const w=new Worker(new URL('./uretec/isci.js',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.tur==='hazir')this.isciHazir=true;else{this.bekleyen=null;if(d.hata.length)console.error('ince',d.hata.join('; '));this.inceGeldi(d);this.sure_=d.sure;}};w.onerror=h=>{console.warn('isci calismadi, kaba kat kalir',h.message);this.isci=null;this.bekleyen=null;};const Y=this.yerlesim,{on,dolu,evler,avlular,bostanlar}=Y,{ham,...v}=this.v;w.postMessage({tur:'kur',v:{...v,ham},yerlesim:{on,dolu,evler,avlular,bostanlar},durak:this.durak,guven:this.parcalar.map(p=>p.g)});this.isci=w;this.bekleyen=null;}catch(h){console.warn('isci yok',h.message);this.isci=null;}}
+  // arka plan iscisi: ince kat ve evre cevresi buradan istenir. ek: {irmak,gur} islemci kopyalari
+  isciKur(ek){if(this.isci||this.tanim.ince)return;const {on,T:tk}=this.yerlesim,g=this.parcalar.map(p=>p.g);this.isci=new IsciBag({v:this.v,yerlesim:{on,T:tk},durak:this.durak,guven:g,...ek},{v:this.v,arazi:this.arazi,yer:this.yerlesim,cevre:this.cevre});}
   // her karede: yillar icin gereken evreleri ister, geleni parca parca takar, gerekmeyeni birakir
-  inceYurut(yillar,goz){if(this.tanim.ince||this.isci===null)return;this.isciKur();const G=new Map();for(const y of yillar)for(const [k,e] of this.gerek(y))G.set(k,e);this.sonGerek=G;
-    if(this.isciHazir&&!this.bekleyen&&!this.kuyruk.length){let en=null,u=1e9;for(const [k,e] of G){if(this.ince[k])continue;const E=this.v.evreler[this.evreIx[e]],d=Math.min(...yillar.map(y=>y>=E.bas&&y<E.son?0:Math.abs(y-(E.bas+E.son)/2)));if(d<u){u=d;en=e;}}if(en){this.bekleyen=en;this.isci.postMessage({tur:'ince',evre:en,taban:this.parcalar.length,atla:this.tanim.kalite<1?['mahalle']:[]});}}
+  inceYurut(yillar,goz){if(!this.isci)return;const G=new Map();for(const y of yillar)for(const [k,e] of this.gerek(y))G.set(k,e);this.sonGerek=G;
+    if(!this.bekleyen&&!this.kuyruk.length){let en=null,u=1e9;for(const [k,e] of G){if(this.ince[k])continue;const E=this.v.evreler[this.evreIx[e]],d=Math.min(...yillar.map(y=>y>=E.bas&&y<E.son?0:Math.abs(y-(E.bas+E.son)/2)));if(d<u){u=d;en=e;}}if(en){this.bekleyen=en;this.isci.iste({tur:'ince',evre:en,taban:this.parcalar.length,atla:this.tanim.kalite<1?['mahalle']:[]}).then(d=>{this.bekleyen=null;if(!d){this.ince[en+'|k']={bayt:0};this.ince[en+'|g']={bayt:0};return;}if(d.hata.length)console.error('ince',d.hata.join('; '));this.inceGeldi(d);this.sure_=d.sure;});}}
     if(this.kuyruk.length){this.kuyruk.sort((a,b)=>a.u(goz)-b.u(goz));let bt=0;const sinir=[3e6,7e6,16e6][this.tanim.kalite]*(this.acele?50:1);while(this.kuyruk.length&&bt<sinir){const q=this.kuyruk.shift();if(q.p&&!G.has(q.ak))continue;bt+=this.tak(q);}this.degisti?.();}
     const sin=[150e6,420e6,900e6][this.tanim.kalite];if((this.inceBayt||0)>sin)for(const k in this.ince)if(!G.has(k)&&this.inceBayt>sin*.8)this.birak(k);}
-  inceTamam(){const G=this.sonGerek;return this.isci===null||!!this.tanim.ince||(!!G&&!this.bekleyen&&!this.kuyruk.length&&[...G.keys()].every(k=>this.ince[k]));}
-  inceGeldi(o){for(const q of o.yeni){const e=this.v.yapilar[q.i],n=this.parcalar.length;if(q.sanal){const s=SANAL[q.k],ilk=Object.values(e.parca||{}).find(p=>p.k)||{};const ad=q.q||{tr:q.k,en:q.k};this.parcalar.push({e,k:q.k,g:q.g,q:{g:q.g,tr:s?s.tr:ad.tr,en:s?s.en:ad.en,k:s?.k||ilk.k,y:s?.k?s.y:ilk.y},sanal:true});}else this.parcalar.push({e,k:q.k,g:q.g,q:q.q});e._p[q.k]=n;}if(o.yeni.length)this.tabloEk(this.parcalar.length-o.yeni.length);
-    const N=this.v.yapilar;for(const s of['k','g']){const k=o.evre+'|'+s;this.ince[k]={bayt:0};}const al=new Set(o.engel.map(q=>q.i));if(o.engel.length){this.engeller=this.engeller.filter(q=>q.sur||!al.has((q.e._sahip||q.e)._i)).concat(o.engel.map(q=>({...q,e:N[q.i]})));this.engelSurum=(this.engelSurum||0)+1;}
+  inceTamam(){const G=this.sonGerek;return !this.isci||(!!G&&!this.bekleyen&&!this.kuyruk.length&&[...G.keys()].every(k=>this.ince[k]));}
+  inceGeldi(o){const sah=q=>{const e=this.v.yapilar[q.i];return q.v?e._kal:e;};for(const q of o.yeni){const e=sah(q),n=this.parcalar.length;if(q.sanal){const s=SANAL[q.k],ilk=Object.values(e.parca||{}).find(p=>p.k)||{};const ad=q.q||{tr:q.k,en:q.k};this.parcalar.push({e,k:q.k,g:q.g,q:{g:q.g,tr:s?s.tr:ad.tr,en:s?s.en:ad.en,k:s?.k||ilk.k,y:s?.k?s.y:ilk.y},sanal:true});}else this.parcalar.push({e,k:q.k,g:q.g,q:q.q});e._p[q.k]=n;}if(o.yeni.length)this.tabloEk(this.parcalar.length-o.yeni.length);
+    for(const s of['k','g']){const k=o.evre+'|'+s;this.ince[k]={bayt:0};}const al=new Set(o.engel.map(q=>q.i));if(o.engel.length){this.engeller=this.engeller.filter(q=>q.sur||!al.has((q.e._sahip||q.e)._i)).concat(o.engel.map(q=>({...q,e:sah(q)})));this.engelSurum=(this.engelSurum||0)+1;}
     for(const c of o.L){for(const p of c.P)this.kuyruk.push({c,p,ak:o.evre+(p.kalici?'|k':'|g'),u:g=>Math.max(0,Math.hypot(p.kure[0]-g.x,p.kure[1]-g.y,p.kure[2]-g.z)-p.kure[3])});if(c.cizgi)this.kuyruk.push({c,u:()=>1e5,ak:o.evre+'|g'});}}
   tak(q){const c=q.c;if(!q.p){const b=this.bul(c.k,false);if(b){const t=this.tel(b,this.cizgiGeo(c.cizgi));t.userData.ince=1;}return 0;}let b=this.bul(c.k,q.p.kalici);if(!b){b=this.bosParca(c.k,c,q.p);b.kalici=q.p.kalici;b.t0=9e3;b.t1=-9e3;}this.sure(b,q.p.parcalar);const g=this.geo(q.p,!this.tanim.ince),bt=g.userData.n*48+q.p.ix.length*4;b.m[1]=this.ag(g,1);b.bayt=bt;b.kure=g.boundingSphere;this.ucgen+=q.p.ix.length/3;this.ince[q.ak].bayt+=bt;this.inceBayt=(this.inceBayt||0)+bt;return bt;}
   birak(ak){const [ev,s]=ak.split('|');for(const b of this.parca){if(b.evre!==ev||b.kalici!==(s==='k'))continue;const m=b.m[1];if(m){this.grup.remove(m);m.geometry.dispose();b.m[1]=null;}if(b.tel&&s==='g')b.tel=b.tel.filter(t=>{if(!t.userData.ince)return true;this.telG.remove(t);t.geometry.dispose();return false;});}this.inceBayt-=this.ince[ak].bayt;delete this.ince[ak];this.degisti?.();}
