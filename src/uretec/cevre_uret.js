@@ -62,6 +62,6 @@ export function canliUret(C,id,E){
 }
 // evlerin ocagi: [x,y,z,buyukluk]
 export function dumanUret(C,id){const q=C.cevre.al(id),r=new Rast('duman'+(id==='VI'?'':id)),S=[],az=C.arazi;if(!q.yasam)return S;const or=q.yasam.duman??[.48,.055];
-  for(const e of C.v.yapilar){if(!['ev','ev_basit'].includes(e.tur)||e.zaman.yapim[0]>q.yil||(e.zaman.son&&q.yil>=e.zaman.son[0]))continue;if(r.r()>or[0])continue;const P=e.cati||(e.dik?[e.dik.c]:null);if(!P)continue;const m=V(P.reduce((a,p)=>[a[0]+p[0]/P.length,a[1]+p[1]/P.length],[0,0])),tb=typeof e.taban==='number'?e.taban:az.yukseklik(m[0],m[1]);S.push([m[0]+r.s_()*2,tb+(e.olcu.yukseklik?.d||3)+.75,m[1]+r.s_()*2,r.a(.6,1.15)]);}
+  for(const e of C.v.yapilar){if(!['ev','ev_basit','kulube'].includes(e.tur)||e.zaman.yapim[0]>q.yil||(e.zaman.son&&q.yil>=e.zaman.son[0]))continue;if(r.r()>or[0])continue;const P=e.cati||(e.dik?[e.dik.c]:null);if(!P)continue;const m=V(P.reduce((a,p)=>[a[0]+p[0]/P.length,a[1]+p[1]/P.length],[0,0])),tb=typeof e.taban==='number'?e.taban:az.yukseklik(m[0],m[1]);S.push([m[0]+r.s_()*2,tb+(e.olcu.yukseklik?.d||3)+.75,m[1]+r.s_()*2,r.a(.6,1.15)]);}
   for(const h of q.evler){if(r.r()>or[1])continue;const c=V(h.c);S.push([c[0]+r.s_(),az.yukseklik(c[0],c[1])+h.h+.9,c[1]+r.s_(),r.a(.5,1.1)]);}
   return S;}

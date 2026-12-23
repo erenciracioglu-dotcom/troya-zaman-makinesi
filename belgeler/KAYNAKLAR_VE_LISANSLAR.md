@@ -33,6 +33,7 @@
 | [Basın 2025](https://arkeofili.com/troya-savasinin-izleri-araniyor-3-500-yillik-sapan-taslari/) | Troya 2025 kazı sezonu haberleri: Arkeofili, 24 Temmuz 2025; Son Dakika, Eylül 2025. | haber metni; bilimsel yayın henüz görülmedi | haber sitesi; yalnız bilgi alındı |
 | [Kayan vd. 2021](https://doi.org/10.51493/egearkeoloji.868160) | İ. Kayan – M. Doğan – R. İlhan – A. Karadaş – D. D. Yavaşlı – R. Aslan, Geç Tunç Çağı Troya Savunma Hendeği Araştırmalarına Jeoarkeolojik Katkılar. Arkeoloji Dergisi XXVI (2021/1) 1–22. | hendek ölçüleri ve sonuç bölümleri | açık erişim (DergiPark) |
 | [Rose 2014, böl. 2](https://doi.org/10.1017/CBO9781139028080.004) | C. B. Rose, The Archaeology of Greek and Roman Troy (Cambridge University Press 2014), bölüm 2: Troy during the Archaic Period, s. 44–71. | yalnız 2. bölüm | bölüm 2 yayınevince açık |
+| [Pavúk – Schubert 2014](https://doi.org/10.15496/publikation-14998) | P. Pavúk – C. Schubert, Die Troas in der Mittel- und Spätbronzezeit. Studia Troica Monographien 5 (2014) 864–923. | Troya VI–VIIb çanak çömleğiyle ilgili bölümler | açık erişim (Tübingen) |
 
 Telifli yayınlardan ölçü ve bilgi alındı; metin, plan ya da fotoğraf kopyalanmadı. Dörpfeld 1902, Schliemann 1881 ve 1884 kamu malıdır.
 

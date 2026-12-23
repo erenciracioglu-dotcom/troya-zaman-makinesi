@@ -1,0 +1,286 @@
+[
+ {
+  "ad": "u1_kus",
+  "ayar": {
+   "yil": -1080,
+   "gun": 158,
+   "saat": 18.0,
+   "kam": {
+    "mod": "kus",
+    "hx": 7.9,
+    "hz": 21.4,
+    "u": 205,
+    "yaw": 0.62,
+    "pit": 0.36,
+    "fov": 44
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "u2_koridor",
+  "ayar": {
+   "yil": -1080,
+   "gun": 158,
+   "saat": 10.6,
+   "kam": {
+    "mod": "uc",
+    "x": 97.83,
+    "y": 32.73,
+    "z": 23.53,
+    "yaw": 0.628,
+    "pit": 0.06,
+    "fov": 62
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "u3_dogusokak",
+  "ayar": {
+   "yil": -1080,
+   "gun": 158,
+   "saat": 16.4,
+   "kam": {
+    "mod": "uc",
+    "x": 63.83,
+    "y": 35.53,
+    "z": 7.84,
+    "yaw": -0.187,
+    "pit": 0.02,
+    "fov": 62
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "u4_avlu",
+  "ayar": {
+   "yil": -1080,
+   "gun": 158,
+   "saat": 13.2,
+   "kam": {
+    "mod": "uc",
+    "x": 74.09,
+    "y": 35.22,
+    "z": 6.94,
+    "yaw": 0.409,
+    "pit": 0.0,
+    "fov": 76
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "u5_bati",
+  "ayar": {
+   "yil": -1080,
+   "gun": 158,
+   "saat": 16.8,
+   "kam": {
+    "mod": "uc",
+    "x": -61.08,
+    "y": 33.19,
+    "z": 42.91,
+    "yaw": 0.333,
+    "pit": 0.04,
+    "fov": 62
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "u6_ortostat",
+  "ayar": {
+   "yil": -1080,
+   "gun": 158,
+   "saat": 16.2,
+   "kam": {
+    "mod": "uc",
+    "x": -65.85,
+    "y": 33.38,
+    "z": 34.29,
+    "yaw": -2.103,
+    "pit": -0.22,
+    "fov": 58
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "u7_tepe",
+  "ayar": {
+   "yil": -1080,
+   "gun": 158,
+   "saat": 17.4,
+   "kam": {
+    "mod": "uc",
+    "x": -11.36,
+    "y": 38.64,
+    "z": -15.06,
+    "yaw": -1.18,
+    "pit": 0.02,
+    "fov": 62
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "u8_guneykapi",
+  "ayar": {
+   "yil": -1080,
+   "gun": 158,
+   "saat": 11.2,
+   "kam": {
+    "mod": "uc",
+    "x": 47.24,
+    "y": 31.07,
+    "z": 85.19,
+    "yaw": 0.306,
+    "pit": 0.08,
+    "fov": 62
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "u9_kulube",
+  "ayar": {
+   "yil": -1080,
+   "gun": 158,
+   "saat": 17.6,
+   "kam": {
+    "mod": "yuru",
+    "x": 75.21,
+    "z": 216.25,
+    "yaw": -1.02,
+    "pit": 0.02,
+    "fov": 62
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "u10_kuyu",
+  "ayar": {
+   "yil": -1080,
+   "gun": 158,
+   "saat": 12.4,
+   "kam": {
+    "mod": "uc",
+    "x": 71.72,
+    "y": 34.55,
+    "z": -36.01,
+    "yaw": -0.764,
+    "pit": -0.3,
+    "fov": 66
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "u11_kuledisi",
+  "ayar": {
+   "yil": -1080,
+   "gun": 158,
+   "saat": 9.8,
+   "kam": {
+    "mod": "uc",
+    "x": 105.78,
+    "y": 29.34,
+    "z": -29.97,
+    "yaw": 0.95,
+    "pit": -0.22,
+    "fov": 60
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "u12_kanit",
+  "ayar": {
+   "yil": -1080,
+   "gun": 158,
+   "saat": 10.4,
+   "kam": {
+    "mod": "kus",
+    "hx": 7.9,
+    "hz": 21.4,
+    "u": 205,
+    "yaw": 0.62,
+    "pit": 0.36,
+    "fov": 44
+   },
+   "kanit": true
+  },
+  "kare": 30
+ },
+ {
+  "ad": "u13_ust",
+  "ayar": {
+   "yil": -1080,
+   "gun": 158,
+   "saat": 12.0,
+   "kam": {
+    "mod": "kus",
+    "hx": 0.5,
+    "hz": 6.0,
+    "u": 250,
+    "yaw": 0,
+    "pit": 1.35,
+    "fov": 44
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "u14_ova",
+  "ayar": {
+   "yil": -1080,
+   "gun": 158,
+   "saat": 18.4,
+   "kam": {
+    "mod": "uc",
+    "x": -107.29,
+    "y": 29.05,
+    "z": 149.96,
+    "yaw": -0.615,
+    "pit": 0.05,
+    "fov": 50
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "u15_guneysokak",
+  "ayar": {
+   "yil": -1080,
+   "gun": 158,
+   "saat": 17.2,
+   "kam": {
+    "mod": "uc",
+    "x": 27.89,
+    "y": 34.55,
+    "z": 60.39,
+    "yaw": 1.554,
+    "pit": 0,
+    "fov": 62
+   },
+   "kanit": false
+  },
+  "kare": 12
+ }
+]

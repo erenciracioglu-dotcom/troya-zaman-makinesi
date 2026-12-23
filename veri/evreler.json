@@ -525,13 +525,12 @@
    "y": "içindekiler",
    "durak": -1080,
    "son_neden": {
-    "tr": "MÖ 1050 dolaylarında yıkım; Rose depremi olası görür. Evlerin çoğu önceden boşaltılmıştı.",
-    "en": "Destruction around 1050 BC, possibly an earthquake (Rose). Most houses had already been cleared."
+    "tr": "MÖ 1050 dolaylarında evler çöktü. Çoğu ondan önce boşaltılmıştı. Rose depremi olası görür, Dörpfeld ise şiddetli bir yıkım izi bulamadı.",
+    "en": "The houses fell in around 1050 BC. Most had been cleared out before that. Rose thinks an earthquake possible; Dörpfeld found no trace of a violent destruction."
    },
    "son_k": "rose2014k",
    "son_y": "s. 45–46",
    "son_tur": "terk",
-   "taslak": true,
    "cevre": {
     "kale": [
      "VI.sur.bati",
@@ -543,9 +542,289 @@
      "VI.sur.kuzeybati"
     ],
     "bosalma": [
-     -1010,
-     -940
-    ]
+     -1050,
+     -985
+    ],
+    "alan": [
+     [
+      9322,
+      10602
+     ],
+     [
+      9322,
+      10540
+     ],
+     [
+      9326,
+      10452
+     ],
+     [
+      9336,
+      10352
+     ],
+     [
+      9343,
+      10312
+     ],
+     [
+      9388,
+      10312
+     ],
+     [
+      9388,
+      10352
+     ],
+     [
+      9362,
+      10422
+     ],
+     [
+      9428,
+      10454
+     ],
+     [
+      9432,
+      10524
+     ],
+     [
+      9378,
+      10562
+     ],
+     [
+      9352,
+      10602
+     ]
+    ],
+    "yasam": {
+     "yaya": [
+      9,
+      26,
+      60
+     ],
+     "esek": [
+      [
+       0,
+       60
+      ],
+      [
+       0,
+       260
+      ],
+      [
+       3,
+       90
+      ],
+      [
+       4,
+       40
+      ]
+     ],
+     "sohbet": 0,
+     "sohbet_ic": 14,
+     "bicen": 8,
+     "suru": 9,
+     "suru_yakin": 150,
+     "domuz": 4,
+     "geyik": 5,
+     "at": [
+      [
+       [
+        9120,
+        10690
+       ],
+       3
+      ]
+     ],
+     "duman": [
+      0.42,
+      0.05
+     ],
+     "ic_hayvan": [
+      [
+       "koyun",
+       [
+        9262,
+        10684
+       ]
+      ],
+      [
+       "koyun",
+       [
+        9263.6,
+        10682.6
+       ]
+      ],
+      [
+       "koyun",
+       [
+        9261.0,
+        10681.4
+       ]
+      ],
+      [
+       "keci",
+       [
+        9265.4,
+        10685.4
+       ]
+      ],
+      [
+       "koyun",
+       [
+        9264.6,
+        10680.2
+       ]
+      ],
+      [
+       "keci",
+       [
+        9259.4,
+        10683.4
+       ]
+      ],
+      [
+       "domuz",
+       [
+        9266.2,
+        10713.6
+       ]
+      ],
+      [
+       "domuz",
+       [
+        9267.4,
+        10715.2
+       ]
+      ],
+      [
+       "kopek",
+       [
+        9311.6,
+        10651.2
+       ]
+      ],
+      [
+       "keci",
+       [
+        9343.6,
+        10727.6
+       ]
+      ],
+      [
+       "keci",
+       [
+        9345.0,
+        10729.4
+       ]
+      ],
+      [
+       "okuz",
+       [
+        9247.6,
+        10693.6
+       ]
+      ],
+      [
+       "domuz",
+       [
+        9380.0,
+        10706.6
+       ]
+      ],
+      [
+       "kopek",
+       [
+        9363.8,
+        10686.6
+       ]
+      ],
+      [
+       "keci",
+       [
+        9374,
+        10491
+       ]
+      ],
+      [
+       "koyun",
+       [
+        9376,
+        10493
+       ]
+      ],
+      [
+       "keci",
+       [
+        9360,
+        10484
+       ]
+      ],
+      [
+       "kopek",
+       [
+        9384,
+        10478
+       ]
+      ],
+      [
+       "domuz",
+       [
+        9396,
+        10488
+       ]
+      ],
+      [
+       "okuz",
+       [
+        9404,
+        10476
+       ]
+      ],
+      [
+       "kopek",
+       [
+        9366,
+        10326
+       ]
+      ],
+      [
+       "keci",
+       [
+        9358,
+        10333
+       ]
+      ]
+     ]
+    },
+    "yasam_son": -1062
+   },
+   "bicim": {
+    "blok": {
+     "h": [
+      0.1,
+      0.25
+     ],
+     "l": [
+      0.15,
+      0.5
+     ],
+     "kaba": 1,
+     "iri": 0.02
+    },
+    "tas": [
+     1.25,
+     2.0
+    ],
+    "siva": [
+     "KERPIC",
+     "SIVATAS",
+     "SIVA",
+     "KERPIC"
+    ],
+    "ev": 0.6,
+    "korkuluk": 0.12,
+    "kanat": "ic",
+    "tahmin": 1.5
    }
   },
   {
@@ -756,11 +1035,6 @@
    "sure": 5
   },
   {
-   "yil": -1050,
-   "tur": "deprem",
-   "sure": 3
-  },
-  {
    "yil": -85,
    "tur": "yangin",
    "sure": 4
@@ -778,7 +1052,7 @@
  ],
  "cevre_aciklama": "cevre: evrenin zemin maskesi, agaclari ve canlilari icin sinir ve ayarlar. kale: sinir cizgisini veren kayitlar ya da kose noktalari; alan: asagi sehir siniri; yasam: insan, hayvan ve duman sayilari. Hepsi HAYALI; yalniz sinir cizgileri kayitlardan gelir.",
  "cevre_takvimi": {
-  "aciklama": "Tarla siniri (tepeden uzaklik, m) ve orman carpani. Sayilar HAYALI. Dayanak: orman bitkilerinin payi VI. evrede yuzde 33, VIIa'da yuzde 10 (riehl2014, s. 741, 750, 754); gerisi tahmin.",
+  "aciklama": "Tarla siniri (tepeden uzaklik, m) ve orman carpani. Sayilar HAYALI. Dayanak: orman bitkilerinin payi VI. evrede yuzde 33, VIIa'da yuzde 10 (riehl2014, s. 741, 750, 754); VIIb'de tarlalar yeni ya da uzun sure bos kalmis topraklara, belki vadi tabanina yayildi (s. 750, 762), sonrasinda yerlesme seyreldi (s. 751); gerisi tahmin.",
   "g": "HAYALİ",
   "tarla": [
    [
@@ -818,12 +1092,20 @@
     4600
    ],
    [
-    -1120,
-    2600
+    -1150,
+    4000
+   ],
+   [
+    -1080,
+    4900
+   ],
+   [
+    -1040,
+    3000
    ],
    [
     -960,
-    1600
+    1500
    ],
    [
     -700,
@@ -913,5 +1195,5 @@
    ]
   ]
  },
- "bicim_aciklama": "bicim: son kaliteye cikan evrenin yapi dili (tas boylari, tas temel yuksekligi, siva katmanlari, ince ev duvari, korkuluklu dam orani). Olculu degerler kayitlardadir; bunlar gorunus icindir (HAYALI)."
+ "bicim_aciklama": "bicim: son kaliteye cikan evrenin yapi dili (tas boylari, tas temel yuksekligi, siva katmanlari, ince ev duvari, korkuluklu dam orani). Olculu degerler kayitlardadir; bunlar gorunus icindir (HAYALI). tahmin: tahmini duvarlarda tas boyu carpani (kare hizi icin)"
 }

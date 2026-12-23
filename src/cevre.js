@@ -12,7 +12,7 @@ export class Cevre{
   // o yilda agir basan evre
   evre(y){const q=this.gecis(y);return q.k<.5?q.a:q.b;}
   al(id){if(!id)return BOS;let q=this.on.get(id);if(q)return q;const e=this.v.evreler.find(a=>a.id===id),c=e.cevre||{},yil=e.durak,L=this.v.yapilar,B=k=>L.find(a=>a.id===k);
-    const mah=L.filter(a=>a.tur==='mahalle'&&varMi(a._kal||a,yil)),alan=c.alan?B(c.alan).alan:null;for(const m of mah)this.Y.bul(m);const yasar=h=>{const m=B(h.k);return m&&varMi(h.kalir&&m._kal?m._kal:m,yil);};
+    const mah=L.filter(a=>a.tur==='mahalle'&&varMi(a._kal||a,yil)),alan=c.alan?(typeof c.alan==='string'?B(c.alan).alan:c.alan):null;for(const m of mah)this.Y.bul(m);const yasar=h=>{const m=B(h.k);return m&&varMi(h.kalir&&m._kal?m._kal:m,yil);};
     q={id,yil,alan,kale:c.kale?c.kale.flatMap(k=>typeof k==='string'?B(k).hat.n:[k]):null,yollar:L.filter(a=>a.tur==='yol'&&varMi(a,yil)).flatMap(a=>a.yollar.map((y,i)=>({...y,i,e:a,dis:/dis/.test(a.id)})).filter(y=>!y.son||yil<y.son)),
       mahalleler:mah,evler:[],avlular:[],bostanlar:[],dolu:[],hendek:L.filter(a=>a.tur==='hendek'&&varMi(a,yil)).map(a=>a.hat.n),mezar:L.filter(a=>a.tur==='mezarlik'&&varMi(a,yil)),bilinen:L.filter(a=>a.cati&&/\.asagi/.test(a.id)&&varMi(a,yil)),doseme:L.filter(a=>a.tur==='doseme'&&a.alan&&varMi(a,yil)),yasam:c.yasam||null};
     for(const ad of new Set(mah.map(m=>m.takim||m.evre))){const T=this.Y.takim(ad);for(const h of T.evler)if(yasar(h)){q.evler.push(h);q.dolu.push(h);if(h.ekY)q.dolu.push(h.ekY);}for(const a of T.avlular)if(yasar(a.ev)){q.avlular.push(a);q.dolu.push(a);}for(const b of T.bostanlar){const m=B(b.k);if(varMi(m._kal||m,yil)){q.bostanlar.push(b);q.dolu.push(b);}}}

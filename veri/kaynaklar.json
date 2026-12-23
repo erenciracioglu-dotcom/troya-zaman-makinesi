@@ -215,6 +215,15 @@
    "url": "https://doi.org/10.1017/CBO9781139028080.004",
    "kisa_en": "Rose 2014, ch. 2",
    "tam_en": "C. B. Rose, The Archaeology of Greek and Roman Troy (Cambridge University Press 2014), chapter 2: Troy during the Archaic Period, p. 44–71."
+  },
+  "pavuk2014": {
+   "kisa": "Pavúk – Schubert 2014",
+   "tam": "P. Pavúk – C. Schubert, Die Troas in der Mittel- und Spätbronzezeit. Studia Troica Monographien 5 (2014) 864–923.",
+   "doi": "10.15496/publikation-14998",
+   "lisans": "açık erişim (Tübingen)",
+   "erisim": "Troya VI–VIIb çanak çömleğiyle ilgili bölümler",
+   "url": "https://doi.org/10.15496/publikation-14998",
+   "kisa_en": "Pavúk – Schubert 2014"
   }
  },
  "ulasilamayan": [
@@ -277,7 +286,7 @@
   {
    "evre": "VIIa",
    "ad": "Doğu kapısı yolundaki ve h kulesinin dibindeki küçük odalar",
-   "neden": "Blegen’in VIIa planında çizili. Dörpfeld bunları VIIb’ye verir; sahnede de orada gösterilecek.",
+   "neden": "Blegen’in VIIa planında çizili. Dörpfeld bunları VIIb’ye verir; sahnede de orada görünürler.",
    "k": "dorpfeld1902",
    "y": "s. 195–197; Mylonas 1964, Fig. 2"
   },
@@ -294,6 +303,27 @@
    "neden": "Ölçüsü kayıtta duruyor, yolun altında kaldığı için çizilmedi.",
    "k": "dorpfeld1902",
    "y": "s. 132"
+  },
+  {
+   "evre": "VI",
+   "ad": "Kuzeydoğu kulesinin önündeki kerpiç tabya",
+   "neden": "Kaynak yalnız yerini söyler; biçimi ve yüksekliği okuyabildiğimiz yayında yok.",
+   "k": "jablonkapernicka2009",
+   "y": "s. 9–10"
+  },
+  {
+   "evre": "VIIb",
+   "ad": "Kalenin batısındaki VIIb2 evlerinin gerçek planı",
+   "neden": "Blegen kısmen kazdı; çizimi ulaşamadığımız Troy IV cildinde. Sahnedeki iki ev tahmindir.",
+   "k": "jablonkarose2004",
+   "y": "s. 619"
+  },
+  {
+   "evre": "VIIb",
+   "ad": "VIIb3 (MÖ 1050’den sonrası)",
+   "neden": "Yıkımdan sonra tepede az sayıda insan kaldı ya da geri döndü. Evleri üzerine okuyabildiğimiz bir plan yok; sahnede yerleşme bu tarihten sonra yavaşça ıssızlaşır.",
+   "k": "rose2014k",
+   "y": "s. 45–49"
   }
  ]
 }

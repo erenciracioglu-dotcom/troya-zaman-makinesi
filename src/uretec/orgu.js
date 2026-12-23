@@ -58,6 +58,8 @@ function tasKaba(Y,o,sa,sb,zl,zr,tl,tr,r,iri){
   if(m===4)Y.u4(F[0],F[1],F[2],F[3]);else{const e=cik+(iri?.004:Math.min(.028,Math.min(w,hh)*.10)),c=Y.k(M[0]+nn[0]*e,M[1]+nn[1]*e,M[2]+nn[2]*e,nn[0]+Ux[0]*ta+Wx[0]*tb,nn[1]+Wx[1]*tb,nn[2]+Ux[2]*ta+Wx[2]*tb,(sm-sa)*ku+ru,(zm-zl)*ku+rv,dk,ton,ao(zm));for(let i=0;i<m;i++)Y.u3(c,F[i],F[(i+1)%m]);}
   for(let i=0;i<m;i++){const k=(i+1)%m;Y.u4(Q[i],Q[k],F[k],F[i]);}
 }
+// dik konmus yassi taslardan alt sira (ortostat): cogu taban altinda kalir. Donen: orgunun basladigi kot, s'ye gore
+export function ortostat(Y,o,yt){const {L,r}=o,S=[];let s=0;while(s<L-.02){let w=r.a(.34,.84);if(L-s-w<.28)w=L-s;S.push([s,s+w,yt+r.a(-.12,.13),yt-r.a(.40,.56)]);s+=w;}for(const [a,b,t,z] of S)tasKaba(Y,{...o,derz:.014,derin:.08,kose:1,ton:(o.ton||0)+.1},a,b,Math.max(z,o.z0(a)),Math.max(z,o.z0(b)),t+r.s_()*.05,t+r.s_()*.05,r,false);return q=>{let e=S[0];for(const x of S)if(q>=x[0]-.001)e=x;return e?e[2]-.03:yt;};}
 // dogrusal (iki dogru arasi) yuz: A,B ust; a,b alt noktalar (dunya, [x,z])
 export function yamuk(A,B,a,b,za0,zb0,za1,zb1){const L=Math.hypot(B[0]-A[0],B[1]-A[1]);const f=(s,z)=>{const u=s/L,z0=za0+(zb0-za0)*u,z1=za1+(zb1-za1)*u,t=(z-z0)/Math.max(.01,z1-z0);const tx=A[0]+(B[0]-A[0])*u,tz=A[1]+(B[1]-A[1])*u,bx=a[0]+(b[0]-a[0])*u,bz=a[1]+(b[1]-a[1])*u;return [bx+(tx-bx)*t,z,bz+(tz-bz)*t];};
   const p=f(0,za0),q=f(L,zb0),r=f(0,za1);let n=bir(kr([q[0]-p[0],q[1]-p[1],q[2]-p[2]],[r[0]-p[0],r[1]-p[1],r[2]-p[2]]));return {pos:f,n,L,z0:s=>za0+(zb0-za0)*s/L,z1:s=>za1+(zb1-za1)*s/L};}

@@ -37,7 +37,7 @@ def poli(P,buyut=0.0):
 B={e['id']:e for e in YJ}; h=lambda i:B[i]['hat']['n']
 def birlestir(*L):
     o=[]; [o.extend(l) for l in L]; return o
-KVI=birlestir(h('VI.sur.kuzeybati'),h('VI.sur.bati'),h('VI.sur.guneybati'),[[9325.8,10620.5],[9335.0,10622.0]],h('VI.sur.guneydogu'),h('VI.sur.dogu'),[[9389.5,10694.0]],h('VI.sur.dogukuzey')[1:],[[9391.4,10727],[9393,10733],[9390.5,10740],[9386.6,10746.5],[9380,10744]],h('VI.sur.kuzey'))
+KVI=birlestir(h('VI.sur.kuzeybati'),h('VI.sur.bati'),h('VI.sur.guneybati'),[[9325.8,10620.5],[9335.0,10622.0]],h('VI.sur.guneydogu'),h('VI.sur.dogu'),[[9389.5,10694.0]],h('VI.sur.dogukuzey')[1:],[[9391.4,10727],[9393,10733],[9390.5,10740],[9386.6,10746.5]],h('VI.sur.kuzey'))
 KII=birlestir(h('II.sur.guneybati'),h('II.sur.dogu'),h('II.sur.kuzey')[1:],h('II.sur.kuzeybati')[1:],h('II.sur.bati')[1:])
 KIX=[[9391.0,10650.2],[9294.0,10672.6],[9304.5,10757.6],[9374.0,10744.6],[9406.6,10741.0]]
 dVI,dII,dI,dIX=poli(KVI),poli(KII),poli(h('I.sur')),poli(KIX); ICDIS={'I':(dI,1.5),'II':(dII,2.0),'VI':(dVI,2.3),'VIIa':(dVI,2.3),'VIIb':(dVI,2.3),'IX':(dIX,1.2)}
@@ -100,7 +100,7 @@ def yuzey(ad):
             elif 'dik' in e and e['tur'] in('ev_basit',):
                 q=e['dik']; A=math.radians(q['a']); u=np.array([math.cos(A),math.sin(A)]); v=np.array([-u[1],u[0]]); o=np.array(q['c']); C=[o+u*q['l']/2+v*q['w']/2,o-u*q['l']/2+v*q['w']/2,o-u*q['l']/2-v*q['w']/2,o+u*q['l']/2-v*q['w']/2]
             else: continue
-            ic_=0.0 if 'cati' in e else 0.3; w=sm(ic_,ic_+0.8,poli(C)); z=z*(1-w)+(taban_z(e)-0.02)*w   # gecis duvarin kalinligi icinde kalir
+            ic_=0.0 if 'cati' in e else 0.3; m_=poli(C); f_=taban_z(e)-0.02; w=np.where(z>f_,sm(ic_-.38,ic_+.42,m_),sm(ic_,ic_+0.8,m_)); z=z*(1-w)+np.where(z>f_+.1,f_-.43*(1-sm(.55,1.25,m_)),f_)*w   # gecis duvarin kalinligi icinde kalir; sokaktan alcak evde duvar dibi biraz daha oyulur ki toprak tabanin ustune cikmasin
         # kapi yollarini yumusat
         for e in YJ:
             if e['tur']=='kapi' and e['evre']==dz: w=sm(-3.0,0.5,poli(e['yol'])); z=z*(1-w)+nd.gaussian_filter(z,3.4)*w
@@ -112,13 +112,17 @@ def yuzey(ad):
     for e in YJ:
         if e.get('profil') and e['evre']==ad: z=yolla(z,e['profil'])
     return karistir(z)
+def kuyu_ac(z,i,derin=3.9):
+    """kuyunun icini bosaltir: gecis bilezik duvarinin kalinligi icinde kalir"""
+    e=B[i]; w=sm(-.62,-.02,poli(e['ic'])); return np.minimum(z,z*(1-w)+(e['taban']-derin)*w)
 SIRA=['dogal','I','II','III','IV','V','VI','VIIa','VIIb','VIII','IX','1870']
 for ad in SIRA[1:]: S[ad]=yuzey(ad)
+S['VIIb']=kuyu_ac(S['VIIb'],'VIIb.kuyu.Bb')
 # birikim: genc evrenin zemini eskisinin altina inemez (kazi ve bilincli tesviye disinda) -> yalniz kucuk tutarsizliklari duzelt
 z=S['1870'].copy(); KAZI=[]
 for kz in ZJ['kazi']:
     d=poli(kz['alan']); q=np.array(kz['kot'],float); f=RBFInterpolator(q[:,:2],q[:,2],kernel='linear',neighbors=len(q)); t=f(np.c_[Rg.ravel(),Hg.ravel()]).reshape(Rg.shape); w=sm(-0.2,kz['kenar'],d); z=np.minimum(z,z*(1-w)+t*w); KAZI.append(w)
-S['bugun']=karistir(nd.gaussian_filter(z,0.7)); SIRA.append('bugun')
+S['bugun']=kuyu_ac(karistir(nd.gaussian_filter(z,0.7)),'VI.kuyu.Bb'); SIRA.append('bugun')
 A=np.stack([S[a] for a in SIRA]).astype(np.float32); KAY=20.0
 (A-KAY).astype(np.float16).tofile(CIK+'cekirdek.bin')
 (O).astype(np.float16).tofile(CIK+'orta.bin'); (U).astype(np.float16).tofile(CIK+'uzak.bin')

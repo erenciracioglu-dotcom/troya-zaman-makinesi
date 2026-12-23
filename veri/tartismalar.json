@@ -221,6 +221,140 @@
    }
   },
   {
+   "id": "viib_gelenler",
+   "soru": {
+    "tr": "VIIb’de yeni gelenler kimdi?",
+    "en": "Who were the newcomers of VIIb?"
+   },
+   "evre": [
+    "VIIb"
+   ],
+   "gorusler": [
+    {
+     "id": "balkan",
+     "ad": {
+      "tr": "Balkanlardan, Trakya’dan gelen topluluklar",
+      "en": "People from the Balkans and Thrace"
+     },
+     "tr": "Çark kullanmadan elde yapılmış, kabartma şeritli ve yumrulu kaplar bu dönemde ortaya çıkar ve Balkanlardakilere benzer. Duvar dibine dik taş koyma usulü de yenidir. Rose yeni gelenleri Trakyalı yerleşimciler sayar.",
+     "en": "Handmade pots, with raised bands and knobs, appear in this period and resemble those of the Balkans. Setting slabs on edge at the foot of a wall is new as well. Rose takes the newcomers for Thracian settlers.",
+     "k": [
+      [
+       "pavuk2014",
+       "s. 877"
+      ],
+      [
+       "rose2014k",
+       "s. 49"
+      ]
+     ]
+    },
+    {
+     "id": "eski",
+     "ad": {
+      "tr": "Eski halk kaldı, yanına yenileri geldi",
+      "en": "The old population stayed and others joined them"
+     },
+     "tr": "Blegen ilk evrede (VIIb1) hayatta kalanların evlerine hemen döndüğünü düşündü. Eski usul çark yapımı kaplar da kullanılmaya devam etti; değişim bir anda olmadı.",
+     "en": "Blegen thought that in the first stage (VIIb1) the survivors went straight back to their homes. Wheel-made pottery of the old kind also stayed in use; the change was not sudden.",
+     "k": [
+      [
+       "mylonas1964",
+       "s. 358"
+      ],
+      [
+       "pavuk2014",
+       "s. 877"
+      ]
+     ]
+    },
+    {
+     "id": "dorpfeld",
+     "ad": {
+      "tr": "Dörpfeld’in iki seçeneği",
+      "en": "Dörpfeld’s two possibilities"
+     },
+     "tr": "Dörpfeld iki olasılık saydı: ya erken Yunan çömleği kullanan insanlar ya da yumrulu kapları getiren yabancılar. Birini seçmedi.",
+     "en": "Dörpfeld named two possibilities: people who used early Greek pottery, or strangers who brought the knobbed ware. He did not choose between them.",
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 200"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Sahne taraf tutmaz: hem onarılan eski evler hem de dik taşlı yeni evler birlikte durur.",
+    "en": "The scene takes no side: mended old houses stand next to new ones with upright slabs."
+   }
+  },
+  {
+   "id": "viib_sonu",
+   "soru": {
+    "tr": "Troya VIIb nasıl bitti?",
+    "en": "How did Troy VIIb end?"
+   },
+   "evre": [
+    "VIIb"
+   ],
+   "gorusler": [
+    {
+     "id": "terk",
+     "ad": {
+      "tr": "Şiddetsiz, yavaş bir terk ediliş",
+      "en": "Abandoned, slowly and without violence"
+     },
+     "tr": "Dörpfeld şiddetli bir yıkım izi görmedi. Duvarlar öteki tabakalardan daha yüksek duruyordu, yanık izi yalnız yer yer vardı. Ona göre evler boşaldı, damları zamanla çöktü.",
+     "en": "Dörpfeld saw no trace of a violent destruction. The walls stood higher than in any other layer and there were burnt patches only here and there. He thought the houses were left and their roofs fell in with time.",
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 199"
+      ]
+     ]
+    },
+    {
+     "id": "deprem",
+     "ad": {
+      "tr": "MÖ 1050 dolaylarında yıkım, belki deprem",
+      "en": "Destroyed around 1050 BC, perhaps by an earthquake"
+     },
+     "tr": "Rose, VIIb2’nin sonunda neredeyse her yerde devrilmiş taş bulunduğunu yazar ve depremi olası görür. Evlerin çoğu ondan önce boşaltılmıştı.",
+     "en": "Rose writes that fallen stones lay almost everywhere at the end of VIIb2 and thinks an earthquake possible. Most of the houses had been cleared out beforehand.",
+     "k": [
+      [
+       "rose2014k",
+       "s. 45–46"
+      ]
+     ]
+    },
+    {
+     "id": "yangin",
+     "ad": {
+      "tr": "Yangın",
+      "en": "Fire"
+     },
+     "tr": "Riehl ve arkadaşları sonu bir yangına bağlar; aynı yıllarda iklimin de bozulduğunu ekler. Jablonka bu dönem içinde birden çok yangından söz eder.",
+     "en": "Riehl and colleagues connect the end with a fire and add that the climate worsened in the same years. Jablonka speaks of several fires within the period.",
+     "k": [
+      [
+       "riehl2014",
+       "s. 751"
+      ],
+      [
+       "jablonka2014a",
+       "s. 172"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Sahnede evler MÖ 1050 dolaylarında boş durumdayken çöker; sallantı ve yangın gösterilmez, çünkü hangisinin olduğu bilinmiyor.",
+    "en": "In the scene the houses fall in around 1050 BC when they are already empty; no shaking and no fire is shown, because it is not known which it was."
+   }
+  },
+  {
    "id": "homeros",
    "soru": {
     "tr": "Homeros'un Troya'sı hangisi?",

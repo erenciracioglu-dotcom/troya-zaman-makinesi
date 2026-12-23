@@ -56,7 +56,13 @@ Bunlar okunmadı ve hiçbir ölçü için kaynak gösterilmedi.
 
 ### Troya VIIb
 
-- **Troya VIIb evi 1 (tahmini); Troya VIIb evi 2 (tahmini); Troya VIIb evi 3 (tahmini) ve 13 kayıt daha** (gövde ve çatı): VIIb2 evlerinin çoğunun duvarları dağınık parçalar halinde; bu ev boşluğu doldurmak için kondu. (Dörpfeld 1902, s. 197–203)
+- **Kapı yolundaki kilerin küpleri; VII ο’nun küpleri; VII ξ’nin küpleri ve 2 kayıt daha** (küp kapakları): Ağızları örten yassı taşlar hayalidir; VI M’de taşla örtülü bulunan küpe benzetildi. (Dörpfeld 1902, s. 130, 319)
+- **Tepedeki ev (hayali)** (gövde ve çatı): Tepenin ortasını sonradan Yunanlar ve Romalılar düzledi. Dörpfeld köyün bütün tepeyi kapladığını söyler, ama buradaki tek tek evler hayalidir. (Dörpfeld 1902, s. 192, 198)
+- **Tepeye çıkan sokaklar** (yol güzergâhı): Tepenin ortası sonradan düzlendi; buradaki sokaklar hayalidir. (Dörpfeld 1902, s. 192, 198)
+- **Köyün dışındaki yollar** (yol güzergâhı): Dörpfeld güney kapısının yolunun VII. tabakada da kullanılmış olabileceğini yazar. Sur dışındaki yolların geçtiği yerler hayalidir. (Dörpfeld 1902, s. 133, 197)
+- **Avlularda ve sokaklarda günlük eşya** (günlük eşya): Bu dönemin evlerinden çanak çömlek ve küpler çıktı; tezgâh, fırın ve yığınları buradaki yerlerine biz koyduk. (Dörpfeld 1902, s. 194–198)
+- **Yumrulu kaplar** (günlük eşya): Elde yapılmış, karnı yumrulu kaplar ancak VIIb’nin ikinci evresinde ortaya çıkar. Kazılarda bulundular; bunların biçimi ve yeri ise hayalidir. (Pavúk – Schubert 2014, s. 877)
+- **Yıkık kulelerin içindeki moloz** (dolgu): Üst katları yıkılan kulelerin içinin toprak ve taşla dolduğu varsayıldı. Bunun ne kadar yükseldiği yazılmıyor. (Dörpfeld 1902, s. 139–141, 182)
 
 ### Troya VIII
 
@@ -101,7 +107,11 @@ Kaynakta sayı verilmediği için bunlar tahmindir; kartta mavi görünür.
 
 ### Troya VIIb
 
-- yükseklik: 2,8 m — Troya VIIb evi 1 (tahmini); Troya VIIb evi 2 (tahmini); Troya VIIb evi 3 (tahmini) ve 13 kayıt daha
+- yükseklik: 1,61–3,25 m — Doğudaki büyük ev; Kiler VII ε, yeniden kullanılan; Doğu kapısının yolunu kapatan odalar ve 61 kayıt daha
+- avlu: 1,55–1,6 m — Doğudaki büyük ev; VI F’nin batısındaki iki odalı ev; Yapı q’nun batısındaki ev ve 2 kayıt daha
+- kalınlık: 0,6–0,7 m — VI M’nin içine kurulan ev, batı, yeniden kullanılan; Çok odalı yeni ev (tahmin); Tepedeki ev (hayali)
+- korunan: 0,7 m — Çok odalı yeni ev (tahmin); Tepedeki ev (hayali)
+- döşeme plakasının boyu: 0,6 m — Güney kapısı geçidinin yükselen döşemesi
 
 ### Troya VIII
 
@@ -142,6 +152,9 @@ Bunlar için kaynak var; çelişki, belirsizlik ya da sadelik yüzünden çizilm
 
 - **VII τ duvarları** (Troya VIIa): Dörpfeld bu parçaların VIIa’ya ait olduğundan kendisi de kuşkulu. Batıdaki sokağın ortasında kalıyorlar. (Dörpfeld 1902, s. 190)
 - **Doğudaki açık salonların içindeki ara duvarlar** (Troya VIIa): Blegen’in planında var, Dörpfeld ise iz görmediğini açıkça yazar. Sahne Dörpfeld’i izliyor. (Mylonas 1964, Fig. 2; Dörpfeld 1902, s. 187)
-- **Doğu kapısı yolundaki ve h kulesinin dibindeki küçük odalar** (Troya VIIa): Blegen’in VIIa planında çizili. Dörpfeld bunları VIIb’ye verir; sahnede de orada gösterilecek. (Dörpfeld 1902, s. 195–197; Mylonas 1964, Fig. 2)
+- **Doğu kapısı yolundaki ve h kulesinin dibindeki küçük odalar** (Troya VIIa): Blegen’in VIIa planında çizili. Dörpfeld bunları VIIb’ye verir; sahnede de orada görünürler. (Dörpfeld 1902, s. 195–197; Mylonas 1964, Fig. 2)
 - **Üst üste iki ya da üç taban** (Troya VIIa): Üç evde bulundu; sahnede tek taban var. (Mylonas 1964, s. 356)
 - **Güney kapısının altındaki su kanalı** (Troya VI): Ölçüsü kayıtta duruyor, yolun altında kaldığı için çizilmedi. (Dörpfeld 1902, s. 132)
+- **Kuzeydoğu kulesinin önündeki kerpiç tabya** (Troya VI): Kaynak yalnız yerini söyler; biçimi ve yüksekliği okuyabildiğimiz yayında yok. (Jablonka – Pernicka 2009, s. 9–10)
+- **Kalenin batısındaki VIIb2 evlerinin gerçek planı** (Troya VIIb): Blegen kısmen kazdı; çizimi ulaşamadığımız Troy IV cildinde. Sahnedeki iki ev tahmindir. (Jablonka – Rose 2004, s. 619)
+- **VIIb3 (MÖ 1050’den sonrası)** (Troya VIIb): Yıkımdan sonra tepede az sayıda insan kaldı ya da geri döndü. Evleri üzerine okuyabildiğimiz bir plan yok; sahnede yerleşme bu tarihten sonra yavaşça ıssızlaşır. (Rose 2014, böl. 2, s. 45–49)

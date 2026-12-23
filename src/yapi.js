@@ -36,7 +36,7 @@ void main(){vec3 P=position,N=normal.xyz;vec4 k,e;float y;float c=canlandir(P,N,
   vP=P;vN=N;vD=aDoku;vA=vec2(aBil.y,y);vK=k;vE=e;vId=PNO;gl_Position=projectionMatrix*viewMatrix*vec4(P,1.);${ek||''}}`;
 const GIR=/* glsl */`in vec3 vP;centroid in vec3 vN;in vec4 vD;centroid in vec2 vA;flat in vec4 vK;flat in vec4 vE;flat in int vId;`;
 // evresi biten kalinti: sonraki donemlerde yalniz zeminin altinda kalir (ustu sokulmus ya da ortulmustur); kazilinca yine gorunur
-const GOMULU=ZEMIN+/* glsl */`bool gomulu(vec3 P){if(vK.x>.5||uYil<=vE.w||(vK.y>0.&&uYil>=vK.y)||max(abs(P.x),abs(P.z))>1200.)return false;return P.y>zeminH(P.xz)+mix(5.,.03,smoothstep(vE.w,vE.w+16.,uYil));}`;
+const GOMULU=ZEMIN+/* glsl */`bool gomulu(vec3 P){if(vK.x>.5||uYil<=vE.w||(vK.y>0.&&uYil>=vK.y)||max(abs(P.x),abs(P.z))>1200.)return false;return P.y>zeminH(P.xz)+mix(5.,-.07,smoothstep(vE.w,vE.w+16.,uYil));}`;
 export const FS_DOLU=ORTAK+GOK_LUT+ISIK+DOKU_GLSL+GIR+GOMULU+/* glsl */`
 layout(location=0) out vec4 o;uniform float uGri;uniform float uSecili;uniform vec3 uTon[38];
 mat3 tbn(vec3 N,vec3 p,vec2 u){vec3 a=dFdx(p),b=dFdy(p);vec2 c=dFdx(u),d=dFdy(u);vec3 e=cross(b,N),f=cross(N,a);vec3 t=e*c.x+f*d.x,s=e*c.y+f*d.y;float m=inversesqrt(max(max(dot(t,t),dot(s,s)),1e-12));return mat3(t*m,s*m,N);}
