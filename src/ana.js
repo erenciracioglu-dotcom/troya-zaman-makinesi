@@ -1,5 +1,5 @@
 // Troya Zaman Makinesi: ana dongu ve baglanti noktasi.
-import * as T from 'three';
+import * as T from '../varlik/kutuphane/three.module.js';
 import {yukle,sdk,yer} from './veri.js';
 import {Gok} from './gok.js';
 import {Arazi} from './arazi.js';
@@ -15,10 +15,10 @@ import {maskeKur,gurultuDoku} from './maske.js';
 import {t,iki,dil,dilKur,yilYaz} from './metin.js';
 const SOR=new URLSearchParams(location.search),kis=(x,a,b)=>Math.min(b,Math.max(a,x));
 let kayit={};try{kayit=JSON.parse(localStorage.getItem('troya')||'{}');}catch{}
-dilKur(SOR.get('dil')||kayit.dil||((navigator.language||'tr').startsWith('tr')?'tr':'en'));
+dilKur(SOR.get('dil')||kayit.dil||((navigator.language||'tr').startsWith('tr')||/Istanbul/.test(Intl.DateTimeFormat().resolvedOptions().timeZone||'')?'tr':'en'));
 const $=s=>document.querySelector(s);const yk=$('#yukle'),ykY=yk.querySelector('.yk2'),ykK=[...yk.querySelectorAll('.kt i')];
 const ilerle=(p,m)=>{ykK.forEach((e,i)=>e.classList.toggle('v',p*9>=i+.5));if(m)ykY.textContent=t(m);return new Promise(r=>setTimeout(r,0));};
-const D={yil:+(SOR.get('yil')||-1310),gun:+(SOR.get('gun')||158),saat:+(SOR.get('saat')||17.9),mod:'kus',kanit:false,kesit:false,karsi:null,asagi:'genis',kiyi:'kayan',kaliteSec:SOR.get('kalite')||kayit.kalite||'O',kalite:1,oynuyor:false};
+const D={yil:+(SOR.get('yil')||-1310),gun:+(SOR.get('gun')||158),saat:+(SOR.get('saat')||17.9),mod:'kus',kanit:false,kesit:false,karsi:null,asagi:'genis',kiyi:'kayan',kaliteSec:SOR.get('kalite')||kayit.kalite||'O',kalite:1,oynuyor:false,tersX:!!kayit.tersX,tersY:!!kayit.tersY};
 async function basla(){
   const tuval=$('#sahne');let rend;try{rend=new T.WebGLRenderer({canvas:tuval,antialias:false,alpha:false,depth:false,powerPreference:'high-performance',preserveDrawingBuffer:SOR.has('test')});}catch(e){return hata(t('webgl'));}
   rend.debug.checkShaderErrors=SOR.has('test');rend.debug.onShaderError=(gl,p,v,f)=>{const l=s=>gl.getShaderInfoLog(s);console.error('GOLGELENDIRICI',l(v),l(f),gl.getProgramInfoLog(p));(window.HATA=window.HATA||[]).push((l(v)||'')+(l(f)||''));};
@@ -40,15 +40,16 @@ async function basla(){
   const ui=new Arayuz($('#ara'),D,v,arazi,{
     evre:y=>v.evreler.find(e=>y>=e.bas&&y<e.son)||(y>=1870?v.evreler[v.evreler.length-1]:null),kesit,dil:a=>sakla({dil:a}),yil:(y,cek,dur)=>{D.oynuyor=false;D.karsi=D.karsi;if(dur)yilGit(y);else{gecisY=null;D.yil=y;}},oynat:()=>{D.oynuyor=!D.oynuyor;gecisY=null;if(D.oynuyor&&D.yil>2020)D.yil=-3000;},sec:()=>{yapilar.U.uSecili.value=-1;},
     gorus:(a,g)=>{if(a==='kiyi'){D.kiyi=g;arazi.gorus=g;}else if(a==='asagi_sehir'){D.asagi=g;yapilar.asagi=g;maskeCiz();hayat.asagi?.(g);}zorla=3;},
-    ayar:(k,d)=>{if(k==='saat'||k==='gun')D[k]=d;else if(k==='kIt')kesit.o.it=d;else if(k==='kAc')kesit.o.aci=d/57.2958;else if(k==='kalite'){sakla({kalite:d});const u=new URL(location.href);u.searchParams.set('kalite',d);u.searchParams.set('yil',Math.round(D.yil));location.href=u;}else if(k==='sol'||k==='sag'){D.karsi=[...D.karsi];D.karsi[k==='sol'?0:1]=d;}},
-    dugme:a=>dugme(a),cubuk:(x,y)=>{kam.cubuk[0]=x;kam.cubuk[1]=y;}});
+    ayar:(k,d)=>{if(k==='saat'||k==='gun')D[k]=d;else if(k==='kIt')kesit.o.it=d;else if(k==='kAc')kesit.o.aci=d/57.2958;else if(k==='tersX'||k==='tersY'){D[k]=d;sakla({[k]:d});tersKur();}else if(k==='kalite'){sakla({kalite:d});const u=new URL(location.href);u.searchParams.set('kalite',d);u.searchParams.set('yil',Math.round(D.yil));location.href=u;}else if(k==='sol'||k==='sag'){D.karsi=[...D.karsi];D.karsi[k==='sol'?0:1]=d;}},
+    dugme:a=>dugme(a),cubuk:(x,y)=>{kam.cubuk[0]=x;kam.cubuk[1]=y;},zipla:()=>kam.zipla()});
+  const tersKur=()=>{kam.ters[0]=D.tersX?-1:1;kam.ters[1]=D.tersY?-1:1;};tersKur();document.addEventListener('pointerlockchange',()=>document.body.classList.toggle('kilitli',document.pointerLockElement===tuval));
   D.modDegisti=m=>{D.mod=m;ui.ip(m);ui.guncelle();};D.dokundu=()=>{};
   let gecisY=null,zorla=2;function yilGit(y){const f=Math.abs(y-D.yil);gecisY={a:D.yil,b:y,t:0,s:kis(1.2+f/420,1.4,4.5)};}
   function dugme(a){if(a==='kus'||a==='uc'||a==='yuru')kam.modGec(a);else if(a==='kanit')kanitAc(!D.kanit);else if(a==='kesit'){D.kesit=!D.kesit;kesit.acik=D.kesit;if(D.kesit){kesit.yon=undefined;const b=kesit.o.aci;const n=[-Math.sin(b),Math.cos(b)],s=(kam.kam.position.x*n[0]+kam.kam.position.z*n[1])>0?1:-1;kam.modGec('kus',{hx:kesit.o.cx-10*n[0]*s,hz:kesit.o.cz,u:112,yaw:Math.atan2(n[0]*s,n[1]*s)+.20,pit:.085,fov:42});ui.pencere('kesit');}else ui.pen.hidden=true;zorla=2;}
     else if(a==='karsi'){D.karsi=D.karsi?null:[Math.round(D.yil),D.yil<100?180:-1310];ui.pen.hidden=true;if(D.karsi){D.karsi=[ustEvre(D.karsi[0]),D.karsi[1]];ui.pencere('karsi');}boyutla();}else if(a==='tartisma'){if(ui.cek.hidden)ui.tartisma();else ui.cek.hidden=true;}else ui.pencere(a);ui.guncelle();}
   const ustEvre=y=>(v.evreler.find(e=>y>=e.bas&&y<e.son)||v.evreler[3]).durak;
   let dalga=null;function kanitAc(a){D.kanit=a;const p=kam.mod==='kus'?[kam.k.hx,kam.k.hz]:[kam.p.x,kam.p.z];ort.uKanit.value.z=p[0];ort.uKanit.value.w=p[1];dalga={a,r:a?0:Math.max(260,kam.kam.userData.yuk*3),t:0};if(a){ort.uKanit.value.x=1;ort.uKanit.value.y=0;}ui.guncelle();}
-  addEventListener('keydown',e=>{if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)&&e.target.type!=='range')return;if(e.ctrlKey||e.metaKey||e.altKey)return;const k=e.key.toLowerCase();const m={1:'kus',2:'uc',3:'yuru',k:'kanit',x:'kesit',c:'karsi'}[k];if(m)dugme(m);else if(k==='o')ui.oyna.click();else if(k==='h')document.body.classList.toggle('gizli');else if((k==='arrowleft'||k==='arrowright')&&kam.mod==='kus'){const L=v.evreler;let i=L.findIndex(x=>D.yil>=x.bas&&D.yil<x.son);if(i<0)i=L.length-1;i=kis(i+(k==='arrowright'?1:-1),0,L.length-1);yilGit(L[i].durak);}else if(k==='escape'){ui.kapatKart();ui.pen.hidden=true;ui.cek.hidden=true;yapilar.U.uSecili.value=-1;}});
+  addEventListener('keydown',e=>{if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)&&e.target.type!=='range')return;if(e.ctrlKey||e.metaKey||e.altKey)return;const k=e.key.toLowerCase();const m={1:'kus',2:'uc',3:'yuru',k:'kanit',x:'kesit',c:'karsi'}[k];if(m)dugme(m);else if(k==='o')ui.oyna.click();else if(k==='h')document.body.classList.toggle('gizli');else if(k==='f')kam.kilit();else if((k==='arrowleft'||k==='arrowright')&&kam.mod==='kus'){const L=v.evreler;let i=L.findIndex(x=>D.yil>=x.bas&&D.yil<x.son);if(i<0)i=L.length-1;i=kis(i+(k==='arrowright'?1:-1),0,L.length-1);yilGit(L[i].durak);}else if(k==='escape'){ui.kapatKart();ui.pen.hidden=true;ui.cek.hidden=true;yapilar.U.uSecili.value=-1;}});
   // --- secim
   const secRT=new T.WebGLRenderTarget(1,1,{type:T.FloatType,format:T.RGBAFormat,minFilter:T.NearestFilter,magFilter:T.NearestFilter}),secB=new Float32Array(4);
   function isin(cx,cy){const r=tuval.getBoundingClientRect(),w=D.karsi?r.width/2:r.width,x0=D.karsi&&cx>r.width/2?r.width/2:0;const n=new T.Vector3((cx-x0)/w*2-1,1-(cy-r.top)/r.height*2,.5).unproject(kam.kam).sub(kam.kam.position).normalize();return n;}

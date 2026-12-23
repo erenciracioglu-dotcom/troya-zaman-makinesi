@@ -1,5 +1,5 @@
 // Insanlar, hayvanlar, kuslar, tekneler ve duman. Hepsi HAYALI; yollar ve otlaklar veri dosyasindan okunur.
-import * as T from 'three';
+import * as T from '../varlik/kutuphane/three.module.js';
 import {ORTAK,GOK_LUT,ISIK} from './glsl.js';
 import {Rast} from './uretec/yigin.js';
 import {yer,sdk,ikili,getir} from './veri.js';

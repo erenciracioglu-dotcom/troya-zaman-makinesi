@@ -1,5 +1,5 @@
 // Veri dosyasindaki butun yapilari sahneye kurar: parca tablosu, orgu yiginlari, malzemeler, secim, carpisma.
-import * as T from 'three';
+import * as T from '../varlik/kutuphane/three.module.js';
 import {GUVEN,yer} from './veri.js';
 import {ORTAK,GOK_LUT,ISIK,ZEMIN} from './glsl.js';
 import {DOKU_GLSL} from './arazi.js';
@@ -93,11 +93,11 @@ const SANAL={
 };
 export class Yapilar{
   constructor(v,ort,arazi,tanim,ilerle=()=>{}){
-    this.v=v;this.ort=ort;this.arazi=arazi;this.parcalar=[];this.kayitlar=[];this.engeller=[];this.dosemeler=[];this.hendekler=[];this.olculer={};this.asagi='genis';this.grup=new T.Group();this.camG=new T.Group();this.telG=new T.Group();this.tanim=tanim;
+    this.v=v;this.ort=ort;this.arazi=arazi;this.parcalar=[];this.kayitlar=[];this.engeller=[];this.dosemeler=[];this.kapilar=[];this.hendekler=[];this.olculer={};this.asagi='genis';this.grup=new T.Group();this.camG=new T.Group();this.telG=new T.Group();this.tanim=tanim;
     const L=v.yapilar;L.forEach((e,i)=>{e._i=i;e._p={};});this.evreIx=Object.fromEntries(v.evreler.map((e,i)=>[e.id,i]));this.durak=Object.fromEntries(v.evreler.map(e=>[e.id,e.durak]));
     const self=this;const y=new Map();const yer_=new Yerlesim(L,arazi);this.yerlesim=yer_;
     const kur=kal=>new Uretec({kalite:kal,yig:e=>{const c=self.merkezBul(e);const h=e._grup!==undefined?110:80,k=e.evre+'|'+Math.round(c[0]/h)+'|'+Math.round(c[1]/h)+(e._grup!==undefined?'|m'+e._grup:'');if(!y.has(k))y.set(k,{evre:e.evre,grup:e._grup||'',Y:[new Yigin(),new Yigin()]});return y.get(k).Y[kal];},mahalleYer:e=>yer_.bul(e),bosMu:(p,m)=>yer_.bos(p,m),pid:(e,k)=>self.pid(e,k),sanal:(e,k,g,ad)=>self.sanal(e,k,g,ad),zemin:(x,z)=>arazi.yukseklik(x,z),
-      kayit:kal?(e,o)=>{self.olculer[e.id]=o;if(o.tur==='ev')self.dosemeler.push({P:o.P,y:o.yt,e});else if(o.tur==='doseme')self.dosemeler.push({P:o.P,y:o.y,e});}:null,engel:kal?function(a,b,k,y0,yk,yh,pT,pU){self.engeller.push({a,b,k,y0,yk,yh,pT,pU,e:this.e});}:null,hendekEkle:kal?(P,w,z)=>self.hendekler.push({P,w,z}):()=>{}});
+      kayit:kal?(e,o)=>{self.olculer[e.id]=o;if(o.tur==='ev')self.dosemeler.push({P:o.P,y:o.yt,e});else if(o.tur==='doseme')self.dosemeler.push({P:o.P,y:o.y,e});}:null,engel:kal?function(a,b,k,y0,yk,yh,pT,pU){self.engeller.push({a,b,k,y0,yk,yh,pT,pU,e:this.e});}:null,kapiEkle:kal?k=>self.kapilar.push(k):null,hendekEkle:kal?(P,w,z)=>self.hendekler.push({P,w,z}):()=>{}});
     const ince=tanim.ince||['VI'];const U1=kur(1),U0=kur(0);let son=null;
     for(const e of L){if(e.evre!==son){arazi.zamanla(this.durak[e.evre]);son=e.evre;}try{if(ince.includes(e.evre))U1.uret(e);else{U0.kayit=U1.kayit;U0.engel=U1.engel;U0.hendekEkle=U1.hendekEkle;}U0.uret(e);U0.kayit=null;U0.engel=null;U0.hendekEkle=()=>{};}catch(h){console.error('yapi',e.id,h);this.hata=(this.hata||[]).concat([e.id+': '+h.message]);}}
     for(const e of L)if(e.tur==='sur'||e.tur==='kule')this.surEngel(e);

@@ -1,5 +1,5 @@
 // Zemin maskeleri ve gurultu dokusu. Yol, ev ve sur cizgileri veri dosyasindan tuvale cizilir.
-import * as T from 'three';
+import * as T from '../varlik/kutuphane/three.module.js';
 import {yer} from './veri.js';
 import {kose,kalePoli} from './uretec/yerlesim.js';
 export function gurultuDoku(){

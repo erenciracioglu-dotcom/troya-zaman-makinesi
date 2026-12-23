@@ -1,5 +1,5 @@
 // Gokyuzu: tek sacilimli atmosfer (Rayleigh + Mie + ozon). Isik, sis ve gok kubbe ayni hesaptan gelir.
-import * as T from 'three';
+import * as T from '../varlik/kutuphane/three.module.js';
 import {ORTAK,GOK_LUT} from './glsl.js';
 const ENLEM=39.9575*Math.PI/180;
 // COK: coklu sacilim payi, AK: aklastirma. MIE=8 -> dusey aerosol kalinligi ~0,04. Olcut: yayinik/dogrudan yatay aydinlik, gunes 32 derecede ~0,25.

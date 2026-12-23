@@ -1,0 +1,10 @@
+// Yuruyus denetimleri: bakis yonu, ters cevirme, ziplama, fare kilidi. Kullanim: node test/denetim.mjs
+import {ac,BU} from './ac.mjs';import path from 'node:path';
+const {p,kapat}=await ac({canli:true,kalite:1,boy:'1280x720'});let hata=0;const bak=(ad,ok,ek='')=>{if(!ok)hata++;console.log((ok?'tamam ':'HATA  ')+ad,ek);};const bekle=ms=>new Promise(r=>setTimeout(r,ms));
+await p.keyboard.press('3');await bekle(3200);const poz=()=>p.evaluate('({yaw:TROYA.kam.yaw,pit:TROYA.kam.pit,y:TROYA.kam.ayak,mod:TROYA.kam.mod,ucuk:TROYA.kam.ucuk})');
+const surukle=async(dx,dy)=>{await p.mouse.move(640,300);await p.mouse.down();await p.mouse.move(640+dx,300+dy,{steps:6});await p.mouse.up();await bekle(120);};
+let a=await poz();bak('yuruyus acildi',a.mod==='yuru');await surukle(120,0);let b=await poz();bak('saga surukle: saga bakar',b.yaw<a.yaw-.1,(b.yaw-a.yaw).toFixed(2));await surukle(0,-90);let c=await poz();bak('yukari surukle: yukari bakar',c.pit>b.pit+.1,(c.pit-b.pit).toFixed(2));await surukle(-120,90);
+await p.evaluate("TROYA.dugme('isik')");await p.click('[data-b=tersX]');await p.click('[data-b=tersY]');a=await poz();await surukle(120,-90);b=await poz();bak('ters cevrilince sola ve asagi',b.yaw>a.yaw+.1&&b.pit<a.pit-.1);await p.screenshot({path:path.join(BU,'cikti','denetim.jpg'),type:'jpeg',quality:86});await p.click('[data-b=tersX]');await p.click('[data-b=tersY]');await p.evaluate("TROYA.ui.pen.hidden=true");
+await p.evaluate("TROYA.kam.pit=0");await bekle(300);a=await poz();await p.keyboard.down('Space');let en=0;for(let i=0;i<14;i++){await bekle(45);en=Math.max(en,(await poz()).y-a.y);}await p.keyboard.up('Space');await bekle(900);b=await poz();bak('ziplama',en>.6&&Math.abs(b.y-a.y)<.1,'en cok '+en.toFixed(2)+' m');
+await p.keyboard.press('f');await bekle(500);const k=await p.evaluate('document.pointerLockElement!==null');bak('F fareyi kilitler',k);if(k){await p.keyboard.press('f');await bekle(300);bak('F birakir',await p.evaluate('document.pointerLockElement===null'));}
+const h=await p.evaluate('(window.HATA||[]).join().slice(0,300)');bak('sayfa hatasi yok',!h,h);await kapat();process.exitCode=hata?1:0;

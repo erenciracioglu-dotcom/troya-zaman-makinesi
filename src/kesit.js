@@ -1,5 +1,5 @@
 // Kesit yuzu: dusey duzlemde her noktanin hangi katmana dustugunu yuzeylerden hesaplar.
-import * as T from 'three';
+import * as T from '../varlik/kutuphane/three.module.js';
 import {ORTAK,GOK_LUT,ISIK,ZEMIN} from './glsl.js';
 import {DOKU_GLSL} from './arazi.js';
 export const KATMAN_RENK=[[.44,.375,.275],[.255,.205,.155],[.46,.285,.205],[.53,.455,.325],[.395,.325,.225],[.565,.495,.355],[.645,.605,.495],[.325,.225,.170],[.475,.395,.280],[.575,.525,.420],[.715,.690,.620]];

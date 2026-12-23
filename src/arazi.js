@@ -1,5 +1,5 @@
 // Arazi, ova ve deniz tek agda: yukseklik kopruleri GLSL'de ve islemcide ayni formulle hesaplanir.
-import * as T from 'three';
+import * as T from '../varlik/kutuphane/three.module.js';
 import {ORTAK,GOK_LUT,ISIK,ZEMIN,YERORTU,ZEMIN_HAM,ORTU_HAM} from './glsl.js';
 export const DOKU_GLSL=/* glsl */`
 #ifndef KALITE

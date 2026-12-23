@@ -1,5 +1,5 @@
 // Uc kademeli golge haritasi, tek derinlik atlasinda yan yana. Yalniz degisen kademeler yeniden cizilir.
-import * as T from 'three';
+import * as T from '../varlik/kutuphane/three.module.js';
 export class Golge{
   constructor(rend,ort,boy,uzak=[34,130,620]){
     this.rend=rend;this.ort=ort;this.boy=boy;this.uzak=uzak;const d=new T.DepthTexture(boy*3,boy,T.UnsignedIntType);d.compareFunction=T.LessEqualCompare;d.minFilter=d.magFilter=T.LinearFilter;

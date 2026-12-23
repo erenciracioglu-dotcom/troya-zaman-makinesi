@@ -1,5 +1,5 @@
 // Doku dizileri: her katman uc JPG'den (renk; normal+puruz; yukseklik+ao) ekran kartinda birlestirilir.
-import * as T from 'three';
+import * as T from '../varlik/kutuphane/three.module.js';
 import {getir} from './veri.js';
 export const KATMAN_SAY=24;
 export function dokuYerTut(){const m=(r)=>{const d=new Uint8Array(4*KATMAN_SAY);for(let i=0;i<KATMAN_SAY;i++)d.set(r,i*4);const t=new T.DataArrayTexture(d,1,1,KATMAN_SAY);t.format=T.RGBAFormat;t.wrapS=t.wrapT=T.RepeatWrapping;t.needsUpdate=true;return t;};return {uDokuA:{value:m([128,120,105,128])},uDokuB:{value:m([128,128,235,255])}};}

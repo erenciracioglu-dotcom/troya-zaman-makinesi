@@ -1,5 +1,5 @@
 // Ot ve ekin: kamera cevresinde donen iki halka. Her tutamin yeri, turu ve rengi zemin ortusunden islemcide hesaplanir.
-import * as T from 'three';
+import * as T from '../varlik/kutuphane/three.module.js';
 import {ORTAK,GOK_LUT,ISIK} from './glsl.js';
 import {rast2} from './ortu.js';
 import {yer} from './veri.js';

@@ -1,5 +1,5 @@
 // Son islem: yari cozunurlukte ortam golgelemesi, isik tasmasi, gun huzmesi, ton egrisi, renk.
-import * as T from 'three';
+import * as T from '../varlik/kutuphane/three.module.js';
 const VS='out vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}';
 const BAS='precision highp float;precision highp sampler2D;in vec2 v;layout(location=0) out vec4 o;';
 export class Son{

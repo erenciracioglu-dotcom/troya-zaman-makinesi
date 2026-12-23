@@ -1,5 +1,5 @@
 // Geometri biriktirici. Kose basina: konum, normal, doku (u,v,katman,ton), dondurme merkezi + sira, parca bilgisi.
-import * as T from 'three';
+import * as T from '../../varlik/kutuphane/three.module.js';
 export class Rast{constructor(s){this.s=(typeof s==='string'?[...s].reduce((a,c)=>Math.imul(a^c.charCodeAt(0),16777619)>>>0,2166136261):s)>>>0||1;}
   r(){let t=this.s+=0x6D2B79F5;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296;}
   a(a,b){return a+(b-a)*this.r();} s_(){return this.r()*2-1;} sec(L){return L[Math.floor(this.r()*L.length)];}}

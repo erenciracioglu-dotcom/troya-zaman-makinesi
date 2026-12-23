@@ -1,5 +1,5 @@
 // Yasam belirtileri: bitki, ot, duman, tekne, hayvan, insan.
-import * as T from 'three';
+import * as T from '../varlik/kutuphane/three.module.js';
 import {Bitki} from './bitki.js';
 import {Cim} from './cim.js';
 import {Canli} from './canli.js';

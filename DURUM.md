@@ -16,6 +16,8 @@ Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere s
 6. **Testler.**
    - `node test/olcu.mjs`: sahnedeki ölçüleri veri dosyasıyla karşılaştırır. 315 kayıt, 1195 ölçüm, hepsi tutuyor; havada duran duvar yok.
    - `node test/tikla.mjs`: 27 canlı ve zemin türünü ekranda tıklar, kartını denetler. Yapı parçalarının kaynağını da sayar.
+   - `node test/kapi.mjs`: 965 evin kapısına yürüyüp içeri girmeyi dener; 950'si geçiliyor.
+   - `node test/denetim.mjs`: bakış yönü, ters çevirme, zıplama ve fare kilidini gerçek sayfada dener.
    - `node test/hiz.mjs`: kare hızını ölçer. Sonuçlar `test/sonuc/hiz.json`.
    - `node test/oynat.mjs`: zamanı baştan sona oynatır, takılan kareleri yazar.
    - `python araclar/atif_denetle.py`: KANITLI ölçüleri Dörpfeld'in sayfa metninde arar.
@@ -54,6 +56,9 @@ Troya VI'nın altı sabit görüntüsünde, sayfa kullanıcıdaki gibi çalış�
 
 ## Alınan kararlar
 
+- Yürüyüşte bakış fareyi izler: sağa sürükleyince sağa, yukarı sürükleyince yukarı bakılır. İki yön de "Işık ve ayarlar" penceresinden ters çevrilebilir (23 Aralık 2026, istek üzerine).
+- Eşiği yüksek kapıların önünde taş basamak var; basamaklar hayalidir.
+- Yeri bilinmeyen kapılar, dışarıdaki zemine en yakın kenara konur.
 - Koordinat ve kotlar Dörpfeld / SDK87 sistemindedir. Dörpfeld kotları ulusal kotlardan yaklaşık 0,59 m düşüktür (Messmer 2014, s. 415).
 - Yapılar tek tek çizilmez, `veri/yapilar.json` dosyasından üretilir. Bir ölçü düzelince sahne de düzelir.
 - Surun üst duvarı önce kerpiçti, sonra taşla yenilendi (Dörpfeld 1902, s. 111, 124–125); sahne son hâlini gösterir. Yüksekliği ÇIKARIM: Dörpfeld "en az 4–5 m" der, 4,5 m alındı. Mazgal dişi yapılmadı, çünkü kazıda bulunmadı.
