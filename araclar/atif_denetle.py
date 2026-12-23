@@ -1,9 +1,9 @@
 # Olcu atiflarini sayfa metniyle karsilastirir.
-# Kullanim: python3 araclar/atif_denetle.py <proje> <dorpfeld sayfa metni json> [evre]
+# Kullanim: python3 araclar/atif_denetle.py <proje> <dorpfeld sayfa metni json> [evre] [kaynak=sayfa metni json ...]
 # Her KANITLI olcu icin: atif verilen sayfa araliginda o sayi geciyor mu? Levhadan (plandan) olculenler ayri sayilir.
 # Taramanin bozdugu sayilar ve aralik ortalari atif_gozle.json'da gerekcesiyle durur.
 import json,re,sys
-pr,sj=sys.argv[1:3];evre=sys.argv[3] if len(sys.argv)>3 else None
+EK=dict(a.split('=',1) for a in sys.argv[1:] if '=' in a);AR=[a for a in sys.argv[1:] if '=' not in a];pr,sj=AR[:2];evre=AR[2] if len(AR)>2 else None
 L=json.load(open(pr+'/veri/yapilar.json',encoding='utf-8'))['yapilar']
 S={};son=0
 for s in json.load(open(sj,encoding='utf-8')):  # sayfa numarasi okunamamis yapraklar siradan tamamlanir; levha arkalari atlanir
@@ -35,15 +35,16 @@ def var(d,t):
 import fnmatch,os
 G=json.load(open(os.path.dirname(os.path.abspath(__file__))+'/atif_gozle.json',encoding='utf-8'));goz=lambda k:any(fnmatch.fnmatchcase(k,a) for a in G)
 n=dict(metin=0,gozle=0,plan=0,yok=0,baska=0);Y=[]
+KM={'dorpfeld1902':S};KM.update({k:{int(s['sayfa']):s['metin'] for s in json.load(open(f,encoding='utf-8'))} for k,f in EK.items()})
 for e in L:
     if evre and e['evre']!=evre:continue
     for ad,o in (e.get('olcu') or {}).items():
         if not isinstance(o,dict) or o.get('g','KANITLI')!='KANITLI':continue
-        if o.get('k')!='dorpfeld1902':n['baska']+=1;continue
-        ss=sayfalar(o.get('y'));t=' '.join(duz(S.get(p,'')) for p in ss);d=o.get('d')
+        if o.get('k') not in KM:n['baska']+=1;continue
+        ss=sayfalar(o.get('y'));t=' '.join(duz(KM[o['k']].get(p,'')) for p in ss);d=o.get('d')
         if var(d,t):n['metin']+=1
         elif goz(e['id']+'.'+ad):n['gozle']+=1
-        elif 'evha' in (o.get('y') or '') or 'Taf' in (o.get('y') or '') or o.get('plan'):n['plan']+=1
+        elif 'evha' in (o.get('y') or '') or 'Taf' in (o.get('y') or '') or 'Plan' in (o.get('y') or '') or o.get('plan'):n['plan']+=1
         else:n['yok']+=1;Y.append((e['id'],ad,d,o.get('b'),o.get('y'),(o.get('not') or o.get('tr') or '')[:90]))
 print(n)
 for y in Y:print(*y,sep=' | ')

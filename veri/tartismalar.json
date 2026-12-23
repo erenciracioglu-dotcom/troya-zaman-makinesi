@@ -1,6 +1,98 @@
 {
  "tartismalar": [
   {
+   "id": "ii_sonu",
+   "soru": {
+    "tr": "Troya II ne zaman bitti?",
+    "en": "When did Troy II end?"
+   },
+   "evre": [
+    "II"
+   ],
+   "gorusler": [
+    {
+     "id": "erken",
+     "ad": {
+      "tr": "MÖ 2350 dolaylarında",
+      "en": "Around 2350 BC"
+     },
+     "tr": "Blum ve arkadaşları dönemi MÖ 2500 ile 2350 arasına koyar. Sahnedeki takvim bu görüşü izliyor.",
+     "en": "Blum and colleagues place the period between 2500 and 2350 BC. The calendar in this scene follows them.",
+     "k": [
+      [
+       "blum2014",
+       "s. 789"
+      ]
+     ]
+    },
+    {
+     "id": "gec",
+     "ad": {
+      "tr": "MÖ 2300–2250 dolaylarında",
+      "en": "Around 2300–2250 BC"
+     },
+     "tr": "Ünlüsoy yanmış tahıllardan alınan ölçümlere dayanarak sonu elli ile yüz yıl daha geç sayar. Troya III’ün bitişini de 2200 dolaylarına indirir.",
+     "en": "Going by measurements on burnt grain, Ünlüsoy puts the end fifty to a hundred years later, and the end of Troy III around 2200.",
+     "k": [
+      [
+       "unlusoy2010",
+       "s. 177–178, 213"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Bütün kaynaklar sonun büyük bir yangın olduğunda birleşir. Alt bölümlerin yılları tahmindir.",
+    "en": "All sources agree that the end was a great fire. The years of the sub-phases are guesses."
+   }
+  },
+  {
+   "id": "ii_kuzey",
+   "soru": {
+    "tr": "Kuzeydeki sur nereden geçiyordu?",
+    "en": "Where did the north wall run?"
+   },
+   "evre": [
+    "II"
+   ],
+   "gorusler": [
+    {
+     "id": "dorpfeld",
+     "ad": {
+      "tr": "Yamacın dışında, 10 m kuzeyde",
+      "en": "Further out, 10 m to the north"
+     },
+     "tr": "Dörpfeld kuzeyde surun hiçbir parçasını bulamadı; kaybolan kısmı yamacın kenarından geçen kesik bir çizgiyle tamamladı.",
+     "en": "Dörpfeld found no piece of the wall on the north; he completed the lost part with a dashed line along the edge of the slope.",
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 79; Levha IV"
+      ]
+     ]
+    },
+    {
+     "id": "easton",
+     "ad": {
+      "tr": "10 m güneyde",
+      "en": "10 m to the south"
+     },
+     "tr": "Easton, Schliemann’ın söktüğü bir duvarı notlarından yeniden kurdu ve hattı 10 m güneye aldı: tepenin dik yamacı daha kuzeyine izin vermiyordu.",
+     "en": "Easton worked out from Schliemann’s notes a wall that had been dug away and moved the line 10 m south: the steep slope left no room further out.",
+     "k": [
+      [
+       "unlusoy2010",
+       "s. 131"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Sahnede Easton’ın hattı kullanıldı, çünkü gerçek yükseklik verisine o uyuyor.",
+    "en": "The scene uses Easton’s line, because it fits the real elevation data."
+   }
+  },
+  {
    "id": "asagi_sehir",
    "soru": {
     "tr": "Aşağı şehir ne kadar büyüktü?",

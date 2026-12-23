@@ -36,7 +36,7 @@ void main(){vec3 P=position,N=normal.xyz;vec4 k,e;float y;float c=canlandir(P,N,
   vP=P;vN=N;vD=aDoku;vA=vec2(aBil.y,y);vK=k;vE=e;vId=PNO;gl_Position=projectionMatrix*viewMatrix*vec4(P,1.);${ek||''}}`;
 const GIR=/* glsl */`in vec3 vP;centroid in vec3 vN;in vec4 vD;centroid in vec2 vA;flat in vec4 vK;flat in vec4 vE;flat in int vId;`;
 // evresi biten kalinti: sonraki donemlerde yalniz zeminin altinda kalir (ustu sokulmus ya da ortulmustur); kazilinca yine gorunur
-const GOMULU=ZEMIN+/* glsl */`bool gomulu(vec3 P){if(vK.x>.5||uYil<=vE.w||(vK.y>0.&&uYil>=vK.y)||max(abs(P.x),abs(P.z))>1200.)return false;return P.y>zeminH(P.xz)+mix(5.,-.07,smoothstep(vE.w,vE.w+16.,uYil));}`;
+const GOMULU=ZEMIN+/* glsl */`bool gomulu(vec3 P){if(vK.x>.5||uYil<=vE.w||(vK.y>0.&&uYil>=vK.y)||max(abs(P.x),abs(P.z))>1200.)return false;float sr=abs(fract(vE.w)-.25)<.02?3.:16.;return P.y>zeminH(P.xz)+mix(5.,-.07,smoothstep(vE.w,vE.w+sr,uYil));} /* yilin kesri ,25 ise kalinti 16 yerine 3 yilda gomulur */`;
 export const FS_DOLU=ORTAK+GOK_LUT+ISIK+DOKU_GLSL+GIR+GOMULU+/* glsl */`
 layout(location=0) out vec4 o;uniform float uGri;uniform float uSecili;uniform vec3 uTon[38];
 mat3 tbn(vec3 N,vec3 p,vec2 u){vec3 a=dFdx(p),b=dFdy(p);vec2 c=dFdx(u),d=dFdy(u);vec3 e=cross(b,N),f=cross(N,a);vec3 t=e*c.x+f*d.x,s=e*c.y+f*d.y;float m=inversesqrt(max(max(dot(t,t),dot(s,s)),1e-12));return mat3(t*m,s*m,N);}
@@ -50,14 +50,14 @@ void main(){
   if(!gl_FrontFacing&&uKesit.w>-1e8){vec3 c=(L==4||L==2||L==3)?vec3(.185,.105,.060):(L==6||L==8?vec3(.12,.075,.045):vec3(.165,.145,.120));float cz=smoothstep(.40,.60,abs(fract((vP.x+vP.z+vP.y*1.6)*1.7)-.5)*2.);vec4 a=vec4(c*(.80+.45*cz)*(ortam(vec3(0,1,0))*.8+uGunesR*.10),.8);o=vec4(sis(a.rgb,vP),a.a);return;}
   if(!gl_FrontFacing)N=-N;eksenBul(cross(dFdx(vP),dFdy(vP)));
   if(L==36){float q=vD.x*62.,c=floor(q),h=fract(sin(c*12.9898)*43758.5453),f=abs(fract(q)-.5)*2.,b=.16+.84*h*h;if(ur<34.){if(vD.y>b||f>mix(1.05,.30,vD.y/b))discard;}else if(vD.y>.42)discard;}
-  vec3 rk;float ru=.92,ao=clamp(vA.x,.03,1.);float ton=clamp(vD.w,-1.2,1.2);
+  bool siv2=L==2||L==3;vec3 rk;float ru=.92,ao=clamp(vA.x,.03,1.);float icy=step(2.,vD.w),ton=clamp(vD.w-4.*icy,-1.2,1.2);/* ic yuz: ton+4 */
   if(uGri>.5){rk=vK.x<.5?vec3(.50,.47,.42):(vK.x<1.5?vec3(.38,.42,.46):vec3(.46,.40,.46));}
   else{
     float yak=smoothstep(260.,90.,ur);vec2 u=vD.xy;float g1=vg3(vP*.55),g2=vg3(vP*2.3+9.),bb=vg3(vP*.13+3.);bool siv=L==2||L==3;Dk d;if(siv||Lt==7)d=dkSon(u,float(Lt),vg3(vP*.21+2.));else d=dkOku(u,float(Lt));
     if(L==2||L==3){ // siva: dokulen yerlerde kerpic gorunur, yagmur izi, alt kenarda camur
       if(L==3){Dk s2=dkOku(u*.93+.31,2.);d=dkKar(d,s2,smoothstep(.34,.56,vg3(vP*.75+31.)),.22);}
-      float dk=smoothstep(.735,.80,vg3(vP*.46+17.)*.60+vg3(vP*1.35+5.)*.30+g2*.16+(bb-.5)*.42+.12*(1.-ao));if(dk>.002){Dk kp=dkOku(u*1.02+.13,4.);d=dkKar(d,kp,dk*yak+dk*(1.-yak)*.9,.12);}
-      float iz=smoothstep(.52,.80,vg2(vec2((vP.x+vP.z)*2.6,vP.y*.22)));d.r*=1.-.20*iz;d.r*=mix(vec3(1.),vec3(.86,.78,.68),smoothstep(.5,.9,g1)*.55);}
+      float dk=smoothstep(.735,.80,vg3(vP*.46+17.)*.60+vg3(vP*1.35+5.)*.30+g2*.16+(bb-.5)*.42+.12*(1.-ao));dk*=1.-.75*icy;if(dk>.002){Dk kp=dkOku(u*1.02+.13,4.);d=dkKar(d,kp,dk*yak+dk*(1.-yak)*.9,.12);}
+      float iz=smoothstep(.52,.80,vg2(vec2((vP.x+vP.z)*2.6,vP.y*.22)))*(1.-icy);d.r*=1.-.20*iz;d.r*=mix(vec3(1.),vec3(.86,.78,.68),smoothstep(.5,.9,g1)*.55);}
     if(L==0||L==1||L==16){ // kirectasi: likenler ve pas lekesi
       d.r=mix(d.r,L==16?d.r:vec3(.385,.350,.288),.24);float li=smoothstep(.62,.80,g2*.6+g1*.5);d.r=mix(d.r,d.r*vec3(.70,.69,.62),li*.65);d.r=mix(d.r,d.r*vec3(1.10,.93,.70),smoothstep(.55,.85,bb)*.55);}
     if(L==5){d.r*=mix(vec3(1.),vec3(.92,.84,.72),smoothstep(.4,.8,g1)*.6);}
@@ -67,7 +67,10 @@ void main(){
     if(yak>.01){mat3 M=tbn(N,vP,u);vec3 n=d.n;n.xy*=L==0||L==1?1.25:1.;N=normalize(mix(N,M*normalize(n),yak));}
   }
   if(ki>.5){float l=dot(rk,vec3(.30,.55,.15));rk=mix(vec3(l),rk,.22)*vec3(1.05,1.01,.94)*1.30+.045;} // kanit modunda kanitli parca: soluk tas rengi
-  if(vA.y>.01){float g=vg3(vP*.8+3.);rk=mix(rk,rk*vec3(.20,.17,.15),vA.y*smoothstep(.2,.6,g));}
+  if(vA.y>.01){ // yanik: is karasi ile kizarmis kerpic, yumusak gecisli ve ince taneli
+    float g=fg3(vP*.42+3.),h=vg3(vP*2.6+7.),k=vg3(vP*8.5+1.),s=vA.y*smoothstep(.16,.66,g*.62+h*.30+k*.08);float l=dot(rk,vec3(.30,.55,.15));
+    vec3 is=rk*mix(vec3(.20,.175,.155),vec3(.40,.34,.29),k*.6+h*.4),kz=(siv2||L==4||Lt==7)?vec3(l)*mix(vec3(1.12,.60,.38),vec3(1.30,.80,.55),k):is*1.15;
+    rk=mix(rk,mix(is,kz,smoothstep(.40,.68,vg3(vP*.33+11.)*.55+h*.30+k*.15)*.8),s);}
   float gl=golge(vP,normalize(vN)*(gl_FrontFacing?1.:-1.));
   vec4 c=aydinlat(vP,N,rk,ru,ao,gl);
   if(L==19&&vD.w<-.95){float ge=smoothstep(.03,-.10,uGunes.y),r=fract(sin(float(vId)*12.9898)*43758.5453);if(ge>0.&&r<.5)c.rgb+=vec3(1.,.47,.15)*uSH[0].g*ge*(9.+14.*r)*(.86+.09*sin(uSaniye*(5.+r*9.)+r*40.)+.05*sin(uSaniye*17.3+r*90.));} // karanlikta kimi pencerelerde ocak isigi
@@ -101,12 +104,12 @@ const SANAL={
 export class Yapilar{
   constructor(v,ort,arazi,tanim){
     this.v=v;this.ort=ort;this.arazi=arazi;this.parcalar=[];this.engeller=[];this.dosemeler=[];this.kapilar=[];this.hendekler=[];this.olculer={};this.asagi='genis';this.grup=new T.Group();this.camG=new T.Group();this.telG=new T.Group();this.tanim=tanim;
-    const L=v.yapilar;L.forEach((e,i)=>{e._i=i;e._p={};});varyantKur(L);this.evreIx=Object.fromEntries(v.evreler.map((e,i)=>[e.id,i]));this.durak=Object.fromEntries(v.evreler.map(e=>[e.id,e.durak]));
+    const L=v.yapilar;L.forEach((e,i)=>{e._i=i;e._p={};});varyantKur(L);this.evreIx=Object.fromEntries(v.evreler.map((e,i)=>[e.id,i]));this.durak=Object.fromEntries([...v.evreler,...(v.altevreler||[])].map(e=>[e.id,e.durak]));
     const self=this,yer_=new Yerlesim(L,arazi,v.evreler);this.yerlesim=yer_;this.cevre=new Cevre(v,yer_);
     // kaba kat: butun evreler, sayfa acilirken. Ince kat evre evre, arka plandaki iscide uretilir (isci.js)
     const {U,y}=uretici({kalite:0,yerlesim:yer_,arazi,pid:(e,k)=>self.pid(e,k),sanal:(e,k,g,ad)=>self.sanal(e,k,g,ad),ek:{kayit(e,o){self.olculer[e.id]=o;if(o.tur==='ev')self.dosemeler.push({P:o.P,y:o.yt,e});else if(o.tur==='doseme')self.dosemeler.push({P:o.P,y:o.y,e});},engel(a,b,k,y0,yk,yh,pT,pU){self.engeller.push({a,b,k,y0,yk,yh,pT,pU,e:this.e});},kapiEkle:k=>self.kapilar.push(k),hendekEkle:(P,w,z)=>self.hendekler.push({P,w,z})}});
-    let son=null;for(const e of L){if(e.evre!==son){arazi.zamanla(this.durak[e.evre]);son=e.evre;}try{U.uret(e);}catch(h){console.error('yapi',e.id,h);this.hata=(this.hata||[]).concat([e.id+': '+h.message]);}}
-    for(const e of L)if(e.tur==='sur'||e.tur==='kule')this.surEngel(e);
+    let son=null;for(const e of L){const dl=e.dilim||e.evre;if(dl!==son){arazi.zamanla(this.durak[dl]);son=dl;}try{U.uret(e);}catch(h){console.error('yapi',e.id,h);this.hata=(this.hata||[]).concat([e.id+': '+h.message]);}}
+    for(const e of L)if(e.tur==='sur'||e.tur==='kule'||e.tur==='kule_basit'&&this.olculer[e.id])this.surEngel(e);
     this.tablo();this.malzeme();this.parca=[];this.ucgen=0;
     for(const [k,o] of y){const P=paketle(o.Y,id=>this.parcalar[id].g==='KANITLI');for(const q of P)this.kaba(k,o,q);const l=o.Y.cizgiGeo();if(l)this.tel(this.bul(k,false)||this.bosParca(k,o,P[0]),l);}
     this.ince={};this.kuyruk=[];if(tanim.ince){const C={v,arazi,yerlesim:yer_,durak:this.durak,guven:this.parcalar.map(p=>p.g)};for(const evre of tanim.ince){const o=inceUret(C,evre,this.parcalar.length);this.inceGeldi(o);this.hata=(this.hata||[]).concat(o.hata);}while(this.kuyruk.length)this.tak(this.kuyruk.shift());}
@@ -141,8 +144,8 @@ export class Yapilar{
   // kaydi olmayan ek parcalar: aciklama ve kaynak asagidaki sozlukten, o da yoksa kaydin kendi parcasindan gelir
   sanal(e,k,g,ad){if(e._p[k]!==undefined)return e._p[k];const i=this.parcalar.length,s=SANAL[k],o=Object.values((e._sahip||e).parca||{}).find(q=>q.k)||{};this.parcalar.push({e:e._sahip||e,k,g,q:{g,tr:s?s.tr:ad.tr,en:s?s.en:ad.en,k:s?.k||o.k,y:s?.k?s.y:o.y},sanal:true});e._p[k]=i;return i;}
   surEngel(e){const o=this.olculer[e.id];if(!o)return;const ev=e;if(o.tur==='sur'){for(let i=0;i<o.P.length-1;i++){const p=[(o.P[i][0]+o.I[i][0])/2,(o.P[i][1]+o.I[i][1])/2],q=[(o.P[i+1][0]+o.I[i+1][0])/2,(o.P[i+1][1]+o.I[i+1][1])/2];const k=Math.hypot(o.P[i][0]-o.I[i][0],o.P[i][1]-o.I[i][1])/2;this.engeller.push({a:p,b:q,k,y0:o.z0[i],yk:o.z1[i],yh:o.z1[i]+o.uh,pT:e._p.alt,pU:e._p.ust,e:ev,sur:1});}}else{const n=o.P.length;for(let i=0;i<n;i++){this.engeller.push({a:o.P[i],b:o.P[(i+1)%n],k:.6,y0:o.z0,yk:o.z1,yh:o.z1+o.uh,pT:e._p.alt,pU:e._p.ust,e:ev,sur:1});}}}
-  satir(p){const e=p.e,z=zmn(p),kz=e.kazi||{};if(e._tb===undefined){if(typeof e.taban==='number')e._tb=e.taban;else if(Array.isArray(e.taban))e._tb=Math.min(...e.taban);else{const c=merkezBul(e);this.arazi.zamanla(this.durak[e.evre]);e._tb=this.arazi.yukseklik(c[0],c[1]);}}
-    const son=(p.g==='KANITLI'&&e.tur!=='hendek')||!z.son?[z.son?z.son[0]:9e3,z.son?z.son[1]:9e3]:z.son;return [z.yapim[0],z.yapim[1],son[0],son[1],GUVEN[p.g],kz.yil||0,kz.bugun?1:0,e._tb,e._i,this.evreIx[e.evre],e.tur==='hendek'?3:SON[this.v.evreler[this.evreIx[e.evre]].son_tur]??0,p.g==='KANITLI'&&z.son&&e.tur!=='hendek'?ayk(p,z):9e3];}
+  satir(p){const e=p.e,z=zmn(p),kz=e.kazi||{};if(e._tb===undefined){if(typeof e.taban==='number')e._tb=e.taban;else if(Array.isArray(e.taban))e._tb=Math.min(...e.taban);else{const c=merkezBul(e);this.arazi.zamanla(this.durak[e.dilim||e.evre]);e._tb=this.arazi.yukseklik(c[0],c[1]);}}
+    const son=(p.g==='KANITLI'&&e.tur!=='hendek')||!z.son?[z.son?z.son[0]:9e3,z.son?z.son[1]:9e3]:z.son;return [z.yapim[0],z.yapim[1],son[0],son[1],GUVEN[p.g],kz.yil||0,kz.bugun?1:0,e._tb,e._i,this.evreIx[e.evre],e.tur==='hendek'?3:SON[e.son_tur??this.v.evreler[this.evreIx[e.evre]].son_tur]??0,p.g==='KANITLI'&&z.son&&e.tur!=='hendek'?ayk(p,z):9e3];}
   tablo(){const n=this.parcalar.length+1536,h=Math.ceil(n/EN),d=new Float32Array(EN*3*h*4);this.parcalar.forEach((p,i)=>d.set(this.satir(p),(Math.floor(i/EN)*EN*3+(i%EN)*3)*4));this.tb=new T.DataTexture(d,EN*3,h,T.RGBAFormat,T.FloatType);this.tb.minFilter=this.tb.magFilter=T.NearestFilter;this.tb.needsUpdate=true;}
   tabloEk(bas){const n=this.parcalar.length;if(n>this.tb.image.height*EN){const e=this.tb;this.tablo();e.dispose();this.U.uParca.value=this.tb;return;}const y=this.arazi.yil;for(let i=bas;i<n;i++)this.tb.image.data.set(this.satir(this.parcalar[i]),(Math.floor(i/EN)*EN*3+(i%EN)*3)*4);this.arazi.zamanla(y);this.tb.needsUpdate=true;}
   malzeme(){

@@ -3,6 +3,7 @@ import * as T from '../varlik/kutuphane/three.module.js';
 import {ORTAK,GOK_LUT,ISIK} from './glsl.js';
 import {Rast,Yigin,D} from './uretec/yigin.js';
 import {EK} from './uretec/esya.js';
+import {evreBul} from './veri.js';
 import {FS_DOLU} from './yapi.js';
 import {yakinlik} from './canli.js';
 export class Hava{
@@ -46,5 +47,5 @@ export class Hava{
     for(const t of this.tk){const P=t.P.array,n=t.m.geometry.instanceCount;for(let k=0;k<n;k++){const q=k*4,c=Math.cos(P[q+3]),z=Math.sin(P[q+3]),e=.003*Math.hypot(P[q]-o.x,P[q+2]-o.z);for(const f of[-5,-2.5,0,2.5,5])al('tekne',yakinlik(o,d,P[q]+c*f,P[q+1]+.6,P[q+2]-z*f,1.9+e));for(const y of[3.4,5.2,6.8])al('tekne',yakinlik(o,d,P[q],P[q+1]+y,P[q+2],(t===this.tk[0]?2.6:.4)+e));}}
     const A=this.kusA,B=this.kusB,sn=this.ort.uSaniye.value;for(let i=0;i<A.length;i+=4){const t=sn*B[i+1]+B[i],R=A[i+3]*(1+.25*Math.sin(t*.63)),x=A[i]+Math.cos(t)*R,y=A[i+1]+Math.sin(t*1.7+B[i])*4,z=A[i+2]+Math.sin(t)*R*.8;al('kus',yakinlik(o,d,x,y,z,.7+.006*Math.hypot(x-o.x,z-o.z)));}
     if(bos&&!s)for(const q of this.ocak)for(const y of[.8,2.4,4.4])al('duman',yakinlik(o,d,q[0]+this.ort.uRuzgar.value.x*y*.6,q[1]+y,q[2]+this.ort.uRuzgar.value.y*y*.6,1.1));return s;}
-  guncelle(dt,goz,yil,id){const e=id&&this.v.evreler.find(e=>e.id===id),ac=!!e&&!!e.cevre?.yasam&&yil>e.bas+8&&yil<(e.cevre.yasam_son??e.son-.4);this.grup.visible=ac;if(!ac)return;const O=this.ocaklar.get(id);if(O&&O!==this.O_){this.O_=O;this.ocak=O.S;this.dumanM.geometry=O.g;}this.dumanM.visible=!!O&&O.S.length>0;this.tekneYer();const t=this.tk[0];const n=t.m.geometry.instanceCount;for(let k=0;k<n;k++){const P=t.P.array,o=k*4,h=P[o+3];const nx=P[o]+Math.cos(h)*2.1*dt,nz=P[o+2]-Math.sin(h)*2.1*dt;if(this.arazi.zemin(nx+Math.cos(h)*60,nz-Math.sin(h)*60).d<40)P[o+3]+=dt*.35;P[o]=nx;P[o+2]=nz;}if(n)t.P.needsUpdate=true;}
+  guncelle(dt,goz,yil,id){const e=id&&evreBul(this.v,id),ac=!!e&&!!e.cevre?.yasam&&yil>(e.cevre.yasam_bas??e.bas+8)&&yil<(e.cevre.yasam_son??e.son-.4);this.grup.visible=ac;if(!ac)return;const O=this.ocaklar.get(id);if(O&&O!==this.O_){this.O_=O;this.ocak=O.S;this.dumanM.geometry=O.g;}this.dumanM.visible=!!O&&O.S.length>0;this.tekneYer();const t=this.tk[0];const n=t.m.geometry.instanceCount;for(let k=0;k<n;k++){const P=t.P.array,o=k*4,h=P[o+3];const nx=P[o]+Math.cos(h)*2.1*dt,nz=P[o+2]-Math.sin(h)*2.1*dt;if(this.arazi.zemin(nx+Math.cos(h)*60,nz-Math.sin(h)*60).d<40)P[o+3]+=dt*.35;P[o]=nx;P[o+2]=nz;}if(n)t.P.needsUpdate=true;}
 }

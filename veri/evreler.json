@@ -44,7 +44,7 @@
    },
    "k": "blum2014",
    "y": "s. 789",
-   "durak": -2400,
+   "durak": -2358,
    "son_neden": {
     "tr": "Büyük yangın: yaklaşık 2 m yanık moloz bıraktı. Kimin ya da neyin çıkardığı bilinmiyor.",
     "en": "A great fire that left some 2 m of burnt debris. Who or what caused it is unknown."
@@ -52,15 +52,273 @@
    "son_k": "dorpfeld1902",
    "son_y": "s. 50",
    "son_tur": "yangin",
-   "taslak": true,
    "cevre": {
     "kale": [
-     "II.sur.guneybati",
+     "II.sur.guney",
      "II.sur.dogu",
      "II.sur.kuzey",
      "II.sur.kuzeybati",
      "II.sur.bati"
-    ]
+    ],
+    "basla": -2392,
+    "yasam_bas": -2386,
+    "yasam_son": -2351.2,
+    "alan": [
+     [
+      8992,
+      10424
+     ],
+     [
+      9014,
+      10415
+     ],
+     [
+      9082,
+      10395
+     ],
+     [
+      9180,
+      10392
+     ],
+     [
+      9252,
+      10407
+     ],
+     [
+      9326,
+      10436
+     ],
+     [
+      9372,
+      10465
+     ],
+     [
+      9405,
+      10488
+     ],
+     [
+      9436,
+      10527
+     ],
+     [
+      9445,
+      10572
+     ],
+     [
+      9436,
+      10629
+     ],
+     [
+      9406,
+      10692
+     ],
+     [
+      9393,
+      10713
+     ],
+     [
+      9361,
+      10724
+     ],
+     [
+      9222,
+      10731
+     ],
+     [
+      9187,
+      10737
+     ],
+     [
+      9146,
+      10737
+     ],
+     [
+      9140,
+      10717
+     ],
+     [
+      9139,
+      10654
+     ],
+     [
+      9135,
+      10588
+     ],
+     [
+      9110,
+      10528
+     ],
+     [
+      9059,
+      10476
+     ],
+     [
+      9022,
+      10449
+     ]
+    ],
+    "gecis": 8,
+    "yasam": {
+     "yaya": [
+      8,
+      14,
+      24
+     ],
+     "esek": [],
+     "nobet": [
+      [
+       [
+        9319.0,
+        10667.2
+       ],
+       [
+        9324,
+        10650
+       ]
+      ],
+      [
+       [
+        9327.6,
+        10672.4
+       ],
+       [
+        9332,
+        10656
+       ]
+      ],
+      [
+       [
+        9247.0,
+        10694.4
+       ],
+       [
+        9238,
+        10676
+       ]
+      ],
+      [
+       [
+        9401.4,
+        10476.0
+       ],
+       [
+        9412,
+        10462
+       ]
+      ]
+     ],
+     "sohbet": 16,
+     "sohbet_ic": 15,
+     "bicen": 6,
+     "suru": 8,
+     "suru_yakin": 150,
+     "domuz": 4,
+     "geyik": 6,
+     "kopek": 5,
+     "at": [],
+     "duman": [
+      0.5,
+      0.06
+     ],
+     "ic_hayvan": [
+      [
+       "kopek",
+       [
+        9294.0,
+        10711.0
+       ]
+      ],
+      [
+       "koyun",
+       [
+        9331.0,
+        10712.6
+       ]
+      ],
+      [
+       "koyun",
+       [
+        9332.4,
+        10711.0
+       ]
+      ],
+      [
+       "keci",
+       [
+        9333.4,
+        10713.2
+       ]
+      ],
+      [
+       "okuz",
+       [
+        9243.6,
+        10741.6
+       ]
+      ],
+      [
+       "kopek",
+       [
+        9318.6,
+        10700.0
+       ]
+      ],
+      [
+       "keci",
+       [
+        9273.0,
+        10663.0
+       ]
+      ],
+      [
+       "domuz",
+       [
+        9262.4,
+        10657.6
+       ]
+      ],
+      [
+       "domuz",
+       [
+        9264.0,
+        10656.4
+       ]
+      ]
+     ]
+    }
+   },
+   "bicim": {
+    "blok": {
+     "h": [
+      0.07,
+      0.17
+     ],
+     "l": [
+      0.16,
+      0.52
+     ],
+     "kaba": 1,
+     "iri": 0.02
+    },
+    "tas": [
+     0.28,
+     0.5
+    ],
+    "kerpic": 1,
+    "siva": [
+     "SIVA",
+     "SIVATAS",
+     "SIVA",
+     "KERPIC",
+     "SIVA"
+    ],
+    "sur": [
+     "SIVA"
+    ],
+    "ev": 0.6,
+    "korkuluk": 0,
+    "kanat": "ic",
+    "tahmin": 1.55
    }
   },
   {
@@ -1020,6 +1278,31 @@
  ],
  "olaylar": [
   {
+   "yil": -2480,
+   "tur": "yangin",
+   "sure": 1.5
+  },
+  {
+   "yil": -2460,
+   "tur": "yangin",
+   "sure": 2.5
+  },
+  {
+   "yil": -2440,
+   "tur": "yangin",
+   "sure": 2
+  },
+  {
+   "yil": -2424,
+   "tur": "yangin",
+   "sure": 1.5
+  },
+  {
+   "yil": -2405,
+   "tur": "yangin",
+   "sure": 1.5
+  },
+  {
    "yil": -2350,
    "tur": "yangin",
    "sure": 6
@@ -1195,5 +1478,353 @@
    ]
   ]
  },
- "bicim_aciklama": "bicim: son kaliteye cikan evrenin yapi dili (tas boylari, tas temel yuksekligi, siva katmanlari, ince ev duvari, korkuluklu dam orani). Olculu degerler kayitlardadir; bunlar gorunus icindir (HAYALI). tahmin: tahmini duvarlarda tas boyu carpani (kare hizi icin)"
+ "bicim_aciklama": "bicim: son kaliteye cikan evrenin yapi dili (tas boylari, tas temel yuksekligi, siva katmanlari, ince ev duvari, korkuluklu dam orani). Olculu degerler kayitlardadir; bunlar gorunus icindir (HAYALI). tahmin: tahmini duvarlarda tas boyu carpani (kare hizi icin)",
+ "altevreler": [
+  {
+   "id": "IIa",
+   "ust": "II",
+   "bas": -2500,
+   "son": -2460,
+   "durak": -2468,
+   "ad": {
+    "tr": "Troya IIa",
+    "en": "Troy IIa"
+   },
+   "alt": {
+    "tr": "İlk büyük kale",
+    "en": "The first great citadel"
+   },
+   "son_neden": {
+    "tr": "Yangın. Sur, iki kapı ve “IIa sarayı” yandı. Kimin çıkardığı bilinmiyor.",
+    "en": "Fire. The wall, both gates and the “IIa palace” burned. Nobody knows who started it."
+   },
+   "son_k": "unlusoy2010",
+   "son_y": "s. 131, 149",
+   "son_tur": "yangin",
+   "cevre": {
+    "kale": [
+     "II.a.sur.guney",
+     "II.a.sur.dogu1",
+     "II.a.sur.dogu2",
+     "II.a.sur.kuzeydogu",
+     "II.a.sur.kuzey1",
+     "II.a.sur.kuzey2",
+     "II.a.sur.bati"
+    ],
+    "basla": -2498,
+    "yasam_bas": -2484,
+    "yasam_son": -2461.6,
+    "alan": [
+     [
+      8992,
+      10424
+     ],
+     [
+      9014,
+      10415
+     ],
+     [
+      9082,
+      10395
+     ],
+     [
+      9180,
+      10392
+     ],
+     [
+      9252,
+      10407
+     ],
+     [
+      9326,
+      10436
+     ],
+     [
+      9372,
+      10465
+     ],
+     [
+      9405,
+      10488
+     ],
+     [
+      9436,
+      10527
+     ],
+     [
+      9445,
+      10572
+     ],
+     [
+      9436,
+      10629
+     ],
+     [
+      9406,
+      10692
+     ],
+     [
+      9393,
+      10713
+     ],
+     [
+      9361,
+      10724
+     ],
+     [
+      9222,
+      10731
+     ],
+     [
+      9187,
+      10737
+     ],
+     [
+      9146,
+      10737
+     ],
+     [
+      9140,
+      10717
+     ],
+     [
+      9139,
+      10654
+     ],
+     [
+      9135,
+      10588
+     ],
+     [
+      9110,
+      10528
+     ],
+     [
+      9059,
+      10476
+     ],
+     [
+      9022,
+      10449
+     ]
+    ],
+    "gecis": 8,
+    "yasam": {
+     "yaya": [
+      6,
+      10,
+      18
+     ],
+     "esek": [],
+     "sohbet": 12,
+     "sohbet_ic": 9,
+     "bicen": 5,
+     "suru": 6,
+     "suru_yakin": 150,
+     "domuz": 3,
+     "geyik": 6,
+     "kopek": 4,
+     "at": [],
+     "duman": [
+      0.5,
+      0.06
+     ],
+     "nobet": [
+      [
+       [
+        9300.6,
+        10669.0
+       ],
+       [
+        9299,
+        10650
+       ]
+      ],
+      [
+       [
+        9293.4,
+        10667.6
+       ],
+       [
+        9295,
+        10650
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "IIb",
+   "ust": "II",
+   "bas": -2460,
+   "son": -2392,
+   "durak": -2411,
+   "ad": {
+    "tr": "Troya IIb",
+    "en": "Troy IIb"
+   },
+   "alt": {
+    "tr": "Yangından sonra genişleyen kale",
+    "en": "The citadel enlarged after the fire"
+   },
+   "son_neden": {
+    "tr": "Kale son kez büyütüldü: eski sur söküldü, yeni kapılar ve büyük megaronlar yapıldı.",
+    "en": "The citadel was enlarged one last time: the old wall was taken down, and new gates and the great megara were built."
+   },
+   "son_k": "unlusoy2010",
+   "son_y": "s. 133–136, 163",
+   "son_tur": "yenileme",
+   "cevre": {
+    "kale": [
+     "II.b.sur.guney",
+     "II.b.sur.dogu",
+     "II.b.sur.kuzey",
+     "II.b.sur.kuzeybati",
+     "II.b.sur.bati"
+    ],
+    "basla": -2458,
+    "yasam_bas": -2448,
+    "yasam_son": -2396,
+    "alan": [
+     [
+      8992,
+      10424
+     ],
+     [
+      9014,
+      10415
+     ],
+     [
+      9082,
+      10395
+     ],
+     [
+      9180,
+      10392
+     ],
+     [
+      9252,
+      10407
+     ],
+     [
+      9326,
+      10436
+     ],
+     [
+      9372,
+      10465
+     ],
+     [
+      9405,
+      10488
+     ],
+     [
+      9436,
+      10527
+     ],
+     [
+      9445,
+      10572
+     ],
+     [
+      9436,
+      10629
+     ],
+     [
+      9406,
+      10692
+     ],
+     [
+      9393,
+      10713
+     ],
+     [
+      9361,
+      10724
+     ],
+     [
+      9222,
+      10731
+     ],
+     [
+      9187,
+      10737
+     ],
+     [
+      9146,
+      10737
+     ],
+     [
+      9140,
+      10717
+     ],
+     [
+      9139,
+      10654
+     ],
+     [
+      9135,
+      10588
+     ],
+     [
+      9110,
+      10528
+     ],
+     [
+      9059,
+      10476
+     ],
+     [
+      9022,
+      10449
+     ]
+    ],
+    "gecis": 8,
+    "yasam": {
+     "yaya": [
+      6,
+      10,
+      18
+     ],
+     "esek": [],
+     "sohbet": 12,
+     "sohbet_ic": 9,
+     "bicen": 5,
+     "suru": 6,
+     "suru_yakin": 150,
+     "domuz": 3,
+     "geyik": 6,
+     "kopek": 4,
+     "at": [],
+     "duman": [
+      0.5,
+      0.06
+     ],
+     "nobet": [
+      [
+       [
+        9303.0,
+        10663.0
+       ],
+       [
+        9299,
+        10650
+       ]
+      ],
+      [
+       [
+        9319.0,
+        10667.2
+       ],
+       [
+        9324,
+        10650
+       ]
+      ]
+     ]
+    }
+   }
+  }
+ ]
 }

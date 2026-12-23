@@ -27,7 +27,7 @@ export class Yerlesim{
     for(const q of adim){if(S.length>=N*(dar?.6:.42))break;if(!dar&&r.r()<Math.min(.55,q.u/900))continue;const h=yap([0,0],q.a+r.s_()*3+(r.r()<.35?90:0));const der=Math.abs(((h.a-q.a)%180+180)%180-90)<45?h.l:h.w;const o=q.w/2+der/2+r.a(.9,2.4);h.c=[q.p[0]+q.n[0]*o,q.p[1]+q.n[1]*o];if(this.uygun(h,e,.45)){S.push(h);this.dolu.push(h);}}
     const x0=Math.min(...e.alan.map(p=>p[0])),x1=Math.max(...e.alan.map(p=>p[0])),y0=Math.min(...e.alan.map(p=>p[1])),y1=Math.max(...e.alan.map(p=>p[1]));
     for(let k=0;k<60000&&S.length<N;k++){const c=[r.a(x0,x1),r.a(y0,y1)];if(dar){const u=sirala(c);if(u<8||u>30+k*.006)continue;}else{const u=sirala(c);if(u<0||r.r()<Math.min(.5,u/1000))continue;}const y=this.yakinYol(c);if(y.d>70&&r.r()<.6)continue;const h=yap(c,y.a+r.s_()*9+(r.r()<.5?90:0));if(this.uygun(h,e,.75)){S.push(h);this.dolu.push(h);}}
-    for(const h of S){h.kat=h.l>10.5&&r.r()<.6?2:(r.r()<.05?2:1);h.h=h.kat>1?r.a(4.7,5.5):r.a(2.65,3.2);h.k=e.id;this.evler.push(h);}if(e.kalan){const q=new Rast('kalan'+e.tohum);for(const h of S)h.kalir=q.r()<e.kalan.oran.d;}this.on.set(e.id,S);this.tamamla(e,S);return S;
+    for(const h of S){h.kat=e.katli===0?1:h.l>10.5&&r.r()<.6?2:(r.r()<.05?2:1);h.h=h.kat>1?r.a(4.7,5.5):r.a(2.65,3.2);h.k=e.id;this.evler.push(h);}if(e.kalan){const q=new Rast('kalan'+e.tohum);for(const h of S)h.kalir=q.r()<e.kalan.oran.d;}this.on.set(e.id,S);this.tamamla(e,S);return S;
   }
   // bir dikdortgen bos mu: yol, hendek, sur, bilinen yapi ve baska dikdortgenlere degmiyor
   serbest(h,e,pay,haric){

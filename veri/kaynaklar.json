@@ -87,7 +87,7 @@
    "tam": "S. W. E. Blum – M. Thater – D. Thumm-Doğrayan, Die Besiedlung der Troas vom Neolithikum bis zum Beginn der mittleren Bronzezeit: Chronologische Sequenz und Siedlungsstruktur. Studia Troica Monographien 5 (2014) 770–863.",
    "doi": "10.15496/publikation-14986",
    "lisans": "açık erişim (Tübingen)",
-   "erisim": "tarihlendirme bölümü (s. 787–790)",
+   "erisim": "tarihlendirme bölümü (s. 787–790) ve s. 812",
    "url": "https://doi.org/10.15496/publikation-14986",
    "kisa_en": "Blum et al. 2014"
   },
@@ -224,6 +224,14 @@
    "erisim": "Troya VI–VIIb çanak çömleğiyle ilgili bölümler",
    "url": "https://doi.org/10.15496/publikation-14998",
    "kisa_en": "Pavúk – Schubert 2014"
+  },
+  "unlusoy2010": {
+   "kisa": "Ünlüsoy 2010",
+   "tam": "S. Ünlüsoy, Die Stratigraphie der Burg von Troia II. Doktora tezi, Eberhard Karls Universität Tübingen 2010. Band I: metin, Band II: planlar ve levhalar.",
+   "url": "http://hdl.handle.net/10900/46577",
+   "lisans": "açık erişim (Tübingen)",
+   "erisim": "Band I, s. 19–28, 57–178, 183–185, 213; Band II, Plan 4–13, Taf. 99–120. Dosyalar Internet Archive kopyasından okundu. İçinde aktarılan yayınlar (Easton 2002, Mansfeld 2001, Sazcı 2005, Jablonka 2001, Blegen vd. 1950) ayrıca okunmadı.",
+   "kisa_en": "Ünlüsoy 2010"
   }
  },
  "ulasilamayan": [
@@ -324,6 +332,20 @@
    "neden": "Yıkımdan sonra tepede az sayıda insan kaldı ya da geri döndü. Evleri üzerine okuyabildiğimiz bir plan yok; sahnede yerleşme bu tarihten sonra yavaşça ıssızlaşır.",
    "k": "rose2014k",
    "y": "s. 45–49"
+  },
+  {
+   "evre": "II",
+   "ad": "Yapı II S",
+   "neden": "FO kapısının güneybatısındaki yanmış yapı. Dörpfeld onu Troya III’e, Blegen Troya II’nin sonuna verir; içinde ev eşyası çıkmadı.",
+   "k": "unlusoy2010",
+   "y": "s. 136–138"
+  },
+  {
+   "evre": "II",
+   "ad": "Kuzeydoğudaki olası üçüncü kapı",
+   "neden": "Dörpfeld eğimli bir istinat duvarına bakarak burada bir rampa ile kapı olabileceğini yazar, ama kapının izini bulmadı. Sahnede yalnız duvar var.",
+   "k": "dorpfeld1902",
+   "y": "s. 59"
   }
  ]
 }

@@ -5,6 +5,9 @@ export function yer(R,H){const r=R-9300,h=H-10700;return [r*CO-h*SI,-(r*SI+h*CO)
 export function sdk(x,z){const y=-z;return [9300+x*CO+y*SI,10700-x*SI+y*CO];}
 export const DONME=TH;
 export const GUVEN={'KANITLI':0,'ÇIKARIM':1,'HAYALİ':2};
+// alt evre: bir evrenin icinde, kendi suru, zemini ve yasami olan bolum (evreler.json: altevreler)
+export const evreBul=(v,id)=>v.evreler.find(e=>e.id===id)||(v.altevreler||[]).find(e=>e.id===id);
+export const altEvre=(v,y)=>(v.altevreler||[]).find(e=>y>=e.bas&&y<e.son);
 export const GUVEN_AD=['KANITLI','ÇIKARIM','HAYALİ'];
 // gecici hatada (503, kopan baglanti) dosyayi birkac kez yeniden ister
 export async function getir(u,n=5){for(let i=0;;i++){let r=null,h=null;try{r=await fetch(u,i?{cache:'reload'}:undefined);}catch(e){h=e;}if(r&&(r.ok||(r.status<500&&r.status!==429)))return r;if(i>=n){if(r)return r;throw h;}await new Promise(s=>setTimeout(s,350*2**i*(.8+.4*Math.random())));}}
@@ -19,5 +22,5 @@ export async function yukle(ilerle=()=>{}){
   ilerle(.15);
   const [cek,orta,uzak,ufuk,kb,ova]=await Promise.all(['cekirdek','orta','uzak','ufuk','kiyi','ova'].map(a=>yari(`varlik/arazi/${a}.bin`)));
   ilerle(.4);
-  return {yapilar:yapilar.yapilar,evreler:evreler.evreler,olaylar:evreler.olaylar,cevreTakvimi:evreler.cevre_takvimi,kiyi,kaynaklar,tartisma,arazi,doga,notEn:notEn.notlar,ham:{cek,orta,uzak,ufuk,kiyi:kb,ova}};
+  return {yapilar:yapilar.yapilar,evreler:evreler.evreler,altevreler:evreler.altevreler||[],olaylar:evreler.olaylar,cevreTakvimi:evreler.cevre_takvimi,kiyi,kaynaklar,tartisma,arazi,doga,notEn:notEn.notlar,ham:{cek,orta,uzak,ufuk,kiyi:kb,ova}};
 }

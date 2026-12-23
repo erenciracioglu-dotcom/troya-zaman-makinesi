@@ -23,6 +23,18 @@ Bunlar okunmadı ve hiçbir ölçü için kaynak gösterilmedi.
 
 - **Troya I uzun evi 5; Troya I uzun evi 6; Troya I uzun evi 7 ve 3 kayıt daha** (gövde ve çatı): Yarmadaki paralel duvarlardan sıra evler tahmin edilir; bu evin kendisi kazılmadı. (Dörpfeld 1902, s. 44)
 
+### Troya II
+
+- **Yapı 19 (megaron)** (kolon): 13 metrelik açıklığı taşıyan orta direkler hayalidir; izleri bulunmadı. (Ünlüsoy 2010, s. 147)
+- **Megaron II H** (ahşap direk): Ön salonu taşıyan direk hayalidir. (Dörpfeld 1902, s. 96)
+- **Dolgu ev** (gövde ve çatı): Kazılan yapıların arasında ne olduğunu bilmiyoruz; Schliemann kalenin ortasını ve kuzeyini derinlemesine kazdı. Bu küçük yapı boşluğu doldurmak için konmuş. (Dörpfeld 1902, s. 82)
+- **Aşağı yerleşmenin yolları; Kapıya çıkan yol** (yol güzergâhı): Yolların uçları bilinir: kalenin kapıları ve ahşap surdaki kapı. Aradaki güzergâhlar hayalidir. (Ünlüsoy 2010, s. 128–129)
+- **Aşağı yerleşmenin evleri** (gövde ve çatı): Tek tek evlerin yeri ve biçimi hayalidir. Bilinen: ahşap surun içinde 8–9 hektarlık bir yerleşme ve burada çalışan zanaatkârlar. Okuduğumuz kaynaklar son yangının buraya ulaştığını söylemiyor; sahnede evler yanmadan terk edilir. (Blum vd. 2014, s. 812)
+- **Kaledeki günlük eşya** (günlük eşya): Avlu duvarının nişlerine öteberi konduğunu Dörpfeld düşünür. Burada duran küpleri, fırınları ve yığınları biz yerleştirdik. (Dörpfeld 1902, s. 84–85, 98)
+- **“Priamos’un hazinesi” (Hazine A)** (kaplar): Kapların dizilişi hayalidir. (Ünlüsoy 2010, s. 28)
+- **Büyük megaronun içi** (günlük eşya): Dörpfeld tabanda sıraların ya da eşyanın izini aradı, ama taban çok bozuktu. Sekiler, hasırlar, küpler ve tezgâh hayalidir. (Dörpfeld 1902, s. 86)
+- **Kalenin içindeki yollar** (yol güzergâhı): Kapılar ve avlular belli, aralarında nereden geçildiği tahmin. (Dörpfeld 1902, s. 81–82)
+
 ### Troya III–V
 
 - **Troya III evi 1 (tahmini); Troya III evi 2 (tahmini); Troya III evi 3 (tahmini) ve 49 kayıt daha** (gövde ve çatı): Bu katmanlar hakkında az şey biliniyor: küçük moloz taş evler. Bu ev boşluğu doldurmak için kondu. (Dörpfeld 1902, s. 105–107)
@@ -81,6 +93,15 @@ Kaynakta sayı verilmediği için bunlar tahmindir; kartta mavi görünür.
 
 - yükseklik: 2,8 m — Troya I uzun evi 1; Troya I uzun evi 2; Troya I uzun evi 3 ve 7 kayıt daha
 
+### Troya II
+
+- üst bölümün yüksekliği: 3,3–3,4 m — Troya II’nin ilk suru, güney; İlk surun burcu, 1.; İlk surun burcu, 2. ve 25 kayıt daha
+- yürüyüş yolunun yüksekliği: 2,1 m — Troya II’nin ilk suru, güney; İlk surun burcu, 1.; İlk surun burcu, 2. ve 26 kayıt daha
+- yükseklik: 2,6–10,3 m — Güney kapısı FN; Güney kapısı FN, güçlendirilmiş; Batı kapısı FL ve 36 kayıt daha
+- avlu duvarının yüksekliği: 1,7 m — Batıdaki büyük yapı; Yapı 12; Yapı II D
+- ahşap surdaki yürüme yolunun yüksekliği: 1,9 m — Ahşap surun kazılan parçası ve kapısı; Aşağı yerleşmenin ahşap suru
+- ev sayısı: 165 ev (8 hektara seyrek dağıtıldı; kaynak ev sayısı vermez) — Aşağı yerleşmenin evleri
+
 ### Troya III–V
 
 - yükseklik: 2,5–2,8 m — Ev 456 (Troya IVa); Ev 455 (Troya IVa); Ev 501 (Troya Va–Vc) ve 52 kayıt daha
@@ -108,7 +129,7 @@ Kaynakta sayı verilmediği için bunlar tahmindir; kartta mavi görünür.
 ### Troya VIIb
 
 - yükseklik: 1,61–3,25 m — Doğudaki büyük ev; Kiler VII ε, yeniden kullanılan; Doğu kapısının yolunu kapatan odalar ve 61 kayıt daha
-- avlu: 1,55–1,6 m — Doğudaki büyük ev; VI F’nin batısındaki iki odalı ev; Yapı q’nun batısındaki ev ve 2 kayıt daha
+- avlu duvarının yüksekliği: 1,55–1,6 m — Doğudaki büyük ev; VI F’nin batısındaki iki odalı ev; Yapı q’nun batısındaki ev ve 2 kayıt daha
 - kalınlık: 0,6–0,7 m — VI M’nin içine kurulan ev, batı, yeniden kullanılan; Çok odalı yeni ev (tahmin); Tepedeki ev (hayali)
 - korunan: 0,7 m — Çok odalı yeni ev (tahmin); Tepedeki ev (hayali)
 - döşeme plakasının boyu: 0,6 m — Güney kapısı geçidinin yükselen döşemesi
@@ -158,3 +179,5 @@ Bunlar için kaynak var; çelişki, belirsizlik ya da sadelik yüzünden çizilm
 - **Kuzeydoğu kulesinin önündeki kerpiç tabya** (Troya VI): Kaynak yalnız yerini söyler; biçimi ve yüksekliği okuyabildiğimiz yayında yok. (Jablonka – Pernicka 2009, s. 9–10)
 - **Kalenin batısındaki VIIb2 evlerinin gerçek planı** (Troya VIIb): Blegen kısmen kazdı; çizimi ulaşamadığımız Troy IV cildinde. Sahnedeki iki ev tahmindir. (Jablonka – Rose 2004, s. 619)
 - **VIIb3 (MÖ 1050’den sonrası)** (Troya VIIb): Yıkımdan sonra tepede az sayıda insan kaldı ya da geri döndü. Evleri üzerine okuyabildiğimiz bir plan yok; sahnede yerleşme bu tarihten sonra yavaşça ıssızlaşır. (Rose 2014, böl. 2, s. 45–49)
+- **Yapı II S** (Troya II): FO kapısının güneybatısındaki yanmış yapı. Dörpfeld onu Troya III’e, Blegen Troya II’nin sonuna verir; içinde ev eşyası çıkmadı. (Ünlüsoy 2010, s. 136–138)
+- **Kuzeydoğudaki olası üçüncü kapı** (Troya II): Dörpfeld eğimli bir istinat duvarına bakarak burada bir rampa ile kapı olabileceğini yazar, ama kapının izini bulmadı. Sahnede yalnız duvar var. (Dörpfeld 1902, s. 59)
