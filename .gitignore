@@ -1,0 +1,6 @@
+arastirma/ham/
+araclar/.venv/
+**/node_modules/
+__pycache__/
+_*.tgz
+test/cikti/

@@ -1,0 +1,734 @@
+{
+ "aciklama": {
+  "tr": "Irmak, tarla ve bitki örtüsü. Türler bitki kalıntılarından biliniyor; tek tek yerleri hayalidir.",
+  "en": "Rivers, fields and vegetation. The species are known from plant remains; every individual position is imagined."
+ },
+ "koordinat": "sahne metresi: x doğu, z güney (başlangıç SDK87 9300/10700)",
+ "irmaklar": [
+  {
+   "id": "karamenderes",
+   "ad": {
+    "tr": "Karamenderes (Skamandros)",
+    "en": "Karamenderes (Scamander)"
+   },
+   "yari": 15,
+   "g": "ÇIKARIM",
+   "k": "jablonka2014b",
+   "y": "s. 226–227",
+   "tr": "Irmağın o günkü yatağı bilinmiyor. Çizgi, yükseklik modelinde izlenen yatağı koyun ucuna bağlar.",
+   "en": "The course of that time is unknown. The line links the bed visible in the elevation model to the head of the bay.",
+   "n": [
+    [
+     -520,
+     4900
+    ],
+    [
+     -560,
+     4300
+    ],
+    [
+     -420,
+     3800
+    ],
+    [
+     -640,
+     3300
+    ],
+    [
+     -760,
+     2900
+    ],
+    [
+     -900,
+     2500
+    ],
+    [
+     -1180,
+     2180
+    ],
+    [
+     -1560,
+     2000
+    ],
+    [
+     -1900,
+     1780
+    ],
+    [
+     -2120,
+     1450
+    ],
+    [
+     -2300,
+     1050
+    ],
+    [
+     -2520,
+     700
+    ],
+    [
+     -2700,
+     250
+    ],
+    [
+     -2720,
+     -150
+    ],
+    [
+     -2520,
+     -520
+    ],
+    [
+     -2560,
+     -900
+    ],
+    [
+     -2820,
+     -1250
+    ],
+    [
+     -2980,
+     -1650
+    ],
+    [
+     -3080,
+     -2100
+    ],
+    [
+     -3180,
+     -2700
+    ],
+    [
+     -3420,
+     -3100
+    ],
+    [
+     -3380,
+     -3650
+    ],
+    [
+     -2900,
+     -3950
+    ],
+    [
+     -2300,
+     -4150
+    ]
+   ]
+  },
+  {
+   "id": "dumrek",
+   "ad": {
+    "tr": "Dümrek (Simoeis)",
+    "en": "Dümrek (Simoeis)"
+   },
+   "yari": 6,
+   "g": "ÇIKARIM",
+   "k": "jablonka2014b",
+   "y": "s. 226–227",
+   "tr": "Dümrek çayının Tunç Çağı yatağı bilinmiyor; vadinin ortasından koya bağlandı.",
+   "en": "The Bronze Age bed of the Dümrek is unknown; it is led down the middle of the valley to the bay.",
+   "n": [
+    [
+     4600,
+     -900
+    ],
+    [
+     4000,
+     -1150
+    ],
+    [
+     3500,
+     -1500
+    ],
+    [
+     3050,
+     -1420
+    ],
+    [
+     2700,
+     -1480
+    ],
+    [
+     2480,
+     -1180
+    ],
+    [
+     2250,
+     -930
+    ],
+    [
+     1850,
+     -880
+    ],
+    [
+     1500,
+     -1050
+    ],
+    [
+     1150,
+     -1010
+    ],
+    [
+     820,
+     -1180
+    ],
+    [
+     420,
+     -1150
+    ],
+    [
+     80,
+     -1290
+    ],
+    [
+     -330,
+     -1270
+    ],
+    [
+     -640,
+     -1420
+    ],
+    [
+     -960,
+     -1560
+    ],
+    [
+     -1300,
+     -1780
+    ],
+    [
+     -1500,
+     -2300
+    ],
+    [
+     -1300,
+     -3000
+    ],
+    [
+     -900,
+     -3900
+    ]
+   ]
+  },
+  {
+   "id": "azmak",
+   "ad": {
+    "tr": "Eski yatak",
+    "en": "Old channel"
+   },
+   "yari": 4.5,
+   "g": "HAYALİ",
+   "k": "jablonka2014b",
+   "y": "s. 226–227",
+   "tr": "Ovanın doğu kenarında bugün de izi görülen eski bir yatak. Bu dönemde akıp akmadığı bilinmiyor.",
+   "en": "An old channel whose trace is still visible on the east side of the plain. Whether it ran in this period is not known.",
+   "n": [
+    [
+     -900,
+     2500
+    ],
+    [
+     -1010,
+     1900
+    ],
+    [
+     -960,
+     1350
+    ],
+    [
+     -820,
+     900
+    ],
+    [
+     -690,
+     520
+    ],
+    [
+     -640,
+     120
+    ],
+    [
+     -660,
+     -300
+    ],
+    [
+     -600,
+     -700
+    ],
+    [
+     -700,
+     -1050
+    ],
+    [
+     -960,
+     -1560
+    ]
+   ]
+  }
+ ],
+ "tarim": {
+  "g": "HAYALİ",
+  "k": "riehl2014",
+  "y": "s. 750, 754–755",
+  "tr": "Tarlaların yeri ve sınırı hayalidir. Ürünler değil: Troya VI’dan başlayarak arpa öne çıkıyor, nohut ilk kez bu evrede görülüyor. Nemli yer otları, ırmağa yakın düzlüklerin de ekildiğini gösteriyor.",
+  "en": "The fields and their edges are placed by imagination. The crops are not: from Troy VI on barley comes to the fore, and chickpeas first appear in this phase. Weeds of damp ground show that the flats near the river were tilled too.",
+  "ad": {
+   "tr": "Tarla",
+   "en": "Field"
+  },
+  "urun": {
+   "1": {
+    "tr": "arpa",
+    "en": "barley"
+   },
+   "2": {
+    "tr": "gernik ve siyez buğdayı",
+    "en": "emmer and einkorn"
+   },
+   "3": {
+    "tr": "nadas",
+    "en": "fallow"
+   },
+   "4": {
+    "tr": "nohut ve burçak",
+    "en": "chickpeas and bitter vetch"
+   },
+   "5": {
+    "tr": "otlak",
+    "en": "pasture"
+   }
+  }
+ },
+ "orman": {
+  "g": "HAYALİ",
+  "k": "riehl2014",
+  "y": "s. 741, 750",
+  "tr": "Ağaçların yeri hayalidir. Odun kömürlerinde yaprak döken meşe baskındır; orman bitkileri VI’da üçte bir, VIIa’da onda bir payındadır.",
+  "en": "The trees are placed by imagination. Deciduous oak dominates the charcoal; woodland plants make up a third of the finds in VI and a tenth in VIIa.",
+  "ad": {
+   "tr": "Ağaçlık",
+   "en": "Woodland"
+  }
+ },
+ "yasam": {
+  "erkek": {
+   "ad": {
+    "tr": "Erkek",
+    "en": "Man"
+   },
+   "g": "HAYALİ",
+   "tur_g": "HAYALİ",
+   "k": [
+    [
+     "jablonkarose2004",
+     "s. 625"
+    ],
+    [
+     "jablonkapernicka2009",
+     "s. 10"
+    ]
+   ],
+   "tr": "Okunan kaynaklarda Troya VI giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: binlerce ağırşak ve dokuma ağırlığı, bir de kırılmış dikenli salyangoz yığınları. Burada kumaş dokunuyor, belki mora boyanıyordu.",
+   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple."
+  },
+  "genc": {
+   "ad": {
+    "tr": "Genç",
+    "en": "Young man"
+   },
+   "g": "HAYALİ",
+   "tur_g": "HAYALİ",
+   "k": [
+    [
+     "jablonkarose2004",
+     "s. 625"
+    ],
+    [
+     "jablonkapernicka2009",
+     "s. 10"
+    ]
+   ],
+   "tr": "Okunan kaynaklarda Troya VI giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: binlerce ağırşak ve dokuma ağırlığı, bir de kırılmış dikenli salyangoz yığınları. Burada kumaş dokunuyor, belki mora boyanıyordu.",
+   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple."
+  },
+  "ihtiyar": {
+   "ad": {
+    "tr": "Yaşlı adam",
+    "en": "Old man"
+   },
+   "g": "HAYALİ",
+   "tur_g": "HAYALİ",
+   "k": [
+    [
+     "jablonkarose2004",
+     "s. 625"
+    ],
+    [
+     "jablonkapernicka2009",
+     "s. 10"
+    ]
+   ],
+   "tr": "Okunan kaynaklarda Troya VI giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: binlerce ağırşak ve dokuma ağırlığı, bir de kırılmış dikenli salyangoz yığınları. Burada kumaş dokunuyor, belki mora boyanıyordu.",
+   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple."
+  },
+  "kadin": {
+   "ad": {
+    "tr": "Kadın",
+    "en": "Woman"
+   },
+   "g": "HAYALİ",
+   "tur_g": "HAYALİ",
+   "k": [
+    [
+     "jablonkarose2004",
+     "s. 625"
+    ],
+    [
+     "jablonkapernicka2009",
+     "s. 10"
+    ]
+   ],
+   "tr": "Okunan kaynaklarda Troya VI giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: binlerce ağırşak ve dokuma ağırlığı, bir de kırılmış dikenli salyangoz yığınları. Burada kumaş dokunuyor, belki mora boyanıyordu.",
+   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple."
+  },
+  "ortulu": {
+   "ad": {
+    "tr": "Başı örtülü kadın",
+    "en": "Woman with covered head"
+   },
+   "g": "HAYALİ",
+   "tur_g": "HAYALİ",
+   "k": [
+    [
+     "jablonkarose2004",
+     "s. 625"
+    ],
+    [
+     "jablonkapernicka2009",
+     "s. 10"
+    ]
+   ],
+   "tr": "Okunan kaynaklarda Troya VI giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: binlerce ağırşak ve dokuma ağırlığı, bir de kırılmış dikenli salyangoz yığınları. Burada kumaş dokunuyor, belki mora boyanıyordu.",
+   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple."
+  },
+  "isci": {
+   "ad": {
+    "tr": "İşçi",
+    "en": "Labourer"
+   },
+   "g": "HAYALİ",
+   "tur_g": "HAYALİ",
+   "k": [
+    [
+     "jablonkarose2004",
+     "s. 625"
+    ],
+    [
+     "jablonkapernicka2009",
+     "s. 10"
+    ]
+   ],
+   "tr": "Okunan kaynaklarda Troya VI giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: binlerce ağırşak ve dokuma ağırlığı, bir de kırılmış dikenli salyangoz yığınları. Burada kumaş dokunuyor, belki mora boyanıyordu.",
+   "en": "Nothing in the sources read shows what people wore in Troy VI; the dress is ours alone. What is known: thousands of spindle whorls and loom weights, and heaps of crushed murex shells. Cloth was woven here, and perhaps dyed purple."
+  },
+  "yuklu": {
+   "ad": {
+    "tr": "Yük taşıyan",
+    "en": "Porter"
+   },
+   "g": "HAYALİ",
+   "tur_g": "HAYALİ",
+   "k": [
+    [
+     "jablonkarose2004",
+     "s. 625"
+    ],
+    [
+     "jablonkapernicka2009",
+     "s. 10"
+    ]
+   ],
+   "tr": "Yükü ve kılığı hayalidir. Okunan kaynaklarda yükün nasıl taşındığına dair bilgi yok.",
+   "en": "The load and the dress are imagined. The sources read say nothing about how goods were carried."
+  },
+  "testili": {
+   "ad": {
+    "tr": "Su taşıyan kadın",
+    "en": "Woman carrying water"
+   },
+   "g": "HAYALİ",
+   "tur_g": "HAYALİ",
+   "k": [
+    [
+     "jablonkarose2004",
+     "s. 619"
+    ],
+    [
+     "dorpfeld1902",
+     "s. 144–146"
+    ]
+   ],
+   "tr": "Kadın hayalidir, suyun yeri değil. Kalenin güneybatısında, yaklaşık 200 m ötede bir kaynak vardı; kuzeydoğu kulesinin içinde de derin bir kuyu bulundu.",
+   "en": "The woman is imagined, the water is not. A spring lay about 200 m south-west of the citadel, and a deep well was found inside the north-east tower."
+  },
+  "muhafiz": {
+   "ad": {
+    "tr": "Kapı nöbetçisi",
+    "en": "Gate guard"
+   },
+   "g": "HAYALİ",
+   "tur_g": "HAYALİ",
+   "k": [],
+   "tr": "Kapıda nöbet tutulduğu akla yakın, ama okunan kaynaklarda bunu gösteren bir şey yok. Mızrak ve kalkan da hayalidir.",
+   "en": "A guard at the gate seems likely, but nothing in the sources read shows one. The spear and the shield are imagined too."
+  },
+  "koyun": {
+   "ad": {
+    "tr": "Koyun",
+    "en": "Sheep"
+   },
+   "g": "HAYALİ",
+   "tur_g": "KANITLI",
+   "k": [
+    [
+     "riehl2014",
+     "s. 752"
+    ]
+   ],
+   "tr": "Bu koyun hayalidir, koyun beslendiği değil. Troya VI’da etin temeli sığır, koyun, keçi ve domuzdu.",
+   "en": "This sheep is imagined; sheep-keeping is not. Cattle, sheep, goats and pigs were the basis of the meat supply in Troy VI."
+  },
+  "keci": {
+   "ad": {
+    "tr": "Keçi",
+    "en": "Goat"
+   },
+   "g": "HAYALİ",
+   "tur_g": "KANITLI",
+   "k": [
+    [
+     "riehl2014",
+     "s. 746, 752"
+    ]
+   ],
+   "tr": "Bu keçi hayalidir, keçi beslendiği değil. Daha eski evrelerde de koyun ve keçi, Troya’nın arkasındaki dik vadilerde otlatılıyordu.",
+   "en": "This goat is imagined; goat-keeping is not. In the earlier phases, too, sheep and goats grazed the steep valleys behind Troy."
+  },
+  "okuz": {
+   "ad": {
+    "tr": "Sığır",
+    "en": "Cattle"
+   },
+   "g": "HAYALİ",
+   "tur_g": "KANITLI",
+   "k": [
+    [
+     "riehl2014",
+     "s. 752"
+    ],
+    [
+     "kolb2004",
+     "s. 599"
+    ]
+   ],
+   "tr": "Bu hayvan hayalidir, sığır beslendiği değil. Troya VI’da bolca sığır kemiği bulundu.",
+   "en": "This animal is imagined; cattle-keeping is not. Cattle bones are plentiful in Troy VI."
+  },
+  "at": {
+   "ad": {
+    "tr": "At",
+    "en": "Horse"
+   },
+   "g": "HAYALİ",
+   "tur_g": "KANITLI",
+   "k": [
+    [
+     "riehl2014",
+     "s. 752"
+    ],
+    [
+     "kolb2004",
+     "s. 599"
+    ]
+   ],
+   "tr": "Bu at hayalidir. Ama Troya’da kesin tarihlenen ilk evcil at kemikleri tam bu evrede ortaya çıkar.",
+   "en": "This horse is imagined. But the first securely dated bones of domestic horses at Troy appear in exactly this phase."
+  },
+  "domuz": {
+   "ad": {
+    "tr": "Domuz",
+    "en": "Pig"
+   },
+   "g": "HAYALİ",
+   "tur_g": "KANITLI",
+   "k": [
+    [
+     "riehl2014",
+     "s. 741, 752"
+    ]
+   ],
+   "tr": "Bu domuz hayalidir, domuz beslendiği değil. Daha eski evrelerde domuzların meşe palamuduyla semirtildiği düşünülüyor.",
+   "en": "This pig is imagined; pig-keeping is not. In the earlier phases pigs are thought to have been fattened on acorns."
+  },
+  "geyik": {
+   "ad": {
+    "tr": "Alageyik",
+    "en": "Fallow deer"
+   },
+   "g": "HAYALİ",
+   "tur_g": "KANITLI",
+   "k": [
+    [
+     "riehl2014",
+     "s. 752"
+    ]
+   ],
+   "tr": "Bu geyik hayalidir. Kemikleri ise Troya VI ve VIIa’da dikkat çekecek kadar çok. Bunu açlığa değil, beylerin avına ve belki kurbana bağlıyorlar.",
+   "en": "This deer is imagined. Its bones, though, are strikingly common in Troy VI and VIIa. They are put down not to hunger but to lordly hunting, and perhaps to sacrifice."
+  },
+  "esek": {
+   "ad": {
+    "tr": "Eşek",
+    "en": "Donkey"
+   },
+   "g": "HAYALİ",
+   "tur_g": "HAYALİ",
+   "k": [
+    [
+     "kolb2004",
+     "s. 582, 585"
+    ]
+   ],
+   "tr": "Okunan kaynaklarda Troya VI için eşek kemiği anılmıyor. Ama Tunç Çağı kervanları eşekle yürüyordu: kalayı Assur’dan Kültepe’ye eşekler taşıdı. Sahneye oradan girdi.",
+   "en": "The sources read mention no donkey bones for Troy VI. But Bronze Age caravans went by donkey: donkeys carried the tin from Assur to Kültepe. That is why they are here."
+  },
+  "kopek": {
+   "ad": {
+    "tr": "Köpek",
+    "en": "Dog"
+   },
+   "g": "HAYALİ",
+   "tur_g": "HAYALİ",
+   "k": [
+    [
+     "blum2012",
+     "s. 308"
+    ]
+   ],
+   "tr": "Okunan kaynaklarda Troya VI için köpek kemiği anılmıyor. Blum, çöpe atılmış kemiklerin tipik işareti olarak köpek dişi izlerini sayar.",
+   "en": "The sources read mention no dog bones for Troy VI. Blum lists dog gnaw marks as the typical sign of bones thrown away as refuse."
+  },
+  "tekne": {
+   "ad": {
+    "tr": "Tekne",
+    "en": "Boat"
+   },
+   "g": "HAYALİ",
+   "tur_g": "ÇIKARIM",
+   "k": [
+    [
+     "kolb2004",
+     "s. 582"
+    ],
+    [
+     "jablonka2014b",
+     "s. 242–243"
+    ]
+   ],
+   "tr": "Okunan kaynaklarda Troya’dan bir tekne buluntusu yok. Ege’de 10–15 m boyunda, yirmi kadar kürekçili küçük kadırgalar kullanılıyordu; küçük gemiler düz kumsala çekilebiliyordu. Taş iskele aramak gerekmiyor. Boyunu 15 m aldık.",
+   "en": "The sources read mention no boat finds from Troy. In the Aegean small galleys of 10–15 m with some twenty rowers were in use, and small ships could be drawn up on a flat beach, so no stone quay need be assumed. We made this one 15 m long."
+  },
+  "kus": {
+   "ad": {
+    "tr": "Kuş",
+    "en": "Bird"
+   },
+   "g": "HAYALİ",
+   "tur_g": "HAYALİ",
+   "k": [],
+   "tr": "Kuşlar bütünüyle hayalidir. Bunun için bir kaynak aranmadı.",
+   "en": "The birds are wholly imagined. No source was sought for them."
+  },
+  "duman": {
+   "ad": {
+    "tr": "Ocak dumanı",
+    "en": "Hearth smoke"
+   },
+   "g": "HAYALİ",
+   "tur_g": "ÇIKARIM",
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 151–152"
+    ]
+   ],
+   "tr": "Dumanın yeri hayalidir. Ocak yakıldığı ise kesin: VI A’nın salonunda kalın bir kül tabakası bulundu.",
+   "en": "Where the smoke rises is imagined. That hearths burned is certain: a thick layer of ash was found in the hall of VI A."
+  },
+  "mese": {
+   "ad": {
+    "tr": "Meşe",
+    "en": "Oak"
+   },
+   "g": "HAYALİ",
+   "tur_g": "KANITLI",
+   "k": [
+    [
+     "riehl2014",
+     "s. 741, 750"
+    ]
+   ],
+   "tr": "Bu ağacın yeri hayalidir. Türü değil: Troya VI’ya kadar odun kömürlerinde yaprak döken meşe baskındır.",
+   "en": "This tree is placed by imagination. Its species is not: deciduous oak dominates the charcoal up to and including Troy VI."
+  },
+  "zeytin": {
+   "ad": {
+    "tr": "Zeytin",
+    "en": "Olive tree"
+   },
+   "g": "HAYALİ",
+   "tur_g": "ÇIKARIM",
+   "k": [
+    [
+     "riehl2014",
+     "s. 745, 755 (Abb. 13)"
+    ]
+   ],
+   "tr": "Bu ağacın yeri hayalidir. Zeytin çekirdekleri Troya’da II. evreden beri biliniyor ve Geç Tunç Çağı bitki listesinde de yer alıyor; ne kadar yetiştirildiği belli değil.",
+   "en": "This tree is placed by imagination. Olive stones are known at Troy from phase II and the olive is on the Late Bronze Age plant list; how much was grown is not clear."
+  },
+  "sogut": {
+   "ad": {
+    "tr": "Söğüt",
+    "en": "Willow"
+   },
+   "g": "HAYALİ",
+   "tur_g": "ÇIKARIM",
+   "k": [
+    [
+     "riehl2014",
+     "s. 746, 750"
+    ]
+   ],
+   "tr": "Bu ağacın yeri hayalidir. Irmak boyunda söğüt, kavak ve ılgın yetiştiği odun kömürlerinden biliniyor; ırmak boyu ağaçları Troya VI kömürlerinde de var.",
+   "en": "This tree is placed by imagination. Willow, poplar and tamarisk along the rivers are known from charcoal; riverside trees occur in the charcoal of Troy VI too."
+  },
+  "cali": {
+   "ad": {
+    "tr": "Çalı (maki)",
+    "en": "Scrub (maquis)"
+   },
+   "g": "HAYALİ",
+   "tur_g": "KANITLI",
+   "k": [
+    [
+     "riehl2014",
+     "s. 749–750"
+    ]
+   ],
+   "tr": "Bu çalının yeri hayalidir. Troya IV’ten başlayarak odun kömürlerinde maki bitkileri, özellikle her dem yeşil meşe ve laden artar; Troya VI’da tablo benzerdir.",
+   "en": "This bush is placed by imagination. From Troy IV on, maquis plants, above all evergreen oak and rock rose, increase in the charcoal; Troy VI looks similar."
+  }
+ }
+}

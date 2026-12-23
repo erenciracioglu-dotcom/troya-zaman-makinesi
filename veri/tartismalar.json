@@ -1,0 +1,273 @@
+{
+ "tartismalar": [
+  {
+   "id": "asagi_sehir",
+   "soru": {
+    "tr": "Aşağı şehir ne kadar büyüktü?",
+    "en": "How large was the lower city?"
+   },
+   "evre": [
+    "VI",
+    "VIIa"
+   ],
+   "gorusler": [
+    {
+     "id": "genis",
+     "ad": {
+      "tr": "Büyük, hendekle çevrili bir şehir",
+      "en": "A large city ringed by a ditch"
+     },
+     "tr": "Hendek yaklaşık 35 hektarı çevreliyor; şehir 25–35 hektar, nüfus 5.000–6.000 olabilir. Kazılan alan toplamın yüzde beşinden azdır, boşluklar bundandır.",
+     "en": "The ditch encloses about 35 hectares; the city may have covered 25–35 ha with 5,000–6,000 people. Less than five per cent has been dug, hence the gaps.",
+     "k": [
+      [
+       "jablonkarose2004",
+       "s. 620"
+      ],
+      [
+       "jablonkapernicka2009",
+       "s. 18"
+      ]
+     ]
+    },
+    {
+     "id": "dar",
+     "ad": {
+      "tr": "Kalenin çevresinde küçük bir yerleşme",
+      "en": "A small settlement around the citadel"
+     },
+     "tr": "Güney yarıda Tunç Çağı tabakası yok, aşağı şehir suru bulunmadı, hendek savunma için dar ve sığ. Bonn sergisindeki son canlandırma en çok 150 ev gösteriyordu: yaklaşık 1.000 kişi. Kolb 2005’teki yanıtında hendeği 2–3 m geniş, yaklaşık 1,5 m derin sayar ve su kanalı olarak açıklar; aynı anda ayakta olduğu gösterilebilen ev sayısının bir düzineyi bulmadığını yazar.",
+     "en": "No Bronze Age levels in the southern half, no lower-city wall, and the ditch is too narrow and shallow for defence. The final display in the Bonn exhibition showed at most 150 houses: about 1,000 people. In his 2005 reply Kolb takes the ditch as 2–3 m wide and about 1.5 m deep and explains it as a water channel; he counts fewer than a dozen houses that can be shown to have stood at the same time.",
+     "k": [
+      [
+       "kolb2004",
+       "s. 600–605"
+      ],
+      [
+       "kolb2005",
+       "PDF s. 3–4"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Sahnede iki yoğunluk arasında geçebilirsin; hendek her iki görüşte de vardır, işlevi tartışmalıdır.",
+    "en": "You can switch between two densities in the scene; the ditch exists in both views, its purpose is disputed."
+   }
+  },
+  {
+   "id": "vi_sonu",
+   "soru": {
+    "tr": "Troya VI depremle mi yıkıldı?",
+    "en": "Did an earthquake destroy Troy VI?"
+   },
+   "evre": [
+    "VI"
+   ],
+   "gorusler": [
+    {
+     "id": "deprem",
+     "ad": {
+      "tr": "Evet, deprem",
+      "en": "Yes, an earthquake"
+     },
+     "tr": "Blegen, kayan surları ve devrilen üst duvarları büyük bir depreme bağladı; bu görüş uzun süre ders kitaplarının açıklaması oldu.",
+     "en": "Blegen linked the shifted walls and toppled superstructures to a great earthquake; this long remained the textbook account.",
+     "k": [
+      [
+       "thumm2014",
+       "s. 122"
+      ],
+      [
+       "mylonas1964",
+       "s. 352 vd."
+      ]
+     ]
+    },
+    {
+     "id": "kusku",
+     "ad": {
+      "tr": "Kanıt yeterli değil",
+      "en": "The evidence is not enough"
+     },
+     "tr": "Dörpfeld yıkımı düşman eline verdi: birçok yerde yangın izi, ama deprem ya da yangınla açıklanamayacak bir sökülüş gördü. Jablonka deprem kanıtını \"bütünüyle inandırıcı\" bulmaz (Easton'a dayanarak). Kayan'a göre jeoloji tek başına depremi ne kanıtlar ne çürütür.",
+     "en": "Dörpfeld blamed an enemy: he saw traces of fire in many places and a dismantling that neither fire nor earthquake could explain. Jablonka, citing Easton, finds the earthquake evidence not fully convincing. Kayan notes that geology alone can neither prove nor disprove it.",
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 181–182"
+      ],
+      [
+       "jablonka2014b",
+       "s. 230 dn. 32"
+      ],
+      [
+       "kayan2014",
+       "s. 717"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "homeros",
+   "soru": {
+    "tr": "Homeros'un Troya'sı hangisi?",
+    "en": "Which one is Homer's Troy?"
+   },
+   "evre": [
+    "VI",
+    "VIIa"
+   ],
+   "gorusler": [
+    {
+     "id": "vi",
+     "ad": {
+      "tr": "Troya VI",
+      "en": "Troy VI"
+     },
+     "tr": "Dörpfeld: görkemli surlar, kuleler ve geniş evler destandaki kente uyuyor. Levha V'in başlığı bile \"Homeros'un Troya'sı\"dır.",
+     "en": "Dörpfeld: the great walls, towers and spacious houses fit the city of the epic. His Plate V is even titled \"Homer's Troy\".",
+     "k": [
+      [
+       "dorpfeld1902",
+       "Levha V; s. 181–184"
+      ]
+     ]
+    },
+    {
+     "id": "viia",
+     "ad": {
+      "tr": "Troya VIIa",
+      "en": "Troy VIIa"
+     },
+     "tr": "Blegen: sıkışık evler, tabana gömülü küpler ve yangınlı son bir kuşatmayı anlatıyor. Güncel kazı ekibi de MÖ 1180 dolayındaki yıkımın izini sürüyor.",
+     "en": "Blegen: crowded houses, sunken storage jars and a fiery end tell of a siege. The current team is also tracing the destruction of about 1180 BC.",
+     "k": [
+      [
+       "thumm2014",
+       "s. 122"
+      ],
+      [
+       "basin2025",
+       "24.07.2025"
+      ]
+     ]
+    },
+    {
+     "id": "hicbiri",
+     "ad": {
+      "tr": "Tek bir evre değil",
+      "en": "No single phase"
+     },
+     "tr": "Destan yüzyıllar boyunca biçimlendi. İçinde farklı çağların anıları karışmış olabilir; tek bir tabakaya bağlamak zorunlu değil.",
+     "en": "The epic took shape over centuries and may blend memories of several ages; it need not match any one layer.",
+     "k": [
+      [
+       "jablonka2014a",
+       "s. 175–177"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "savas",
+   "soru": {
+    "tr": "Troya Savaşı gerçekten oldu mu?",
+    "en": "Did the Trojan War happen?"
+   },
+   "evre": [
+    "VI",
+    "VIIa"
+   ],
+   "gorusler": [
+    {
+     "id": "olasi",
+     "ad": {
+      "tr": "Olası bir çekirdek var",
+      "en": "A plausible core"
+     },
+     "tr": "Hitit metinlerinde Wilusa adlı bir ülke ve MÖ 1280 dolayında Alaksandu adlı bir kral geçer. Korfmann, Troya'nın birçok savaş gördüğünü ve sonunda birini kaybettiğini düşünür.",
+     "en": "Hittite texts mention a land called Wilusa and, around 1280 BC, a king Alaksandu. Korfmann held that Troy saw several wars and eventually lost one.",
+     "k": [
+      [
+       "jablonka2014a",
+       "s. 175–177"
+      ]
+     ]
+    },
+    {
+     "id": "kanitsiz",
+     "ad": {
+      "tr": "Kanıtlanamaz",
+      "en": "It cannot be proved"
+     },
+     "tr": "Kazı toprağı savaşanların adını vermez. Wilusa ile İlios eşitliği makul ama kesin değil; Kolb Troya'nın bir ticaret ve güç merkezi olduğunu da reddeder.",
+     "en": "The soil does not give the names of those who fought. Equating Wilusa with Ilios is reasonable but not certain; Kolb also denies that Troy was a hub of trade and power.",
+     "k": [
+      [
+       "jablonka2014a",
+       "s. 175–177"
+      ],
+      [
+       "kolb2004",
+       "s. 577, 605"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kiyi",
+   "soru": {
+    "tr": "Troya VI'da deniz ne kadar yakındı?",
+    "en": "How near was the sea in Troy VI?"
+   },
+   "evre": [
+    "VI",
+    "VIIa"
+   ],
+   "gorusler": [
+    {
+     "id": "kayan",
+     "ad": {
+      "tr": "Yaklaşık 1,5 km uzakta",
+      "en": "About 1.5 km away"
+     },
+     "tr": "Kayan'ın sondajlarına göre kıyı çekilmişti; tepenin önünde kuru bir ova uzanıyordu.",
+     "en": "Kayan's cores place the shore some way off, with dry plain in front of the hill.",
+     "k": [
+      [
+       "jablonka2014b",
+       "s. 234, Abb. 10"
+      ],
+      [
+       "kayan2014",
+       "s. 714–718"
+      ]
+     ]
+    },
+    {
+     "id": "kraft",
+     "ad": {
+      "tr": "Dar kollar kaleye sokuluyordu",
+      "en": "Narrow arms reached the citadel"
+     },
+     "tr": "Kraft ve arkadaşlarının çiziminde koyun ince kolları Troya'nın birkaç yüz metre yakınına gelir.",
+     "en": "In the reconstruction by Kraft and colleagues, thin arms of the bay come within a few hundred metres of Troy.",
+     "k": [
+      [
+       "jablonka2014b",
+       "s. 234, Abb. 10"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Sahnede iki kıyı çizgisi arasında geçebilirsin.",
+    "en": "You can switch between the two shorelines in the scene."
+   }
+  }
+ ]
+}

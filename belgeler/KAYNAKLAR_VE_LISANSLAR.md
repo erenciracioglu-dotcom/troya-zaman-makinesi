@@ -1,0 +1,58 @@
+# Kaynaklar ve lisanslar
+
+`python araclar/belge_yaz.py` ile `veri/kaynaklar.json` dosyasından üretilir.
+
+## Okunan yayınlar
+
+"Ne kadarı okundu" sütunu gerçekten açılıp okunan bölümü söyler.
+
+| Kısa ad | Künye | Ne kadarı okundu | Lisans |
+|---|---|---|---|
+| [Dörpfeld 1902](https://archive.org/details/trojaundilionerg00drpf) | W. Dörpfeld, Troja und Ilion. Ergebnisse der Ausgrabungen in den vorhistorischen und historischen Schichten von Ilion 1870–1894. Athen: Beck & Barth 1902. | mimari bölümü (s. 28–234), levha açıklamaları (s. 648–652) ve Levha I, II, IV–VIII; Levha III taramada yok | kamu malı |
+| [Schliemann 1881](https://archive.org/details/ilioscitycountry00schl) | H. Schliemann, Ilios. The City and Country of the Trojans. New York: Harper 1881. | metin aramasıyla ilgili sayfalar | kamu malı |
+| [Schliemann 1884](https://archive.org/details/trojaresults00schl) | H. Schliemann, Troja. Results of the Latest Researches and Discoveries on the Site of Homer's Troy. New York: Harper 1884. | metin aramasıyla ilgili sayfalar | kamu malı |
+| [Jablonka 2014a](https://doi.org/10.15496/publikation-14902) | P. Jablonka, Bronzezeitliche Archäologie in Troia seit 1987. In: E. Pernicka – C. B. Rose – P. Jablonka (Hrsg.), Troia 1987–2012: Grabungen und Forschungen I. Studia Troica Monographien 5 (Bonn: Habelt 2014) 158–189. | tam metin | açık erişim (Tübingen) |
+| [Rose 2014](https://doi.org/10.15496/publikation-14966) | C. B. Rose, Post-Bronze Age Excavations at Troy, 1988–2005. Studia Troica Monographien 5 (2014) 190–217. | tam metin | açık erişim (Tübingen) |
+| [Jablonka 2014b](https://doi.org/10.15496/publikation-14967) | P. Jablonka, Der Raum: Die Fundstelle und ihre geographische Lage. Studia Troica Monographien 5 (2014) 218–261. | tam metin | açık erişim (Tübingen) |
+| [Messmer 2014](https://doi.org/10.15496/publikation-14970) | E. Messmer, Die Vermessungsarbeiten in Troia seit 1987. Studia Troica Monographien 5 (2014) 394–419. | tam metin | açık erişim (Tübingen) |
+| [Thumm-Doğrayan 2014](https://doi.org/10.15496/publikation-14871) | D. Thumm-Doğrayan, Die Ausgrabungen in Troia unter Wilhelm Dörpfeld und Carl W. Blegen. Studia Troica Monographien 5 (2014) 104–141. | tam metin | açık erişim (Tübingen) |
+| [Kayan 2014](https://doi.org/10.15496/publikation-14982) | İ. Kayan, Geoarchaeological Research at Troia and its Environs. Studia Troica Monographien 5 (2014) 694–731. | tam metin | açık erişim (Tübingen) |
+| [Riehl vd. 2014](https://doi.org/10.15496/publikation-14984) | S. Riehl – E. Marinova – H.-P. Uerpmann, Landschaftsgeschichte der Troas. Bioarchäologische Forschungen. Studia Troica Monographien 5 (2014) 732–769. | Troya VI–VIIa ile ilgili bölümler | açık erişim (Tübingen) |
+| [Blum vd. 2014](https://doi.org/10.15496/publikation-14986) | S. W. E. Blum – M. Thater – D. Thumm-Doğrayan, Die Besiedlung der Troas vom Neolithikum bis zum Beginn der mittleren Bronzezeit: Chronologische Sequenz und Siedlungsstruktur. Studia Troica Monographien 5 (2014) 770–863. | tarihlendirme bölümü (s. 787–790) | açık erişim (Tübingen) |
+| [Blum 2012](https://doi.org/10.15496/publikation-27321) | S. W. E. Blum, Die ausgehende frühe und die beginnende mittlere Bronzezeit in Troia. Archäologische Untersuchungen zu ausgewählten Fundkomplexen der Perioden Troia IV und Troia V, Teil 1: Text. Studia Troica Monographien 4 (Darmstadt: von Zabern 2012). | mimari ve tarihlendirme bölümleri (s. 26–168, 335–350) | açık erişim (Tübingen) |
+| [Jablonka – Pernicka 2009](https://doi.org/10.15496/publikation-27933) | P. Jablonka – E. Pernicka, Vorbericht zu den Arbeiten in Troia 2007 und 2008. Studia Troica 18 (2009) 3–32. | tam metin | açık erişim (Tübingen) |
+| [Jablonka vd. 2011](https://doi.org/10.15496/publikation-26974) | P. Jablonka – E. Pernicka – R. Aslan, Vorbericht zu den Arbeiten in Troia 2009 und 2010 – Preliminary Report on Work in Troia 2009 and 2010. Studia Troica 19 (2011) 7–43. | tam metin | açık erişim (Tübingen) |
+| [Aslan 2009](https://doi.org/10.15496/publikation-27935) | C. C. Aslan, New Evidence for a Destruction at Troia in the mid 7th century B.C. Studia Troica 18 (2009) 33–58. | özet ve giriş (s. 33–35) | açık erişim (Tübingen) |
+| [Kayan 2009](https://doi.org/10.15496/publikation-27948) | İ. Kayan, Kesik Plain and Alacalıgöl Mound. An Assessment of the Paleogeography around Troia. Studia Troica 18 (2009) 105–128. | tam metin | açık erişim (Tübingen) |
+| [Jablonka – Rose 2004](https://doi.org/10.3764/aja.108.4.615) | P. Jablonka – C. B. Rose, Late Bronze Age Troy: A Response to Frank Kolb. American Journal of Archaeology 108 (2004) 615–630. | tam metin | telifli; derginin sitesinde açık PDF |
+| [Kolb 2004](https://doi.org/10.3764/aja.108.4.577) | F. Kolb, Troy VI: A Trading Center and Commercial City? American Journal of Archaeology 108 (2004) 577–613. | tam metin | telifli; derginin sitesinde açık PDF |
+| [Kolb 2005](https://ajaonline.org/wp-content/uploads/2011/08/1091_Kolb.pdf) | F. Kolb, Late Bronze Age Troy: A Response to P. Jablonka and C. B. Rose. American Journal of Archaeology 109 (2005), sayı 1, tartışma yanıtı. | açık PDF; metni web aracıyla okundu, basılı sayfa numaraları görülemedi (atıflar PDF sayfasıdır) | telifli; derginin sitesinde açık PDF |
+| [Mylonas 1964](https://doi.org/10.2307/147283) | G. E. Mylonas, Priam's Troy and the Date of its Fall. Hesperia 33 (1964) 352–380. | metin aramasıyla ilgili sayfalar | telifli |
+| [Mac Sweeney 2018](https://api.pageplace.de/preview/DT0400.9781472521774_A32307003/preview-9781472521774_A32307003.pdf) | N. Mac Sweeney, Troy: Myth, City, Icon. London: Bloomsbury 2018. | yalnız yayınevi önizlemesi (içindekiler ve tarih tablosu) | telifli; yalnız yayınevi önizlemesi |
+| [Ören yeri bilgi panosu](https://commons.wikimedia.org/wiki/File:Troy_south_gate_2722.jpg) | Troya ören yeri, Güney Kapısı bilgi panosu (fotoğraf: Wikimedia Commons, File:Troy_south_gate_2722.jpg). | pano metni | Wikimedia Commons fotoğrafı; yalnız metni okundu, görüntüsü kullanılmadı |
+| [Basın 2025](https://arkeofili.com/troya-savasinin-izleri-araniyor-3-500-yillik-sapan-taslari/) | Troya 2025 kazı sezonu haberleri: Arkeofili, 24 Temmuz 2025; Son Dakika, Eylül 2025. | haber metni; bilimsel yayın henüz görülmedi | haber sitesi; yalnız bilgi alındı |
+| [Kayan vd. 2021](https://doi.org/10.51493/egearkeoloji.868160) | İ. Kayan – M. Doğan – R. İlhan – A. Karadaş – D. D. Yavaşlı – R. Aslan, Geç Tunç Çağı Troya Savunma Hendeği Araştırmalarına Jeoarkeolojik Katkılar. Arkeoloji Dergisi XXVI (2021/1) 1–22. | hendek ölçüleri ve sonuç bölümleri | açık erişim (DergiPark) |
+| [Rose 2014, böl. 2](https://doi.org/10.1017/CBO9781139028080.004) | C. B. Rose, The Archaeology of Greek and Roman Troy (Cambridge University Press 2014), bölüm 2: Troy during the Archaic Period, s. 44–71. | yalnız 2. bölüm | bölüm 2 yayınevince açık |
+
+Telifli yayınlardan ölçü ve bilgi alındı; metin, plan ya da fotoğraf kopyalanmadı. Dörpfeld 1902, Schliemann 1881 ve 1884 kamu malıdır.
+
+## Arazi verisi
+
+Yükseklikler **Copernicus DEM GLO-30** modelinden gelir (karolar N39–40 / E25–26, DOI [10.5270/ESA-c5d3d65](https://doi.org/10.5270/ESA-c5d3d65)). Ücretsiz kullanım ve değiştirme serbest, kaynak belirtmek zorunlu. İstenen metin:
+
+> produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved
+
+Kıyı çizgileri Jablonka 2014b, Abb. 10 haritalarından bu proje için elle sayısallaştırıldı (piksel başına yaklaşık 16 m); haritanın kendisi dağıtılmaz.
+
+## Dokular ve modeller
+
+- Dokular: Poly Haven (CC0): rock_2, rock_05, clay_plaster, plaster_stone_wall_01, rustic_stone_wall_02, rough_wood, dirt_floor, reed_roof_03, dry_ground_rocks, gravel_ground_01, withered_grass, leafy_grass, worn_rock_natural_01, excavated_soil_wall, brown_mud_dry, burned_ground_01, clay_floor_001. Kerpic ve doseme bu projede uretildi.. Kamu malı sayılır (CC0), kaynak belirtmek gerekmez.
+- Ağaç ve çalılar: Poly Haven (CC0): island_tree_01, island_tree_02, tree_small_02, searsia_lucida, searsia_burchellii, othonna_cerarioides. Modeller bu projede sadeleştirildi.
+- İnsan, hayvan ve tekne modelleri bu projede üretildi (`araclar/canli_uret.py`, `src/hava.js`).
+- Yapıların tümü veri dosyasından üretilir (`src/uretec/`).
+
+## Yazılım ve yazı tipleri
+
+- three.js r188 — MIT (`varlik/kutuphane/three-LISANS.txt`).
+- Alegreya ve Alegreya Sans — SIL Open Font License 1.1 (`varlik/yazi/`).
+- Sınamalar için puppeteer-core — Apache 2.0; yalnız geliştirme sırasında kullanılır, projeyle dağıtılmaz.

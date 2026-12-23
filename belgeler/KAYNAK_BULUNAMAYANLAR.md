@@ -1,0 +1,126 @@
+# Kaynak bulunamayan yerler
+
+Bu liste `veri/` klasöründeki kayıtlardan üretilir (`python araclar/belge_yaz.py`). Sahnedeki HAYALİ parçaların tümü buradadır. Parantez içindeki kaynak, boşluğu dolduran değil boşluğu anlatan yayındır.
+
+## 1. Ulaşılamayan yayınlar
+
+Bunlar okunmadı ve hiçbir ölçü için kaynak gösterilmedi.
+
+- **C. W. Blegen vd., Troy I–IV (Princeton 1950–1958)** — archive.org kopyası yalnız ödünç; HathiTrust ve Heidelberg sayfaları robot doğrulaması istiyor. Blegen'in bulguları ancak Blum 2012, Jablonka 2014a, Thumm-Doğrayan 2014 ve Jablonka – Pernicka 2009 planı üzerinden kullanıldı.
+- **Dörpfeld 1902, Levha III (1:500 ana plan)** — Taranan nüshada levha yok.
+- **C. B. Rose, The Temple of Athena at Ilion, Studia Troica 13 (2003) 27–88** — Açık kopya bulunamadı; tapınak Dörpfeld 1902'den kuruldu.
+- **J. C. Kraft vd., Harbor Areas at Ancient Troy, Geology 31 (2003) 163–166; J. C. Kraft vd., Geomorphic Reconstructions in the Environs of Ancient Troy, Science 209 (1980) 776–782** — Yalnız özet okunabildi; kıyı çizgileri Jablonka 2014b Abb. 10'daki yeniden çizimden alındı.
+- **D. F. Easton, Has the Trojan War been found? Antiquity 59 (1985), DOI 10.1017/s0003598x00057252** — Yalnız Jablonka 2014b s. 230 dn. 32'deki anılış görüldü.
+- **D. F. Easton, Schliemann's Excavations at Troia 1870–1873. Studia Troica Monographien 2 (Mainz 2002)** — UCL açık arşivi indirmeye izin vermedi (403).
+- **M. Klinkott, Die Wehrmauern von Troia VI – Bauaufnahme und Auswertung. Studia Troica 14 (2004) 33–85** — Açık kopya bulunamadı. Sur üst yapısı için yalnız Dörpfeld'in gözlemleri kullanıldı.
+- **G. Rapp – J. A. Gifford (Hrsg.), Troy. The Archaeological Geology. Troy Supplementary Monograph 4 (Princeton 1982)** — Açık kopya bulunamadı.
+- **C. B. Rose, The Archaeology of Greek and Roman Troy (Cambridge 2014), 2. bölüm dışındaki bölümler** — Yalnız 2. bölüm yayınevince açık.
+- **Errata: Late Bronze Age Troy: A Response to Frank Kolb, American Journal of Archaeology (2005), DOI 10.1086/ajs40024544** — Jablonka – Rose 2004 için yayımlanmış düzeltme notu. Kaydı görüldü, metni görülemedi; o makaleden alınan ölçülerden birini değiştirebilir.
+
+## 2. Evre evre hayali parçalar
+
+### Troya I
+
+- **Troya I uzun evi 5; Troya I uzun evi 6; Troya I uzun evi 7 ve 3 kayıt daha** (gövde ve çatı): Yarmadaki paralel duvarlardan sıra evler tahmin edilir; bu evin kendisi kazılmadı. (Dörpfeld 1902, s. 44)
+
+### Troya III–V
+
+- **Troya III evi 1 (tahmini); Troya III evi 2 (tahmini); Troya III evi 3 (tahmini) ve 49 kayıt daha** (gövde ve çatı): Bu katmanlar hakkında az şey biliniyor: küçük moloz taş evler. Bu ev boşluğu doldurmak için kondu. (Dörpfeld 1902, s. 105–107)
+
+### Troya VI
+
+- **Batı suru; Güney suru, VI U kapısı ile VI T kapısı arası; Güneydoğu suru, VI T kapısı ile h kulesi arası ve 4 kayıt daha** (siper): Yürüyüş yolunun önündeki siper hayalidir. Kazıda mazgal dişi taşı bulunmadı, bu yüzden dişli yapılmadı. (Dörpfeld 1902, s. 121)
+- **Doğu kulesi VI h; Güney kulesi VI i; Kuzeydoğu kulesi VI g** (siper): Dam siperi hayalidir. (Dörpfeld 1902, s. 142)
+- **Güney kapısı VI T (ana kapı)** (kapı kanatları): Kapının tam nerede kapandığını ve nasıl göründüğünü Dörpfeld de bilmiyordu. Kanatlar hayalidir. (Dörpfeld 1902, s. 133)
+- **Dış halka evi 4 (tahmini); Dış halka evi 5 (tahmini); Dış halka evi 6 (tahmini) ve 2 kayıt daha** (gövde ve çatı): Dörpfeld dış halkada 17–18 ev ve içeri doğru yükselen 3–4 teras hesaplar. Bu evin kendisi bulunmadı. (Dörpfeld 1902, s. 158–159, 169, 175)
+- **Orta teras yapısı 1 (hayali); Orta teras yapısı 2 (hayali); Orta teras yapısı 3 (hayali) ve 11 kayıt daha** (gövde ve çatı): Tepenin ortası Yunan ve Roma döneminde kazınıp düzlendi. Burada ne durduğunu kimse bilmiyor: bu yapı bütünüyle hayalidir. (Dörpfeld 1902, s. 108)
+- **Surun arkasındaki küpler** (küp kapakları): Ağızlarını örten yassı taşlar, Dörpfeld’in Kıbrıs’ta gördüğü örneğe ve VI M’de taşla örtülü bulunan küpe göre kondu. (Dörpfeld 1902, s. 130, 319)
+- **VI M’nin kileri** (küp kapakları): Taş kapaklar, yapının kuzeybatı odasında taşla örtülü bulunan küpe göre kondu. (Dörpfeld 1902, s. 319)
+- **Kuzeydeki dolaşma yolu** (yol güzergâhı): Yolun bütün tepeyi dolaşıp dolaşmadığını Dörpfeld de bilmiyordu. Batıda sonradan VI A yolu kesmişti. (Dörpfeld 1902, s. 175)
+- **Evlerin arasındaki dar sokaklar** (yol güzergâhı): Evlerin arasında kimi merkeze doğru, kimi tepeyi dolanan dar sokaklar vardı. Buradaki güzergâhlar tahmin. (Dörpfeld 1902, s. 175)
+- **En üst terasın duvarı** (taş duvar): Dörpfeld üç ya da dört terastan söz eder, ama ortanın ne kadar yüksek olduğunu kimse bilmiyor: tepenin doruğunu Romalılar kazıyıp düzledi. (Dörpfeld 1902, s. 33, 175)
+- **Kaledeki günlük eşya** (günlük eşya): Kazılarda küpler ve VI M’de yaklaşık elli dokuma ağırlığı bulundu; tezgâhları, fırınları ve yığınları buradaki yerlerine biz koyduk. (Dörpfeld 1902, s. 155–160, 319)
+- **VI O evi (hayali plan); VI D evi (hayali plan); VI J evi (hayali plan) ve 1 kayıt daha** (gövde ve çatı): Yalnız birkaç duvar parçası bulundu; evin planı bilinmiyor. Buradaki biçim, o parçaları içine alacak şekilde uyduruldu. (Dörpfeld 1902, s. 175; Levha V)
+- **VI P evi (hayali plan)** (gövde ve çatı): Dörpfeld bu duvarı VI Q’ya benzeyen bir yapının doğu duvarı sayar; batı yarısını Schliemann’ın kazısı götürdü. Plan uydurma. (Dörpfeld 1902, s. 169)
+- **Aşağı şehrin yolları** (yol güzergâhı): Yolların çoğu hayalidir. Yalnız uçları bilinir: kalenin kapıları ve hendekteki 5,2 metrelik geçit. (Kayan vd. 2021, s. 4)
+- **Kalenin eteğindeki evler** (gövde ve çatı): Tek tek evlerin yeri ve biçimi hayalidir. Sayı küçük şehir görüşünden: Bonn’daki son canlandırma en çok 150 ev, yaklaşık 1.000 kişi gösteriyordu. (Kolb 2004, s. 604–605)
+- **Hendeğe uzanan mahalleler** (gövde ve çatı): Tek tek evlerin yeri ve biçimi hayalidir. Yoğunluk büyük şehir görüşünden: 25–35 hektar, 5.000–6.000 kişi. Alanın yüzde beşinden azı kazıldı. Küçük şehir görüşünü seçersen bu evler kalkar. (Jablonka – Rose 2004, s. 620)
+
+### Troya VIIb
+
+- **Troya VIIb evi 1 (tahmini); Troya VIIb evi 2 (tahmini); Troya VIIb evi 3 (tahmini) ve 13 kayıt daha** (gövde ve çatı): VIIb2 evlerinin çoğunun duvarları dağınık parçalar halinde; bu ev boşluğu doldurmak için kondu. (Dörpfeld 1902, s. 197–203)
+
+### Troya VIII
+
+- **İlion şehir suru, batı ve güney; İlion şehir suru, doğu ve kuzey** (üst duvar): Yüksekliği bilinmiyor. (Rose 2014, s. 197)
+
+### Troya IX
+
+- **Yapı IX M** (gövde ve çatı): Üst yapısı bilinmiyor. (Dörpfeld 1902, s. 214–217)
+- **Aşağı şehir yapı adası 1 (tahmini); Aşağı şehir yapı adası 2 (tahmini); Aşağı şehir yapı adası 3 (tahmini) ve 67 kayıt daha** (gövde ve çatı): Sokak ızgarasının erken Helenistik çağda kurulduğu kazıyla belli. Ada ölçüsü okunan kaynaklarda verilmiyor; buradaki ölçü ve evler hayalidir. (Rose 2014, s. 202)
+
+## 3. Sayısı bizim olan ölçüler
+
+Kaynakta sayı verilmediği için bunlar tahmindir; kartta mavi görünür.
+
+### Troya I
+
+- yükseklik: 2,8 m — Troya I uzun evi 1; Troya I uzun evi 2; Troya I uzun evi 3 ve 7 kayıt daha
+
+### Troya III–V
+
+- yükseklik: 2,5–2,8 m — Ev 456 (Troya IVa); Ev 455 (Troya IVa); Ev 501 (Troya Va–Vc) ve 52 kayıt daha
+- ev boyu: 6,1–9,5 m — Troya III evi 1 (tahmini); Troya III evi 2 (tahmini); Troya III evi 3 (tahmini) ve 49 kayıt daha
+- ev eni: 3,4–4,6 m — Troya III evi 1 (tahmini); Troya III evi 2 (tahmini); Troya III evi 3 (tahmini) ve 49 kayıt daha
+
+### Troya VI
+
+- siper yüksekliği: 1,1 m — Batı suru; Güney suru, VI U kapısı ile VI T kapısı arası; Güneydoğu suru, VI T kapısı ile h kulesi arası ve 7 kayıt daha
+- yükseklik: 3,4 m (bilinmiyor) — Güney kapısı VI T (ana kapı)
+- yükseklik: 2,6–7,4 m — Dış halka evi 1 (tahmini); Dış halka evi 2 (tahmini); Dış halka evi 3 (tahmini) ve 25 kayıt daha
+- döşeme plakasının boyu: 0,6 m (plaka boyu verilmiyor) — Doğu kapısı yolunun döşemesi
+- duvar eğimi: 0,18 m/m (bulunan istinat duvarlarına benzetildi) — Birinci terasın duvarı
+- duvar eğimi: 0,12–0,15 m/m — İkinci terasın duvarı; En üst terasın duvarı
+- ev sayısı: 150 ev (en çok 150 ev) — Kalenin eteğindeki evler
+- ev sayısı: 780 ev (5.000–6.000 kişiyi 6–7 kişilik evlere bölerek) — Hendeğe uzanan mahalleler
+
+### Troya VIIa
+
+- yükseklik: 2,5–3,6 m — Ev VII α; Ev VII β; Ev VII γ ve 12 kayıt daha
+
+### Troya VIIb
+
+- yükseklik: 2,8 m — Troya VIIb evi 1 (tahmini); Troya VIIb evi 2 (tahmini); Troya VIIb evi 3 (tahmini) ve 13 kayıt daha
+
+### Troya VIII
+
+- yükseklik: 0,8 m — Apsisli sunak
+- kalınlık: 2,6 m — İlion şehir suru, batı ve güney; İlion şehir suru, doğu ve kuzey
+- duvar eğimi: 0,02 m/m — İlion şehir suru, batı ve güney; İlion şehir suru, doğu ve kuzey
+- taş altyapının yüksekliği: 1 m — İlion şehir suru, batı ve güney; İlion şehir suru, doğu ve kuzey
+- üst bölümün yüksekliği: 5,5 m — İlion şehir suru, batı ve güney; İlion şehir suru, doğu ve kuzey
+- oturma sırası sayısı: 26 adet — Büyük tiyatro (Tiyatro A)
+
+### Troya IX
+
+- yükseklik: 1,6–5 m — Athena sunağı IX Z; Yapı IX M; Aşağı şehir yapı adası 1 (tahmini) ve 69 kayıt daha
+
+### Bugün
+
+- yükseklik: 5,5 m — Koruma çatısı
+
+## 4. Canlılar, bitkiler, tarlalar
+
+Tek tek hepsi hayalidir. Aşağıda, türü için de kanıt bulunamayanlar var; türü kanıtlı olanlar kartlarında yazılı.
+
+- **Erkek, Genç, Yaşlı adam, Kadın, Başı örtülü kadın, İşçi**: Okunan kaynaklarda Troya VI giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: binlerce ağırşak ve dokuma ağırlığı, bir de kırılmış dikenli salyangoz yığınları. Burada kumaş dokunuyor, belki mora boyanıyordu.
+- **Yük taşıyan**: Yükü ve kılığı hayalidir. Okunan kaynaklarda yükün nasıl taşındığına dair bilgi yok.
+- **Su taşıyan kadın**: Kadın hayalidir, suyun yeri değil. Kalenin güneybatısında, yaklaşık 200 m ötede bir kaynak vardı; kuzeydoğu kulesinin içinde de derin bir kuyu bulundu.
+- **Kapı nöbetçisi**: Kapıda nöbet tutulduğu akla yakın, ama okunan kaynaklarda bunu gösteren bir şey yok. Mızrak ve kalkan da hayalidir.
+- **Eşek**: Okunan kaynaklarda Troya VI için eşek kemiği anılmıyor. Ama Tunç Çağı kervanları eşekle yürüyordu: kalayı Assur’dan Kültepe’ye eşekler taşıdı. Sahneye oradan girdi.
+- **Köpek**: Okunan kaynaklarda Troya VI için köpek kemiği anılmıyor. Blum, çöpe atılmış kemiklerin tipik işareti olarak köpek dişi izlerini sayar.
+- **Kuş**: Kuşlar bütünüyle hayalidir. Bunun için bir kaynak aranmadı.
+- **Tarla sınırları**: Tarlaların yeri ve sınırı hayalidir. Ürünler değil: Troya VI’dan başlayarak arpa öne çıkıyor, nohut ilk kez bu evrede görülüyor. Nemli yer otları, ırmağa yakın düzlüklerin de ekildiğini gösteriyor.
+- **Karamenderes (Skamandros)** (ÇIKARIM): Irmağın o günkü yatağı bilinmiyor. Çizgi, yükseklik modelinde izlenen yatağı koyun ucuna bağlar.
+- **Dümrek (Simoeis)** (ÇIKARIM): Dümrek çayının Tunç Çağı yatağı bilinmiyor; vadinin ortasından koya bağlandı.
+- **Eski yatak** (HAYALİ): Ovanın doğu kenarında bugün de izi görülen eski bir yatak. Bu dönemde akıp akmadığı bilinmiyor.

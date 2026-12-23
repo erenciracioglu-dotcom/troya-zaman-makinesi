@@ -1,0 +1,262 @@
+{
+ "aciklama": {
+  "tr": "Her kayıt gerçekten açılıp okunan yayını gösterir. 'erisim' alanı ne kadarının okunduğunu söyler. Ulaşılamayanlar 'ulasilamayan' listesindedir ve sahnede kaynak olarak kullanılmaz.",
+  "en": "Every entry is a publication that was actually opened. 'erisim' says how much of it was read. Works that could not be reached are listed under 'ulasilamayan' and are never used as a source."
+ },
+ "kaynaklar": {
+  "dorpfeld1902": {
+   "kisa": "Dörpfeld 1902",
+   "tam": "W. Dörpfeld, Troja und Ilion. Ergebnisse der Ausgrabungen in den vorhistorischen und historischen Schichten von Ilion 1870–1894. Athen: Beck & Barth 1902.",
+   "url": "https://archive.org/details/trojaundilionerg00drpf",
+   "lisans": "kamu malı",
+   "erisim": "mimari bölümü (s. 28–234), levha açıklamaları (s. 648–652) ve Levha I, II, IV–VIII; Levha III taramada yok"
+  },
+  "schliemann1881": {
+   "kisa": "Schliemann 1881",
+   "tam": "H. Schliemann, Ilios. The City and Country of the Trojans. New York: Harper 1881.",
+   "url": "https://archive.org/details/ilioscitycountry00schl",
+   "lisans": "kamu malı",
+   "erisim": "metin aramasıyla ilgili sayfalar"
+  },
+  "schliemann1884": {
+   "kisa": "Schliemann 1884",
+   "tam": "H. Schliemann, Troja. Results of the Latest Researches and Discoveries on the Site of Homer's Troy. New York: Harper 1884.",
+   "url": "https://archive.org/details/trojaresults00schl",
+   "lisans": "kamu malı",
+   "erisim": "metin aramasıyla ilgili sayfalar"
+  },
+  "jablonka2014a": {
+   "kisa": "Jablonka 2014a",
+   "tam": "P. Jablonka, Bronzezeitliche Archäologie in Troia seit 1987. In: E. Pernicka – C. B. Rose – P. Jablonka (Hrsg.), Troia 1987–2012: Grabungen und Forschungen I. Studia Troica Monographien 5 (Bonn: Habelt 2014) 158–189.",
+   "doi": "10.15496/publikation-14902",
+   "lisans": "açık erişim (Tübingen)",
+   "erisim": "tam metin",
+   "url": "https://doi.org/10.15496/publikation-14902"
+  },
+  "rose2014": {
+   "kisa": "Rose 2014",
+   "tam": "C. B. Rose, Post-Bronze Age Excavations at Troy, 1988–2005. Studia Troica Monographien 5 (2014) 190–217.",
+   "doi": "10.15496/publikation-14966",
+   "lisans": "açık erişim (Tübingen)",
+   "erisim": "tam metin",
+   "url": "https://doi.org/10.15496/publikation-14966"
+  },
+  "jablonka2014b": {
+   "kisa": "Jablonka 2014b",
+   "tam": "P. Jablonka, Der Raum: Die Fundstelle und ihre geographische Lage. Studia Troica Monographien 5 (2014) 218–261.",
+   "lisans": "açık erişim (Tübingen)",
+   "erisim": "tam metin",
+   "doi": "10.15496/publikation-14967",
+   "url": "https://doi.org/10.15496/publikation-14967"
+  },
+  "messmer2014": {
+   "kisa": "Messmer 2014",
+   "tam": "E. Messmer, Die Vermessungsarbeiten in Troia seit 1987. Studia Troica Monographien 5 (2014) 394–419.",
+   "doi": "10.15496/publikation-14970",
+   "lisans": "açık erişim (Tübingen)",
+   "erisim": "tam metin",
+   "url": "https://doi.org/10.15496/publikation-14970"
+  },
+  "thumm2014": {
+   "kisa": "Thumm-Doğrayan 2014",
+   "tam": "D. Thumm-Doğrayan, Die Ausgrabungen in Troia unter Wilhelm Dörpfeld und Carl W. Blegen. Studia Troica Monographien 5 (2014) 104–141.",
+   "doi": "10.15496/publikation-14871",
+   "lisans": "açık erişim (Tübingen)",
+   "erisim": "tam metin",
+   "url": "https://doi.org/10.15496/publikation-14871"
+  },
+  "kayan2014": {
+   "kisa": "Kayan 2014",
+   "tam": "İ. Kayan, Geoarchaeological Research at Troia and its Environs. Studia Troica Monographien 5 (2014) 694–731.",
+   "doi": "10.15496/publikation-14982",
+   "lisans": "açık erişim (Tübingen)",
+   "erisim": "tam metin",
+   "url": "https://doi.org/10.15496/publikation-14982"
+  },
+  "riehl2014": {
+   "kisa": "Riehl vd. 2014",
+   "tam": "S. Riehl – E. Marinova – H.-P. Uerpmann, Landschaftsgeschichte der Troas. Bioarchäologische Forschungen. Studia Troica Monographien 5 (2014) 732–769.",
+   "lisans": "açık erişim (Tübingen)",
+   "erisim": "Troya VI–VIIa ile ilgili bölümler",
+   "doi": "10.15496/publikation-14984",
+   "url": "https://doi.org/10.15496/publikation-14984",
+   "kisa_en": "Riehl et al. 2014"
+  },
+  "blum2014": {
+   "kisa": "Blum vd. 2014",
+   "tam": "S. W. E. Blum – M. Thater – D. Thumm-Doğrayan, Die Besiedlung der Troas vom Neolithikum bis zum Beginn der mittleren Bronzezeit: Chronologische Sequenz und Siedlungsstruktur. Studia Troica Monographien 5 (2014) 770–863.",
+   "doi": "10.15496/publikation-14986",
+   "lisans": "açık erişim (Tübingen)",
+   "erisim": "tarihlendirme bölümü (s. 787–790)",
+   "url": "https://doi.org/10.15496/publikation-14986",
+   "kisa_en": "Blum et al. 2014"
+  },
+  "blum2012": {
+   "kisa": "Blum 2012",
+   "tam": "S. W. E. Blum, Die ausgehende frühe und die beginnende mittlere Bronzezeit in Troia. Archäologische Untersuchungen zu ausgewählten Fundkomplexen der Perioden Troia IV und Troia V, Teil 1: Text. Studia Troica Monographien 4 (Darmstadt: von Zabern 2012).",
+   "lisans": "açık erişim (Tübingen)",
+   "erisim": "mimari ve tarihlendirme bölümleri (s. 26–168, 335–350)",
+   "doi": "10.15496/publikation-27321",
+   "url": "https://doi.org/10.15496/publikation-27321"
+  },
+  "jablonkapernicka2009": {
+   "kisa": "Jablonka – Pernicka 2009",
+   "tam": "P. Jablonka – E. Pernicka, Vorbericht zu den Arbeiten in Troia 2007 und 2008. Studia Troica 18 (2009) 3–32.",
+   "doi": "10.15496/publikation-27933",
+   "lisans": "açık erişim (Tübingen)",
+   "erisim": "tam metin",
+   "url": "https://doi.org/10.15496/publikation-27933"
+  },
+  "jablonka2011": {
+   "kisa": "Jablonka vd. 2011",
+   "tam": "P. Jablonka – E. Pernicka – R. Aslan, Vorbericht zu den Arbeiten in Troia 2009 und 2010 – Preliminary Report on Work in Troia 2009 and 2010. Studia Troica 19 (2011) 7–43.",
+   "doi": "10.15496/publikation-26974",
+   "lisans": "açık erişim (Tübingen)",
+   "erisim": "tam metin",
+   "url": "https://doi.org/10.15496/publikation-26974",
+   "kisa_en": "Jablonka et al. 2011"
+  },
+  "aslan2009": {
+   "kisa": "Aslan 2009",
+   "tam": "C. C. Aslan, New Evidence for a Destruction at Troia in the mid 7th century B.C. Studia Troica 18 (2009) 33–58.",
+   "doi": "10.15496/publikation-27935",
+   "lisans": "açık erişim (Tübingen)",
+   "erisim": "özet ve giriş (s. 33–35)",
+   "url": "https://doi.org/10.15496/publikation-27935"
+  },
+  "kayan2009": {
+   "kisa": "Kayan 2009",
+   "tam": "İ. Kayan, Kesik Plain and Alacalıgöl Mound. An Assessment of the Paleogeography around Troia. Studia Troica 18 (2009) 105–128.",
+   "doi": "10.15496/publikation-27948",
+   "lisans": "açık erişim (Tübingen)",
+   "erisim": "tam metin",
+   "url": "https://doi.org/10.15496/publikation-27948"
+  },
+  "jablonkarose2004": {
+   "kisa": "Jablonka – Rose 2004",
+   "tam": "P. Jablonka – C. B. Rose, Late Bronze Age Troy: A Response to Frank Kolb. American Journal of Archaeology 108 (2004) 615–630.",
+   "erisim": "tam metin",
+   "doi": "10.3764/aja.108.4.615",
+   "url": "https://doi.org/10.3764/aja.108.4.615",
+   "lisans": "telifli; derginin sitesinde açık PDF"
+  },
+  "kolb2004": {
+   "kisa": "Kolb 2004",
+   "tam": "F. Kolb, Troy VI: A Trading Center and Commercial City? American Journal of Archaeology 108 (2004) 577–613.",
+   "erisim": "tam metin",
+   "doi": "10.3764/aja.108.4.577",
+   "url": "https://doi.org/10.3764/aja.108.4.577",
+   "lisans": "telifli; derginin sitesinde açık PDF"
+  },
+  "kolb2005": {
+   "kisa": "Kolb 2005",
+   "tam": "F. Kolb, Late Bronze Age Troy: A Response to P. Jablonka and C. B. Rose. American Journal of Archaeology 109 (2005), sayı 1, tartışma yanıtı.",
+   "url": "https://ajaonline.org/wp-content/uploads/2011/08/1091_Kolb.pdf",
+   "erisim": "açık PDF; metni web aracıyla okundu, basılı sayfa numaraları görülemedi (atıflar PDF sayfasıdır)",
+   "lisans": "telifli; derginin sitesinde açık PDF",
+   "kisa_en": "Kolb 2005",
+   "tam_en": "F. Kolb, Late Bronze Age Troy: A Response to P. Jablonka and C. B. Rose. American Journal of Archaeology 109 (2005), no. 1, forum response."
+  },
+  "mylonas1964": {
+   "kisa": "Mylonas 1964",
+   "tam": "G. E. Mylonas, Priam's Troy and the Date of its Fall. Hesperia 33 (1964) 352–380.",
+   "erisim": "metin aramasıyla ilgili sayfalar",
+   "doi": "10.2307/147283",
+   "url": "https://doi.org/10.2307/147283",
+   "lisans": "telifli"
+  },
+  "macsweeney2018": {
+   "kisa": "Mac Sweeney 2018",
+   "tam": "N. Mac Sweeney, Troy: Myth, City, Icon. London: Bloomsbury 2018.",
+   "url": "https://api.pageplace.de/preview/DT0400.9781472521774_A32307003/preview-9781472521774_A32307003.pdf",
+   "erisim": "yalnız yayınevi önizlemesi (içindekiler ve tarih tablosu)",
+   "lisans": "telifli; yalnız yayınevi önizlemesi"
+  },
+  "panosu": {
+   "kisa": "Ören yeri bilgi panosu",
+   "tam": "Troya ören yeri, Güney Kapısı bilgi panosu (fotoğraf: Wikimedia Commons, File:Troy_south_gate_2722.jpg).",
+   "url": "https://commons.wikimedia.org/wiki/File:Troy_south_gate_2722.jpg",
+   "erisim": "pano metni",
+   "lisans": "Wikimedia Commons fotoğrafı; yalnız metni okundu, görüntüsü kullanılmadı",
+   "kisa_en": "Site information panel",
+   "tam_en": "Information panel at the South Gate, archaeological site of Troy (photograph: Wikimedia Commons, File:Troy_south_gate_2722.jpg)."
+  },
+  "copdem": {
+   "kisa": "Copernicus DEM",
+   "tam": "Copernicus DEM GLO-30. DOI 10.5270/ESA-c5d3d65",
+   "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+   "lisans": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+   "erisim": "N39–40 / E25–26 karoları"
+  },
+  "basin2025": {
+   "kisa": "Basın 2025",
+   "tam": "Troya 2025 kazı sezonu haberleri: Arkeofili, 24 Temmuz 2025; Son Dakika, Eylül 2025.",
+   "url": "https://arkeofili.com/troya-savasinin-izleri-araniyor-3-500-yillik-sapan-taslari/",
+   "erisim": "haber metni; bilimsel yayın henüz görülmedi",
+   "lisans": "haber sitesi; yalnız bilgi alındı",
+   "kisa_en": "Press 2025",
+   "tam_en": "News on the 2025 season at Troy: Arkeofili, 24 July 2025; Son Dakika, September 2025. In Turkish."
+  },
+  "kayan2021": {
+   "kisa": "Kayan vd. 2021",
+   "tam": "İ. Kayan – M. Doğan – R. İlhan – A. Karadaş – D. D. Yavaşlı – R. Aslan, Geç Tunç Çağı Troya Savunma Hendeği Araştırmalarına Jeoarkeolojik Katkılar. Arkeoloji Dergisi XXVI (2021/1) 1–22.",
+   "doi": "10.51493/egearkeoloji.868160",
+   "lisans": "açık erişim (DergiPark)",
+   "erisim": "hendek ölçüleri ve sonuç bölümleri",
+   "url": "https://doi.org/10.51493/egearkeoloji.868160",
+   "kisa_en": "Kayan et al. 2021"
+  },
+  "rose2014k": {
+   "kisa": "Rose 2014, böl. 2",
+   "tam": "C. B. Rose, The Archaeology of Greek and Roman Troy (Cambridge University Press 2014), bölüm 2: Troy during the Archaic Period, s. 44–71.",
+   "doi": "10.1017/CBO9781139028080.004",
+   "lisans": "bölüm 2 yayınevince açık",
+   "erisim": "yalnız 2. bölüm",
+   "url": "https://doi.org/10.1017/CBO9781139028080.004",
+   "kisa_en": "Rose 2014, ch. 2",
+   "tam_en": "C. B. Rose, The Archaeology of Greek and Roman Troy (Cambridge University Press 2014), chapter 2: Troy during the Archaic Period, p. 44–71."
+  }
+ },
+ "ulasilamayan": [
+  {
+   "ad": "C. W. Blegen vd., Troy I–IV (Princeton 1950–1958)",
+   "neden": "archive.org kopyası yalnız ödünç; HathiTrust ve Heidelberg sayfaları robot doğrulaması istiyor. Blegen'in bulguları ancak Blum 2012, Jablonka 2014a, Thumm-Doğrayan 2014 ve Jablonka – Pernicka 2009 planı üzerinden kullanıldı."
+  },
+  {
+   "ad": "Dörpfeld 1902, Levha III (1:500 ana plan)",
+   "neden": "Taranan nüshada levha yok."
+  },
+  {
+   "ad": "C. B. Rose, The Temple of Athena at Ilion, Studia Troica 13 (2003) 27–88",
+   "neden": "Açık kopya bulunamadı; tapınak Dörpfeld 1902'den kuruldu."
+  },
+  {
+   "ad": "J. C. Kraft vd., Harbor Areas at Ancient Troy, Geology 31 (2003) 163–166; J. C. Kraft vd., Geomorphic Reconstructions in the Environs of Ancient Troy, Science 209 (1980) 776–782",
+   "neden": "Yalnız özet okunabildi; kıyı çizgileri Jablonka 2014b Abb. 10'daki yeniden çizimden alındı."
+  },
+  {
+   "ad": "D. F. Easton, Has the Trojan War been found? Antiquity 59 (1985), DOI 10.1017/s0003598x00057252",
+   "neden": "Yalnız Jablonka 2014b s. 230 dn. 32'deki anılış görüldü."
+  },
+  {
+   "ad": "D. F. Easton, Schliemann's Excavations at Troia 1870–1873. Studia Troica Monographien 2 (Mainz 2002)",
+   "neden": "UCL açık arşivi indirmeye izin vermedi (403)."
+  },
+  {
+   "ad": "M. Klinkott, Die Wehrmauern von Troia VI – Bauaufnahme und Auswertung. Studia Troica 14 (2004) 33–85",
+   "neden": "Açık kopya bulunamadı. Sur üst yapısı için yalnız Dörpfeld'in gözlemleri kullanıldı."
+  },
+  {
+   "ad": "G. Rapp – J. A. Gifford (Hrsg.), Troy. The Archaeological Geology. Troy Supplementary Monograph 4 (Princeton 1982)",
+   "neden": "Açık kopya bulunamadı."
+  },
+  {
+   "ad": "C. B. Rose, The Archaeology of Greek and Roman Troy (Cambridge 2014), 2. bölüm dışındaki bölümler",
+   "neden": "Yalnız 2. bölüm yayınevince açık."
+  },
+  {
+   "ad": "Errata: Late Bronze Age Troy: A Response to Frank Kolb, American Journal of Archaeology (2005), DOI 10.1086/ajs40024544",
+   "neden": "Jablonka – Rose 2004 için yayımlanmış düzeltme notu. Kaydı görüldü, metni görülemedi; o makaleden alınan ölçülerden birini değiştirebilir."
+  }
+ ]
+}

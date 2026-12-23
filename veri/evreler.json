@@ -1,0 +1,245 @@
+{
+ "aciklama": "Evre sınırları. k/y kaynak ve sayfa. Eksi yıllar MÖ.",
+ "evreler": [
+  {
+   "id": "I",
+   "bas": -2920,
+   "son": -2500,
+   "ad": {
+    "tr": "Troya I",
+    "en": "Troy I"
+   },
+   "alt": {
+    "tr": "Deniz kıyısında küçük bir kale",
+    "en": "A small fort by the sea"
+   },
+   "k": "blum2014",
+   "y": "s. 789",
+   "durak": -2700,
+   "son_neden": {
+    "tr": "Büyük bir yangın izi yok. Dörpfeld nedenin bilinmediğini yazar.",
+    "en": "No trace of a great fire. Dörpfeld states that the cause is unknown."
+   },
+   "son_k": "dorpfeld1902",
+   "son_y": "s. 48–49",
+   "son_tur": "bilinmiyor"
+  },
+  {
+   "id": "II",
+   "bas": -2500,
+   "son": -2350,
+   "ad": {
+    "tr": "Troya II",
+    "en": "Troy II"
+   },
+   "alt": {
+    "tr": "Megaronlar ve hazineler",
+    "en": "Megara and treasure"
+   },
+   "k": "blum2014",
+   "y": "s. 789",
+   "durak": -2400,
+   "son_neden": {
+    "tr": "Büyük yangın: yaklaşık 2 m yanık moloz bıraktı. Kimin ya da neyin çıkardığı bilinmiyor.",
+    "en": "A great fire that left some 2 m of burnt debris. Who or what caused it is unknown."
+   },
+   "son_k": "dorpfeld1902",
+   "son_y": "s. 50",
+   "son_tur": "yangin"
+  },
+  {
+   "id": "III–V",
+   "bas": -2350,
+   "son": -1750,
+   "ad": {
+    "tr": "Troya III–V",
+    "en": "Troy III–V"
+   },
+   "alt": {
+    "tr": "Az bilinen 600 yıl",
+    "en": "Six hundred little-known years"
+   },
+   "k": "blum2014",
+   "y": "s. 789",
+   "durak": -2000,
+   "son_neden": {
+    "tr": "Genel bir yangın yok; yerleşme yeniden düzenlenerek VI. evreye geçilir.",
+    "en": "No general fire; the settlement was reorganised into phase VI."
+   },
+   "son_k": "dorpfeld1902",
+   "son_y": "s. 105–107",
+   "son_tur": "yeniden_kurulus",
+   "az_bilgi": true
+  },
+  {
+   "id": "VI",
+   "bas": -1750,
+   "son": -1300,
+   "ad": {
+    "tr": "Troya VI",
+    "en": "Troy VI"
+   },
+   "alt": {
+    "tr": "Büyük surların şehri",
+    "en": "The city of the great walls"
+   },
+   "k": "macsweeney2018",
+   "y": "içindekiler",
+   "durak": -1310,
+   "son_neden": {
+    "tr": "Yıkım. Blegen deprem der, Dörpfeld savaş diyordu; tartışma sürüyor.",
+    "en": "Destruction. Blegen argued for an earthquake, Dörpfeld for war; the debate continues."
+   },
+   "son_k": "thumm2014",
+   "son_y": "s. 104, 122",
+   "son_tur": "deprem_tartismali"
+  },
+  {
+   "id": "VIIa",
+   "bas": -1300,
+   "son": -1180,
+   "ad": {
+    "tr": "Troya VIIa",
+    "en": "Troy VIIa"
+   },
+   "alt": {
+    "tr": "Kalabalık ve gergin bir kale",
+    "en": "A crowded, uneasy citadel"
+   },
+   "k": "macsweeney2018",
+   "y": "içindekiler",
+   "durak": -1220,
+   "son_neden": {
+    "tr": "Yangınlı yıkım. Blegen bunu Troya Savaşı saydı; kesin kanıt yok.",
+    "en": "Destruction by fire. Blegen took it for the Trojan War; there is no proof."
+   },
+   "son_k": "thumm2014",
+   "son_y": "s. 122",
+   "son_tur": "yangin"
+  },
+  {
+   "id": "VIIb",
+   "bas": -1180,
+   "son": -950,
+   "ad": {
+    "tr": "Troya VIIb",
+    "en": "Troy VIIb"
+   },
+   "alt": {
+    "tr": "Yıkıntılar arasında yeni gelenler",
+    "en": "Newcomers among the ruins"
+   },
+   "k": "macsweeney2018",
+   "y": "içindekiler",
+   "durak": -1080,
+   "son_neden": {
+    "tr": "MÖ 1050 dolaylarında yıkım; Rose depremi olası görür. Evlerin çoğu önceden boşaltılmıştı.",
+    "en": "Destruction around 1050 BC, possibly an earthquake (Rose). Most houses had already been cleared."
+   },
+   "son_k": "rose2014k",
+   "son_y": "s. 45–46",
+   "son_tur": "terk"
+  },
+  {
+   "id": "VIII",
+   "bas": -950,
+   "son": -85,
+   "ad": {
+    "tr": "Troya VIII · İlion",
+    "en": "Troy VIII · Ilion"
+   },
+   "alt": {
+    "tr": "Yunan kenti ve Athena Tapınağı",
+    "en": "The Greek city and the temple of Athena"
+   },
+   "k": "macsweeney2018",
+   "y": "içindekiler",
+   "durak": -180,
+   "son_neden": {
+    "tr": "MÖ 85: Romalı komutan Fimbria kenti yağmaladı. Batı kutsal alanında yıkım tabakası bulundu.",
+    "en": "85 BC: the Roman general Fimbria sacked the city. A destruction layer was found in the West Sanctuary."
+   },
+   "son_k": "rose2014",
+   "son_y": "s. 198",
+   "son_tur": "savas"
+  },
+  {
+   "id": "IX",
+   "bas": -85,
+   "son": 500,
+   "ad": {
+    "tr": "Troya IX · İlium",
+    "en": "Troy IX · Ilium"
+   },
+   "alt": {
+    "tr": "Roma'nın ata toprağı",
+    "en": "Rome's ancestral home"
+   },
+   "k": "macsweeney2018",
+   "y": "içindekiler",
+   "durak": 180,
+   "son_neden": {
+    "tr": "MS 500 dolaylarında deprem: geç Roma evleri yıkılmış bulundu.",
+    "en": "Earthquake around AD 500: late Roman houses were found collapsed."
+   },
+   "son_k": "jablonka2011",
+   "son_y": "s. 22–31",
+   "son_tur": "deprem"
+  },
+  {
+   "id": "Bugün",
+   "bas": 1870,
+   "son": 2026,
+   "ad": {
+    "tr": "Bugün",
+    "en": "Today"
+   },
+   "alt": {
+    "tr": "Hisarlık ören yeri",
+    "en": "The site of Hisarlık"
+   },
+   "k": "jablonka2014a",
+   "y": "s. 158–178",
+   "durak": 2024,
+   "son_neden": null,
+   "son_tur": null
+  }
+ ],
+ "olaylar": [
+  {
+   "yil": -2350,
+   "tur": "yangin",
+   "sure": 6
+  },
+  {
+   "yil": -1300,
+   "tur": "deprem",
+   "sure": 3
+  },
+  {
+   "yil": -1180,
+   "tur": "yangin",
+   "sure": 5
+  },
+  {
+   "yil": -1050,
+   "tur": "deprem",
+   "sure": 3
+  },
+  {
+   "yil": -85,
+   "tur": "yangin",
+   "sure": 4
+  },
+  {
+   "yil": 500,
+   "tur": "deprem",
+   "sure": 4
+  },
+  {
+   "yil": 1872,
+   "tur": "kazi",
+   "sure": 20
+  }
+ ]
+}

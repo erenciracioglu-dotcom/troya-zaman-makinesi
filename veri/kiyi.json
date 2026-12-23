@@ -1,0 +1,20 @@
+{
+ "aciklama": {"tr":"Kıyı çizgileri Jablonka 2014b, Abb. 10 (s. 236–237) içindeki yeniden çizimlerden sayısallaştırıldı (1 piksel ≈ 16 m). Ara yıllar bu dilimler arasında enterpolasyondur.","en":"Shorelines digitised from the redrawn maps in Jablonka 2014b, Abb. 10 (pp. 236–237) at about 16 m per pixel. Years in between are interpolated."},
+ "guven": "ÇIKARIM",
+ "dilimler": [
+  {"yil":-4050,"maske":"6000_kayan2003","ad":"6000 GÖ, Kayan vd. 2003"},
+  {"yil":-3050,"maske":"5000_kayan2003","ad":"5000 GÖ, Kayan vd. 2003"},
+  {"yil":-2050,"maske":"4000_ara","ad":"4000 GÖ, ara çizim (Jablonka 2014b)"},
+  {"yil":-1300,"maske":"3250_kayan1999","ad":"3250 GÖ, Kayan 1999"},
+  {"yil":-1050,"maske":"3000_ara","ad":"3000 GÖ, ara çizim (Jablonka 2014b)"},
+  {"yil":-50,"maske":"2000_kayan2003","ad":"2000 GÖ, Kayan vd. 2003"},
+  {"yil":1950,"maske":"dem","ad":"bugün, Copernicus DEM"},
+  {"yil":-3050,"maske":"5000_kraft2003a","ad":"5000 GÖ, Kraft vd. 2003a","gorus":"kraft"},
+  {"yil":-1300,"maske":"3250_kraft2003b","ad":"3250 GÖ, Kraft vd. 2003b","gorus":"kraft"},
+  {"yil":-50,"maske":"2000_kraft2003b","ad":"2000 GÖ, Kraft vd. 2003b","gorus":"kraft"}
+ ],
+ "yollar": {"kayan":[0,1,2,3,4,5,6],"kraft":[0,7,2,8,4,9,6]},
+ "deniz_duzeyi": {"noktalar":[[-4050,0],[-3050,0],[-2050,-1.6],[-1550,-2.0],[-1050,-1.4],[-50,0],[2026,0]],"k":"kayan2014","y":"s. 719","g":"ÇIKARIM","n":"5000–3500 GÖ arasında yaklaşık 2 m alçalma, ~2000 GÖ'de bugünkü düzeye dönüş"},
+ "ova_egimi": {"d":0.001,"k":"jablonka2014b","y":"s. 227","g":"KANITLI"},
+ "tortul": {"d":6.5,"k":"kayan2014","y":"s. 717","n":"Troya VI'dan beri 6–7 m"}
+}
