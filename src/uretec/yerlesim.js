@@ -21,7 +21,9 @@ export class Yerlesim{
   yakinYol(p){let m=1e9,b=null;for(const y of this.yol)for(let i=0;i<y.n.length-1;i++){const d=pd(p,y.n[i],y.n[i+1])-y.w/2;if(d<m){m=d;b=[y.n[i],y.n[i+1]];}}return {d:m,a:b?Math.atan2(b[1][1]-b[0][1],b[1][0]-b[0][0])*180/Math.PI:0};}
   uygun(h,e,pay){const p=h.c;if(!icte(e.alan,p))return false;const u=cevre(this.kale,p);if(u<14+Math.max(h.l,h.w)*.5||u>e.uzak[1]||(p[0]>9372&&p[1]>10640&&u<24))return false;const K=kose(h),K2=kose(h,pay);for(const q of K){if(!icte(e.alan,q))return false;for(const y of this.yol)for(let i=0;i<y.n.length-1;i++)if(pd(q,y.n[i],y.n[i+1])<y.w/2+.3)return false;}
     for(const H of this.hendek)for(let i=0;i<H.length-1;i++)if(pd(p,H[i],H[i+1])<9+h.l/2)return false;for(const B of this.bilinen)for(const q of B)if(uz(q,p)<h.l/2+6)return false;if(uz(p,[9080,10531])<16)return false;for(const o of this.dolu){if(uz(o.c,p)>(o.l+h.l+o.w+h.w)*.5+3)continue;if(cakis(K2,kose(o,pay)))return false;}
-    const z=K.map(q=>{const w=yer(q[0],q[1]);return this.arazi.yukseklik(w[0],w[1]);});if(Math.max(...z)-Math.min(...z)>1.7)return false;h.u=u;return true;}
+    const z=K.map(q=>{const w=yer(q[0],q[1]);return this.arazi.yukseklik(w[0],w[1]);});if(Math.max(...z)-Math.min(...z)>1.7)return false;if(e.evre==='II'&&Math.max(this.yukselis(h,'II','IIa'),this.yukselis(h,'II','IIb'))>.5)return false;h.u=u;return true;}
+  // evin altindaki zemin iki evre arasinda en cok ne kadar yukseliyor
+  yukselis(h,a,b){const A=this.arazi,ka=A.katman?.indexOf(a)??-1,kb=A.katman?.indexOf(b)??-1;if(ka<0||kb<0)return 0;let m=0;for(const q of [h.c,...kose(h)]){const w=yer(q[0],q[1]);if(Math.max(Math.abs(w[0]),Math.abs(w[1]))>186)continue;m=Math.max(m,A.cekirdek(w[0],w[1],kb)-A.cekirdek(w[0],w[1],ka));}return m;}
   bul(e){
     this.sec(e.takim||e.evre);if(this.on.has(e.id))return this.on.get(e.id);const r=new Rast('yerlesim'+e.tohum),N=e.olcu.sayi.d,S=[];const yap=(c,a)=>{const b=r.r();const l=b<.12?r.a(11,14.5):r.a(6.2,10.5),w=b<.12?r.a(6.5,8):r.a(4.6,6.6);return {c,a,l,w};};
     // yol boylari
@@ -30,7 +32,7 @@ export class Yerlesim{
     for(const q of adim){if(S.length>=N*(dar?.6:.42))break;if(!dar&&r.r()<Math.min(.55,q.u/900))continue;const h=yap([0,0],q.a+r.s_()*3+(r.r()<.35?90:0));const der=Math.abs(((h.a-q.a)%180+180)%180-90)<45?h.l:h.w;const o=q.w/2+der/2+r.a(.9,2.4);h.c=[q.p[0]+q.n[0]*o,q.p[1]+q.n[1]*o];if(this.uygun(h,e,.45)){S.push(h);this.dolu.push(h);}}
     const x0=Math.min(...e.alan.map(p=>p[0])),x1=Math.max(...e.alan.map(p=>p[0])),y0=Math.min(...e.alan.map(p=>p[1])),y1=Math.max(...e.alan.map(p=>p[1]));
     for(let k=0;k<60000&&S.length<N;k++){const c=[r.a(x0,x1),r.a(y0,y1)];if(dar){const u=sirala(c);if(u<8||u>30+k*.006)continue;}else{const u=sirala(c);if(u<0||r.r()<Math.min(.5,u/1000))continue;}const y=this.yakinYol(c);if(y.d>70&&r.r()<.6)continue;const h=yap(c,y.a+r.s_()*9+(r.r()<.5?90:0));if(this.uygun(h,e,.75)){S.push(h);this.dolu.push(h);}}
-    for(const h of S){h.kat=e.katli===0?1:h.l>10.5&&r.r()<.6?2:(r.r()<.05?2:1);h.h=h.kat>1?r.a(4.7,5.5):r.a(2.65,3.2);h.k=e.id;this.evler.push(h);}if(e.kalan){const q=new Rast('kalan'+e.tohum);for(const h of S)h.kalir=q.r()<e.kalan.oran.d;}this.on.set(e.id,S);this.tamamla(e,S);return S;
+    for(const h of S){h.kat=e.katli===0?1:h.l>10.5&&r.r()<.6?2:(r.r()<.05?2:1);h.h=h.kat>1?r.a(4.7,5.5):r.a(2.65,3.2);h.k=e.id;this.evler.push(h);}if(e.kalan){const q=new Rast('kalan'+e.tohum);for(const h of S)h.kalir=q.r()<e.kalan.oran.d&&this.yukselis(h,e.takim||e.evre,'VIIa')<.45;/* zemini belirgin yukselen yerde eski ev ayakta kalmaz, topragin altinda kalirdi */}this.on.set(e.id,S);this.tamamla(e,S);return S;
   }
   // bir dikdortgen bos mu: yol, hendek, sur, bilinen yapi ve baska dikdortgenlere degmiyor
   serbest(h,e,pay,haric){

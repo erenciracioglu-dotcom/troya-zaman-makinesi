@@ -9,6 +9,12 @@ def adlar(L,n=6):
     L=list(dict.fromkeys(L));return '; '.join(L[:n])+(f' ve {len(L)-n} kayıt daha' if len(L)>n else '')
 PA={'siper':'siper','kanat':'kapı kanatları','govde':'gövde ve çatı','kapak':'küp kapakları','yol':'yol güzergâhı','tas':'taş duvar','esya':'günlük eşya','kemer':'kemer','sutun':'sütunlar','ust':'üst duvar','direk':'ahşap direk'}
 OL={'yukseklik':'yükseklik','tas':'taş bölümün yüksekliği','ust_kalinlik':'üst duvar kalınlığı','siper':'siper yüksekliği','plaka':'döşeme plakasının boyu','sev':'duvar eğimi','sayi':'ev sayısı','kalinlik':'kalınlık','genislik':'genişlik','uzunluk':'uzunluk','derinlik':'derinlik','kerpic_yukseklik':'kerpiç yüksekliği','l':'ev boyu','w':'ev eni','alt_yukseklik':'taş altyapının yüksekliği','ust_yukseklik':'üst bölümün yüksekliği','galeri':'yürüyüş yolunun yüksekliği','avlu':'avlu duvarının yüksekliği','yol_yukseklik':'ahşap surdaki yürüme yolunun yüksekliği','korkuluk_yukseklik':'rampa yan duvarlarının yüksekliği','sira':'oturma sırası sayısı'}
+# kalan adlar sitedeki kartlarla ayni yerden gelir (src/metin.js)
+import re
+_M=open(os.path.join(KOK,'src/metin.js'),encoding='utf-8').read()
+for _ad,_h in(('PARCA',PA),('OLCU',OL)):
+    _s=_M[_M.index('export const '+_ad+'={'):];_s=_s[:_s.index('};')]
+    for _k,_t in re.findall(r"(\w+):\['([^']*)','[^']*'\]",_s):_h.setdefault(_k,_t)
 # ---------------- kaynak bulunamayanlar
 o=['# Kaynak bulunamayan yerler','','Bu liste `veri/` klasöründeki kayıtlardan üretilir (`python araclar/belge_yaz.py`). Sahnedeki HAYALİ parçaların tümü buradadır. Parantez içindeki kaynak, boşluğu dolduran değil boşluğu anlatan yayındır.','','## 1. Ulaşılamayan yayınlar','','Bunlar okunmadı ve hiçbir ölçü için kaynak gösterilmedi.','']
 for u in K['ulasilamayan']:o.append(f"- **{u['ad']}** — {u['neden']}")

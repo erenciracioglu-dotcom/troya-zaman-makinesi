@@ -280,6 +280,40 @@
    "erisim": "tam metin",
    "doi": "10.15496/publikation-14968",
    "url": "https://doi.org/10.15496/publikation-14968"
+  },
+  "rose2014b": {
+   "kisa": "Rose 2014, kitap",
+   "kisa_en": "Rose 2014, book",
+   "tam": "C. B. Rose, The Archaeology of Greek and Roman Troy (Cambridge University Press).",
+   "lisans": "telifli; kitaptan görsel alınmadı",
+   "erisim": "2. bölüm okundu (ayrı kayıt). Roma bölümlerine ulaşılamadı; yalnız yayınevinin önizlemesindeki resim listesi, arama sonucunda göründüğü kadarıyla okundu.",
+   "doi": "10.1017/cbo9781139028080",
+   "url": "https://doi.org/10.1017/cbo9781139028080"
+  },
+  "zoldfoldi2011": {
+   "kisa": "Zöldföldi 2011",
+   "tam": "J. Zöldföldi, 5000 Years Marble History in Troia and the Troad. Petroarchaeological Study on the Provenance of White Marbles in West Anatolia. Doktora tezi, Tübingen.",
+   "tam_en": "J. Zöldföldi, 5000 Years Marble History in Troia and the Troad. Petroarchaeological Study on the Provenance of White Marbles in West Anatolia. Doctoral thesis, Tübingen.",
+   "lisans": "telifli; görsel alınmadı",
+   "erisim": "Yalnız arama sonucunda görünen bölüm okundu (“The Roman Period in Troia”).",
+   "url": "https://d-nb.info/1162843365/34"
+  },
+  "pano": {
+   "kisa": "Odeion fotoğrafının açıklaması",
+   "kisa_en": "Caption of the Odeion photograph",
+   "tam": "Wikimedia Commons, “Troy Odeion 7843.jpg” fotoğrafının açıklama metni.",
+   "tam_en": "Wikimedia Commons, description text of the photograph “Troy Odeion 7843.jpg”.",
+   "lisans": "yalnız metin okundu, fotoğraf kullanılmadı",
+   "erisim": "arama sonucunda görünen açıklama",
+   "url": "https://commons.wikimedia.org/wiki/File:Troy_Odeion_7843.jpg"
+  },
+  "raddato2024": {
+   "kisa": "Raddato 2024",
+   "tam": "C. Raddato, Summer AD 124 – Hadrian tours Asia (part 1), visits Cyzicus and Troy and hunts a she-bear. Following Hadrian, 18 Temmuz 2024.",
+   "tam_en": "C. Raddato, Summer AD 124 – Hadrian tours Asia (part 1), visits Cyzicus and Troy and hunts a she-bear. Following Hadrian, 18 July 2024.",
+   "lisans": "telifli; görsel alınmadı",
+   "erisim": "Yalnız arama sonucunda görünen bölüm okundu. Bir gezi yazarının sayfası; kazı raporu değil.",
+   "url": "https://followinghadrian.com/2024/07/18/summer-ad-124-hadrian-tours-asia-visits-cyzicus-and-troy-and-hunts-a-she-bear-hadrian1900/"
   }
  },
  "ulasilamayan": [
@@ -499,6 +533,48 @@
    "neden": "MÖ 3. yüzyılda yükseltilen Sivritepe sahnenin dışında, 8 km ötede kalıyor.",
    "k": "rose2014",
    "y": "s. 205"
+  },
+  {
+   "evre": "IX",
+   "ad": "Kalenin doğusundaki öteki hamam (bugün ayakta duran tek yıkıntı)",
+   "neden": "Surveyde anılıyor, ama okuduğumuz yayında planı ve kesin yeri yok.",
+   "k": "jablonka2014c",
+   "y": "s. 298, 348"
+  },
+  {
+   "evre": "IX",
+   "ad": "Kentin güneydoğusundaki mozaikli büyük yapı",
+   "neden": "1935’te açılmış; belki sur dışında bir geç Roma kilisesi. Planı okuduğumuz kaynaklarda yok.",
+   "k": "jablonka2014c",
+   "y": "s. 349"
+  },
+  {
+   "evre": "IX",
+   "ad": "Batı kutsal alanındaki seyirci basamakları",
+   "neden": "Rose anlatıyor, ama ölçüsü ve planı okuduğumuz bölümde yok.",
+   "k": "rose2014",
+   "y": "s. 198"
+  },
+  {
+   "evre": "IX",
+   "ad": "Kentin 14 km ötesindeki su kemeri",
+   "neden": "Sahnenin dışında kalıyor. Kentin içindeki su boruları da toprağın altında olduğu için görünmüyor.",
+   "k": "dorpfeld1902",
+   "y": "s. 637"
+  },
+  {
+   "evre": "IX",
+   "ad": "Batı terasının güneyindeki küçük odalı yapı",
+   "neden": "Levha VII’de çizili, metinde anlatılmıyor.",
+   "k": "dorpfeld1902",
+   "y": "Levha VII"
+  },
+  {
+   "evre": "IX",
+   "ad": "MS 500’den sonraki piskoposluk kenti",
+   "neden": "İlion’un piskoposları 9. yüzyıla kadar anılıyor, ama kazıda bu dönemden yalnız mezarlar çıktı.",
+   "k": "dorpfeld1902",
+   "y": "s. 593"
   }
  ]
 }

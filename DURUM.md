@@ -1,6 +1,6 @@
 # Troya Zaman Makinesi — durum
 
-Son güncelleme: 23 Aralık 2026. Aşama: **Troya I'den VIII'e kadar bütün evreler son kalitede; sırada Roma dönemi (IX) ile bugün var.**
+Son güncelleme: 23 Aralık 2026. Aşama: **Troya I'den IX'a kadar bütün evreler son kalitede; sırada bugünkü ören yeri var.**
 
 Yayında: https://erenciracioglu-dotcom.github.io/troya-zaman-makinesi/ (23 Aralık 2026'dan beri, istek üzerine).
 
@@ -8,7 +8,7 @@ Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere s
 
 ## Biten
 
-1. **Araştırma ve veri.** 24 yayın, ören yeri panosu ve 2025 kazı haberleri okundu; ulaşılamayan 10 yayın ayrı listede. `veri/yapilar.json` içinde 1093 kayıt var: evre, tarih aralığı, konum, ölçü, malzeme, kaynak, sayfa, güven düzeyi.
+1. **Araştırma ve veri.** 24 yayın, ören yeri panosu ve 2025 kazı haberleri okundu; ulaşılamayan 10 yayın ayrı listede. `veri/yapilar.json` içinde 1283 kayıt var: evre, tarih aralığı, konum, ölçü, malzeme, kaynak, sayfa, güven düzeyi.
 2. **Arazi.** Copernicus GLO-30 yükseklikleri, kazıcıların kotlarından geçirilen tepe yüzeyi, her dönem için ayrı kıyı ve ova. Kayan ve Kraft kıyıları arasında geçilebiliyor.
 3. **Bütün evreler gri kutu düzeyinde.** Troya I, II, III–V, VI, VIIa, VIIb, VIII, IX ve bugün. Zaman çubuğu hepsini geziyor.
 4. **Troya VI son kalitede.** Sur, üç kule, üç kapı, teraslar, evler, aşağı şehir, hendek ve palisat; ışık, hava, deniz, tarlalar, ağaçlar, insanlar, hayvanlar, tekneler, duman. Günün saati ve mevsim değişiyor.
@@ -18,12 +18,15 @@ Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere s
 8. **Troya I son kalitede.** 420 yıl beş ayrı görünümle gösteriliyor: surdan önceki ilk iki ev (103'ün arkası yuvarlak), balıksırtı duvarlı Ev 102, iki kuleli güney kapısı ve Schliemann yarmasındaki uzun evler, içinde yanmış buğday bulunan ambar, en sonda kerpiç platform üstündeki büyük salon. Kapının önünde yüz kabartmalı dikilitaş duruyor. Tepenin eteğinde koy var; kıyıda kürekli uzun kayıklar, ağlar, midye yığınları (hepsi hayali ve öyle yazıyor).
 9. **Troya III–V ve Troya VI'nın başlangıcı son kalitede.** Kaynakların en zayıf olduğu 600 yıl, bilerek eksik gösteriliyor: kazılmış birkaç köşe gerçek taş, sıva ve ahşapla; geri kalan evler düz, kapısız, beyaz maket bloklarla. III'te Schliemann'ın “kralın evi” sandığı çiftçi evi ve bitişik evler, IV'te kubbeli fırınlar, V'te düzgün duvarlı Ev 501 var. Kanıt modunda V'ten geriye yalnız üç köşe kalıyor. Troya VI'nın büyük surlarından önceki 250 yıl da ayrı bir görünüm.
 10. **Troya VIII son kalitede.** 860 yıl dört ayrı görünümle gösteriliyor. MÖ 690: eski surun dibinde 28 taş çember, üstlerinde yanan ateşler, yeniden kurulan Teras Evi. MÖ 530: beş yüzyıldan sonra tümüyle taştan yapılan ilk bina, iki sunak ve kuyuya inen gizli merdiven. MÖ 335: Alexandros'un gördüğü köy, eski surun üstünde yamalı duvar ve yuvarlak kuleler. MÖ 110: 72 hektarlık surlu kent. Athena Tapınağı Dörpfeld'in blok ölçülerinden kuruldu; çevresinde sütunlu galeriler, kapı yapısı, büyük sunak ve adak heykelleri, dışarıda Meclis binası, tiyatro ve batı kutsal alanı var. Sokak düzeni ve surun hattı yayımlanmış plandan; 94 yapı adasının içindeki evler hayali.
-11. **Arayüz.** Kuşbakışı, serbest uçuş, yürüyüş; kanıt modu; kesit; iki dönemi yan yana gösterme; tartışmalar; Türkçe ve İngilizce. Duvar, insan, hayvan, ağaç, tekne, ırmak, tarla: neye tıklasan kaynağı ve güven düzeyi çıkıyor.
-12. **Testler.**
-   - `node test/olcu.mjs`: sahnedeki ölçüleri veri dosyasıyla karşılaştırır. 1093 kayıt, 4388 ölçüm, hepsi tutuyor; havada duran duvar yok.
+11. **Troya IX son kalitede.** Roma'nın "ata toprağı" üç ayrı görünümle gösteriliyor. MÖ 48: Fimbria'nın yaktığı kent. Tapınağın kırık sütunları arasında Athena heykeli ayakta (Livius'un anlattığı söylenti), sokakların çoğu yıkıntı, birkaç mahallede yeniden oturuluyor. MS 150: onarılmış kutsal alan, saçağında Augustus'un adı yazılı tapınak, çatılı küçük tiyatro (Odeion), mozaik döşemeli hamam, Hektor'un tapınağı. MS 355: imparator Julianus'un geldiği yıl; sunaklarda ateş hâlâ yanıyor, dev Akhilleus heykeli dikili, güneyde sütunlu avlulu büyük evler var. Yıkıntılar ayrı bir model değil: aynı yapının kaydından kırılarak üretiliyor.
+12. **Arayüz.** Kuşbakışı, serbest uçuş, yürüyüş; kanıt modu; kesit; iki dönemi yan yana gösterme; tartışmalar; Türkçe ve İngilizce. Duvar, insan, hayvan, ağaç, tekne, ırmak, tarla: neye tıklasan kaynağı ve güven düzeyi çıkıyor.
+13. **Testler.**
+   - `node test/olcu.mjs`: sahnedeki ölçüleri veri dosyasıyla karşılaştırır. 1283 kayıt, 4692 ölçüm, hepsi tutuyor; havada duran duvar ya da temel yok. Kartta adı olmayan ölçü kalmadı mı, ona da bakar.
    - `node test/tikla.mjs`: 27 canlı ve zemin türünü ekranda tıklar, kartını denetler. Yapı parçalarının kaynağını da sayar.
-   - `node test/kapi.mjs`: her evin kapısına yürüyüp içeri girmeyi dener. I'de 107'nin hepsi, II'de 199'un 198'i, III–V'te 56'nın 55'i, VI'da 965'in 961'i, VIIa'da 124'ün 122'si, VIIb'de 138'in hepsi, VIII'de 8'in hepsi geçiliyor.
-   - `node test/yuru.mjs`: büyük yapılara yürür. Kutsal alan kapısı, tapınağın hücresi, galeriler, Meclis binası, kent kapısı ve tiyatronun en üst sırası dahil 10 yolun hepsi açık.
+   - `node test/kapi.mjs`: her evin kapısına yürüyüp içeri girmeyi dener. I'de 107'nin hepsi, II'de 199'un hepsi, III–V'te 56'nın 55'i, VI'da 965'in 960'ı, VIIa'da 124'ün 122'si, VIIb'de 138'in hepsi, VIII'de 8'in hepsi geçiliyor.
+   - `node test/yuru.mjs`: büyük yapılara yürür. Kutsal alan kapısı, tapınağın hücresi, galeriler, Meclis binası, kent kapısı ve tiyatronun en üst sırası dahil 10 yolun, Roma çağında Odeion, hamam ve Hektor'un tapınağındaki 4 yolun hepsi açık.
+   - `node test/erisim.mjs`: Yunan ve Roma çağının büyük yapılarında yürünerek varılabilen her yeri tarar. 30 yapının bütün döşemelerine varılıyor; hiçbirinde temelin içine girilemiyor.
+   - `node test/gomulu.mjs`: toprak bir döşemenin üstüne çıkıyor mu, ev toprağa gömülmüş mü, her evrede bakar.
    - `node test/cevre.mjs`: her evrenin tarla, yol ve ağaç üretimini tarayıcısız çalıştırır.
    - `node test/denetim.mjs`: bakış yönü, ters çevirme, zıplama ve fare kilidini gerçek sayfada dener.
    - `node test/hiz.mjs`: kare hızını ölçer. Sonuçlar `test/sonuc/hiz.json`.
@@ -45,6 +48,7 @@ Troya II: Intel'de 54–60, RTX 5080'de sınırsız 115–327 kare (`--yil=-2358
 Troya I: Intel'de 52–60, RTX 5080'de sınırsız 313–741 kare (`--yil=-2700`).
 Troya III: Intel'de 56–60, RTX 5080'de sınırsız 249–525 kare (`--yil=-2270`).
 Troya VIII (72 hektarlık kentle): Intel'de 51, RTX 5080'de 1920×1080'de sınırsız 101–353 kare (`--yil=-110`).
+Troya IX: Intel'de 51–60 kare (`--yil=150`). RTX 5080'de sınırsız 54–101 ölçüldü, ama o sırada başka bir iş ekran kartını %96–100 dolduruyordu; aynı koşulda Troya VIII 64–92 verdi, yani iki evre aynı ağırlıkta.
 
 - "Orta güçte dizüstü" yerine bu bilgisayarın Intel tümleşik grafiği kullanıldı; başka bir makinede denenmedi.
 - RTX'te sınırsız ölçüm son düzeltmelerden önce, 02:44'te alındı. 04:56'daki tekrarında arka planda çalışan başka bir Python işi ekran kartını %98 dolduruyordu; o koşulda 58–118 çıktı.
@@ -52,17 +56,18 @@ Troya VIII (72 hektarlık kentle): Intel'de 51, RTX 5080'de 1920×1080'de sını
 
 ## Kalan
 
-1. Diğer evreleri son kaliteye çıkarma: IX, bugün.
+1. Bugünkü ören yerini son kaliteye çıkarma.
 2. Geçişler: yapım, yangın, yıkım, terk, yeniden kurulma. Şimdi yalnız kaba hâli var.
 3. 8 dakikalık anlatımlı tur ve metinleri, iki dilde.
-4. Troya IX'un bir ölçüsünde sayfa denetimi. Troya VIII'de 30 kanıtlı Dörpfeld ölçüsünün 12'si metinde, 18'i sayfadaki ölçekli çizimde ya da gözle doğrulandı; 16'sı planda ölçüldü, 32'si başka yayınlardan. Troya I'de 47 kanıtlı ölçünün 24'ü metinde, 6'sı sayfada gözle, 6'sı planda ölçülerek, 11'i başka yayınlarda doğrulandı. Troya III–V'te 31 kanıtlı ölçünün 14'ü metinde, 16'sı sayfada gözle, 1'i başka yayında doğrulandı. Troya II'de 190 kanıtlı ölçünün 130'u metinde, 32'si sayfada gözle, 28'i planda ölçülerek doğrulandı. Troya VI'da denetlenmemiş ölçü kalmadı: 57'si metinde, 34'ü sayfada gözle, 19'u levhada ölçülerek, 22'si başka yayınlarda doğrulandı.
+4. Troya IX'da 66 kanıtlı ya da sayfalı ölçünün 24'ü metinde, 22'si sayfada gözle, 20'si planda ölçülerek doğrulandı; 16'sı başka yayınlardan. Troya VIII'de 30 kanıtlı Dörpfeld ölçüsünün 12'si metinde, 18'i sayfadaki ölçekli çizimde ya da gözle doğrulandı; 16'sı planda ölçüldü, 32'si başka yayınlardan. Troya I'de 47 kanıtlı ölçünün 24'ü metinde, 6'sı sayfada gözle, 6'sı planda ölçülerek, 11'i başka yayınlarda doğrulandı. Troya III–V'te 31 kanıtlı ölçünün 14'ü metinde, 16'sı sayfada gözle, 1'i başka yayında doğrulandı. Troya II'de 190 kanıtlı ölçünün 130'u metinde, 32'si sayfada gözle, 28'i planda ölçülerek doğrulandı. Troya VI'da denetlenmemiş ölçü kalmadı: 57'si metinde, 34'ü sayfada gözle, 19'u levhada ölçülerek, 22'si başka yayınlarda doğrulandı.
 
 ## Bilinen hatalar
 
 - Zaman oynatılırken MÖ 570 dolayında (Troya VIII'in yüzeyi hazırlanırken) kısa bir takılma var.
 - Bugünkü kesitte Schliemann yarmasının kenarı dişli görünüyor.
 - "Bugün" görünümünde IX temelleri fazla yüksek.
-- Troya VIII'in gemileri için kaynak okunmadı; denizde hâlâ Tunç Çağı teknesi var, kartında yazıyor.
+- Troya VIII ve IX'un gemileri için kaynak okunmadı; denizde hâlâ Tunç Çağı teknesi var, kartında yazıyor.
+- Yunan ve Roma kentinin sıradan evlerinin kapısı kapalı; içlerine girilmiyor. Geç Roma'nın büyük evlerine giriliyor.
 - Kuzeydoğu burcunun içi Yunan çağında 32,20 m'ye kadar doluydu (Dörpfeld s. 204). Burcun ayakta kalan taş duvarı 28–29 m'de bittiği için sahnede dolgu duvara doğru eğimli iniyor.
 - VIIb'den kalanların çok azı bugün görülür; "bugün" sahnesinde yalnız kuzeydoğu kulesinin önündeki odalar duruyor.
 - Güney kapısı VI T'nin su kanalı veride var, sahnede çizilmiyor.
@@ -73,6 +78,13 @@ Troya VIII (72 hektarlık kentle): Intel'de 51, RTX 5080'de 1920×1080'de sını
 
 ## Alınan kararlar
 
+- **MÖ 85'teki yıkım** kaynakta tartışmalı: Appianos'a göre taş üstünde taş kalmadı, Strabon böyle bir yıkımdan söz etmez. Sahnede kutsal alan ve kentin büyük bölümü yanık yıkıntı, 94 yapı adasının 25'inde yeniden oturuluyor. Oran hayalidir.
+- **Augustus'un onarımı** büyük bir yeniden kuruluş gibi gösterilmiyor: yeni kazılar tapınağın ana yapısını MÖ 230 dolaylarına koyuyor. Yazıt Augustus'un adını taşıyor; iki görüş tartışma penceresinde.
+- **Hektor'un tapınağı ile dev Akhilleus heykelinin yeri bilinmiyor.** İkisi de yazılı kaynakta geçiyor; agoranın kıyısına konması hayalidir ve kartlarında yazıyor.
+- **Odeion** Dörpfeld'in levhasındakinden küçük: sonraki kazıların planı izlendi.
+- **Geç Roma'nın büyük evleri** küçük kazı çukurlarında bulunan duvarlardan genişletildi; planları hayalidir.
+- **Kapalı yapıların içinde toprak çizilmiyor.** Yamaçtaki evin yukarı köşesinde zemin döşemeden yüksekti ve evin içine giriyordu. Gerçekte orası kazılmıştır; sahne artık böyle davranıyor.
+- **Troya VIIa'da** zemini belirgin yükselen 12 eski ev artık ayakta bırakılmıyor; toprağın altında kalmış görünüyorlardı.
 - **Athena Tapınağı'nın yanlarında sütun var mıydı** tartışmalı. Dörpfeld yalnız önde ve arkada düşündü; yeni araştırma dört yanda görüyor. Sahnede dört yanı sütunlu, iki görüş de tartışma penceresinde.
 - **Kutsal alanın galerileri** sahnede MÖ 230 dolaylarında kuruluyor. Dörpfeld onları ilk imparatorlara vermişti; yeni kazılar duvarın temelini şehir suruyla aynı yıllara koyuyor.
 - **Arkaik Athena tapınağı** ve köyün ortasındaki evler maket: yerleri bulunamadı.
@@ -129,4 +141,4 @@ Troya VIII (72 hektarlık kentle): Intel'de 51, RTX 5080'de 1920×1080'de sını
 
 ## Sıradaki adım
 
-Troya IX: Roma dönemi. Caesar'ın gördüğü yıkıntılar, Augustus'un onardığı tapınak, Odeion, geç Roma evleri ve MS 500 dolaylarındaki deprem.
+Bugünkü ören yeri: kazılan duvarların gerçek kalıntıları, Schliemann yarması, yürüyüş yolu ve kazı alanlarının bugünkü hâli.

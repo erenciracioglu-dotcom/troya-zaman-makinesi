@@ -383,6 +383,34 @@
     },
     "tr": "Tarlaların yeri, sınırı ve ürünü hayalidir. Kentin surunun dışında yerleşme izi az; oralar tarla ve mezarlıktı.",
     "en": "The fields, their edges and their crops are imagined. There are few traces of settlement outside the city wall; that land held fields and graves."
+   },
+   "IX": {
+    "k": "jablonka2014c",
+    "y": "s. 340–341",
+    "urun": {
+     "1": {
+      "tr": "arpa",
+      "en": "barley"
+     },
+     "2": {
+      "tr": "buğday",
+      "en": "wheat"
+     },
+     "3": {
+      "tr": "nadas",
+      "en": "fallow"
+     },
+     "4": {
+      "tr": "baklagil",
+      "en": "pulses"
+     },
+     "5": {
+      "tr": "otlak",
+      "en": "pasture"
+     }
+    },
+    "tr": "Tarlaların yeri, sınırı ve ürünü hayalidir. Caesar kentin topraklarını genişletti; surun dışında tarlalar ve mezarlıklar vardı.",
+    "en": "The fields, their edges and their crops are imagined. Caesar enlarged the land of the city; outside the wall lay fields and graves."
    }
   }
  },
@@ -414,6 +442,12 @@
     "y": "s. 751",
     "tr": "Ağaçların yeri hayalidir. Yunan çağının ormanı için okuduğumuz kaynaklarda sayı yok.",
     "en": "The trees are placed by imagination. The sources we read give no figures for the woodland of Greek times."
+   },
+   "IX": {
+    "k": "riehl2014",
+    "y": "s. 751",
+    "tr": "Ağaçların yeri hayalidir. Roma çağının ormanı için okuduğumuz kaynaklarda sayı yok.",
+    "en": "The trees are placed by imagination. The sources we read give no figures for the woodland of Roman times."
    }
   }
  },
@@ -475,6 +509,16 @@
      ],
      "tr": "Bu kişi hayalidir, kılığı da. Batı kutsal alanına yüzyıllar boyunca pişmiş topraktan heykelcikler bırakıldı; çoğu kadın.",
      "en": "This person is imagined, and so is the dress. For centuries clay figurines were left in the West Sanctuary; most of them show women."
+    },
+    "IX": {
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 590"
+      ]
+     ],
+     "tr": "Bu kişi hayalidir, kılığı da. İlion Roma çağında bir ziyaret kentiydi: gezginler Homeros’un anlattığı yerleri görmeye geliyor, rehberler her soruya bir cevap buluyordu.",
+     "en": "This person is imagined, and so is the dress. In Roman times Ilion was a place people came to see: travellers sought out the spots Homer tells of, and the guides had an answer for everything."
     }
    }
   },
@@ -535,6 +579,16 @@
      ],
      "tr": "Bu kişi hayalidir, kılığı da. Batı kutsal alanına yüzyıllar boyunca pişmiş topraktan heykelcikler bırakıldı; çoğu kadın.",
      "en": "This person is imagined, and so is the dress. For centuries clay figurines were left in the West Sanctuary; most of them show women."
+    },
+    "IX": {
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 590"
+      ]
+     ],
+     "tr": "Bu kişi hayalidir, kılığı da. İlion Roma çağında bir ziyaret kentiydi: gezginler Homeros’un anlattığı yerleri görmeye geliyor, rehberler her soruya bir cevap buluyordu.",
+     "en": "This person is imagined, and so is the dress. In Roman times Ilion was a place people came to see: travellers sought out the spots Homer tells of, and the guides had an answer for everything."
     }
    }
   },
@@ -595,6 +649,16 @@
      ],
      "tr": "Bu kişi hayalidir, kılığı da. Batı kutsal alanına yüzyıllar boyunca pişmiş topraktan heykelcikler bırakıldı; çoğu kadın.",
      "en": "This person is imagined, and so is the dress. For centuries clay figurines were left in the West Sanctuary; most of them show women."
+    },
+    "IX": {
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 590"
+      ]
+     ],
+     "tr": "Bu kişi hayalidir, kılığı da. İlion Roma çağında bir ziyaret kentiydi: gezginler Homeros’un anlattığı yerleri görmeye geliyor, rehberler her soruya bir cevap buluyordu.",
+     "en": "This person is imagined, and so is the dress. In Roman times Ilion was a place people came to see: travellers sought out the spots Homer tells of, and the guides had an answer for everything."
     }
    }
   },
@@ -655,6 +719,16 @@
      ],
      "tr": "Bu kişi hayalidir, kılığı da. Batı kutsal alanına yüzyıllar boyunca pişmiş topraktan heykelcikler bırakıldı; çoğu kadın.",
      "en": "This person is imagined, and so is the dress. For centuries clay figurines were left in the West Sanctuary; most of them show women."
+    },
+    "IX": {
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 590"
+      ]
+     ],
+     "tr": "Bu kişi hayalidir, kılığı da. İlion Roma çağında bir ziyaret kentiydi: gezginler Homeros’un anlattığı yerleri görmeye geliyor, rehberler her soruya bir cevap buluyordu.",
+     "en": "This person is imagined, and so is the dress. In Roman times Ilion was a place people came to see: travellers sought out the spots Homer tells of, and the guides had an answer for everything."
     }
    }
   },
@@ -715,6 +789,16 @@
      ],
      "tr": "Bu kişi hayalidir, kılığı da. Batı kutsal alanına yüzyıllar boyunca pişmiş topraktan heykelcikler bırakıldı; çoğu kadın.",
      "en": "This person is imagined, and so is the dress. For centuries clay figurines were left in the West Sanctuary; most of them show women."
+    },
+    "IX": {
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 590"
+      ]
+     ],
+     "tr": "Bu kişi hayalidir. Romalı soylular İlion’u ana kentleri sayıp gelirdi. Augustus’un kızı Julia, sel basan Skamandros’tan geçerken az kalsın boğuluyordu; kent ağır bir cezadan son anda kurtuldu.",
+     "en": "This person is imagined. Roman nobles came to honour Ilion as their mother city. Julia, the daughter of Augustus, nearly drowned crossing the flooded Skamander; the city only just escaped a heavy fine."
     }
    }
   },
@@ -775,6 +859,16 @@
      ],
      "tr": "Bu kişi hayalidir, kılığı da. Batı kutsal alanına yüzyıllar boyunca pişmiş topraktan heykelcikler bırakıldı; çoğu kadın.",
      "en": "This person is imagined, and so is the dress. For centuries clay figurines were left in the West Sanctuary; most of them show women."
+    },
+    "IX": {
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 590"
+      ]
+     ],
+     "tr": "Bu kişi hayalidir, kılığı da. İlion Roma çağında bir ziyaret kentiydi: gezginler Homeros’un anlattığı yerleri görmeye geliyor, rehberler her soruya bir cevap buluyordu.",
+     "en": "This person is imagined, and so is the dress. In Roman times Ilion was a place people came to see: travellers sought out the spots Homer tells of, and the guides had an answer for everything."
     }
    }
   },
@@ -809,6 +903,11 @@
      "en": "The load and the dress are imagined. The sources read say nothing about how goods were carried in this period."
     },
     "VIII": {
+     "k": [],
+     "tr": "Yükü ve kılığı hayalidir.",
+     "en": "The load and the dress are imagined."
+    },
+    "IX": {
      "k": [],
      "tr": "Yükü ve kılığı hayalidir.",
      "en": "The load and the dress are imagined."
@@ -864,6 +963,16 @@
      ],
      "tr": "Kadın hayalidir, kuyular değil. Köylüler surun dışındaki kuyuya gizli bir merdivenle iniyordu; sonra kutsal alanın kuyusuna taş bir çardak yapıldı.",
      "en": "The woman is imagined; the wells are not. The villagers went down to a well outside the wall by a hidden stair; later a stone shelter was built over the well of the precinct."
+    },
+    "IX": {
+     "k": [
+      [
+       "jablonka2011",
+       "s. 20–22"
+      ]
+     ],
+     "tr": "Kadın hayalidir. Kentin suyu artık borularla geliyordu; evlerin arasında pişmiş toprak borular ve üstü kiremitle kapalı kanallar bulundu.",
+     "en": "The woman is imagined. By now the city’s water came through pipes; clay pipes and drains covered with tiles were found between the houses."
     }
    }
   },
@@ -887,6 +996,16 @@
      "k": [],
      "tr": "Nöbetçi, mızrağı ve kalkanı hayalidir.",
      "en": "The guard, his spear and his shield are imagined."
+    },
+    "IX": {
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 591"
+      ]
+     ],
+     "tr": "Askerin yeri ve kılığı hayalidir. Flavius imparatorlarının yıllarında İlion’da bir Roma birliği duruyordu.",
+     "en": "The place and dress of this soldier are imagined. In the years of the Flavian emperors a Roman cohort was stationed at Ilion."
     }
    }
   },
@@ -935,6 +1054,11 @@
      ],
      "tr": "Bu koyun hayalidir. Teras Evi’ndeki sunak ise çoğu koyun ve keçiden kalma yanık kemiklerle doluydu.",
      "en": "This sheep is imagined. The altar in the Terrace House, though, was full of burnt bones, mostly of sheep and goat."
+    },
+    "IX": {
+     "k": [],
+     "tr": "Bu koyun hayalidir. Roma çağı için okunan kaynaklarda koyun kemiği anılmıyor.",
+     "en": "This sheep is imagined. The sources read mention no sheep bones for Roman times."
     }
    }
   },
@@ -983,6 +1107,11 @@
      ],
      "tr": "Bu keçi hayalidir. Teras Evi’nin temeline ise bir koyun ya da keçi bütün olarak gömülmüştü.",
      "en": "This goat is imagined. But a whole sheep or goat had been buried when the Terrace House was founded."
+    },
+    "IX": {
+     "k": [],
+     "tr": "Bu keçi hayalidir. Roma çağı için okunan kaynaklarda keçi kemiği anılmıyor.",
+     "en": "This goat is imagined. The sources read mention no goat bones for Roman times."
     }
    }
   },
@@ -1039,6 +1168,16 @@
      ],
      "tr": "Bu hayvan hayalidir. Herodotos’a göre Xerxes MÖ 480’de burada Athena’ya bin sığır kurban etti.",
      "en": "This animal is imagined. According to Herodotus, Xerxes sacrificed a thousand cattle to Athena here in 480 BC."
+    },
+    "IX": {
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 592–593"
+      ]
+     ],
+     "tr": "Bu hayvan hayalidir. Athena’nın bayramında sığır kurban edilirdi; bayram en son Marcus Aurelius çağının paralarında görünüyor.",
+     "en": "This animal is imagined. Cattle were sacrificed at the festival of Athena; it is last seen on the coins of the time of Marcus Aurelius."
     }
    }
   },
@@ -1066,6 +1205,11 @@
      "k": [],
      "tr": "At hayalidir. Bu dönem için okunan kaynaklarda at kemiği anılmıyor.",
      "en": "The horse is imagined. The sources read mention no horse bones for this period."
+    },
+    "IX": {
+     "k": [],
+     "tr": "At hayalidir. Roma çağı için okunan kaynaklarda at kemiği anılmıyor.",
+     "en": "The horse is imagined. The sources read mention no horse bones for Roman times."
     }
    }
   },
@@ -1118,6 +1262,11 @@
      ],
      "tr": "Bu domuz hayalidir. Kemikleri kurban artıklarının arasında azınlıkta kalıyor.",
      "en": "This pig is imagined. Pig bones are a minority among the remains of sacrifice."
+    },
+    "IX": {
+     "k": [],
+     "tr": "Bu domuz hayalidir. Roma çağı için okunan kaynaklarda domuz kemiği anılmıyor.",
+     "en": "This pig is imagined. The sources read mention no pig bones for Roman times."
     }
    }
   },
@@ -1161,6 +1310,11 @@
      "k": [],
      "tr": "Bu geyik hayalidir. Bu dönem için okunan kaynaklarda geyik kemiği anılmıyor.",
      "en": "This deer is imagined. The sources read mention no deer bones for this period."
+    },
+    "IX": {
+     "k": [],
+     "tr": "Bu geyik hayalidir. Roma çağı için okunan kaynaklarda geyik kemiği anılmıyor.",
+     "en": "This deer is imagined. The sources read mention no deer bones for Roman times."
     }
    }
   },
@@ -1184,6 +1338,11 @@
      "k": [],
      "tr": "Eşek hayalidir. Bu dönem için okunan kaynaklarda eşek kemiği anılmıyor.",
      "en": "The donkey is imagined. The sources read mention no donkey bones for this period."
+    },
+    "IX": {
+     "k": [],
+     "tr": "Eşek hayalidir. Roma çağı için okunan kaynaklarda eşek kemiği anılmıyor.",
+     "en": "The donkey is imagined. The sources read mention no donkey bones for Roman times."
     }
    }
   },
@@ -1217,6 +1376,11 @@
      "k": [],
      "tr": "Köpek hayalidir. Bu dönem için okunan kaynaklarda köpek kemiği anılmıyor.",
      "en": "The dog is imagined. The sources read mention no dog bones for this period."
+    },
+    "IX": {
+     "k": [],
+     "tr": "Köpek hayalidir. Roma çağı için okunan kaynaklarda köpek kemiği anılmıyor.",
+     "en": "The dog is imagined. The sources read mention no dog bones for Roman times."
     }
    }
   },
@@ -1264,6 +1428,11 @@
      "k": [],
      "tr": "Teknenin yeri ve biçimi hayalidir. Bu dönemin gemileri için bir kaynak okumadık; Tunç Çağı teknesi sahnede kaldı.",
      "en": "The boat’s place and shape are imagined. We read no source on the ships of this period; the Bronze Age boat has been left in the scene."
+    },
+    "IX": {
+     "k": [],
+     "tr": "Teknenin yeri ve biçimi hayalidir. Roma gemileri için bir kaynak okumadık; Tunç Çağı teknesi sahnede kaldı.",
+     "en": "The boat’s place and shape are imagined. We read no source on Roman ships; the Bronze Age boat has been left in the scene."
     }
    }
   },
@@ -1323,6 +1492,16 @@
      ],
      "tr": "Dumanın yeri hayalidir. Taş çemberlerin her birinde ateş yakıldığı, üstlerindeki kara topraktan belli.",
      "en": "Where the smoke rises is imagined. That a fire burned on each stone circle is clear from the black earth on top of them."
+    },
+    "IX": {
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 593"
+      ]
+     ],
+     "tr": "Dumanın yeri hayalidir. İmparator Julianus MS 355’te İlion’a geldiğinde kahramanların sunaklarında ateş hâlâ yanıyordu.",
+     "en": "Where the smoke rises is imagined. When the emperor Julian came to Ilion in AD 355 fires were still burning on the altars of the heroes."
     }
    }
   },
@@ -1366,6 +1545,11 @@
      "k": [],
      "tr": "Bu meşenin yeri hayalidir. Yunan çağının bitkileri için okuduğumuz kaynaklarda sayı yok.",
      "en": "This oak is placed by imagination. The sources we read give no figures for the plants of Greek times."
+    },
+    "IX": {
+     "k": [],
+     "tr": "Bu meşenin yeri hayalidir. Roma çağının bitkileri için okuduğumuz kaynaklarda sayı yok.",
+     "en": "This oak is placed by imagination. The sources we read give no figures for the plants of Roman times."
     }
    }
   },
@@ -1409,6 +1593,11 @@
      "k": [],
      "tr": "Bu zeytinin yeri hayalidir. Yunan çağının bitkileri için okuduğumuz kaynaklarda sayı yok.",
      "en": "This olive is placed by imagination. The sources we read give no figures for the plants of Greek times."
+    },
+    "IX": {
+     "k": [],
+     "tr": "Bu zeytinin yeri hayalidir. Roma çağının bitkileri için okuduğumuz kaynaklarda sayı yok.",
+     "en": "This olive is placed by imagination. The sources we read give no figures for the plants of Roman times."
     }
    }
   },
@@ -1452,6 +1641,11 @@
      "k": [],
      "tr": "Bu söğüdün yeri hayalidir. Yunan çağının bitkileri için okuduğumuz kaynaklarda sayı yok.",
      "en": "This willow is placed by imagination. The sources we read give no figures for the plants of Greek times."
+    },
+    "IX": {
+     "k": [],
+     "tr": "Bu söğüdün yeri hayalidir. Roma çağının bitkileri için okuduğumuz kaynaklarda sayı yok.",
+     "en": "This willow is placed by imagination. The sources we read give no figures for the plants of Roman times."
     }
    }
   },
@@ -1495,6 +1689,11 @@
      "k": [],
      "tr": "Bu çalının yeri hayalidir. Yunan çağının bitkileri için okuduğumuz kaynaklarda sayı yok.",
      "en": "This bush is placed by imagination. The sources we read give no figures for the plants of Greek times."
+    },
+    "IX": {
+     "k": [],
+     "tr": "Bu çalının yeri hayalidir. Roma çağının bitkileri için okuduğumuz kaynaklarda sayı yok.",
+     "en": "This bush is placed by imagination. The sources we read give no figures for the plants of Roman times."
     }
    }
   }

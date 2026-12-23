@@ -10,7 +10,7 @@ let C=null;
 export function inceUret(C,evre,taban,atla=[]){ // C: {v,arazi,yerlesim,durak,guven}
   const {v,arazi,yerlesim}=C,yeni=[],engel=[],doseme=[];const al=(e,k,g,q,sn)=>{if(e._p[k]!==undefined)return e._p[k];const id=taban+yeni.length,s=e._sahip||e;yeni.push({i:s._i,v:s._v||0,k,g,q,sanal:sn});e._p[k]=id;C.guven[id]=g;return id;};
   const pid=(e,k)=>{const q=e.parca[k];return al(e,k,q?q.g:'HAYALİ',q||null,!q);},sanal=(e,k,g,ad)=>al(e,k,g,ad,true);
-  const {U,y}=uretici({kalite:1,yerlesim,arazi,pid,sanal,ek:{kayit:(e,o)=>{if(o.tur==='ev')doseme.push({P:o.P,y:o.yt,i:(e._sahip||e)._i,v:(e._sahip||e)._v||0});else if(o.tur==='doseme')doseme.push({P:o.P,y:o.y,i:(e._sahip||e)._i});},engel(a,b,k,y0,yk,yh,pT,pU){const s=this.e._sahip||this.e;engel.push({a,b,k,y0,yk,yh,pT,pU,i:s._i,v:s._v||0});}}});
+  const {U,y}=uretici({kalite:1,yerlesim,arazi,pid,sanal,ek:{kayit:(e,o)=>{const s=e._sahip||e;if(o.tur==='ev')doseme.push({P:o.P,y:o.yt,ev:1,i:s._i,v:s._v||0});else if(o.tur==='doseme')doseme.push({P:o.P,y:o.y,acik:o.acik,i:s._i,v:s._v||0});},engel(a,b,k,y0,yk,yh,pT,pU){const s=this.e._sahip||this.e;engel.push({a,b,k,y0,yk,yh,pT,pU,i:s._i,v:s._v||0});}}});
   const hata=[];let son=null;for(const e of v.yapilar){if(e.evre!==evre||atla.includes(e.tur))continue;const dl=e.dilim||evre;if(dl!==son){arazi.zamanla(C.durak[dl]);son=dl;}try{U.uret(e);}catch(h){hata.push(e.id+': '+h.message);}}
   const L=[];for(const [k,o] of y)L.push({k,evre:o.evre,grup:o.grup,P:paketle(o.Y,id=>C.guven[id]==='KANITLI'),cizgi:cizgiPaketi(o.Y.ez)});return {evre,L,yeni,engel,doseme,hata};
 }

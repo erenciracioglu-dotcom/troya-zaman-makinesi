@@ -1,7 +1,7 @@
 // Gezinme: kusbakisi (kus), serbest ucus (uc), goz hizasinda yuruyus (yuru). Yumusak gecisler ve carpisma.
-import * as T from '../varlik/kutuphane/three.module.js';
+import {kapaliMi,kapaliSon} from './iczemin.js';import * as T from '../varlik/kutuphane/three.module.js';
 const kis=(x,a,b)=>Math.min(b,Math.max(a,x)),yum=t=>t*t*t*(t*(t*6-15)+10);
-const GOZ=1.62,R=.32,YER=9.81,ZIP=4.25;
+const KATI={kati:1};const GOZ=1.62,R=.32,YER=9.81,ZIP=4.25;
 // noktanin duvar dikdortgenine uzakligi (uclar yuvarlatilmaz; kapi bosluklari tam genislikte kalir)
 const kutuUz=(o,x,z)=>{const dx=o.b[0]-o.a[0],dz=o.b[1]-o.a[1],l=Math.hypot(dx,dz)||1e-6,ax=x-o.a[0],az=z-o.a[1],s=(ax*dx+az*dz)/l,d=Math.abs(az*dx-ax*dz)/l;return Math.hypot(Math.max(-s,s-l,0),Math.max(d-o.k,0));};
 export class Kamera{
@@ -40,9 +40,17 @@ export class Kamera{
   bosYer(x,z){for(let r=0;r<40;r+=1)for(let a=0;a<12;a++){const X=x+Math.cos(a*.5236)*r,Z=z+Math.sin(a*.5236)*r;const q=this.zemin(X,Z,1e4);if(!(q.s&&/^ev/.test(q.s.e.tur))&&!this.dar(X,Z,q.y))return [X,Z];if(r===0)break;}return [x,z];}
   canli(o,yil){const z=o.e.zaman;const kn=this.y.parcalar[o.pT]?.g==='KANITLI';if(yil<z.yapim[1])return 0;if(o.e.kazi?.yil&&yil>o.e.kazi.yil&&!o.e.kazi.bugun)return 0;if(z.son&&yil>z.son[0]){if(!kn)return 0;const p=this.y.parcalar[o.pT],ay=p.q?.ayakta??o.e.ayakta??z.son[1],kz=o.e.kazi;return yil<ay+6||(kz?.bugun&&yil>=kz.yil)?1:0;}const u=this.y.parcalar[o.pU]?.q?.zaman;return u?.son&&yil>u.son[0]?1:2;}
   yakinEngel(x,z){const h=((Math.floor(x/16)+500)*1000+Math.floor(z/16)+500);if(!this.iz||this.izS!==this.y.engelSurum){this.izS=this.y.engelSurum;this.iz=new Map();for(const o of this.y.engeller){const x0=Math.min(o.a[0],o.b[0])-o.k-1,x1=Math.max(o.a[0],o.b[0])+o.k+1,z0=Math.min(o.a[1],o.b[1])-o.k-1,z1=Math.max(o.a[1],o.b[1])+o.k+1;for(let i=Math.floor(x0/16);i<=Math.floor(x1/16);i++)for(let j=Math.floor(z0/16);j<=Math.floor(z1/16);j++){const k=(i+500)*1000+j+500;let L=this.iz.get(k);if(!L)this.iz.set(k,L=[]);L.push(o);}}}return this.iz.get(h)||[];}
-  dar(x,z,y,adim=.55){for(const o of this.yakinEngel(x,z)){const c=this.canli(o,this.D.yil);if(!c)continue;const top=c===2?o.yh:o.yk;if(top<y+adim||o.y0>y+1.9)continue;if(kutuUz(o,x,z)<R)return o;}return null;}
-  zemin(x,z,y,yil=this.D.yil){let h=this.arazi.yukseklik(x,z),s=null;const dz=this.arazi.deniz;if(h<dz-.7)h=dz-.7;for(const d of this.y.dosemeler){const P=d.P,B=d.kutu||(d.kutu=[Math.min(...P.map(p=>p[0])),Math.max(...P.map(p=>p[0])),Math.min(...P.map(p=>p[1])),Math.max(...P.map(p=>p[1]))]);if(x<B[0]||x>B[1]||z<B[2]||z>B[3])continue;if(yil<d.e.zaman.yapim[1]||(d.e.zaman.son&&yil>d.e.zaman.son[1]))continue;if(d.y<h||d.y>y+.7)continue;let c=false;for(let i=0,j=P.length-1;i<P.length;j=i++)if((P[i][1]>z)!==(P[j][1]>z)&&x<(P[j][0]-P[i][0])*(z-P[i][1])/(P[j][1]-P[i][1])+P[i][0])c=!c;if(c){h=d.y;s=d;}}
+  dar(x,z,y,adim=.55){for(const o of this.yakinEngel(x,z)){const c=this.canli(o,this.D.yil);if(!c)continue;const top=c===2?o.yh:o.yk;if(top<y+adim||o.y0>y+1.9)continue;if(kutuUz(o,x,z)<R)return o;}return this.kati(x,z,y)?KATI:null;}
+  // dosemenin altindaki kaide doludur: ayak hizasindan yuksek bir dosemenin icine alttan girilmez
+  kati(x,z,y){let us=false;for(const d of this.dosIcinde(x,z,this.D.yil)){if(d.y<=y+.7)return false;if(kapaliMi(d)||d.acik||d.y<y+2.2)us=true;/* sur yolu gibi yuksek dosemelerin altindan gecilir */}return us;}
+  // dosemeler 16 m'lik gozlere dagitilir: her adimda butun listeye bakilmaz
+  yakinDos(x,z){const Y=this.y.dosemeler;if(this.dzL!==Y||this.dzN!==Y.length){this.dzL=Y;this.dzN=Y.length;this.dz=new Map();for(const d of Y){const P=d.P;if(typeof d.y!=='number'||P.length<3)continue;const B=d.kutu||(d.kutu=[Math.min(...P.map(p=>p[0])),Math.max(...P.map(p=>p[0])),Math.min(...P.map(p=>p[1])),Math.max(...P.map(p=>p[1]))]);for(let i=Math.floor(B[0]/16);i<=Math.floor(B[1]/16);i++)for(let j=Math.floor(B[2]/16);j<=Math.floor(B[3]/16);j++){const k=(i+500)*1000+j+500;let L=this.dz.get(k);if(!L)this.dz.set(k,L=[]);L.push(d);}}}return this.dz.get((Math.floor(x/16)+500)*1000+Math.floor(z/16)+500)||[];}
+  dosIcinde(x,z,yil){const L=[];for(const d of this.yakinDos(x,z)){const B=d.kutu,Z=d.e.zaman,P=d.P;if(x<B[0]||x>B[1]||z<B[2]||z>B[3]||yil<Z.yapim[1]||(Z.son&&yil>Z.son[1]))continue;let c=false;for(let i=0,j=P.length-1;i<P.length;j=i++)if((P[i][1]>z)!==(P[j][1]>z)&&x<(P[j][0]-P[i][0])*(z-P[i][1])/(P[j][1]-P[i][1])+P[i][0])c=!c;if(c)L.push(d);}return L;}
+  zemin(x,z,y,yil=this.D.yil){let h=this.arazi.yukseklik(x,z),s=null,kes=1e9;const dz=this.arazi.deniz;if(h<dz-.7)h=dz-.7;const L=this.dosIcinde(x,z,yil);for(const d of L)if(d.y<h&&d.y<kes&&kapaliMi(d)&&yil<kapaliSon(d.e.zaman))kes=d.y;
+    /* kapali yapinin icinde dosemeden yuksek toprak yoktur (iczemin.js) */if(kes<1e9)h=kes-.01;for(const d of L)if(d.y>=h&&d.y<=y+.7){h=d.y;s=d;}
     for(const o of this.yakinEngel(x,z)){const c=this.canli(o,yil);if(!c)continue;const top=c===2?o.yh:o.yk;if(top>h&&top<=y+.55&&kutuUz(o,x,z)<.05)h=top;}return {y:h,s};}
+  // bu noktadaki toprak, kapali bir dosemenin ustunde kaldigi icin cizilmiyor mu?
+  kesik(x,z,yil=this.D.yil){const h=this.arazi.yukseklik(x,z);return this.dosIcinde(x,z,yil).some(d=>d.y<h&&yil<kapaliSon(d.e.zaman)&&kapaliMi(d));}
   guncelle(dt,yil){
     const g=(...a)=>a.some(k=>this.tus.has(k));const il=(g('KeyW','ArrowUp')?1:0)-(g('KeyS','ArrowDown')?1:0)+this.cubuk[1],ya=(g('KeyD','ArrowRight')?1:0)-(g('KeyA','ArrowLeft')?1:0)+this.cubuk[0],yu=(g('KeyE','Space')?1:0)-(g('KeyQ')?1:0),hz=g('ShiftLeft','ShiftRight');if(il||ya||yu)this.D.dokundu?.();
     this.fov+=(this.fovH-this.fov)*(1-Math.exp(-dt*7));

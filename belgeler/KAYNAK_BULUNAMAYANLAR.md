@@ -34,13 +34,13 @@ Bunlar okunmadı ve hiçbir ölçü için kaynak gösterilmedi.
 
 ### Troya II
 
-- **Yapı 19 (megaron)** (kolon): 13 metrelik açıklığı taşıyan orta direkler hayalidir; izleri bulunmadı. (Ünlüsoy 2010, s. 147)
+- **Yapı 19 (megaron)** (sütun ve kaideler): 13 metrelik açıklığı taşıyan orta direkler hayalidir; izleri bulunmadı. (Ünlüsoy 2010, s. 147)
 - **Megaron II H** (ahşap direk): Ön salonu taşıyan direk hayalidir. (Dörpfeld 1902, s. 96)
 - **Dolgu ev** (gövde ve çatı): Kazılan yapıların arasında ne olduğunu bilmiyoruz; Schliemann kalenin ortasını ve kuzeyini derinlemesine kazdı. Bu küçük yapı boşluğu doldurmak için konmuş. (Dörpfeld 1902, s. 82)
 - **Aşağı yerleşmenin yolları; Kapıya çıkan yol** (yol güzergâhı): Yolların uçları bilinir: kalenin kapıları ve ahşap surdaki kapı. Aradaki güzergâhlar hayalidir. (Ünlüsoy 2010, s. 128–129)
 - **Aşağı yerleşmenin evleri** (gövde ve çatı): Tek tek evlerin yeri ve biçimi hayalidir. Bilinen: ahşap surun içinde 8–9 hektarlık bir yerleşme ve burada çalışan zanaatkârlar. Okuduğumuz kaynaklar son yangının buraya ulaştığını söylemiyor; sahnede evler yanmadan terk edilir. (Blum vd. 2014, s. 812)
 - **Kaledeki günlük eşya** (günlük eşya): Avlu duvarının nişlerine öteberi konduğunu Dörpfeld düşünür. Burada duran küpleri, fırınları ve yığınları biz yerleştirdik. (Dörpfeld 1902, s. 84–85, 98)
-- **“Priamos’un hazinesi” (Hazine A)** (kaplar): Kapların dizilişi hayalidir. (Ünlüsoy 2010, s. 28)
+- **“Priamos’un hazinesi” (Hazine A)** (altın ve gümüş kaplar): Kapların dizilişi hayalidir. (Ünlüsoy 2010, s. 28)
 - **Büyük megaronun içi** (günlük eşya): Dörpfeld tabanda sıraların ya da eşyanın izini aradı, ama taban çok bozuktu. Sekiler, hasırlar, küpler ve tezgâh hayalidir. (Dörpfeld 1902, s. 86)
 - **Kalenin içindeki yollar** (yol güzergâhı): Kapılar ve avlular belli, aralarında nereden geçildiği tahmin. (Dörpfeld 1902, s. 81–82)
 
@@ -52,9 +52,9 @@ Bunlar okunmadı ve hiçbir ölçü için kaynak gösterilmedi.
 - **Daraltılmış güneydoğu kapısı** (gövde ve çatı): Kapının üst bölümü ve damı hayalidir. (Dörpfeld 1902, s. 99)
 - **Daraltılmış güneydoğu kapısı** (kapı kanatları): Kapı kanatları hayalidir. (Dörpfeld 1902, s. 99)
 - **Küçük kapı kulesi (batı); Küçük kapı kulesi (doğu)** (üst duvar): Kulenin üst bölümü hayalidir. (Dörpfeld 1902, s. 99)
-- **Bilmediğimiz evler (maket)** (maket): Bu blok bir maket. Burada da evler vardı, ama neye benzediklerini bilmiyoruz. Orta kısmı Schliemann’ın büyük yarması çizilmeden götürdü; kenarlar hiç kazılmadı. (Dörpfeld 1902, s. 100, 102)
-- **Bilmediğimiz evler (maket)** (maket): Bu blok bir maket. Troya IV’ün evleri tepenin yalnız birkaç köşesinde kazıldı. Geri kalanı ya hiç açılmadı ya da Schliemann tarafından çizilmeden kaldırıldı. (Blum 2012, s. 42–44)
-- **Bilmediğimiz evler (maket)** (maket): Bu blok bir maket. Troya V’ten elimizde birkaç ev var; yerleşmenin geri kalanını Troya VI’nın ve Romalıların inşaatları kazıyıp götürdü ya da hiç kazılmadı. (Blum 2012, s. 49–52)
+- **Bilmediğimiz evler (maket)** (maket blok): Bu blok bir maket. Burada da evler vardı, ama neye benzediklerini bilmiyoruz. Orta kısmı Schliemann’ın büyük yarması çizilmeden götürdü; kenarlar hiç kazılmadı. (Dörpfeld 1902, s. 100, 102)
+- **Bilmediğimiz evler (maket)** (maket blok): Bu blok bir maket. Troya IV’ün evleri tepenin yalnız birkaç köşesinde kazıldı. Geri kalanı ya hiç açılmadı ya da Schliemann tarafından çizilmeden kaldırıldı. (Blum 2012, s. 42–44)
+- **Bilmediğimiz evler (maket)** (maket blok): Bu blok bir maket. Troya V’ten elimizde birkaç ev var; yerleşmenin geri kalanını Troya VI’nın ve Romalıların inşaatları kazıyıp götürdü ya da hiç kazılmadı. (Blum 2012, s. 49–52)
 - **Sokaklar** (yol güzergâhı): E 6’daki sokak 8 m boyunca izlendi ve ortalama 1,5 m genişti. Üstünde yıllarca çöp, kül, kabuk ve kemik birikmişti. Öteki yollar tahmin. (Blum 2012, s. 50, 107)
 - **Tarlalara ve kıyıya giden yollar** (yol güzergâhı): Yalnız uçları bellidir: yerleşme, tarlalar, kıyı. Aradaki güzergâhlar hayalidir. (Blum vd. 2014, s. 789)
 - **Gündelik eşya** (günlük eşya): Eşyanın yeri ve biçimi hayalidir. Benzerleri kazılarda bulundu. (Dörpfeld 1902, s. 101; Ünlüsoy s. 176)
@@ -77,7 +77,7 @@ Bunlar okunmadı ve hiçbir ölçü için kaynak gösterilmedi.
 - **Aşağı şehrin yolları** (yol güzergâhı): Yolların çoğu hayalidir. Yalnız uçları bilinir: kalenin kapıları ve hendekteki 5,2 metrelik geçit. (Kayan vd. 2021, s. 4)
 - **Kalenin eteğindeki evler** (gövde ve çatı): Tek tek evlerin yeri ve biçimi hayalidir. Sayı küçük şehir görüşünden: Bonn’daki son canlandırma en çok 150 ev, yaklaşık 1.000 kişi gösteriyordu. (Kolb 2004, s. 604–605)
 - **Hendeğe uzanan mahalleler** (gövde ve çatı): Tek tek evlerin yeri ve biçimi hayalidir. Yoğunluk büyük şehir görüşünden: 25–35 hektar, 5.000–6.000 kişi. Alanın yüzde beşinden azı kazıldı. Küçük şehir görüşünü seçersen bu evler kalkar. (Jablonka – Rose 2004, s. 620)
-- **Bilmediğimiz evler (maket)** (maket): Bu blok bir maket. Troya VI’nın ilk yüzyıllarında da tepede yaşanıyordu: çanak çömlek bunu gösteriyor. Ama okuduğumuz kaynaklarda bu döneme ait bir ev planı yok. Büyük yapım işleri evrenin ortasında başladı ve eski evlerin yerini aldı. (Pavúk – Schubert 2014, s. 875–876)
+- **Bilmediğimiz evler (maket)** (maket blok): Bu blok bir maket. Troya VI’nın ilk yüzyıllarında da tepede yaşanıyordu: çanak çömlek bunu gösteriyor. Ama okuduğumuz kaynaklarda bu döneme ait bir ev planı yok. Büyük yapım işleri evrenin ortasında başladı ve eski evlerin yerini aldı. (Pavúk – Schubert 2014, s. 875–876)
 - **Sokaklar (Troya VI’nın başı)** (yol güzergâhı): Bu dönemin sokakları bilinmiyor. Troya IV ve V’in yolları sürüyor sayıldı. (Pavúk – Schubert 2014, s. 875–876)
 
 ### Troya VIIa
@@ -110,22 +110,52 @@ Bunlar okunmadı ve hiçbir ölçü için kaynak gösterilmedi.
 - **Batı kutsal alanı, büyük tapınak** (heykel): Heykel hayalidir. (Rose 2014, s. 200)
 - **Kuzey Yapısı** (gövde ve çatı): Yapının ne işe yaradığını okuduğumuz kaynaklardan çıkaramadık. Üst bölümü hayalidir. (Jablonka 2014c, Abb. 51)
 - **Üst Kutsal Alan’ın mermer sunağı** (gövde ve çatı): Sunağın üst bölümü hayalidir. (Jablonka 2014c, Abb. 51)
-- **Agoranın sütunlu galerisi (hayali); Agoradaki heykeller (hayali); Agora (yeri tahmin)** (temel): Kentin meydanı. Cincinnati ekibi onu köşesinde Meclis binası, yanında “Basileion” denen yapıyla anlatıyor. Biz yerini Meclis’in güneyindeki boşluğa koyduk; döşemesi ve sınırı hayalidir. (CERHAS, Troya VIII, Troy VIII)
+- **Agoranın sütunlu galerisi (hayali); Agoradaki heykeller (hayali); Agora (sınırları tahmin)** (temel): Kentin meydanı. Cincinnati ekibi onu köşesinde Meclis binası, yanında “Basileion” denen yapıyla anlatıyor. Biz yerini Meclis’in güneyindeki boşluğa koyduk; döşemesi ve sınırı hayalidir. (CERHAS, Troya VIII, Troy VIII)
 - **Agoranın sütunlu galerisi (hayali)** (gövde ve çatı): Bu galeri hayalidir. Yunan meydanlarında böyle galeriler olurdu; İlion’unki hakkında okuduğumuz kaynaklarda bilgi yok. (CERHAS, Troya VIII, Troy VIII)
-- **Agoranın sütunlu galerisi (hayali)** (kolon): Sütunlar hayalidir. (CERHAS, Troya VIII, Troy VIII)
+- **Agoranın sütunlu galerisi (hayali)** (sütun ve kaideler): Sütunlar hayalidir. (CERHAS, Troya VIII, Troy VIII)
 - **Pazar tezgâhları (hayali)** (günlük eşya): Tezgâhlar, testiler, arabalar hayalidir. Meydanda pazar kurulduğunu yazan bir kaynak okumadık; Yunan kentlerinde alışveriş böyle yerlerde yapılırdı. (CERHAS, Troya VIII, Troy VIII)
 - **Agoradaki heykeller (hayali)** (üst duvar): Heykeller hayalidir. (CERHAS, Troya VIII, Troy VIII)
 - **Gündelik eşya** (günlük eşya): Eşyanın yeri hayalidir. Çemberlerin çevresinde kupa, çömlek ve büyük karıştırma kapları bulundu. (Rose 2014, böl. 2, s. 50–51)
-- **Bilmediğimiz evler (maket)** (maket): Bu blok bir maket. Kale tepesinin bu yüzyıllarda nasıl göründüğü bilinmiyor: MÖ 3. yüzyılda yeni tapınak için tepe kazınıp düzlendi, ne varsa atıldı. (Rose 2014, böl. 2, s. 44)
-- **Kayıp Athena tapınağı (maket)** (maket): Bu blok bir maket. MÖ 7. yüzyılın sonunda burada bir Athena tapınağı vardı, ama yeri bulunamadı. Dörpfeld onu sonraki tapınağın güneyinde, daha yüksek bir terasta aradı; o teras Helenistik çağda kazınıp atıldı. Locris’ten gelen genç kızların hizmet ettiği tapınak buydu. (Rose 2014, böl. 2, s. 59–60; Dörpfeld 1902, s. 209)
-- **Bilmediğimiz evler (maket)** (maket): Bu blok bir maket. Köyün evleri tepenin ortasında da vardı, ama yeni tapınak için tepe düzlenirken hepsi atıldı. (Rose 2014, böl. 2, s. 44; Dörpfeld 1902, s. 207)
+- **Bilmediğimiz evler (maket)** (maket blok): Bu blok bir maket. Kale tepesinin bu yüzyıllarda nasıl göründüğü bilinmiyor: MÖ 3. yüzyılda yeni tapınak için tepe kazınıp düzlendi, ne varsa atıldı. (Rose 2014, böl. 2, s. 44)
+- **Kayıp Athena tapınağı (maket)** (maket blok): Bu blok bir maket. MÖ 7. yüzyılın sonunda burada bir Athena tapınağı vardı, ama yeri bulunamadı. Dörpfeld onu sonraki tapınağın güneyinde, daha yüksek bir terasta aradı; o teras Helenistik çağda kazınıp atıldı. Locris’ten gelen genç kızların hizmet ettiği tapınak buydu. (Rose 2014, böl. 2, s. 59–60; Dörpfeld 1902, s. 209)
+- **Bilmediğimiz evler (maket)** (maket blok): Bu blok bir maket. Köyün evleri tepenin ortasında da vardı, ama yeni tapınak için tepe düzlenirken hepsi atıldı. (Rose 2014, böl. 2, s. 44; Dörpfeld 1902, s. 207)
 - **Gündelik eşya** (günlük eşya): Eşyanın yeri ve biçimi hayalidir. (Dörpfeld 1902, s. 206–207)
 - **Yollar** (yol güzergâhı): Yolların yeri hayalidir. (Jablonka 2014c, Abb. 51)
 - **Batı kutsal alanına inen yol** (yol güzergâhı): Yolun yeri hayalidir. (Jablonka 2014c, Abb. 51)
 
 ### Troya IX
 
+- **Yanmış Athena Tapınağı** (heykel): Livius’tan aktarılan söze göre tapınağın yıkıntısı altında Minerva’nın eski heykeli sapasağlam ayakta duruyordu. Heykelin biçimi bizim. (Dörpfeld 1902, s. 588)
+- **Yanmış Athena Tapınağı; Yanmış sütunlu galeriler; Doğu galerisinin yanmış ucu ve 5 kayıt daha** (yıkıntı döküntüsü): Devrilmiş sütun parçaları ve bloklar. Yerleri hayalidir. (Dörpfeld 1902, s. 588)
+- **Devrilmiş heykeller** (heykel): Augustinus yıkımı anlatırken bütün heykellerin devrildiğini yazar. Buradaki heykellerin yeri ve biçimi hayalidir. (Dörpfeld 1902, s. 588)
+- **Yanmış mahalle** (gövde ve çatı): Yanmış evlerin taş temelleri, erimiş kerpiç yığınları ve kiremit kırıkları. Evlerin yerleri hayalidir; kent MÖ 85’te yakıldı (Dörpfeld 1902, s. 588). (Jablonka 2014c, s. 263, 340–341)
 - **Yapı adası 1; Yapı adası 2; Yapı adası 3 ve 91 kayıt daha** (gövde ve çatı): Bu evler hayalidir. Roma kentinin sokakları ve bütün alana yayılan çanak çömleği biliniyor; evlerin pek azı kazıldı. (Jablonka 2014c, s. 263, 340–341)
+- **Bırakılmış mahalle** (gövde ve çatı): Gotlar MS 267’de İlion’u yağmaladı. Kentin hangi bölümünün zarar gördüğü bilinmiyor; bu yıkıntı hayalidir. (Dörpfeld 1902, s. 592)
+- **Onarılmış evler** (gövde ve çatı): Kent boş kalmadı: MÖ 80 ve 77’den İlion yazıtları var. Kaç evde oturulduğu bilinmiyor; bu evler hayalidir. (Dörpfeld 1902, s. 588)
+- **Athena İlias Tapınağı** (heykel): İçerideki Athena heykeli bütünüyle bizim. Elinde mızrakla ayakta durduğunu varsaydık. (Rose 2014, s. 198)
+- **Athena İlias Tapınağı** (kaidedeki heykel): Kaidelerin üstündeki tunç heykeller hayalidir. (Dörpfeld 1902, Fig. 87)
+- **Büyük kaide (IX K); Kaideler (IX R); Büyük kaide (IX H) ve 3 kayıt daha** (üst duvar): Heykel ya da yazıt hayalidir. İlion’da imparatorların ve Troyalı kahramanların heykelleri sıra sıra dikiliydi; hangisinin nerede durduğu bilinmiyor. (Dörpfeld 1902, s. 229, 590)
+- **Odeion (küçük tiyatro)** (çatı): Çatının biçimi hayalidir. Yarım koni bir kiremit çatı düşündük. (Zöldföldi 2011, Roman Period in Troia)
+- **Yapı IX B; Yapı IX A** (gövde ve çatı): Duvarların üstü, kapılar ve pencereler hayalidir. (Dörpfeld 1902, s. 234)
+- **Yapı IX B** (sütun ve kaideler): Güneydeki dar bölümü sütunlu bir geçit saydık. Sütunlar hayalidir. (Jablonka 2014c, Abb. 51)
+- **Yapı IX B; Yapı IX A** (çatı): Çatı hayalidir. (Dörpfeld 1902, s. 234)
+- **Yapı IX A** (sütun ve kaideler): Güneybatıdaki geniş bölümü sütunlu bir geçit saydık. Sütunlar hayalidir. (Dörpfeld 1902, Levha VII)
+- **Statülü galeri (IX E)** (sütun ve kaideler): Sütunların sayısı ve boyu hayalidir. (Dörpfeld 1902, s. 211–212)
+- **Agoradaki hamam** (çatı): Çatı, sıcak odanın tonozu ve baca hayalidir. (Jablonka 2014c, Abb. 51)
+- **Yamaçtaki taş döşeli alan (hayali)** (zemin döşemesi): Yapıların arasındaki döşeme hayalidir. Dörpfeld burada yalnız küçük çukurlar açabildi. (Dörpfeld 1902, s. 234)
+- **Agoranın sütunlu galerisi (hayali)** (temel): Kentin meydanı. Yeri, kıyısındaki yapılardan biliniyor; döşemesi ve sınırları hayalidir. (Odeion fotoğrafının açıklaması, açıklama)
+- **Agoranın sütunlu galerisi (hayali)** (gövde ve çatı): Bu galeri hayalidir. Roma kentlerinin meydanında böyle galeriler olurdu. (Odeion fotoğrafının açıklaması, açıklama)
+- **Agoranın sütunlu galerisi (hayali)** (sütun ve kaideler): Sütunlar hayalidir. (Odeion fotoğrafının açıklaması, açıklama)
+- **Pazar tezgâhları (hayali)** (günlük eşya): Tezgâhlar, testiler, arabalar hayalidir. (Odeion fotoğrafının açıklaması, açıklama)
+- **Agoradaki heykeller** (taş kaide): Kaidenin yeri hayalidir. (Rose 2014, kitap, Fig. 10.4)
+- **Hektor’un tapınağı (yeri hayali)** (temel): Yeri bilinmiyor; biz agoranın kıyısına koyduk. (Dörpfeld 1902, s. 593)
+- **Dev Akhilleus heykeli (yeri hayali)** (taş kaide): Kaide hayalidir. (Dörpfeld 1902, s. 592–593)
+- **Hektor’un sunağı (hayali)** (temel): Yeri hayalidir. (Dörpfeld 1902, s. 593)
+- **Batı kutsal alanı, onarılan büyük tapınak; Batı kutsal alanı, onarılan küçük tapınak** (gövde ve çatı): Roma çağında kutsal alan yeniden düzenlendi. Tapınakların bu dönemdeki hâli bilinmiyor; onarılmış gösterdik. (Rose 2014, s. 196)
+- **Batı kutsal alanı, onarılan büyük tapınak** (heykel): Heykel hayalidir. (Rose 2014, s. 200)
+- **Üst Kutsal Alan’ın mermer sunağı** (gövde ve çatı): Sunağın üst bölümü hayalidir. (Jablonka 2014c, Abb. 51)
+- **Batı kutsal alanına inen yol** (yol güzergâhı): Yolun yeri hayalidir. (Jablonka 2014c, Abb. 51)
+- **Kuzey Yapısı’nın yıkıntısı** (yıkıntı döküntüsü): Dökülmüş taşlar ve kiremitler. Yerleri hayalidir. (Dörpfeld 1902, s. 588)
 
 ## 3. Sayısı bizim olan ölçüler
 
@@ -151,14 +181,14 @@ Kaynakta sayı verilmediği için bunlar tahmindir; kartta mavi görünür.
 ### Troya III–V
 
 - yükseklik: 2,45–2,9 m — Schliemann’ın “kral evi”; Batıdaki evler 2; Batıdaki evler 4 ve 20 kayıt daha
-- cap: 0,74 m — Kuzey odadaki dört küp
+- çap: 0,74 m — Kuzey odadaki dört küp
 - kalınlık: 1–1,5 m — Onarılmış sur, güney; Onarılmış sur, doğu; Onarılmış sur, kuzey ve 4 kayıt daha
 - duvar eğimi: 0,05–0,06 m/m — Onarılmış sur, güney; Onarılmış sur, doğu; Onarılmış sur, kuzey ve 4 kayıt daha
 - taş altyapının yüksekliği: 0,95 m — Onarılmış sur, güney; Onarılmış sur, doğu; Onarılmış sur, kuzey ve 2 kayıt daha
 - üst bölümün yüksekliği: 1,35–1,6 m — Onarılmış sur, güney; Onarılmış sur, doğu; Onarılmış sur, kuzey ve 4 kayıt daha
-- korunan: 2,3–2,6 m — Güneybatı kapısının kalıntısı; Örülmüş küçük kapı; Surun kuzeybatı köşesi ve 1 kayıt daha
+- korunan yükseklik: 2,3–2,6 m — Güneybatı kapısının kalıntısı; Örülmüş küçük kapı; Surun kuzeybatı köşesi ve 1 kayıt daha
 - genişlik: 2,3 m (bir kenarı kazılmadı) — Kapıya çıkan taş basamaklar
-- basamak: 24  — Kapıya çıkan taş basamaklar
+- basamak sayısı: 24  — Kapıya çıkan taş basamaklar
 
 ### Troya VI
 
@@ -184,41 +214,72 @@ Kaynakta sayı verilmediği için bunlar tahmindir; kartta mavi görünür.
 - yükseklik: 1,61–3,25 m — Doğudaki büyük ev; Kiler VII ε, yeniden kullanılan; Doğu kapısının yolunu kapatan odalar ve 61 kayıt daha
 - avlu duvarının yüksekliği: 1,55–1,6 m — Doğudaki büyük ev; VI F’nin batısındaki iki odalı ev; Yapı q’nun batısındaki ev ve 2 kayıt daha
 - kalınlık: 0,6–0,7 m — VI M’nin içine kurulan ev, batı, yeniden kullanılan; Çok odalı yeni ev (tahmin); Tepedeki ev (hayali)
-- korunan: 0,7 m — Çok odalı yeni ev (tahmin); Tepedeki ev (hayali)
+- korunan yükseklik: 0,7 m — Çok odalı yeni ev (tahmin); Tepedeki ev (hayali)
 - döşeme plakasının boyu: 0,6 m — Güney kapısı geçidinin yükselen döşemesi
 
 ### Troya VIII
 
-- kapi: 1,2–2,6 m — Athena İlias Tapınağı; Taştan ilk tapınak (Yapı 312)
-- sutun h: 3,1–5,2 m — Doğu galerisinin geniş ucu (IX M); Batı kutsal alanı, büyük tapınak; Batı kutsal alanı, küçük tapınak ve 4 kayıt daha
-- cati: 1,5–3,3 m — Doğu galerisinin geniş ucu (IX M); Meclis binası (Bouleuterion); Agoranın sütunlu galerisi (hayali)
-- alinlik: 1,25–1,9 m — Kutsal alanın kapısı (IX D); Kuzey Yapısı; Taştan ilk tapınak (Yapı 312)
-- podyum: 0,42–1,12 m — Athena’nın büyük sunağı (IX Z); Üst Kutsal Alan’ın mermer sunağı
-- masa: 0,95–1,18 m — Athena’nın büyük sunağı (IX Z); Üst Kutsal Alan’ın mermer sunağı
+- kapı genişliği: 1,2–2,6 m — Athena İlias Tapınağı; Taştan ilk tapınak (Yapı 312)
+- sütun yüksekliği: 3,1–5,2 m — Doğu galerisinin geniş ucu (IX M); Batı kutsal alanı, büyük tapınak; Batı kutsal alanı, küçük tapınak ve 4 kayıt daha
+- çatının yüksekliği: 1,5–3,3 m — Doğu galerisinin geniş ucu (IX M); Meclis binası (Bouleuterion); Agoranın sütunlu galerisi (hayali)
+- alınlık yüksekliği: 1,25–1,9 m — Kutsal alanın kapısı (IX D); Kuzey Yapısı; Taştan ilk tapınak (Yapı 312)
+- altlığın yüksekliği: 0,42–1,12 m — Athena’nın büyük sunağı (IX Z); Üst Kutsal Alan’ın mermer sunağı
+- sunak masasının yüksekliği: 0,95–1,18 m — Athena’nın büyük sunağı (IX Z); Üst Kutsal Alan’ın mermer sunağı
 - kalınlık: 0,8–2,6 m — İlion şehir suru, kale yamacı; İlion şehir suru, kuzeydoğu; İlion şehir suru, doğu ve 6 kayıt daha
 - yükseklik: 0,32–9 m — İlion şehir suru, kale yamacı; İlion şehir suru, kuzeydoğu; İlion şehir suru, doğu ve 22 kayıt daha
 - siper yüksekliği: 1,3 m — İlion şehir suru, kale yamacı; İlion şehir suru, kuzeydoğu; İlion şehir suru, doğu ve 2 kayıt daha
-- korunan: 0,8 m (temel ve ilk sıralar) — İlion şehir suru, kale yamacı; İlion şehir suru, kuzeydoğu; İlion şehir suru, doğu ve 2 kayıt daha
+- korunan yükseklik: 0,8 m (temel ve ilk sıralar) — İlion şehir suru, kale yamacı; İlion şehir suru, kuzeydoğu; İlion şehir suru, doğu ve 2 kayıt daha
 - oturma sırası sayısı: 52 adet — Büyük tiyatro
-- aci: 190 derece — Büyük tiyatro
-- yol: 1,9 m — Büyük tiyatro
-- merdiven: 9 adet — Büyük tiyatro
-- on sahne: 2,9 m — Büyük tiyatro
-- sahne h: 8,2 m — Büyük tiyatro
-- on sutun: 8 adet — Meclis binası (Bouleuterion)
-- basamak: 1–2 adet — Batı kutsal alanı, büyük tapınak; Batı kutsal alanı, küçük tapınak; Batı kutsal alanı, kuzeydeki tapınak ve 2 kayıt daha
-- basamak h: 0,2–0,24 m — Batı kutsal alanı, büyük tapınak; Batı kutsal alanı, küçük tapınak; Batı kutsal alanı, kuzeydeki tapınak ve 2 kayıt daha
-- on oda: 3,4 m — Kuzey Yapısı
-- duvar: 0,8 m — Agoranın sütunlu galerisi (hayali)
-- sutun cap: 0,56 m — Agoranın sütunlu galerisi (hayali)
-- aralik: 2,6 m — Agoranın sütunlu galerisi (hayali)
-- arsitrav: 0,4 m — Agoranın sütunlu galerisi (hayali)
-- friz: 0,52 m — Agoranın sütunlu galerisi (hayali)
-- triglif: 0,32 m — Agoranın sütunlu galerisi (hayali)
-- kornis: 0,2 m — Agoranın sütunlu galerisi (hayali)
-- korunan: 0,4–0,5 m — Teras Evi, yeniden kurulmuş; Sur dibindeki küçük yapı (“House 850”); Güney surunun önündeki ev ve 5 kayıt daha
+- oturma yayının açısı: 190 derece — Büyük tiyatro
+- yol genişliği: 1,9 m — Büyük tiyatro
+- merdiven sayısı: 9 adet — Büyük tiyatro
+- sahne önündeki yükseltinin boyu: 2,9 m — Büyük tiyatro
+- sahne binasının yüksekliği: 8,2 m — Büyük tiyatro
+- öndeki sütun sayısı: 8 adet — Meclis binası (Bouleuterion)
+- basamak sayısı: 1–2 adet — Batı kutsal alanı, büyük tapınak; Batı kutsal alanı, küçük tapınak; Batı kutsal alanı, kuzeydeki tapınak ve 2 kayıt daha
+- basamak yüksekliği: 0,2–0,24 m — Batı kutsal alanı, büyük tapınak; Batı kutsal alanı, küçük tapınak; Batı kutsal alanı, kuzeydeki tapınak ve 2 kayıt daha
+- ön oda derinliği: 3,4 m — Kuzey Yapısı
+- duvar kalınlığı: 0,8 m — Agoranın sütunlu galerisi (hayali)
+- sütunun alt çapı: 0,56 m — Agoranın sütunlu galerisi (hayali)
+- aralık: 2,6 m — Agoranın sütunlu galerisi (hayali)
+- sütunların üstündeki kirişin yüksekliği: 0,4 m — Agoranın sütunlu galerisi (hayali)
+- friz yüksekliği: 0,52 m — Agoranın sütunlu galerisi (hayali)
+- triglif genişliği: 0,32 m — Agoranın sütunlu galerisi (hayali)
+- korniş yüksekliği: 0,2 m — Agoranın sütunlu galerisi (hayali)
+- korunan yükseklik: 0,4–0,5 m — Teras Evi, yeniden kurulmuş; Sur dibindeki küçük yapı (“House 850”); Güney surunun önündeki ev ve 5 kayıt daha
 - genişlik: 7 m — Tapınağa çıkan yol
-- kot: 32,3 m (yamaç, meydan için düz varsayıldı) — Agora (yeri tahmin)
+- deniz seviyesinden yükseklik: 32,3 m (yamaç, meydan için düz varsayıldı) — Agora (sınırları tahmin)
+
+### Troya IX
+
+- kapı genişliği: 2,2–3 m — Yanmış Athena Tapınağı; Athena İlias Tapınağı; Yapı IX B ve 2 kayıt daha
+- sütun yüksekliği: 3,5–5,2 m — Doğu galerisinin yanmış ucu; Yanmış büyük tapınak; Yanmış küçük tapınak ve 10 kayıt daha
+- çatının yüksekliği: 1,25–3,3 m — Doğu galerisinin yanmış ucu; Yanmış Meclis binası; Doğu galerisinin geniş ucu (IX M) ve 3 kayıt daha
+- alınlık yüksekliği: 1,75–1,9 m — Kutsal alanın yanmış kapısı; Kutsal alanın kapısı (IX D); Kuzey Yapısı’nın yıkıntısı
+- yükseklik: 0,7–9 m — Yanmış Meclis binası; Meclis binası (Bouleuterion); Odeion (küçük tiyatro) ve 4 kayıt daha
+- öndeki sütun sayısı: 8 adet — Yanmış Meclis binası; Meclis binası (Bouleuterion)
+- basamak sayısı: 2–3 adet — Yanmış büyük tapınak; Yanmış küçük tapınak; Yanmış kuzey tapınağı ve 4 kayıt daha
+- basamak yüksekliği: 0,2–0,24 m — Yanmış büyük tapınak; Yanmış küçük tapınak; Yanmış kuzey tapınağı ve 4 kayıt daha
+- merdivenin basamak sayısı: 5 adet (yükseklik bilinmediği için basamak sayısı tahmin) — Athena İlias Tapınağı
+- kalınlık: 0,1–0,2 m — Tapınağın önündeki mermer döşeme; Kutsal alanın Roma döşemesi
+- oturma sırası sayısı: 8 adet — Odeion (küçük tiyatro)
+- çıkılan yükseklik: 0,4 m — Odeion (küçük tiyatro)
+- heykelin yüksekliği: 2,5 m — Odeion (küçük tiyatro)
+- sütunun alt çapı: 0,44–0,66 m — Yapı IX A; Statülü galeri (IX E); Agoranın sütunlu galerisi (hayali) ve 1 kayıt daha
+- aralık: 2,6–3,1 m — Yapı IX A; Statülü galeri (IX E); Agoranın sütunlu galerisi (hayali)
+- sundurma çatısının eğimi: 0,2  — Yapı IX A
+- sütunların üstündeki kirişin yüksekliği: 0,38–0,4 m — Statülü galeri (IX E); Agoranın sütunlu galerisi (hayali)
+- friz yüksekliği: 0,48–0,52 m — Statülü galeri (IX E); Agoranın sütunlu galerisi (hayali)
+- triglif genişliği: 0,3–0,32 m — Statülü galeri (IX E); Agoranın sütunlu galerisi (hayali)
+- korniş yüksekliği: 0,18–0,2 m — Statülü galeri (IX E); Agoranın sütunlu galerisi (hayali)
+- genişlik: 5,4–6,4 m — Tapınağa çıkan yol; Hektor’un tapınağı (yeri hayali)
+- duvar kalınlığı: 0,5–0,8 m — Agoranın sütunlu galerisi (hayali); Hektor’un tapınağı (yeri hayali)
+- uzunluk: 7,4 m — Hektor’un tapınağı (yeri hayali)
+- ön oda derinliği: 2,1–3,4 m — Hektor’un tapınağı (yeri hayali); Kuzey Yapısı’nın yıkıntısı
+- uzunluk: 2,2 m — Hektor’un sunağı (hayali)
+- genişlik: 1,5 m — Hektor’un sunağı (hayali)
+- altlığın yüksekliği: 0,25–0,42 m — Hektor’un sunağı (hayali); Üst Kutsal Alan’ın mermer sunağı
+- sunak masasının yüksekliği: 0,95 m — Hektor’un sunağı (hayali); Üst Kutsal Alan’ın mermer sunağı
 
 ### Bugün
 
@@ -269,3 +330,9 @@ Bunlar için kaynak var; çelişki, belirsizlik ya da sadelik yüzünden çizilm
 - **Kentin güney ucundaki Helenistik evler (C29, w28, y28/29)** (Troya VIII): Kazıldıkları biliniyor; planlarını veren makalelere ulaşılamadı. Yerlerinde hayali evler duruyor. (Rose 2014, s. 197)
 - **Basileion (agoradaki resmî yapı)** (Troya VIII): Yalnız adı biliniyor; yeri ve planı okuduğumuz kaynaklarda yok. (CERHAS, Troya VIII, Troy VIII)
 - **Akhilleus ve öteki kahraman tümülüsleri** (Troya VIII): MÖ 3. yüzyılda yükseltilen Sivritepe sahnenin dışında, 8 km ötede kalıyor. (Rose 2014, s. 205)
+- **Kalenin doğusundaki öteki hamam (bugün ayakta duran tek yıkıntı)** (Troya IX): Surveyde anılıyor, ama okuduğumuz yayında planı ve kesin yeri yok. (Jablonka 2014c, s. 298, 348)
+- **Kentin güneydoğusundaki mozaikli büyük yapı** (Troya IX): 1935’te açılmış; belki sur dışında bir geç Roma kilisesi. Planı okuduğumuz kaynaklarda yok. (Jablonka 2014c, s. 349)
+- **Batı kutsal alanındaki seyirci basamakları** (Troya IX): Rose anlatıyor, ama ölçüsü ve planı okuduğumuz bölümde yok. (Rose 2014, s. 198)
+- **Kentin 14 km ötesindeki su kemeri** (Troya IX): Sahnenin dışında kalıyor. Kentin içindeki su boruları da toprağın altında olduğu için görünmüyor. (Dörpfeld 1902, s. 637)
+- **Batı terasının güneyindeki küçük odalı yapı** (Troya IX): Levha VII’de çizili, metinde anlatılmıyor. (Dörpfeld 1902, Levha VII)
+- **MS 500’den sonraki piskoposluk kenti** (Troya IX): İlion’un piskoposları 9. yüzyıla kadar anılıyor, ama kazıda bu dönemden yalnız mezarlar çıktı. (Dörpfeld 1902, s. 593)

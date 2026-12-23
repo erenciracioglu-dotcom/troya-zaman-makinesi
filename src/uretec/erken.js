@@ -16,7 +16,7 @@ export const Erken={
       // kimi dairenin çevresinde dik duran levhalar
       if(dik){const m=Math.round(6.2832*rc*(oran+1)/2/.52);for(let j=0;j<m;j++){if(r.r()<.12)continue;const f=(j+r.s_()*.15)/m*6.2832,w=q(f,rc+.07),d=[q(f+.05,rc),q(f-.05,rc)],t=[d[0][0]-d[1][0],d[0][1]-d[1][1]],l=Math.hypot(...t)||1;Y.merkez(w[0],y,w[1],.4,0,r.r());Y.kutu(w[0],w[1],t[0]/l+r.s_()*.08,t[1]/l+r.s_()*.08,r.a(.36,.54),.13,y-.25,y+r.a(.18,.36),r.r()<.6?D.KIREC:D.KIREC2,{olc:.7,ton:r.s_()*.5,altsiz:1});}}
       // yanık toprak, köz ve odun
-      if(yan>.3){const K=[];for(let j=0;j<12;j++)K.push(q(j/12*6.2832,rc*(.34+.10*Math.sin(j*2.3+i))));Y.merkez(c[0],y,c[1],.92,1);this.kapakD(K,y+.045,D.KOMUR,.6,.5);for(let j=0;j<5;j++){const f=r.r()*6.28,l=r.a(.2,.38),d=[Math.cos(f)*l,Math.sin(f)*l],o=[c[0]+r.s_()*.22,c[1]+r.s_()*.22];Y.merkez(o[0],y,o[1],.96,0,r.r());Y.kutuk([o[0]-d[0],y+.07,o[1]-d[1]],[o[0]+d[0],y+.09+r.r()*.07,o[1]+d[1]],.04,6,D.KOMUR,{uclar:1,ton:.9});}}
+      if(yan>.3){const K=[];for(let j=0;j<12;j++)K.push(q(j/12*6.2832,rc*(.34+.10*Math.sin(j*2.3+i))));Y.merkez(c[0],y,c[1],.92,1);this.kapakD(K,y+.045,D.KOMUR,.6,.5);for(let j=0;j<5;j++){const f=r.r()*6.28,l=r.a(.2,.38),d=[Math.cos(f)*l,Math.sin(f)*l],o=[c[0]+r.s_()*.22,c[1]+r.s_()*.22];Y.merkez(o[0],y,o[1],.96,0,r.r());Y.kutuk([o[0]-d[0],y+.07,o[1]-d[1]],[o[0]+d[0],y+.09+r.r()*.07,o[1]+d[1]],.04,6,D.KOMUR,{uclar:1,ton:.9});}if(i%6===1)this.alev(c,y+.05,.62,.62,p);}
       Y.parca(p);for(let j=0;j<n;j+=2)Y.cizgi([P[j][0],y,P[j][1]],[P[(j+2)%n][0],y,P[(j+2)%n][1]]);}
     this.kayit?.(e,{tur:'cemberler',adet:e.daireler.length});},
   // U biçimli taş çerçeve: içi kül ve kemik dolu uzun sunak. dik: c, l, w, a; a yönündeki uç yuvarlak

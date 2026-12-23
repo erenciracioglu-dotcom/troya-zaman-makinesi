@@ -137,6 +137,12 @@ for i in('VI.sur.bati','VI.sur.kuzeybati'):
         dx,dy=x[j+1]-x[j],y[j+1]-y[j]; t=np.clip(((X-x[j])*dx+(Y-y[j])*dy)/(dx*dx+dy*dy),0,1); en=np.minimum(en,np.hypot(X-x[j]-dx*t,Y-y[j]-dy*t))
     w=np.maximum(w,sm(16.0,8.0,en))
 S['VIe']=S['V']*(1-w)+S['VI']*w; SIRA.append('VIe')
+# Roma: Helenistik zeminin ustune yalniz odeion, IX E galerisi ve cikis yolu islenir
+z=S['IX'].copy()
+for q in ZJ['yuzeyler']['IXr'].get('yol',[]): z=yolla(z,q)
+for q in ZJ['yuzeyler']['IXr'].get('dolgu',[]):
+    w=sm(-.1,.9,poli(q['alan'],1.8)); ax_,ay_=sdk2yer(q['a'][0],q['a'][1]); bx_,by_=sdk2yer(q['b'][0],q['b'][1]); t_=np.clip(((X-ax_)*(bx_-ax_)+(Y-ay_)*(by_-ay_))/((bx_-ax_)**2+(by_-ay_)**2),0,1); z=z*(1-w)+(q['a'][2]+(q['b'][2]-q['a'][2])*t_)*w
+S['IXr']=karistir(z); SIRA.append('IXr')
 A=np.stack([S[a] for a in SIRA]).astype(np.float32); KAY=20.0
 (A-KAY).astype(np.float16).tofile(CIK+'cekirdek.bin')
 (O).astype(np.float16).tofile(CIK+'orta.bin'); (U).astype(np.float16).tofile(CIK+'uzak.bin')
@@ -158,6 +164,6 @@ if len(sys.argv)>3:
     np.savez_compressed(sys.argv[3],A=A,X=X,Y=Y,dVI=dVI,alv=alv)
 # denetim: kontrol noktalarindan sapma
 for ad in SIRA:
-    if ad not in ZJ['yuzeyler']: continue
+    if not ZJ['yuzeyler'].get(ad,{}).get('n'): continue
     P=np.array([p[:3] for p in ZJ['yuzeyler'][ad]['n']],float); x,y=sdk2yer(P[:,0],P[:,1]); r=ornek(S[ad],CB,x,y)-P[:,2]; print('%-6s nokta %2d  sapma ort %.2f  azami %.2f m'%(ad,len(P),np.abs(r).mean(),np.abs(r).max()))
 print({f:os.path.getsize(CIK+f)//1024 for f in os.listdir(CIK)})

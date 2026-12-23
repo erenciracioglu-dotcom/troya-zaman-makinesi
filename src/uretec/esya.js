@@ -1,7 +1,7 @@
 // Gunluk esya ve ev eklentileri (hepsi HAYALI): kup, testi, sepet, odun, sekli tahta, merdiven, tente, hasir, firin, araba, dokuma tezgahi.
 import {D,Rast} from './yigin.js';
 const uz=(a,b)=>Math.hypot(b[0]-a[0],b[1]-a[1]);
-export const EK={KOYU:38,KIZKOYU:39,TAHIL:40,MAKET:41,GRI:24,KIZIL:25,BEZ_KIZIL:26,BEZ_MAVI:27,BEZ_KREM:28,BEZ_HARDAL:29,TUNC:30,HASIR:22,SAMAN:23,KESME:42,KESMER:43,KIREMIT:44,MKIREMIT:45,BMAVI:46,BKIZIL:47,TOPRAKP:48,BOSAJ:49,KIRECD:50,TUNCK:51,SIVAK:31,SIVAA:32};
+export const EK={KOYU:38,KIZKOYU:39,TAHIL:40,MAKET:41,GRI:24,KIZIL:25,BEZ_KIZIL:26,BEZ_MAVI:27,BEZ_KREM:28,BEZ_HARDAL:29,TUNC:30,HASIR:22,SAMAN:23,KESME:42,KESMER:43,KIREMIT:44,MKIREMIT:45,BMAVI:46,BKIZIL:47,TOPRAKP:48,BOSAJ:49,KIRECD:50,TUNCK:51,RETIK:52,MOZAIK:53,CAM:54,ALEV:55,SIVAK:31,SIVAA:32};
 const PROFIL={ // yaricap, yukseklik (m)
   kup:[[.10,0],[.20,.06],[.31,.28],[.355,.50],[.33,.72],[.23,.88],[.185,.94],[.235,.99],[.245,1.02],[.20,1.03],[.17,.94]],
   testi:[[.055,0],[.10,.03],[.135,.12],[.125,.21],[.07,.27],[.042,.31],[.045,.36],[.062,.385],[.05,.38],[.035,.33]],

@@ -869,6 +869,145 @@
    }
   },
   {
+   "id": "ix_yikim",
+   "soru": {
+    "tr": "MÖ 85’te kentten ne kadarı kaldı?",
+    "en": "How much of the city was left in 85 BC?"
+   },
+   "evre": [
+    "VIII",
+    "IX"
+   ],
+   "gorusler": [
+    {
+     "id": "hepsi",
+     "ad": {
+      "tr": "Hiçbir şey",
+      "en": "Nothing"
+     },
+     "tr": "Tarihçi Appianos kentin baştan aşağı yok edildiğini, ayakta tek bir şey kalmadığını anlatır.",
+     "en": "The historian Appian tells that the city was wiped out and nothing was left standing.",
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 210"
+      ]
+     ]
+    },
+    {
+     "id": "bir_bolumu",
+     "ad": {
+      "tr": "Epeyce bir bölümü",
+      "en": "A good part of it"
+     },
+     "tr": "Strabon böyle bir yıkımdan söz etmez. Yıkımdan birkaç yıl sonrasından, MÖ 80 ve 77’den kent yönetiminin yazıtları var. Dörpfeld yine de yıkımın ağır olduğunu düşünür: Caesar MÖ 48’de kenti hâlâ yıkıntı içinde bulmuş.",
+     "en": "Strabo speaks of no such ruin. There are inscriptions of the city from only a few years later, 80 and 77 BC. Dörpfeld still thinks the damage was heavy: in 48 BC Caesar found the city still in ruins.",
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 210, 588–589"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Sahnede tapınak ve galeriler yarı boyuna yıkık, mahallelerin çoğu boş; her dört adadan birinde yeniden oturuluyor. Bu orta yol bizim seçimimiz.",
+    "en": "In the scene the temple and colonnades stand broken to half their height and most quarters are empty, but one block in four is lived in again. This middle way is our choice."
+   }
+  },
+  {
+   "id": "ix_augustus",
+   "soru": {
+    "tr": "Augustus İlion’da ne kadarını yaptırdı?",
+    "en": "How much did Augustus build at Ilion?"
+   },
+   "evre": [
+    "IX"
+   ],
+   "gorusler": [
+    {
+     "id": "cok",
+     "ad": {
+      "tr": "Bütün kutsal alanı",
+      "en": "The whole precinct"
+     },
+     "tr": "Dörpfeld, tapınağın yenilenmesiyle birlikte galerileri, kapıyı ve tepenin düzlenmesini de Augustus çağına koydu.",
+     "en": "Dörpfeld put the colonnades, the gateway and the levelling of the hill in the age of Augustus, together with the renewal of the temple.",
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 227, 589"
+      ]
+     ]
+    },
+    {
+     "id": "az",
+     "ad": {
+      "tr": "Sanılandan çok daha azını",
+      "en": "Far less than was thought"
+     },
+     "tr": "Rose da önce böyle düşünmüştü. Temel dolgularındaki çanak çömlek onu caydırdı: Meclis binası MÖ 2. yüzyıldan, kutsal alan duvarı MÖ 3. yüzyıldan çıktı. Augustus’un adı tapınağın arşitravında yazılı, ama öteki yapıları ona bağlayan bir iz yok.",
+     "en": "Rose thought so too at first. The pottery in the foundation fills changed his mind: the council house turned out to be of the 2nd century BC and the precinct wall of the 3rd. The name of Augustus stands on the temple’s architrave, but nothing ties the other buildings to him.",
+     "k": [
+      [
+       "rose2014",
+       "s. 196–198"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Sahnede kutsal alan MÖ 3. yüzyılda kuruluyor, Augustus döneminde onarılıyor. Tapınağın önüne yeni bir merdiven, arşitravına bir yazıt ekleniyor.",
+    "en": "In the scene the precinct is founded in the 3rd century BC and repaired under Augustus. The temple gains a new front stair and an inscription on its architrave."
+   }
+  },
+  {
+   "id": "ix_kuzey",
+   "soru": {
+    "tr": "Kuzey Yapısı bilerek mi yıkık bırakıldı?",
+    "en": "Was the North Building left in ruins on purpose?"
+   },
+   "evre": [
+    "IX"
+   ],
+   "gorusler": [
+    {
+     "id": "anit",
+     "ad": {
+      "tr": "Evet, bir anıt gibi",
+      "en": "Yes, as a memorial"
+     },
+     "tr": "Rose, İlion’luların Fimbria’nın baskınını unutmamak için yapıyı yıkık hâliyle sergilediğini düşünüyor; Atina’nın Perslerden sonra Parthenon için yaptığı gibi.",
+     "en": "Rose thinks the people of Ilion kept the building on show in ruins so as not to forget Fimbria’s attack, as Athens had done with the Parthenon after the Persians.",
+     "k": [
+      [
+       "rose2014",
+       "s. 207"
+      ]
+     ]
+    },
+    {
+     "id": "hayir",
+     "ad": {
+      "tr": "Buna karşı çıkanlar var",
+      "en": "Others disagree"
+     },
+     "tr": "Rose birkaç araştırmacının bu yoruma karşı çıktığını yazıyor. Yorumu yaparken Körfez Savaşı’nın bombalanmış yapı görüntülerinden etkilenmiş olabileceğini kendisi de söylüyor.",
+     "en": "Rose notes that several scholars dispute this reading. He himself says he may have been swayed by the images of bombed buildings from the Gulf War.",
+     "k": [
+      [
+       "rose2014",
+       "s. 207"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Sahnede yapı yıkıntı olarak duruyor.",
+    "en": "In the scene the building stands as a ruin."
+   }
+  },
+  {
    "id": "homeros",
    "soru": {
     "tr": "Homeros'un Troya'sı hangisi?",

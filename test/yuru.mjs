@@ -1,7 +1,7 @@
 // Yuruyen kisi buyuk yapilara girebiliyor mu: verilen noktalardan sirayla gecmeye calisir. Kullanim: node test/yuru.mjs [ad parcasi]
 globalThis.addEventListener??=()=>{};globalThis.document??={pointerLockElement:null,exitPointerLock(){}};
 import {sahneKur} from './yukleyici.mjs';
-const {v,arazi,yapilar:Y,yer}=await sahneKur();const {Kamera}=await import('../src/kamera.js');const D={yil:-110},K=new Kamera({style:{},addEventListener(){},clientHeight:800},arazi,Y,D);
+const {v,arazi,yapilar:Y,yer}=await sahneKur(['VIII','IX']);const {Kamera}=await import('../src/kamera.js');const D={yil:-110},K=new Kamera({style:{},addEventListener(){},clientHeight:800},arazi,Y,D);
 const y=(R,H)=>yer(9000+R,10000+H),ara=process.argv[2]||'';
 // tiyatroda merdiven kayittan hesaplanir
 const T=v.yapilar.find(e=>e.tur==='tiyatro_b'),ac=T.olcu.aci.d*Math.PI/360,md=T.olcu.merdiven.d,tf=s=>T.yon*Math.PI/180+(-ac*.965+2*ac*.965*s/(md-1)),tn=(s,r)=>[T.merkez[0]-9000+Math.cos(tf(s))*r,T.merkez[1]-10000+Math.sin(tf(s))*r];
@@ -16,6 +16,10 @@ const YOL=[
  ['kuzeydogu kapisi',-110,[[422,741],[414.6,726],[409,716],[404,700]]],
  ['tiyatro merdiveni',-110,[tn(4,6),tn(4,12),tn(4,30),tn(4,52)]],
  ['bati, buyuk tapinak',-110,[[166.6,669],[171.6,665.6],[176.4,662.2],[181,659]]],
+ ['odeion, gecitten orkestraya',150,[[293.82, 604.07], [294.34, 608.04], [296.43, 608.57], [296.6, 609.86], [295.66, 611.9], [294.65, 612.64], [294.93, 614.82], [297.5, 616.7]]],
+ ['odeion, yan merdivenden siralara',150,[[297.5, 616.7], [294.54, 614.16], [292.56, 614.43], [290.18, 614.74], [289.78, 616.3]]],
+ ['hamam, salondan sicak odaya',150,[[271.3,594],[271.25,590.2],[271.2,588.5],[272.3,585.4],[272.2,581.0],[275.3,577.8],[274.5,574.6],[274.46,571.8],[273.9,567.4]]],
+ ['Hektor’un tapinagi',150,[[350.0,546.0],[350.5,540.8],[352.8,540.35],[355.6,539.85]]],
  ['taş tapinak (312)',-530,null],
  ['bati kutsal alani, ust sunak',-110,null]
 ];
