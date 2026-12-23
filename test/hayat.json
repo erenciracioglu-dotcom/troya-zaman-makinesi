@@ -1,0 +1,8 @@
+[
+{"ad":"h1","ayar":{"yil":-1310,"gun":158,"saat":17.4,"kam":{"mod":"yuru","x":39.5,"z":138,"yaw":0.0,"pit":0.05,"fov":56}},"kare":20},
+{"ad":"h2","ayar":{"saat":17.0,"kam":{"mod":"yuru","x":36,"z":58,"yaw":0.35,"pit":0.04,"fov":60}},"kare":20},
+{"ad":"h3","ayar":{"saat":17.8,"kam":{"mod":"uc","x":20,"y":48,"z":250,"yaw":0.1,"pit":-0.14,"fov":44}},"kare":20},
+{"ad":"h4","ayar":{"saat":9.6,"kam":{"mod":"yuru","x":87,"z":32,"yaw":0.05,"pit":0.10,"fov":58}},"kare":20},
+{"ad":"h5","ayar":{"saat":18.0,"kam":{"mod":"kus","hx":10,"hz":30,"u":190,"yaw":0.5,"pit":0.42,"fov":46}},"kare":20},
+{"ad":"h6","ayar":{"saat":17.8,"kam":{"mod":"yuru","x":-560,"z":-210,"yaw":-1.98,"pit":0.04,"fov":42}},"kare":20}
+]

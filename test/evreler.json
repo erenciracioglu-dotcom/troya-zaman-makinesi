@@ -1,0 +1,11 @@
+[
+{"ad":"e1_I","ayar":{"yil":-2700,"saat":17.2,"gun":120,"gri":true,"kam":{"mod":"kus","hx":10,"hz":0,"u":240,"yaw":0.6,"pit":0.5,"fov":46}}},
+{"ad":"e2_II","ayar":{"yil":-2400,"gri":true,"kam":{"mod":"kus","hx":10,"hz":0,"u":240,"yaw":0.6,"pit":0.5,"fov":46}}},
+{"ad":"e3_III","ayar":{"yil":-2000,"gri":true,"kam":{"mod":"kus","hx":10,"hz":0,"u":240,"yaw":0.6,"pit":0.5,"fov":46}}},
+{"ad":"e4_VI","ayar":{"yil":-1310,"gri":true,"kam":{"mod":"kus","hx":10,"hz":0,"u":300,"yaw":0.6,"pit":0.5,"fov":46}}},
+{"ad":"e5_VIIa","ayar":{"yil":-1220,"gri":true,"kam":{"mod":"kus","hx":10,"hz":0,"u":300,"yaw":0.6,"pit":0.5,"fov":46}}},
+{"ad":"e6_VIIb","ayar":{"yil":-1080,"gri":true,"kam":{"mod":"kus","hx":10,"hz":0,"u":300,"yaw":0.6,"pit":0.5,"fov":46}}},
+{"ad":"e7_VIII","ayar":{"yil":-180,"gri":true,"kam":{"mod":"kus","hx":10,"hz":0,"u":340,"yaw":0.6,"pit":0.5,"fov":46}}},
+{"ad":"e8_IX","ayar":{"yil":180,"gri":true,"kam":{"mod":"kus","hx":10,"hz":120,"u":820,"yaw":0.6,"pit":0.5,"fov":46}}},
+{"ad":"e9_bugun","ayar":{"yil":2024,"gri":true,"kam":{"mod":"kus","hx":10,"hz":0,"u":300,"yaw":0.6,"pit":0.5,"fov":46}}}
+]

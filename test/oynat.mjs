@@ -1,0 +1,8 @@
+// Zaman oynatma testi: oynat dugmesine basilir, bastan sona izlenir. Kullanim: node test/oynat.mjs [--intel] [--sn=60] [--yil=-2920]
+// Yazar: en uzun kare, 50 ms'yi asan kare sayisi, konsol hatalari ve gecilen yillar.
+import {ac} from './ac.mjs';
+const A=process.argv.slice(2),sn=+(A.find(a=>a.startsWith('--sn='))?.split('=')[1]||60),intel=A.includes('--intel');const yil=+(A.find(a=>a.startsWith('--yil='))?.split('=')[1]||-2920);const {p,kapat}=await ac({boy:'1920x1080',kalite:intel?1:2,intel,canli:true});const H=[];p.on('console',m=>{if(m.type()==='error')H.push(m.text().slice(0,300));});
+try{
+  const S=await p.evaluate(async ([sn,yil])=>{const Q=TROYA;Q.ayarla({yil,saat:16.5,gun:158,kam:{mod:'kus',hx:6,hz:22,u:205,yaw:.62,pit:.34,fov:44}});await new Promise(r=>setTimeout(r,2500));Q.ui.oyna.click();const o=[];let t0=performance.now(),son=t0,uzun=0,n=0,cok=0,ts=t0,hep=0;const kotu=[];return await new Promise(c=>{const d=t=>{const f=t-son;son=t;n++;hep++;if(f>uzun)uzun=f;if(f>50){cok++;kotu.push([Math.round(Q.D.yil),Math.round(f)]);}if(t-ts>4000){o.push({yil:Math.round(Q.D.yil),kare_sn:+(n*1000/(t-ts)).toFixed(1),en_uzun_ms:Math.round(uzun)});n=0;uzun=0;ts=t;}if(t-t0>sn*1000||(!Q.D.oynuyor&&t-t0>3000))c({o,cok,hep,kotu:kotu.slice(0,30),bitti:!Q.D.oynuyor,sure:Math.round((t-t0)/1000)});else requestAnimationFrame(d);};requestAnimationFrame(d);});},[sn,yil]);
+  console.table(S.o);console.log(`kare ${S.hep}, 50 ms ustu ${S.cok}, bitti ${S.bitti}, sure ${S.sure} s`);console.log('uzun kareler (yil:ms)',S.kotu.map(a=>a.join(':')).join(' '));console.log('konsol hatasi',H.length,H.slice(0,3).join(' | '));
+}catch(e){console.log('KIRIK',e.message);}finally{await kapat();}

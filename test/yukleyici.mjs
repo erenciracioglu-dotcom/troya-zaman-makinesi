@@ -1,0 +1,7 @@
+// Node'da calisan testler icin: 'three' adini yerel kopyaya baglar, fetch'i dosyadan okur.
+import * as nm from 'node:module';import fs from 'node:fs';import path from 'node:path';import {fileURLToPath,pathToFileURL} from 'node:url';
+export const KOK=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');const UC=pathToFileURL(path.join(KOK,'varlik/kutuphane/three.module.js')).href;
+if(nm.registerHooks)nm.registerHooks({resolve(s,c,n){return s==='three'?{url:UC,shortCircuit:true}:n(s,c);}});
+else nm.register('data:text/javascript,'+encodeURIComponent(`export async function resolve(s,c,n){return s==='three'?{url:${JSON.stringify(UC)},shortCircuit:true}:n(s,c);}`));
+globalThis.fetch=async u=>{const p=path.join(KOK,String(u));const ok=fs.existsSync(p);const b=ok?fs.readFileSync(p):null;return {ok,status:ok?200:404,json:async()=>JSON.parse(b.toString('utf8')),arrayBuffer:async()=>b.buffer.slice(b.byteOffset,b.byteOffset+b.byteLength)};};
+export async function sahneKur(ince=['VI']){const T=await import('three');const {yukle,yer,sdk}=await import('../src/veri.js');const {Arazi}=await import('../src/arazi.js');const {Yapilar}=await import('../src/yapi.js');const v=await yukle();const ort={uKanit:{value:new T.Vector4()},uKesit:{value:new T.Vector4(0,0,0,-1e9)}};const arazi=new Arazi(v,ort);const yapilar=new Yapilar(v,ort,arazi,{doku:{},GO:8,ince});return {T,v,arazi,yapilar,yer,sdk};}

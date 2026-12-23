@@ -1,0 +1,241 @@
+[
+ {
+  "tarih": "2026-12-22T23:43",
+  "tur": "canli",
+  "kart": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 Laptop GPU (0x00002C59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "kalite": 2,
+  "boy": "2560x1600",
+  "sonuc": [
+   {
+    "gorunum": "kusbakisi",
+    "kare_sn": 59.9,
+    "olcek": 1,
+    "ekran karti ms": 7.2
+   },
+   {
+    "gorunum": "guney ucus",
+    "kare_sn": 60.2,
+    "olcek": 1,
+    "ekran karti ms": 7.1
+   },
+   {
+    "gorunum": "guney kapisi yuruyus",
+    "kare_sn": 59.9,
+    "olcek": 1,
+    "ekran karti ms": 4.7
+   },
+   {
+    "gorunum": "kale ici yuruyus",
+    "kare_sn": 59.9,
+    "olcek": 1,
+    "ekran karti ms": 4.7
+   },
+   {
+    "gorunum": "dogu suru",
+    "kare_sn": 59.9,
+    "olcek": 1,
+    "ekran karti ms": 5.6
+   },
+   {
+    "gorunum": "tarla",
+    "kare_sn": 60.2,
+    "olcek": 1,
+    "ekran karti ms": 4
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-22T23:44",
+  "tur": "canli",
+  "kart": "ANGLE (Intel, Intel(R) Graphics (0x00007D67) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "kalite": 1,
+  "boy": "1920x1080",
+  "sonuc": [
+   {
+    "gorunum": "kusbakisi",
+    "kare_sn": 54,
+    "olcek": 0.5,
+    "ekran karti ms": 17.8
+   },
+   {
+    "gorunum": "guney ucus",
+    "kare_sn": 53.7,
+    "olcek": 0.5,
+    "ekran karti ms": 17.1
+   },
+   {
+    "gorunum": "guney kapisi yuruyus",
+    "kare_sn": 56.3,
+    "olcek": 0.76,
+    "ekran karti ms": 17.3
+   },
+   {
+    "gorunum": "kale ici yuruyus",
+    "kare_sn": 58.6,
+    "olcek": 0.68,
+    "ekran karti ms": 16.5
+   },
+   {
+    "gorunum": "dogu suru",
+    "kare_sn": 58.6,
+    "olcek": 0.62,
+    "ekran karti ms": 16.3
+   },
+   {
+    "gorunum": "tarla",
+    "kare_sn": 59.9,
+    "olcek": 0.62,
+    "ekran karti ms": 14.3
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-22T23:44",
+  "tur": "kart suresi",
+  "kart": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 Laptop GPU (0x00002C59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "kalite": 2,
+  "boy": "2560x1600",
+  "sonuc": [
+   {
+    "olcek": 1,
+    "gorunum": "kusbakisi",
+    "ms": 9.6,
+    "kare_sn": 104,
+    "cagri": 199,
+    "ucgen(M)": 7.07
+   },
+   {
+    "olcek": 1,
+    "gorunum": "guney ucus",
+    "ms": 11,
+    "kare_sn": 91,
+    "cagri": 120,
+    "ucgen(M)": 7.02
+   },
+   {
+    "olcek": 1,
+    "gorunum": "guney kapisi yuruyus",
+    "ms": 7.2,
+    "kare_sn": 139,
+    "cagri": 192,
+    "ucgen(M)": 7.57
+   },
+   {
+    "olcek": 1,
+    "gorunum": "kale ici yuruyus",
+    "ms": 6.5,
+    "kare_sn": 153,
+    "cagri": 123,
+    "ucgen(M)": 6.02
+   },
+   {
+    "olcek": 1,
+    "gorunum": "dogu suru",
+    "ms": 7,
+    "kare_sn": 142,
+    "cagri": 122,
+    "ucgen(M)": 5.52
+   },
+   {
+    "olcek": 1,
+    "gorunum": "tarla",
+    "ms": 5,
+    "kare_sn": 198,
+    "cagri": 109,
+    "ucgen(M)": 2.98
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-23T01:54",
+  "tur": "canli",
+  "kart": "ANGLE (Intel, Intel(R) Graphics (0x00007D67) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "kalite": 1,
+  "boy": "1920x1080",
+  "sonuc": [
+   {
+    "gorunum": "kusbakisi",
+    "kare_sn": 53.3,
+    "olcek": 0.5,
+    "ekran karti ms": 18.7
+   },
+   {
+    "gorunum": "guney ucus",
+    "kare_sn": 55.3,
+    "olcek": 0.6,
+    "ekran karti ms": 17
+   },
+   {
+    "gorunum": "guney kapisi yuruyus",
+    "kare_sn": 55,
+    "olcek": 0.65,
+    "ekran karti ms": 18.1
+   },
+   {
+    "gorunum": "kale ici yuruyus",
+    "kare_sn": 60.2,
+    "olcek": 0.65,
+    "ekran karti ms": 16.1
+   },
+   {
+    "gorunum": "dogu suru",
+    "kare_sn": 59.3,
+    "olcek": 0.65,
+    "ekran karti ms": 16.5
+   },
+   {
+    "gorunum": "tarla",
+    "kare_sn": 60.2,
+    "olcek": 0.65,
+    "ekran karti ms": 14.4
+   }
+  ],
+  "not": "olcum sirasinda baska bir Python isi ekran kartini kullaniyordu"
+ },
+ {
+  "tarih": "2026-12-23T01:55",
+  "tur": "canli",
+  "kart": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 Laptop GPU (0x00002C59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "kalite": 2,
+  "boy": "2560x1600",
+  "sonuc": [
+   {
+    "gorunum": "kusbakisi",
+    "kare_sn": 60,
+    "olcek": 1,
+    "ekran karti ms": 14.4
+   },
+   {
+    "gorunum": "guney ucus",
+    "kare_sn": 60,
+    "olcek": 1,
+    "ekran karti ms": 15.5
+   },
+   {
+    "gorunum": "guney kapisi yuruyus",
+    "kare_sn": 60.2,
+    "olcek": 1,
+    "ekran karti ms": 12.2
+   },
+   {
+    "gorunum": "kale ici yuruyus",
+    "kare_sn": 60,
+    "olcek": 1,
+    "ekran karti ms": 10.2
+   },
+   {
+    "gorunum": "dogu suru",
+    "kare_sn": 60.2,
+    "olcek": 0.9,
+    "ekran karti ms": 10.2
+   },
+   {
+    "gorunum": "tarla",
+    "kare_sn": 59.9,
+    "olcek": 0.9,
+    "ekran karti ms": 9.5
+   }
+  ],
+  "not": "olcum sirasinda baska bir Python isi ekran kartini kullaniyordu"
+ }
+]

@@ -1,0 +1,124 @@
+[
+ {
+  "ad": "o1_kus",
+  "ayar": {
+   "yil": -1310,
+   "gun": 158,
+   "saat": 18.25,
+   "kam": {
+    "mod": "kus",
+    "hx": 6,
+    "hz": 22,
+    "u": 205,
+    "yaw": 0.62,
+    "pit": 0.34,
+    "fov": 44
+   }
+  },
+  "kare": 12
+ },
+ {
+  "ad": "o2_foto",
+  "ayar": {
+   "saat": 10.6,
+   "kam": {
+    "mod": "uc",
+    "x": 85.11,
+    "y": 31.53,
+    "z": 24.26,
+    "yaw": 0.337,
+    "pit": 0.145,
+    "fov": 61.2
+   }
+  },
+  "kare": 12
+ },
+ {
+  "ad": "o3_guneykapi",
+  "ayar": {
+   "saat": 10.2,
+   "kam": {
+    "mod": "yuru",
+    "x": 47.5,
+    "z": 91,
+    "yaw": 0.36,
+    "pit": 0.1,
+    "fov": 60
+   }
+  },
+  "kare": 12
+ },
+ {
+  "ad": "o4_teras",
+  "ayar": {
+   "saat": 10.5,
+   "kam": {
+    "mod": "yuru",
+    "x": 71.04,
+    "z": 29.4,
+    "yaw": -0.155,
+    "pit": 0.09,
+    "fov": 60
+   }
+  },
+  "kare": 220
+ },
+ {
+  "ad": "o5_sokak",
+  "js": "const C=TROYA.hayat.canli,Y=C.YL.filter(y=>!y.ic);const q=C.yolda(Y[3],60),h=C.yolda(Y[3],46);TROYA.ayarla({yil:-1310,gun:158,saat:17.6,kam:{mod:'yuru',x:q[0],z:q[1],yaw:Math.atan2(h[0]-q[0],-(h[1]-q[1]))+(0),pit:.045,fov:60}});for(let k=0;k<500;k++){TROYA.kareCiz(1,.06);const p=TROYA.kam.kam.position;if(!C.A.some(a=>a.gor&&a.ins&&Math.hypot(a.x-p.x,a.z-p.z)<5.5))break;}",
+  "kare": 14
+ },
+ {
+  "ad": "o5b_aksam",
+  "js": "const C=TROYA.hayat.canli,Y=C.YL.filter(y=>!y.ic);const q=C.yolda(Y[4],60),h=C.yolda(Y[4],46);TROYA.ayarla({yil:-1310,gun:158,saat:18.35,kam:{mod:'yuru',x:q[0],z:q[1],yaw:Math.atan2(h[0]-q[0],-(h[1]-q[1]))+(0),pit:.035,fov:58}});for(let k=0;k<500;k++){TROYA.kareCiz(1,.06);const p=TROYA.kam.kam.position;if(!C.A.some(a=>a.gor&&a.ins&&Math.hypot(a.x-p.x,a.z-p.z)<7.5))break;}",
+  "kare": 14
+ },
+ {
+  "ad": "o6_ova",
+  "ayar": {
+   "saat": 18.3,
+   "kam": {
+    "mod": "yuru",
+    "x": -560,
+    "z": -210,
+    "yaw": -1.98,
+    "pit": 0.05,
+    "fov": 30
+   }
+  },
+  "kare": 12
+ },
+ {
+  "ad": "o7_kuzeydogu",
+  "ayar": {
+   "saat": 9.0,
+   "kam": {
+    "mod": "uc",
+    "x": 112,
+    "y": 25.5,
+    "z": -84,
+    "yaw": 2.55,
+    "pit": 0.05,
+    "fov": 52
+   }
+  },
+  "kare": 12
+ },
+ {
+  "ad": "o8_kanit",
+  "ayar": {
+   "kanit": true,
+   "saat": 10.4,
+   "kam": {
+    "mod": "kus",
+    "hx": 4,
+    "hz": 26,
+    "u": 205,
+    "yaw": 0.55,
+    "pit": 0.42,
+    "fov": 46
+   }
+  },
+  "kare": 12
+ }
+]

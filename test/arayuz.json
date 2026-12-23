@@ -1,0 +1,10 @@
+[
+{"ad":"i1_acilis","ayar":{"yil":-1310,"gun":158,"saat":18.0,"kam":{"mod":"kus","hx":4,"hz":26,"u":235,"yaw":0.55,"pit":0.40,"fov":46}}},
+{"ad":"i2_kanit","ayar":{"kanit":true,"saat":17.4,"kam":{"mod":"kus","hx":4,"hz":26,"u":205,"yaw":0.55,"pit":0.42,"fov":46}},"sonra":"TROYA.ui.guncelle(true);TROYA.kareCiz(2)"},
+{"ad":"i3_kart","ayar":{"kanit":false,"saat":9.4,"kam":{"mod":"yuru","x":87.5,"z":41,"yaw":0.1,"pit":0.12,"fov":58}},"sonra":"TROYA.ui.guncelle(true);TROYA.secKart(420,520);TROYA.kareCiz(2)"},
+{"ad":"i4_kesit","js":"TROYA.ui.kapatKart();TROYA.ayarla({yil:-1310,saat:16.5});TROYA.dugme('kesit');for(let i=0;i<120;i++)TROYA.ilerlet(.05);","sonra":"TROYA.kareCiz(3)"},
+{"ad":"i5_kesit_bugun","js":"TROYA.ayarla({yil:2024,saat:16.5});for(let i=0;i<20;i++)TROYA.ilerlet(.05);","sonra":"TROYA.kareCiz(3)"},
+{"ad":"i6_karsi","js":"TROYA.dugme('kesit');TROYA.ayarla({yil:-1310,saat:17.2,kam:{mod:'kus',hx:4,hz:26,u:260,yaw:.55,pit:.42,fov:46}});TROYA.dugme('karsi');","sonra":"TROYA.kareCiz(3)"},
+{"ad":"i7_tartisma","js":"TROYA.dugme('karsi');TROYA.ayarla({kam:{mod:'uc',x:20,y:66,z:420,yaw:.12,pit:-.1,fov:48}});TROYA.dugme('tartisma');","sonra":"TROYA.kareCiz(3)"},
+{"ad":"i8_yardim","js":"TROYA.dugme('tartisma');document.querySelector('.cekmece').hidden=true;TROYA.dugme('yardim');","sonra":"TROYA.kareCiz(2)"}
+]

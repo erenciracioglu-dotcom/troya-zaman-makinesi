@@ -1,0 +1,75 @@
+# Troya Zaman Makinesi — durum
+
+Son güncelleme: 23 Aralık 2026. Aşama: **Troya VI son kaliteye çıktı, onay bekliyor.**
+
+Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere sunucudur, tarayıcıyı kendi açar; o pencereyi kapatırsan site de kapanır.
+
+## Biten
+
+1. **Araştırma ve veri.** 23 yayın, ören yeri panosu ve 2025 kazı haberleri okundu; ulaşılamayan 10 yayın ayrı listede. `veri/yapilar.json` içinde 315 kayıt var: evre, tarih aralığı, konum, ölçü, malzeme, kaynak, sayfa, güven düzeyi.
+2. **Arazi.** Copernicus GLO-30 yükseklikleri, kazıcıların kotlarından geçirilen tepe yüzeyi, her dönem için ayrı kıyı ve ova. Kayan ve Kraft kıyıları arasında geçilebiliyor.
+3. **Bütün evreler gri kutu düzeyinde.** Troya I, II, III–V, VI, VIIa, VIIb, VIII, IX ve bugün. Zaman çubuğu hepsini geziyor.
+4. **Troya VI son kalitede.** Sur, üç kule, üç kapı, teraslar, evler, aşağı şehir, hendek ve palisat; ışık, hava, deniz, tarlalar, ağaçlar, insanlar, hayvanlar, tekneler, duman. Günün saati ve mevsim değişiyor.
+5. **Arayüz.** Kuşbakışı, serbest uçuş, yürüyüş; kanıt modu; kesit; iki dönemi yan yana gösterme; tartışmalar; Türkçe ve İngilizce. Duvar, insan, hayvan, ağaç, tekne, ırmak, tarla: neye tıklasan kaynağı ve güven düzeyi çıkıyor.
+6. **Testler.**
+   - `node test/olcu.mjs`: sahnedeki ölçüleri veri dosyasıyla karşılaştırır. 315 kayıt, 1195 ölçüm, hepsi tutuyor; havada duran duvar yok.
+   - `node test/tikla.mjs`: 27 canlı ve zemin türünü ekranda tıklar, kartını denetler. Yapı parçalarının kaynağını da sayar.
+   - `node test/hiz.mjs`: kare hızını ölçer. Sonuçlar `test/sonuc/hiz.json`.
+   - `node test/oynat.mjs`: zamanı baştan sona oynatır, takılan kareleri yazar.
+   - `python araclar/atif_denetle.py`: KANITLI ölçüleri Dörpfeld'in sayfa metninde arar.
+
+## Kare hızı
+
+Troya VI'nın altı sabit görüntüsünde, sayfa kullanıcıdaki gibi çalışırken ölçüldü. Tarayıcı saniyede 60 kareyle sınırlı.
+
+| Ekran kartı | Ayar | Saniyedeki kare | Not |
+|---|---|---|---|
+| Intel tümleşik grafik | orta, 1920×1080 | 53–60 | Görüntü çözünürlüğü kendiliğinden %50–65'e iniyor |
+| RTX 5080 (dizüstü) | yüksek, 2560×1600 | 60 | Sınır kaldırılınca 91–198 |
+
+- "Orta güçte dizüstü" yerine bu bilgisayarın Intel tümleşik grafiği kullanıldı; başka bir makinede denenmedi.
+- RTX'te sınırsız ölçüm son düzeltmelerden önce, 02:44'te alındı. 04:56'daki tekrarında arka planda çalışan başka bir Python işi ekran kartını %98 dolduruyordu; o koşulda 58–118 çıktı.
+- Zaman oynatma (`node test/oynat.mjs`, RTX 5080): MÖ 2920'den MS 1942'ye kadar iki parça hâlinde izlendi, hata vermeden 120 kareyle aktı. 50 ms'yi aşan 9 kare var; çoğu MÖ 570 dolayında, en uzunu 185 ms.
+
+## Kalan
+
+1. Troya VI için onay (tek onay noktası).
+2. Diğer evreleri son kaliteye çıkarma: VIIa, VIIb, II, I, III–V, VIII, IX, bugün.
+3. Geçişler: yapım, yangın, yıkım, terk, yeniden kurulma. Şimdi yalnız kaba hâli var.
+4. 8 dakikalık anlatımlı tur ve metinleri, iki dilde.
+5. Troya I (12), II (9) ve IX (1) ölçülerinde sayfa denetimi. Troya VI'da denetlenmemiş ölçü kalmadı: 57'si metinde, 34'ü sayfada gözle, 19'u levhada ölçülerek, 22'si başka yayınlarda doğrulandı.
+
+## Bilinen hatalar
+
+- Zaman oynatılırken MÖ 570 dolayında (Troya VIII'in yüzeyi hazırlanırken) kısa bir takılma var.
+- Bugünkü kesitte Schliemann yarmasının kenarı dişli görünüyor.
+- VIII ve IX tiyatroları üst üste biniyor; "bugün" görünümünde IX temelleri fazla yüksek.
+- VIIb ve VIII'de VI surunun kalıntıları henüz elden geçmedi.
+- Güney kapısı VI T'nin su kanalı veride var, sahnede çizilmiyor.
+- Kuzeydoğu kulesi VI g'nin kuzeybatı yüzü gerçekte daha dik; sahnede iki yüz aynı eğimde.
+- Kuyu Bb'nin yalnız üst 4 metresi görünüyor (kayıtta yaklaşık 10 m).
+- Yürüyenler 1959 yol noktasının 27'sinde bir avlu duvarına ya da kapıya değiyor.
+- Güney kapısı yolunun eğimi: Dörpfeld'in metni "yaklaşık 1:6" diyor, çizimindeki kotlar 1:8'e yakın. Sahne kotları izliyor.
+
+## Alınan kararlar
+
+- Koordinat ve kotlar Dörpfeld / SDK87 sistemindedir. Dörpfeld kotları ulusal kotlardan yaklaşık 0,59 m düşüktür (Messmer 2014, s. 415).
+- Yapılar tek tek çizilmez, `veri/yapilar.json` dosyasından üretilir. Bir ölçü düzelince sahne de düzelir.
+- Surun üst duvarı önce kerpiçti, sonra taşla yenilendi (Dörpfeld 1902, s. 111, 124–125); sahne son hâlini gösterir. Yüksekliği ÇIKARIM: Dörpfeld "en az 4–5 m" der, 4,5 m alındı. Mazgal dişi yapılmadı, çünkü kazıda bulunmadı.
+- Tepenin ortası bütünüyle HAYALİ: Romalılar orayı kazıyıp düzledi.
+- Aşağı şehir iki görüşle de gösterilebiliyor. Açılışta geniş görüş görünür; tartışma penceresinden dar görüşe geçilir.
+- Troya VI'nın sonu "deprem" diye kesin yazılmaz; iki görüş de tartışma penceresinde durur.
+- Hayvan türleri kemik buluntularından seçildi: sığır, koyun, keçi, domuz, at, alageyik. Eşek ve köpek için Troya VI buluntusu okunan kaynaklarda yok, kartlarında yazıyor.
+- Kanıt modunda KANITLI parçalar soluk taş rengi, ÇIKARIM kehribar cam, HAYALİ mavi çizgi. İnsan, hayvan ve ağaçlar da mavi çizgiye döner.
+- Doğu surunun taş işçiliği 1902'de basılan kazı fotoğrafına (Dörpfeld 1902, Beilage 16) bakılarak ayarlandı.
+- GitHub'a yüklenmedi; yalnız bu klasörde git ile sürümleniyor.
+
+## Belgeler
+
+- `belgeler/KAYNAK_BULUNAMAYANLAR.md`: kaynağı olmayan ya da ulaşılamayan her şey.
+- `belgeler/KAYNAKLAR_VE_LISANSLAR.md`: okunan yayınlar, arazi verisinin ve dokuların lisansı.
+- `arastirma/notlar/kaynak_notlari.md`: sayfa numaralı araştırma notları.
+
+## Sıradaki adım
+
+Troya VI'nın tarzı onaylanırsa VIIa ile devam: aynı surların içinde sıkışan küçük evler, yere gömülü küpler ve yangın.
