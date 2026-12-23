@@ -1,6 +1,6 @@
 // Evre cevresi: bir evrede hangi sinir, yol, mahalle, hendek ve yasam ayari gecerli.
 // Zemin maskesi, agac, ot, insan ve duman ayni listeyi kullanir; hepsi veri dosyasindan okunur.
-import {icte} from './uretec/yerlesim.js';
+import {icte,evKayit} from './uretec/yerlesim.js';
 import {evreBul} from './veri.js';
 const BOS={id:'',yil:null,kale:null,alan:null,yollar:[],mahalleler:[],evler:[],avlular:[],bostanlar:[],dolu:[],hendek:[],mezar:[],bilinen:[],doseme:[],yasam:null};
 export const varMi=(e,yil)=>e.zaman.yapim[0]<=yil&&(!e.zaman.son||yil<e.zaman.son[0]);
@@ -13,9 +13,9 @@ export class Cevre{
   // o yilda agir basan evre
   evre(y){const q=this.gecis(y);return q.k<.5?q.a:q.b;}
   al(id){if(!id)return BOS;let q=this.on.get(id);if(q)return q;const e=evreBul(this.v,id),c=e.cevre||{},yil=e.durak,L=this.v.yapilar,B=k=>L.find(a=>a.id===k);
-    const mah=L.filter(a=>a.tur==='mahalle'&&varMi(a._kal||a,yil)),alan=c.alan?(typeof c.alan==='string'?B(c.alan).alan:c.alan):null;for(const m of mah)this.Y.bul(m);const yasar=h=>{const m=B(h.k);return m&&varMi(h.kalir&&m._kal?m._kal:m,yil);};
+    const mah=L.filter(a=>a.tur==='mahalle'&&varMi(a._kal||a,yil)),alan=c.alan?(typeof c.alan==='string'?B(c.alan).alan:c.alan):null;for(const m of mah)this.Y.bul(m);const yasar=h=>{const m=B(h.k);return m&&varMi(evKayit(m,h),yil);};
     q={id,yil,alan,kale:c.kale?c.kale.flatMap(k=>typeof k==='string'?B(k).hat.n:[k]):null,yollar:L.filter(a=>a.tur==='yol'&&varMi(a,yil)).flatMap(a=>a.yollar.map((y,i)=>({...y,i,e:a,dis:/dis/.test(a.id)})).filter(y=>!y.son||yil<y.son)),
-      mahalleler:mah,evler:[],avlular:[],bostanlar:[],dolu:[],hendek:L.filter(a=>a.tur==='hendek'&&varMi(a,yil)).map(a=>a.hat.n),mezar:L.filter(a=>a.tur==='mezarlik'&&varMi(a,yil)),bilinen:L.filter(a=>a.cati&&/\.asagi/.test(a.id)&&varMi(a,yil)),doseme:L.filter(a=>a.tur==='doseme'&&a.alan&&varMi(a,yil)),zeminler:L.filter(a=>a.tur==='zemin'&&varMi(a,yil)),yasam:c.yasam||null};
+      mahalleler:mah,evler:[],avlular:[],bostanlar:[],dolu:[],hendek:L.filter(a=>a.tur==='hendek'&&varMi(a,yil)).map(a=>a.hat.n),mezar:L.filter(a=>a.tur==='mezarlik'&&varMi(a,yil)),bilinen:L.filter(a=>a.cati&&/\.asagi/.test(a.id)&&varMi(a,yil)),doseme:L.filter(a=>a.tur==='doseme'&&a.alan&&varMi(a,yil)),zeminler:L.filter(a=>a.tur==='zemin'&&varMi(a,yil)),yasam:c.yasam||null,seyrek:c.seyrek||null,/* sursuz yerlesme: ev aralarinda ot kalir, evlerin dibi ciplaktir */evDibi:c.seyrek?L.filter(a=>varMi(a,yil)&&(a.dilim||a.evre)===id&&(a.kutular||a.tur==='ev')).flatMap(a=>a.kutular?a.kutular.map(k=>({c:[k[0],k[1]],l:k[2],w:k[3],a:k[4]})):[{P:a.cati}]):[]};
     for(const ad of new Set(mah.map(m=>m.takim||m.evre))){const T=this.Y.takim(ad);for(const h of T.evler)if(yasar(h)){q.evler.push(h);q.dolu.push(h);if(h.ekY)q.dolu.push(h.ekY);}for(const a of T.avlular)if(yasar(a.ev)){q.avlular.push(a);q.dolu.push(a);}for(const b of T.bostanlar){const m=B(b.k);if(varMi(m._kal||m,yil)){q.bostanlar.push(b);q.dolu.push(b);}}}
     this.on.set(id,q);return q;}
   // tarla siniri (m) ve orman carpani: veri dosyasindaki takvimden

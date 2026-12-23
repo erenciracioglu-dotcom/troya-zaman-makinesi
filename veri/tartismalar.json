@@ -194,6 +194,133 @@
    }
   },
   {
+   "id": "iii_son",
+   "soru": {
+    "tr": "Troya III nasıl sona erdi?",
+    "en": "How did Troy III end?"
+   },
+   "evre": [
+    "III–V"
+   ],
+   "gorusler": [
+    {
+     "id": "schliemann",
+     "ad": {
+      "tr": "Büyük yangın",
+      "en": "A great fire"
+     },
+     "tr": "Schliemann bu evleri Homeros’un yanan Troya’sı sandı. Sonradan anlaşıldı ki yangının asıl külleri alttaki tabakadan, Troya II’den geliyordu.",
+     "en": "Schliemann took these houses for Homer’s burnt Troy. It later turned out that most of the ashes came from the layer below, Troy II.",
+     "k": [
+      [
+       "schliemann1881",
+       "s. 310–326"
+      ],
+      [
+       "dorpfeld1902",
+       "s. 100–102"
+      ]
+     ]
+    },
+    {
+     "id": "dorpfeld",
+     "ad": {
+      "tr": "Terk edildi",
+      "en": "Abandoned"
+     },
+     "tr": "Dörpfeld yalnız bazı evlerde yangın izi gördü. Duvarlar 1–1,5 m ayakta kaldığına göre köy bırakılmış, sonra yavaş yavaş çökmüş olmalıydı.",
+     "en": "Dörpfeld saw traces of fire in only some houses. As the walls still stood 1–1.5 m high, he thought the village had been left and then slowly fell in.",
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 102"
+      ]
+     ]
+    },
+    {
+     "id": "unlusoy",
+     "ad": {
+      "tr": "O da yandı",
+      "en": "It burned too"
+     },
+     "tr": "Ünlüsoy’a göre Troya III de bir yangın felaketiyle yıkıldı; küplerin içindeki kömürleşmiş tahıl, sonun MÖ 2200’den geç olmadığını gösteriyor.",
+     "en": "Ünlüsoy holds that Troy III too was destroyed by fire; charred grain from the jars shows it ended no later than about 2200 BC.",
+     "k": [
+      [
+       "unlusoy2010",
+       "s. 175–178"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Sahnede üç ev öbeği yanıyor, ötekiler boş kalıp çöküyor.",
+    "en": "In the scene three groups of houses burn and the rest stand empty and fall in."
+   }
+  },
+  {
+   "id": "iv_sur",
+   "soru": {
+    "tr": "Troya IV ve V’in suru var mıydı?",
+    "en": "Did Troy IV and V have a city wall?"
+   },
+   "evre": [
+    "III–V",
+    "VI"
+   ],
+   "gorusler": [
+    {
+     "id": "dorpfeld",
+     "ad": {
+      "tr": "IV’te yok, V’te var",
+      "en": "Not in IV, but in V"
+     },
+     "tr": "Dörpfeld IV. köyün sursuz olduğunu yazdı. Batıda VI A yapısının altından çıkan eğimli duvarı ise Troya V’in suru saydı.",
+     "en": "Dörpfeld wrote that the fourth village had no wall. The sloping wall under building VI A in the west he took for the city wall of Troy V.",
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 102–106"
+      ]
+     ]
+    },
+    {
+     "id": "blegen",
+     "ad": {
+      "tr": "İkisinde de vardı",
+      "en": "Both had one"
+     },
+     "tr": "Blegen güney ve doğu yamaçta kalın duvarların izini buldu ve tepenin savunmaya yetecek yükseklikte bir duvarla çevrili olduğunu düşündü.",
+     "en": "Blegen found traces of thick walls on the south and east slopes and thought the hill was ringed by a wall high enough for defence.",
+     "k": [
+      [
+       "blum2012",
+       "s. 45, 55–58"
+      ]
+     ]
+    },
+    {
+     "id": "jablonka",
+     "ad": {
+      "tr": "Belirgin bir kale duvarı yok",
+      "en": "No clear citadel wall"
+     },
+     "tr": "Yeni kazılara göre IV ve V’te açıkça seçilen bir kale duvarı yok; yerleşme eski surun batısına ve güneyine taşıyordu. Dörpfeld’in “V. sur”u bugün Troya VI’nın başına veriliyor.",
+     "en": "According to the newer digs no citadel wall can be made out in IV and V, and the settlement spread west and south beyond the old wall. Dörpfeld’s “wall V” is now assigned to the beginning of Troy VI.",
+     "k": [
+      [
+       "jablonka2014a",
+       "s. 169, dn. 42"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Sahnede yalnız iz bulunan iki duvar parçası var; çevreyi saran bir sur çizilmedi. Eski batı duvarı Troya VI’nın başında beliriyor.",
+    "en": "The scene shows only the two stretches of wall that left traces; no wall around the whole place was drawn. The older western wall appears at the beginning of Troy VI."
+   }
+  },
+  {
    "id": "asagi_sehir",
    "soru": {
     "tr": "Aşağı şehir ne kadar büyüktü?",

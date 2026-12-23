@@ -1,6 +1,6 @@
 # Troya Zaman Makinesi — durum
 
-Son güncelleme: 23 Aralık 2026. Aşama: **Troya I, II, VI, VIIa ve VIIb son kalitede; öteki evreler sırayla çıkarılıyor.**
+Son güncelleme: 23 Aralık 2026. Aşama: **Troya I'den VIIb'ye kadar bütün evreler son kalitede; sırada Yunan ve Roma dönemi (VIII, IX) ile bugün var.**
 
 Yayında: https://erenciracioglu-dotcom.github.io/troya-zaman-makinesi/ (23 Aralık 2026'dan beri, istek üzerine).
 
@@ -8,7 +8,7 @@ Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere s
 
 ## Biten
 
-1. **Araştırma ve veri.** 24 yayın, ören yeri panosu ve 2025 kazı haberleri okundu; ulaşılamayan 10 yayın ayrı listede. `veri/yapilar.json` içinde 837 kayıt var: evre, tarih aralığı, konum, ölçü, malzeme, kaynak, sayfa, güven düzeyi.
+1. **Araştırma ve veri.** 24 yayın, ören yeri panosu ve 2025 kazı haberleri okundu; ulaşılamayan 10 yayın ayrı listede. `veri/yapilar.json` içinde 898 kayıt var: evre, tarih aralığı, konum, ölçü, malzeme, kaynak, sayfa, güven düzeyi.
 2. **Arazi.** Copernicus GLO-30 yükseklikleri, kazıcıların kotlarından geçirilen tepe yüzeyi, her dönem için ayrı kıyı ve ova. Kayan ve Kraft kıyıları arasında geçilebiliyor.
 3. **Bütün evreler gri kutu düzeyinde.** Troya I, II, III–V, VI, VIIa, VIIb, VIII, IX ve bugün. Zaman çubuğu hepsini geziyor.
 4. **Troya VI son kalitede.** Sur, üç kule, üç kapı, teraslar, evler, aşağı şehir, hendek ve palisat; ışık, hava, deniz, tarlalar, ağaçlar, insanlar, hayvanlar, tekneler, duman. Günün saati ve mevsim değişiyor.
@@ -16,11 +16,13 @@ Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere s
 6. **Troya VIIb son kalitede.** Eski evlerin çoğu onarılıp yeniden kullanılıyor: ayakta kalan taşın üstüne yeni duvar çıkıyor. Yanlarına dibine dik taş konmuş, küçük ve eğri odalı yeni evler geliyor; doğudaki on bir odalı ev Dörpfeld'in planından. Doğu kapısının yolu evlerle kapanıyor, köy surun dışına taşıyor. Aşağı şehirde dal örgülü kulübeler var. Kimlerin geldiği ve evrenin nasıl bittiği tartışma penceresinde.
 7. **Troya II son kalitede.** 150 yıl üç ayrı kaleyle gösteriliyor. Önce burçlu ilk sur, FN ve FL kapıları, “IIa sarayı”. Yangından sonra genişleyen ikinci kale ve köşe kulesi FH. En sonda büyük megaronlar, avlu kapısı, taş rampa ve kerpiç doğu suru. Altı yangının her biri kendi yılında ve yalnız kaynakta yandığı yazan yapıda çıkıyor. Dışarıda ahşap surlu 8 hektarlık yerleşme var; 40 metresi kazılmış, gerisi tahmin. Hazine A, şölen çukurları ve boynuzlu sunak yerinde.
 8. **Troya I son kalitede.** 420 yıl beş ayrı görünümle gösteriliyor: surdan önceki ilk iki ev (103'ün arkası yuvarlak), balıksırtı duvarlı Ev 102, iki kuleli güney kapısı ve Schliemann yarmasındaki uzun evler, içinde yanmış buğday bulunan ambar, en sonda kerpiç platform üstündeki büyük salon. Kapının önünde yüz kabartmalı dikilitaş duruyor. Tepenin eteğinde koy var; kıyıda kürekli uzun kayıklar, ağlar, midye yığınları (hepsi hayali ve öyle yazıyor).
-9. **Arayüz.** Kuşbakışı, serbest uçuş, yürüyüş; kanıt modu; kesit; iki dönemi yan yana gösterme; tartışmalar; Türkçe ve İngilizce. Duvar, insan, hayvan, ağaç, tekne, ırmak, tarla: neye tıklasan kaynağı ve güven düzeyi çıkıyor.
-10. **Testler.**
-   - `node test/olcu.mjs`: sahnedeki ölçüleri veri dosyasıyla karşılaştırır. 837 kayıt, 3949 ölçüm, hepsi tutuyor; havada duran duvar yok.
+9. **Troya III–V ve Troya VI'nın başlangıcı son kalitede.** Kaynakların en zayıf olduğu 600 yıl, bilerek eksik gösteriliyor: kazılmış birkaç köşe gerçek taş, sıva ve ahşapla; geri kalan evler düz, kapısız, beyaz maket bloklarla. III'te Schliemann'ın “kralın evi” sandığı çiftçi evi ve bitişik evler, IV'te kubbeli fırınlar, V'te düzgün duvarlı Ev 501 var. Kanıt modunda V'ten geriye yalnız üç köşe kalıyor. Troya VI'nın büyük surlarından önceki 250 yıl da ayrı bir görünüm.
+10. **Arayüz.** Kuşbakışı, serbest uçuş, yürüyüş; kanıt modu; kesit; iki dönemi yan yana gösterme; tartışmalar; Türkçe ve İngilizce. Duvar, insan, hayvan, ağaç, tekne, ırmak, tarla: neye tıklasan kaynağı ve güven düzeyi çıkıyor.
+11. **Testler.**
+   - `node test/olcu.mjs`: sahnedeki ölçüleri veri dosyasıyla karşılaştırır. 898 kayıt, 4154 ölçüm, hepsi tutuyor; havada duran duvar yok.
    - `node test/tikla.mjs`: 27 canlı ve zemin türünü ekranda tıklar, kartını denetler. Yapı parçalarının kaynağını da sayar.
-   - `node test/kapi.mjs`: her evin kapısına yürüyüp içeri girmeyi dener. I'de 107'nin, II'de 199'un hepsi, VI'da 965'in 961'i, VIIa'da 124'ün 122'si, VIIb'de 138'in hepsi geçiliyor.
+   - `node test/kapi.mjs`: her evin kapısına yürüyüp içeri girmeyi dener. I'de 107'nin hepsi, II'de 199'un 198'i, III–V'te 56'nın 55'i, VI'da 965'in 961'i, VIIa'da 124'ün 122'si, VIIb'de 138'in hepsi geçiliyor.
+   - `node test/cevre.mjs`: her evrenin tarla, yol ve ağaç üretimini tarayıcısız çalıştırır.
    - `node test/denetim.mjs`: bakış yönü, ters çevirme, zıplama ve fare kilidini gerçek sayfada dener.
    - `node test/hiz.mjs`: kare hızını ölçer. Sonuçlar `test/sonuc/hiz.json`.
    - `node test/oynat.mjs`: zamanı baştan sona oynatır, takılan kareleri yazar.
@@ -39,6 +41,7 @@ Troya VIIa: Intel tümleşik grafikte 47–58, RTX 5080'de 1920×1080'de sınır
 Troya VIIb: Intel'de 47–60, RTX 5080'de sınırsız 163–467 kare.
 Troya II: Intel'de 54–60, RTX 5080'de sınırsız 115–327 kare (`--yil=-2358`).
 Troya I: Intel'de 52–60, RTX 5080'de sınırsız 91–198 kare (`--yil=-2700`).
+Troya III: Intel'de 56–60, RTX 5080'de sınırsız 249–525 kare (`--yil=-2270`).
 
 - "Orta güçte dizüstü" yerine bu bilgisayarın Intel tümleşik grafiği kullanıldı; başka bir makinede denenmedi.
 - RTX'te sınırsız ölçüm son düzeltmelerden önce, 02:44'te alındı. 04:56'daki tekrarında arka planda çalışan başka bir Python işi ekran kartını %98 dolduruyordu; o koşulda 58–118 çıktı.
@@ -46,10 +49,10 @@ Troya I: Intel'de 52–60, RTX 5080'de sınırsız 91–198 kare (`--yil=-2700`)
 
 ## Kalan
 
-1. Diğer evreleri son kaliteye çıkarma: III–V, VIII, IX, bugün.
+1. Diğer evreleri son kaliteye çıkarma: VIII, IX, bugün.
 2. Geçişler: yapım, yangın, yıkım, terk, yeniden kurulma. Şimdi yalnız kaba hâli var.
 3. 8 dakikalık anlatımlı tur ve metinleri, iki dilde.
-4. Troya IX'un bir ölçüsünde sayfa denetimi. Troya I'de 47 kanıtlı ölçünün 24'ü metinde, 6'sı sayfada gözle, 6'sı planda ölçülerek, 11'i başka yayınlarda doğrulandı. Troya II'de 190 kanıtlı ölçünün 130'u metinde, 32'si sayfada gözle, 28'i planda ölçülerek doğrulandı. Troya VI'da denetlenmemiş ölçü kalmadı: 57'si metinde, 34'ü sayfada gözle, 19'u levhada ölçülerek, 22'si başka yayınlarda doğrulandı.
+4. Troya IX'un bir ölçüsünde sayfa denetimi. Troya I'de 47 kanıtlı ölçünün 24'ü metinde, 6'sı sayfada gözle, 6'sı planda ölçülerek, 11'i başka yayınlarda doğrulandı. Troya III–V'te 31 kanıtlı ölçünün 14'ü metinde, 16'sı sayfada gözle, 1'i başka yayında doğrulandı. Troya II'de 190 kanıtlı ölçünün 130'u metinde, 32'si sayfada gözle, 28'i planda ölçülerek doğrulandı. Troya VI'da denetlenmemiş ölçü kalmadı: 57'si metinde, 34'ü sayfada gözle, 19'u levhada ölçülerek, 22'si başka yayınlarda doğrulandı.
 
 ## Bilinen hatalar
 
@@ -66,6 +69,11 @@ Troya I: Intel'de 52–60, RTX 5080'de sınırsız 91–198 kare (`--yil=-2700`)
 
 ## Alınan kararlar
 
+- **Troya III–V'te bilinmeyen evler maket.** Yeri ve biçimi bilinmeyen evler gerçekmiş gibi yapılmadı; düz beyaz bloklar yalnız yerleşmenin dolu olduğunu gösteriyor.
+- **Troya III'ün güney kapısı** Dörpfeld'in IV. levhasından ölçüldü. Merdivenin ayrıntılı çizimine (Fig. 22) ulaşılamadı; yeri kartında “kesin değil” diye yazıyor.
+- **Troya IV–V'in suru** tartışmalı (Dörpfeld, Blegen, Jablonka); sahnede sur yok, üç görüş tartışma penceresinde.
+- **Troya VI'nın ilk 250 yılı** (MÖ 1750–1500) için tepede yalnız iki küçük ev ve batı duvarı biliniyor; geri kalanı maket.
+- **Aşağı şehrin evleri** artık hepsi aynı anda değil, birer birer kuruluyor. Tek tek yapım yılları hayali.
 - **Troya I'in alt evreleri** Blegen'in ve Ünlüsoy'un tabaka sırasını izliyor. Kaynak bu ara evrelere yıl vermiyor; sahnedeki yıllar tahmin ve kartlarda böyle yazıyor.
 - **Troya I'in ortası az kazıldı.** Yarmadaki evler Dörpfeld'in planından; kalenin doğu yarısındaki uzun ev sıraları hayali. Kanıt modunda bu fark açıkça görünüyor.
 - **Troya I çanak çömleği** çarktan önce, elde yapılmış ve koyu perdahlı. Kapların biçimi yalınlaştırıldı.
@@ -110,4 +118,4 @@ Troya I: Intel'de 52–60, RTX 5080'de sınırsız 91–198 kare (`--yil=-2700`)
 
 ## Sıradaki adım
 
-Troya III–V: az bilinen 600 yıl. Kazılmış köşeler gerçek malzemeyle, geri kalanı maket gibi gösterilecek.
+Troya VIII: Yunan dönemi. Athena tapınağı, kutsal alan, tiyatro ve MÖ 950–720 arasındaki boşluk.

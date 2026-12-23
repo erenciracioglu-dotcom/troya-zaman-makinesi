@@ -24,7 +24,7 @@ export function maskeUret(cevre,id,asagi){
     // b: tarla yasagi (yerlesme ve cevresi)
     if(q.alan){H.poli(q.alan,255,2,14);H.hat(q.alan,30,255,2,14);}if(kale){H.hat(kale,46,255,2,14);H.poli(kale,255,2,14);}for(const e of q.mezar){H.poli(e.alan,255,2,14);H.hat(kap(e.alan),26,255,2,14);}for(const y of q.yollar)H.hat(y.n,y.w+5,235,2,2.6);
     // r: ciplak toprak
-    if(kale){H.poli(kale,214,0,2.4);H.hat(kap(kale),17,150,0,2.4);}if(al)H.poli(al,58,0,18);else if(kale&&q.mahalleler.length)H.hat(kap(kale),96,84,0,16);
+    if(kale&&q.seyrek){H.poli(kale,q.seyrek[0],0,5);H.hat(kap(kale),q.seyrek[1],q.seyrek[2],0,4);for(const h of q.evDibi){const P=h.P||kose(h,.9);H.poli(P,205,0,1.1);H.hat(kap(P),h.P?6:3.4,190,0,1.2);}}else if(kale){H.poli(kale,214,0,2.4);H.hat(kap(kale),17,150,0,2.4);}if(al)H.poli(al,58,0,18);else if(kale&&q.mahalleler.length)H.hat(kap(kale),96,84,0,16);
     const kd=new Map(L.filter(e=>e.tur==='mahalle').map(e=>[e.id,e]));for(const h of q.evler){const e=kd.get(h.k);if(e.gorus&&e.gorus!==asagi)continue;H.poli(kose(h,1.7),168,0,1.5);if(h.avlu)H.poli(kose(h.avlu,.3),214,0,1.5);if(h.ekY)H.poli(kose(h.ekY,.8),190,0,1.5);}for(const b of q.bostanlar){const e=kd.get(b.k);if(!e.gorus||e.gorus===asagi)H.poli(kose(b,.2),150,0,1.5);}for(const e of q.bilinen){H.poli(e.cati,200,0,1.5);H.hat(kap(e.cati),7,176,0,1.5);}
     for(const y of q.yollar){if(y.dis&&asagi==='dar'&&y.i>5)continue;const A=yumusat(y.n,y.dis?8:3),w=y.w*(y.dis?.86:1);H.hat(A,w,240,0,.75);if(y.e.tas)H.hat(A,w,230*y.e.tas,1,.75);}
     for(const e of q.doseme){H.poli(e.alan,255,0,.75);H.hat(kap(e.alan),1.6,255,0,.75);}for(const e of q.zeminler||[]){H.poli(e.alan,255,0,.7);if(e.tas)H.poli(e.alan,235*e.tas,1,.7);}cik[ad]=H.d;}

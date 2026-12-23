@@ -46,7 +46,18 @@ Bunlar okunmadı ve hiçbir ölçü için kaynak gösterilmedi.
 
 ### Troya III–V
 
-- **Troya III evi 1 (tahmini); Troya III evi 2 (tahmini); Troya III evi 3 (tahmini) ve 49 kayıt daha** (gövde ve çatı): Bu katmanlar hakkında az şey biliniyor: küçük moloz taş evler. Bu ev boşluğu doldurmak için kondu. (Dörpfeld 1902, s. 105–107)
+- **Kuzey odadaki dört küp** (küp kapakları): Kapaklar hayalidir. (Dörpfeld 1902, s. 101)
+- **Onarılmış sur, güney; Onarılmış sur, doğu; Onarılmış sur, kuzey ve 2 kayıt daha** (üst duvar): Onarımın üst bölümü hayalidir. (Dörpfeld 1902, s. 99)
+- **Güneybatı kapısının kalıntısı; Örülmüş küçük kapı; Surun kuzeybatı köşesi** (taş duvar): Bu bölümün nasıl kapatıldığı bilinmiyor; surun boş kalan yeri doldurulmuş. Dörpfeld güneybatı kapısının kullanılmaya devam ettiğini sanır ama emin değildir. (Dörpfeld 1902, s. 99–100)
+- **Daraltılmış güneydoğu kapısı** (gövde ve çatı): Kapının üst bölümü ve damı hayalidir. (Dörpfeld 1902, s. 99)
+- **Daraltılmış güneydoğu kapısı** (kapı kanatları): Kapı kanatları hayalidir. (Dörpfeld 1902, s. 99)
+- **Küçük kapı kulesi (batı); Küçük kapı kulesi (doğu)** (üst duvar): Kulenin üst bölümü hayalidir. (Dörpfeld 1902, s. 99)
+- **Bilmediğimiz evler (maket)** (maket): Bu blok bir maket. Burada da evler vardı, ama neye benzediklerini bilmiyoruz. Orta kısmı Schliemann’ın büyük yarması çizilmeden götürdü; kenarlar hiç kazılmadı. (Dörpfeld 1902, s. 100, 102)
+- **Bilmediğimiz evler (maket)** (maket): Bu blok bir maket. Troya IV’ün evleri tepenin yalnız birkaç köşesinde kazıldı. Geri kalanı ya hiç açılmadı ya da Schliemann tarafından çizilmeden kaldırıldı. (Blum 2012, s. 42–44)
+- **Bilmediğimiz evler (maket)** (maket): Bu blok bir maket. Troya V’ten elimizde birkaç ev var; yerleşmenin geri kalanını Troya VI’nın ve Romalıların inşaatları kazıyıp götürdü ya da hiç kazılmadı. (Blum 2012, s. 49–52)
+- **Sokaklar** (yol güzergâhı): E 6’daki sokak 8 m boyunca izlendi ve ortalama 1,5 m genişti. Üstünde yıllarca çöp, kül, kabuk ve kemik birikmişti. Öteki yollar tahmin. (Blum 2012, s. 50, 107)
+- **Tarlalara ve kıyıya giden yollar** (yol güzergâhı): Yalnız uçları bellidir: yerleşme, tarlalar, kıyı. Aradaki güzergâhlar hayalidir. (Blum vd. 2014, s. 789)
+- **Gündelik eşya** (günlük eşya): Eşyanın yeri ve biçimi hayalidir. Benzerleri kazılarda bulundu. (Dörpfeld 1902, s. 101; Ünlüsoy s. 176)
 
 ### Troya VI
 
@@ -66,6 +77,8 @@ Bunlar okunmadı ve hiçbir ölçü için kaynak gösterilmedi.
 - **Aşağı şehrin yolları** (yol güzergâhı): Yolların çoğu hayalidir. Yalnız uçları bilinir: kalenin kapıları ve hendekteki 5,2 metrelik geçit. (Kayan vd. 2021, s. 4)
 - **Kalenin eteğindeki evler** (gövde ve çatı): Tek tek evlerin yeri ve biçimi hayalidir. Sayı küçük şehir görüşünden: Bonn’daki son canlandırma en çok 150 ev, yaklaşık 1.000 kişi gösteriyordu. (Kolb 2004, s. 604–605)
 - **Hendeğe uzanan mahalleler** (gövde ve çatı): Tek tek evlerin yeri ve biçimi hayalidir. Yoğunluk büyük şehir görüşünden: 25–35 hektar, 5.000–6.000 kişi. Alanın yüzde beşinden azı kazıldı. Küçük şehir görüşünü seçersen bu evler kalkar. (Jablonka – Rose 2004, s. 620)
+- **Bilmediğimiz evler (maket)** (maket): Bu blok bir maket. Troya VI’nın ilk yüzyıllarında da tepede yaşanıyordu: çanak çömlek bunu gösteriyor. Ama okuduğumuz kaynaklarda bu döneme ait bir ev planı yok. Büyük yapım işleri evrenin ortasında başladı ve eski evlerin yerini aldı. (Pavúk – Schubert 2014, s. 875–876)
+- **Sokaklar (Troya VI’nın başı)** (yol güzergâhı): Bu dönemin sokakları bilinmiyor. Troya IV ve V’in yolları sürüyor sayıldı. (Pavúk – Schubert 2014, s. 875–876)
 
 ### Troya VIIa
 
@@ -117,20 +130,27 @@ Kaynakta sayı verilmediği için bunlar tahmindir; kartta mavi görünür.
 
 ### Troya III–V
 
-- yükseklik: 2,5–2,8 m — Ev 456 (Troya IVa); Ev 455 (Troya IVa); Ev 501 (Troya Va–Vc) ve 52 kayıt daha
-- ev boyu: 6,1–9,5 m — Troya III evi 1 (tahmini); Troya III evi 2 (tahmini); Troya III evi 3 (tahmini) ve 49 kayıt daha
-- ev eni: 3,4–4,6 m — Troya III evi 1 (tahmini); Troya III evi 2 (tahmini); Troya III evi 3 (tahmini) ve 49 kayıt daha
+- yükseklik: 2,45–2,9 m — Schliemann’ın “kral evi”; Batıdaki evler 2; Batıdaki evler 4 ve 20 kayıt daha
+- cap: 0,74 m — Kuzey odadaki dört küp
+- kalınlık: 1–1,5 m — Onarılmış sur, güney; Onarılmış sur, doğu; Onarılmış sur, kuzey ve 4 kayıt daha
+- duvar eğimi: 0,05–0,06 m/m — Onarılmış sur, güney; Onarılmış sur, doğu; Onarılmış sur, kuzey ve 4 kayıt daha
+- taş altyapının yüksekliği: 0,95 m — Onarılmış sur, güney; Onarılmış sur, doğu; Onarılmış sur, kuzey ve 2 kayıt daha
+- üst bölümün yüksekliği: 1,35–1,6 m — Onarılmış sur, güney; Onarılmış sur, doğu; Onarılmış sur, kuzey ve 4 kayıt daha
+- korunan: 2,3–2,6 m — Güneybatı kapısının kalıntısı; Örülmüş küçük kapı; Surun kuzeybatı köşesi ve 1 kayıt daha
+- genişlik: 2,3 m (bir kenarı kazılmadı) — Kapıya çıkan taş basamaklar
+- basamak: 24  — Kapıya çıkan taş basamaklar
 
 ### Troya VI
 
 - siper yüksekliği: 1,1 m — Batı suru; Güney suru, VI U kapısı ile VI T kapısı arası; Güneydoğu suru, VI T kapısı ile h kulesi arası ve 7 kayıt daha
 - yükseklik: 3,4 m (bilinmiyor) — Güney kapısı VI T (ana kapı)
-- yükseklik: 2,6–7,4 m — Dış halka evi 1 (tahmini); Dış halka evi 2 (tahmini); Dış halka evi 3 (tahmini) ve 25 kayıt daha
+- yükseklik: 2,6–7,4 m — Dış halka evi 1 (tahmini); Dış halka evi 2 (tahmini); Dış halka evi 3 (tahmini) ve 26 kayıt daha
 - döşeme plakasının boyu: 0,6 m (plaka boyu verilmiyor) — Doğu kapısı yolunun döşemesi
 - duvar eğimi: 0,18 m/m (bulunan istinat duvarlarına benzetildi) — Birinci terasın duvarı
 - duvar eğimi: 0,12–0,15 m/m — İkinci terasın duvarı; En üst terasın duvarı
 - ev sayısı: 150 ev (en çok 150 ev) — Kalenin eteğindeki evler
 - ev sayısı: 780 ev (5.000–6.000 kişiyi 6–7 kişilik evlere bölerek) — Hendeğe uzanan mahalleler
+- üst bölümün yüksekliği: 1,6 m — Eski batı duvarı (Vb–Vd)
 
 ### Troya VIIa
 
@@ -200,3 +220,7 @@ Bunlar için kaynak var; çelişki, belirsizlik ya da sadelik yüzünden çizilm
 - **Ev 129** (Troya I): Kuzeydeki D 2 alanında bulunan evin yalnız doğu duvarının dibi biliniyor (24,40 m). Sahnedeki yamaca nasıl oturduğunu çözemedik. (Ünlüsoy 2010, s. 51)
 - **E 4 alanındaki taş oluk (386)** (Troya I): Troya I’in en son evresinden. Öteki yapılarla bağlantısı kurulamadığı ve yeri verilmediği için konmadı. (Ünlüsoy 2010, s. 144)
 - **Ib’nin öteki evleri** (Troya I): Kaynak bu bölümde yedi ev bulunduğunu yazar; hepsinin planını veren Blegen cildine ulaşamadık. Sahnede yalnız 102 numara ile yarmadaki duvarlar kayıttan geliyor. (Şahoğlu 2020, ders 10, Troia I b)
+- **Ev 504 (Troya Vd)** (Troya III–V): 501’in üstüne, en sonda yapılan iki odalı ev. Ömrü kısa olduğu ve yalnız temelleri kaldığı için sahnede 501 gösteriliyor. (Blum 2012, s. 87–88)
+- **F 4/5, C 8, zA 5, HJ 6/7 ve K 6’daki küçük sondajlar** (Troya III–V): Duvar parçaları bulundu ama ölçüleri ve planları elimizdeki kaynakta yok. Buralarda maket bloklar duruyor. (Blum 2012, s. 42–47)
+- **Troya IV’ün mutfak çukurları (“bothroi”)** (Troya III–V): E 6’da 0,8–1,3 m çapında çukurlar bulundu. Yeri evlerin tabanının içinde kaldığı için sahnede açılmadı. (Blum 2012, s. 102–105)
+- **Planda görünen kopuk duvar parçaları (Troya III)** (Troya III–V): Hiçbir odaya bağlanamayan yaklaşık yirmi parça. Hangi eve ait oldukları bilinmiyor. (Ünlüsoy 2010, Plan 13)

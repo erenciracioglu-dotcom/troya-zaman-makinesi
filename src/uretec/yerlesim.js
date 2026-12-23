@@ -5,6 +5,9 @@ const uz=(a,b)=>Math.hypot(b[0]-a[0],b[1]-a[1]);
 export function pd(p,a,b){const dx=b[0]-a[0],dy=b[1]-a[1],t=Math.min(1,Math.max(0,((p[0]-a[0])*dx+(p[1]-a[1])*dy)/(dx*dx+dy*dy||1)));return Math.hypot(p[0]-a[0]-dx*t,p[1]-a[1]-dy*t);}
 export const icte=(P,p)=>{let c=false;for(let i=0,j=P.length-1;i<P.length;j=i++)if((P[i][1]>p[1])!==(P[j][1]>p[1])&&p[0]<(P[j][0]-P[i][0])*(p[1]-P[i][1])/(P[j][1]-P[i][1])+P[i][0])c=!c;return c;};
 const cevre=(P,p)=>{let m=1e9;for(let i=0;i<P.length;i++)m=Math.min(m,pd(p,P[i],P[(i+1)%P.length]));return icte(P,p)?-m:m;};
+// mahalle evleri birer ikiser kurulur: her ev konumuna gore MAH_K kumeden birine duser. Kayit cesitleri yapilar.js: varyantKur
+export const MAH_K=14,evKume=h=>((Math.round(h.c[0]*7)*31+Math.round(h.c[1]*11)*17)>>>0)%MAH_K;
+export const evKayit=(e,h)=>{const kl=h.kalir&&e._kal;return e._var?e._var[(kl?MAH_K:0)+evKume(h)]:kl?e._kal:e;};
 export const kose=(h,m=0)=>{const a=h.a*Math.PI/180,c=Math.cos(a),s=Math.sin(a),l=h.l/2+m,w=h.w/2+m;return [[l,w],[-l,w],[-l,-w],[l,-w]].map(([x,y])=>[h.c[0]+c*x-s*y,h.c[1]+s*x+c*y]);};
 function cakis(A,B){for(const P of[A,B])for(let i=0;i<4;i++){const a=P[i],b=P[(i+1)%4],n=[-(b[1]-a[1]),b[0]-a[0]];let a0=1e9,a1=-1e9,b0=1e9,b1=-1e9;for(const p of A){const d=p[0]*n[0]+p[1]*n[1];a0=Math.min(a0,d);a1=Math.max(a1,d);}for(const p of B){const d=p[0]*n[0]+p[1]*n[1];b0=Math.min(b0,d);b1=Math.max(b1,d);}if(a1<b0||b1<a0)return false;}return true;}
 export function kalePoli(L){const g=id=>L.find(e=>e.id==='VI.sur.'+id).hat.n;return [...g('bati'),...g('guneybati'),...g('guneydogu'),...g('dogu'),...g('dogukuzey'),...g('kuzey'),...g('kuzeybati')];}

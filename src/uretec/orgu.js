@@ -55,7 +55,7 @@ function tasCiz(Y,o,P,sa,sb,zl,w,hh,sm,zm,nn,dr,r,iri){const {pos}=o,M=pos(sm,zm
   Y.parca(o.parca(zm,sm));Y.merkez(M[0]-nn[0]*.12,M[1],M[2]-nn[2]*.12,o.sira(zm,sm),0,r.r());
   const ton=(o.ton||0)+(r.s_()*.7+r.s_()*.5)*(o.tonOyna??1)+(iri?.35:0),dk=o.doku[Math.floor(r.r()*o.doku.length)],ku=o.olc??.55,ru=r.r()*3,rv=r.r()*3,cik=r.a(-.4,1)*(iri?.012:.020),pah=Math.min(.017,w*.16,hh*.18),ao=z=>o.ao?o.ao(z):1,Q=[],F=[],ta=r.s_()*.05,tb=r.s_()*.05;
   for(const p of P){const x=(p[0]-sm)/(w/2),y=(p[1]-zm)/(hh/2),l=Math.hypot(p[0]-sm,p[1]-zm)||1,dxs=(p[0]-sm)/l,dys=(p[1]-zm)/l,q=pos(p[0],p[1]),k=pos(p[0]-dxs*pah,p[1]-dys*pah),e=cik+(ta*x+tb*y)*.25;
-    Q.push(Y.k(q[0]-nn[0]*dr,q[1]-nn[1]*dr,q[2]-nn[2]*dr,nn[0]+Ux[0]*dxs*1.1+Wx[0]*dys*1.1,nn[1]+Wx[1]*dys*1.1,nn[2]+Ux[2]*dxs*1.1+Wx[2]*dys*1.1,(p[0]-sa)*ku+ru,(p[1]-zl)*ku+rv,dk,ton,.34*ao(p[1])));
+    Q.push(Y.k(q[0]-nn[0]*dr,q[1]-nn[1]*dr,q[2]-nn[2]*dr,nn[0]+Ux[0]*dxs*1.1+Wx[0]*dys*1.1,nn[1]+Wx[1]*dys*1.1,nn[2]+Ux[2]*dxs*1.1+Wx[2]*dys*1.1,(p[0]-sa+dxs*dr*1.1)*ku+ru,(p[1]-zl+dys*dr*1.1)*ku+rv,dk,ton,.34*ao(p[1])));/* yan yuzde doku derinlik boyunca akar, uzamaz */
     F.push(Y.k(k[0]+nn[0]*e,k[1]+nn[1]*e,k[2]+nn[2]*e,nn[0]+Ux[0]*(dxs*.42+ta)+Wx[0]*(dys*.42+tb),nn[1]+Wx[1]*(dys*.42+tb),nn[2]+Ux[2]*(dxs*.42+ta)+Wx[2]*(dys*.42+tb),(p[0]-sa)*ku+ru,(p[1]-zl)*ku+rv,dk,ton,ao(p[1])));}
   if(m===4)Y.u4(F[0],F[1],F[2],F[3]);else{const e=cik+(iri?.004:Math.min(.028,Math.min(w,hh)*.10)),c=Y.k(M[0]+nn[0]*e,M[1]+nn[1]*e,M[2]+nn[2]*e,nn[0]+Ux[0]*ta+Wx[0]*tb,nn[1]+Wx[1]*tb,nn[2]+Ux[2]*ta+Wx[2]*tb,(sm-sa)*ku+ru,(zm-zl)*ku+rv,dk,ton,ao(zm));for(let i=0;i<m;i++)Y.u3(c,F[i],F[(i+1)%m]);}
   for(let i=0;i<m;i++){const k=(i+1)%m;Y.u4(Q[i],Q[k],F[k],F[i]);}

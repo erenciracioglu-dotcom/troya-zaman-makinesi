@@ -6,7 +6,7 @@
 
 Tarayıcıda gezilen bir Troya: aynı tepe, yaklaşık 3500 yıl. Zaman çubuğunu çektikçe surlar yükselir, şehir yanar, üstüne yenisi kurulur ve deniz geri çekilir. Herhangi bir duvara tıklayınca nereden bilindiği ve ne kadar emin olunduğu çıkar.
 
-**Şu anki durum:** Troya I, II, VI, VIIa ve VIIb son hâlinde. Öteki evreler (III–V, VIII, IX, bugün) gezilebilir ama taslak; üzerlerinde çalışılıyor. Ayrıntı: [DURUM.md](DURUM.md).
+**Şu anki durum:** Troya I'den VIIb'ye kadar bütün evreler son hâlinde. Yunan ve Roma dönemi (VIII, IX) ile bugün gezilebilir ama taslak; üzerlerinde çalışılıyor. Ayrıntı: [DURUM.md](DURUM.md).
 
 | | |
 |---|---|
@@ -42,7 +42,7 @@ Yapılar elle çizilmez; `veri/yapilar.json` dosyasındaki ölçülerden üretil
 
 A walk through Troy in the browser: one hill, about 3,500 years. Drag the time bar and walls rise, the city burns, a new one is built on top and the sea draws back. Click any wall to see how it is known and how certain that is.
 
-**Current state:** Troy II, VI, VIIa and VIIb are finished. The other phases (I, III–V, VIII, IX, today) can be visited but are drafts.
+**Current state:** every phase from Troy I to VIIb is finished. Greek and Roman Troy (VIII, IX) and today can be visited but are drafts.
 
 Every part is marked **proven** (found in excavation), **inferred** (a reasonable guess) or **imagined** (fills a gap, no evidence). Evidence mode (key K) shows them as solid, translucent and wireframe.
 

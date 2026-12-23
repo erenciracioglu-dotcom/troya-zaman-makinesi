@@ -95,7 +95,7 @@
    "kisa": "Blum 2012",
    "tam": "S. W. E. Blum, Die ausgehende frühe und die beginnende mittlere Bronzezeit in Troia. Archäologische Untersuchungen zu ausgewählten Fundkomplexen der Perioden Troia IV und Troia V, Teil 1: Text. Studia Troica Monographien 4 (Darmstadt: von Zabern 2012).",
    "lisans": "açık erişim (Tübingen)",
-   "erisim": "mimari ve tarihlendirme bölümleri (s. 26–168, 335–350)",
+   "erisim": "s. 13–57, 58–168 (yapılar) ve 409–421 (özetler) okundu. İkinci ciltteki levhalar dosyada yok; planlar metindeki ölçü ve koordinatlardan kuruldu.",
    "doi": "10.15496/publikation-27321",
    "url": "https://doi.org/10.15496/publikation-27321"
   },
@@ -411,6 +411,34 @@
    "neden": "Kaynak bu bölümde yedi ev bulunduğunu yazar; hepsinin planını veren Blegen cildine ulaşamadık. Sahnede yalnız 102 numara ile yarmadaki duvarlar kayıttan geliyor.",
    "k": "sahoglu2020",
    "y": "ders 10, Troia I b"
+  },
+  {
+   "evre": "III–V",
+   "ad": "Ev 504 (Troya Vd)",
+   "neden": "501’in üstüne, en sonda yapılan iki odalı ev. Ömrü kısa olduğu ve yalnız temelleri kaldığı için sahnede 501 gösteriliyor.",
+   "k": "blum2012",
+   "y": "s. 87–88"
+  },
+  {
+   "evre": "III–V",
+   "ad": "F 4/5, C 8, zA 5, HJ 6/7 ve K 6’daki küçük sondajlar",
+   "neden": "Duvar parçaları bulundu ama ölçüleri ve planları elimizdeki kaynakta yok. Buralarda maket bloklar duruyor.",
+   "k": "blum2012",
+   "y": "s. 42–47"
+  },
+  {
+   "evre": "III–V",
+   "ad": "Troya IV’ün mutfak çukurları (“bothroi”)",
+   "neden": "E 6’da 0,8–1,3 m çapında çukurlar bulundu. Yeri evlerin tabanının içinde kaldığı için sahnede açılmadı.",
+   "k": "blum2012",
+   "y": "s. 102–105"
+  },
+  {
+   "evre": "III–V",
+   "ad": "Planda görünen kopuk duvar parçaları (Troya III)",
+   "neden": "Hiçbir odaya bağlanamayan yaklaşık yirmi parça. Hangi eve ait oldukları bilinmiyor.",
+   "k": "unlusoy2010",
+   "y": "Plan 13"
   }
  ]
 }

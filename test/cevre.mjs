@@ -1,0 +1,8 @@
+// Evrelerin cevresi (yol/ot maskesi, agaclar, insanlar, hayvanlar, dumanlar) hatasiz uretiliyor mu, sayilari ne. Kullanim: node test/cevre.mjs
+import {sahneKur} from './yukleyici.mjs';
+const {v,arazi,yapilar:Y}=await sahneKur();const {irmakDoku,gurultuDoku}=await import('../src/maske.js');const {cevreUret}=await import('../src/uretec/isci.js');const {Cevre}=await import('../src/cevre.js');const {Ortu}=await import('../src/ortu.js');
+const irmak=irmakDoku(v.doga,arazi.A.kiyi).userData,gur=gurultuDoku().userData;arazi.u.uIrmak={value:{userData:irmak}};
+const C={v,arazi,yerlesim:Y.yerlesim,durak:Y.durak,cevre:Y.cevre||new Cevre(v,Y.yerlesim),ortu:new Ortu(arazi,{uGur:{value:{userData:gur}}})};let kod=0;const T=[];
+for(const id of [...v.evreler.map(e=>e.id),...v.altevreler.map(a=>a.id)]){const q=C.cevre.al(id);if(!q||!q.yil&&q.yil!==0)continue;const engel=(()=>{const L=Y.engeller.filter(o=>{const z=o.e.zaman;return z&&q.yil>=z.yapim[0]&&q.yil<(z.son?.[1]??9e9)&&(o.yh??o.yk)-o.y0>=1;});const e=new Float32Array(L.length*7);L.forEach((o,i)=>e.set([o.a[0],o.a[1],o.b[0],o.b[1],o.k,o.y0,o.yh??o.yk],i*7));return e;})();
+  try{const t=performance.now(),o=cevreUret(C,{id,asagi:1,kalite:1,canli:true,engel}),L=Array.isArray(o.canli)?o.canli:Object.entries(o.canli||{}).flatMap(([k,x])=>Array.isArray(x)?x.map(()=>k):[k]);T.push({evre:id,yil:q.yil,agac:o.agac?.length,canli:Array.isArray(o.canli)?o.canli.length:JSON.stringify(Object.fromEntries(Object.entries(o.canli||{}).map(([k,x])=>[k,x?.length??typeof x]))).slice(0,120),duman:o.duman?.length,ms:Math.round(performance.now()-t)});}catch(h){kod=1;console.log('HATA',id,String(h.stack||h).split('\n').slice(0,3).join(' | '));}}
+console.table(T);process.exitCode=kod;

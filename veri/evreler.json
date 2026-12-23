@@ -600,67 +600,136 @@
    },
    "k": "blum2014",
    "y": "s. 789",
-   "durak": -2000,
+   "durak": -2050,
    "son_neden": {
-    "tr": "Genel bir yangın yok; yerleşme yeniden düzenlenerek VI. evreye geçilir.",
-    "en": "No general fire; the settlement was reorganised into phase VI."
+    "tr": "Büyük bir yıkım izi yok. Dörpfeld’e göre V. yerleşme yok edilmedi, yerini yavaş yavaş Troya VI’nın görkemli kalesine bıraktı.",
+    "en": "There is no trace of a great destruction. According to Dörpfeld the fifth settlement was not destroyed; it slowly gave way to the splendid citadel of Troy VI."
    },
    "son_k": "dorpfeld1902",
-   "son_y": "s. 105–107",
+   "son_y": "s. 107",
    "son_tur": "yeniden_kurulus",
    "az_bilgi": true,
-   "taslak": true,
    "cevre": {
     "kale": [
      [
-      9244,
-      10700
-     ],
-     [
-      9262,
-      10688
-     ],
-     [
-      9290,
-      10664
-     ],
-     [
-      9320,
-      10668
-     ],
-     [
-      9342,
-      10690
-     ],
-     [
-      9352,
+      9197,
       10712
      ],
      [
-      9346,
-      10734
+      9203,
+      10692
      ],
      [
-      9330,
-      10752
+      9218,
+      10673
      ],
      [
-      9300,
-      10762
+      9240,
+      10656
      ],
      [
-      9266,
+      9264,
+      10645
+     ],
+     [
+      9290,
+      10642.5
+     ],
+     [
+      9318,
+      10642.5
+     ],
+     [
+      9342,
+      10650
+     ],
+     [
+      9364,
+      10661
+     ],
+     [
+      9383,
+      10679
+     ],
+     [
+      9390,
+      10698
+     ],
+     [
+      9384,
+      10714
+     ],
+     [
+      9366,
+      10730
+     ],
+     [
+      9344,
+      10741
+     ],
+     [
+      9326,
+      10751
+     ],
+     [
+      9302,
       10758
      ],
      [
-      9242,
-      10742
+      9272,
+      10757
      ],
      [
-      9234,
-      10722
+      9248,
+      10748
+     ],
+     [
+      9228,
+      10734
+     ],
+     [
+      9208,
+      10723
      ]
     ]
+   },
+   "bicim": {
+    "blok": {
+     "h": [
+      0.05,
+      0.12
+     ],
+     "l": [
+      0.11,
+      0.3
+     ],
+     "kaba": 1,
+     "iri": 0.015
+    },
+    "tas": [
+     0.75,
+     1.15
+    ],
+    "kerpic": 1,
+    "siva": [
+     "SIVA",
+     "SIVATAS",
+     "SIVA",
+     "KERPIC"
+    ],
+    "sur": [
+     "KERPIC",
+     "SIVA"
+    ],
+    "ev": 0.6,
+    "korkuluk": 0,
+    "kanat": "ic",
+    "tahmin": 1.15,
+    "harc": {
+     "d": 0.6,
+     "t": 0.35,
+     "ao": 0.7
+    }
    }
   },
   {
@@ -798,7 +867,10 @@
        3
       ]
      ]
-    }
+    },
+    "basla": -1506,
+    "gecis": 14,
+    "yasam_bas": -1490
    },
    "bicim": {
     "blok": {
@@ -1583,6 +1655,16 @@
    "sure": 6
   },
   {
+   "yil": -2202,
+   "tur": "yangin",
+   "sure": 1.5
+  },
+  {
+   "yil": -2151,
+   "tur": "yangin",
+   "sure": 1
+  },
+  {
    "yil": -1300,
    "tur": "deprem",
    "sure": 3
@@ -1724,8 +1806,12 @@
     1.5
    ],
    [
-    -1750,
-    1.15
+    -2290,
+    1.4
+   ],
+   [
+    -2180,
+    1.0
    ],
    [
     -1310,
@@ -2913,6 +2999,849 @@
        [
         9324,
         10650
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "III",
+   "ust": "III–V",
+   "bas": -2350,
+   "son": -2200,
+   "durak": -2270,
+   "ad": {
+    "tr": "Troya III",
+    "en": "Troy III"
+   },
+   "alt": {
+    "tr": "Yıkıntıların üstünde bir köy",
+    "en": "A village on the ruins"
+   },
+   "son_neden": {
+    "tr": "Neden sona erdiği bilinmiyor. Dörpfeld bazı evlerde yangın izi buldu ama genel bir yangın görmedi; köyün bırakılıp yavaşça çöktüğünü düşündü. Ünlüsoy ise bir yangın felaketiyle yıkıldığını yazar.",
+    "en": "Why it ended is unknown. Dörpfeld found traces of fire in some houses but no general blaze, and thought the village was left to decay. Ünlüsoy writes that it was destroyed by a fire."
+   },
+   "son_k": "dorpfeld1902",
+   "son_y": "s. 102; Ünlüsoy s. 177–178",
+   "son_tur": "terk",
+   "cevre": {
+    "kale": [
+     "III.sur.guney",
+     [
+      9316.8,
+      10675.7
+     ],
+     [
+      9322.1,
+      10678.5
+     ],
+     "III.sur.dogu",
+     "III.sur.kuzey",
+     "III.sur.kuzeybati",
+     "III.sur.bati"
+    ],
+    "basla": -2342,
+    "yasam_bas": -2328,
+    "yasam_son": -2206,
+    "gecis": 8,
+    "yasam": {
+     "yaya": [
+      16,
+      12,
+      26
+     ],
+     "esek": [],
+     "sohbet": 0,
+     "sohbet_ic": 9,
+     "bicen": 4,
+     "suru": 5,
+     "suru_yakin": 150,
+     "domuz": 7,
+     "geyik": 6,
+     "kopek": 0,
+     "at": [],
+     "duman": [
+      0.45,
+      0
+     ],
+     "bez": [
+      [
+       0.5,
+       0.42,
+       0.31
+      ],
+      [
+       0.4,
+       0.32,
+       0.22
+      ],
+      [
+       0.58,
+       0.51,
+       0.4
+      ],
+      [
+       0.3,
+       0.22,
+       0.15
+      ],
+      [
+       0.44,
+       0.35,
+       0.22
+      ],
+      [
+       0.35,
+       0.29,
+       0.2
+      ],
+      [
+       0.52,
+       0.44,
+       0.3
+      ],
+      [
+       0.24,
+       0.17,
+       0.11
+      ],
+      [
+       0.42,
+       0.2,
+       0.13
+      ],
+      [
+       0.46,
+       0.4,
+       0.31
+      ]
+     ],
+     "ic_hayvan": [
+      [
+       "koyun",
+       [
+        9271,
+        10706
+       ]
+      ],
+      [
+       "koyun",
+       [
+        9272.4,
+        10704.8
+       ]
+      ],
+      [
+       "keci",
+       [
+        9296,
+        10742.6
+       ]
+      ],
+      [
+       "domuz",
+       [
+        9258.6,
+        10711.4
+       ]
+      ],
+      [
+       "okuz",
+       [
+        9330,
+        10713
+       ]
+      ],
+      [
+       "kopek",
+       [
+        9306.8,
+        10711.0
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "IV",
+   "ust": "III–V",
+   "bas": -2200,
+   "son": -1960,
+   "durak": -2050,
+   "ad": {
+    "tr": "Troya IV",
+    "en": "Troy IV"
+   },
+   "alt": {
+    "tr": "Ortak duvarlı evler, kubbeli fırınlar",
+    "en": "Houses with shared walls, domed ovens"
+   },
+   "son_neden": {
+    "tr": "Tek bir büyük felaket yok. Blegen’in beş katı ve yeni kazıların saydığı altı yıkım, yer yer çıkan yangınları ve onarımları anlatıyor. Sonra yerleşme yeniden düzenlendi.",
+    "en": "There was no single great disaster. Blegen’s five levels, and the six destructions counted by the newer digs, tell of fires here and there and of repairs. Then the settlement was laid out afresh."
+   },
+   "son_k": "blum2012",
+   "son_y": "s. 43–49, 418; Riehl s. 751",
+   "son_tur": "yeniden_kurulus",
+   "cevre": {
+    "kale": [
+     [
+      9197,
+      10712
+     ],
+     [
+      9203,
+      10692
+     ],
+     [
+      9218,
+      10673
+     ],
+     [
+      9240,
+      10656
+     ],
+     [
+      9264,
+      10645
+     ],
+     [
+      9290,
+      10642.5
+     ],
+     [
+      9318,
+      10642.5
+     ],
+     [
+      9342,
+      10650
+     ],
+     [
+      9364,
+      10661
+     ],
+     [
+      9383,
+      10679
+     ],
+     [
+      9390,
+      10698
+     ],
+     [
+      9384,
+      10714
+     ],
+     [
+      9366,
+      10730
+     ],
+     [
+      9344,
+      10741
+     ],
+     [
+      9326,
+      10751
+     ],
+     [
+      9302,
+      10758
+     ],
+     [
+      9272,
+      10757
+     ],
+     [
+      9248,
+      10748
+     ],
+     [
+      9228,
+      10734
+     ],
+     [
+      9208,
+      10723
+     ]
+    ],
+    "seyrek": [
+     136,
+     9,
+     72
+    ],
+    "basla": -2196,
+    "yasam_bas": -2182,
+    "yasam_son": -1966,
+    "gecis": 10,
+    "yasam": {
+     "yaya": [
+      14,
+      14,
+      26
+     ],
+     "esek": [],
+     "sohbet": 0,
+     "sohbet_ic": 9,
+     "bicen": 4,
+     "suru": 5,
+     "suru_yakin": 150,
+     "domuz": 7,
+     "geyik": 6,
+     "kopek": 0,
+     "at": [],
+     "duman": [
+      0.45,
+      0
+     ],
+     "bez": [
+      [
+       0.5,
+       0.42,
+       0.31
+      ],
+      [
+       0.4,
+       0.32,
+       0.22
+      ],
+      [
+       0.58,
+       0.51,
+       0.4
+      ],
+      [
+       0.3,
+       0.22,
+       0.15
+      ],
+      [
+       0.44,
+       0.35,
+       0.22
+      ],
+      [
+       0.35,
+       0.29,
+       0.2
+      ],
+      [
+       0.52,
+       0.44,
+       0.3
+      ],
+      [
+       0.24,
+       0.17,
+       0.11
+      ],
+      [
+       0.42,
+       0.2,
+       0.13
+      ],
+      [
+       0.46,
+       0.4,
+       0.31
+      ]
+     ],
+     "ic_hayvan": [
+      [
+       "koyun",
+       [
+        9279.4,
+        10694.6
+       ]
+      ],
+      [
+       "keci",
+       [
+        9226.4,
+        10701.6
+       ]
+      ],
+      [
+       "domuz",
+       [
+        9303.8,
+        10669.4
+       ]
+      ],
+      [
+       "domuz",
+       [
+        9305.0,
+        10668.6
+       ]
+      ],
+      [
+       "okuz",
+       [
+        9262.8,
+        10703.6
+       ]
+      ],
+      [
+       "kopek",
+       [
+        9285.6,
+        10688.6
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "V",
+   "ust": "III–V",
+   "bas": -1960,
+   "son": -1750,
+   "durak": -1850,
+   "ad": {
+    "tr": "Troya V",
+    "en": "Troy V"
+   },
+   "alt": {
+    "tr": "Daha özenli evler, beyaz badana",
+    "en": "More careful houses, white walls"
+   },
+   "son_neden": {
+    "tr": "Nasıl sona erdiği kesin bilinmiyor. Genel bir yangın yok. Dörpfeld’e göre yerini yavaş yavaş Troya VI’ya bıraktı; Blegen yeni gelenlerin karşı konulmadan yerleştiğini düşündü.",
+    "en": "How it ended is not known for certain. There was no general fire. Dörpfeld thought it slowly gave way to Troy VI; Blegen imagined newcomers who settled without resistance."
+   },
+   "son_k": "dorpfeld1902",
+   "son_y": "s. 107; Blum 2012 s. 52–53",
+   "son_tur": "yeniden_kurulus",
+   "cevre": {
+    "kale": [
+     [
+      9197,
+      10712
+     ],
+     [
+      9203,
+      10692
+     ],
+     [
+      9218,
+      10673
+     ],
+     [
+      9240,
+      10656
+     ],
+     [
+      9264,
+      10645
+     ],
+     [
+      9290,
+      10642.5
+     ],
+     [
+      9318,
+      10642.5
+     ],
+     [
+      9342,
+      10650
+     ],
+     [
+      9364,
+      10661
+     ],
+     [
+      9383,
+      10679
+     ],
+     [
+      9390,
+      10698
+     ],
+     [
+      9384,
+      10714
+     ],
+     [
+      9366,
+      10730
+     ],
+     [
+      9344,
+      10741
+     ],
+     [
+      9326,
+      10751
+     ],
+     [
+      9302,
+      10758
+     ],
+     [
+      9272,
+      10757
+     ],
+     [
+      9248,
+      10748
+     ],
+     [
+      9228,
+      10734
+     ],
+     [
+      9208,
+      10723
+     ]
+    ],
+    "seyrek": [
+     136,
+     9,
+     72
+    ],
+    "basla": -1956,
+    "yasam_bas": -1942,
+    "yasam_son": -1756,
+    "gecis": 10,
+    "yasam": {
+     "yaya": [
+      14,
+      14,
+      26
+     ],
+     "esek": [],
+     "sohbet": 0,
+     "sohbet_ic": 9,
+     "bicen": 4,
+     "suru": 5,
+     "suru_yakin": 150,
+     "domuz": 5,
+     "geyik": 5,
+     "kopek": 0,
+     "at": [],
+     "duman": [
+      0.45,
+      0
+     ],
+     "bez": [
+      [
+       0.5,
+       0.42,
+       0.31
+      ],
+      [
+       0.4,
+       0.32,
+       0.22
+      ],
+      [
+       0.58,
+       0.51,
+       0.4
+      ],
+      [
+       0.3,
+       0.22,
+       0.15
+      ],
+      [
+       0.44,
+       0.35,
+       0.22
+      ],
+      [
+       0.35,
+       0.29,
+       0.2
+      ],
+      [
+       0.52,
+       0.44,
+       0.3
+      ],
+      [
+       0.24,
+       0.17,
+       0.11
+      ],
+      [
+       0.42,
+       0.2,
+       0.13
+      ],
+      [
+       0.46,
+       0.4,
+       0.31
+      ]
+     ],
+     "ic_hayvan": [
+      [
+       "koyun",
+       [
+        9279.4,
+        10694.6
+       ]
+      ],
+      [
+       "keci",
+       [
+        9226.4,
+        10701.6
+       ]
+      ],
+      [
+       "domuz",
+       [
+        9303.8,
+        10669.4
+       ]
+      ],
+      [
+       "okuz",
+       [
+        9262.8,
+        10703.6
+       ]
+      ],
+      [
+       "kopek",
+       [
+        9285.6,
+        10688.6
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "VIe",
+   "ust": "VI",
+   "bas": -1750,
+   "son": -1480,
+   "durak": -1650,
+   "ad": {
+    "tr": "Troya VI, başlangıç",
+    "en": "Early Troy VI"
+   },
+   "alt": {
+    "tr": "Büyük surlardan önce",
+    "en": "Before the great walls"
+   },
+   "son_neden": {
+    "tr": "Bir yıkım izi okumadık. Evrenin ortasında büyük bir yapım dönemi başladı; teraslar, geniş evler ve surlar eski köyün yerini aldı.",
+    "en": "We read of no destruction. In the middle of the phase a great building programme began, and terraces, wide houses and city walls replaced the older village."
+   },
+   "son_k": "pavuk2014",
+   "son_y": "s. 875–876",
+   "son_tur": "yeniden_kurulus",
+   "cevre": {
+    "kale": [
+     [
+      9197,
+      10712
+     ],
+     [
+      9203,
+      10692
+     ],
+     [
+      9218,
+      10673
+     ],
+     [
+      9240,
+      10656
+     ],
+     [
+      9264,
+      10645
+     ],
+     [
+      9290,
+      10642.5
+     ],
+     [
+      9318,
+      10642.5
+     ],
+     [
+      9342,
+      10650
+     ],
+     [
+      9364,
+      10661
+     ],
+     [
+      9383,
+      10679
+     ],
+     [
+      9390,
+      10698
+     ],
+     [
+      9384,
+      10714
+     ],
+     [
+      9366,
+      10730
+     ],
+     [
+      9344,
+      10741
+     ],
+     [
+      9326,
+      10751
+     ],
+     [
+      9302,
+      10758
+     ],
+     [
+      9272,
+      10757
+     ],
+     [
+      9248,
+      10748
+     ],
+     [
+      9228,
+      10734
+     ],
+     [
+      9208,
+      10723
+     ]
+    ],
+    "seyrek": [
+     136,
+     9,
+     72
+    ],
+    "basla": -1748,
+    "yasam_bas": -1736,
+    "yasam_son": -1500,
+    "gecis": 10,
+    "yasam": {
+     "yaya": [
+      14,
+      14,
+      26
+     ],
+     "esek": [],
+     "sohbet": 0,
+     "sohbet_ic": 9,
+     "bicen": 4,
+     "suru": 6,
+     "suru_yakin": 150,
+     "domuz": 4,
+     "geyik": 5,
+     "kopek": 0,
+     "at": [
+      [
+       [
+        9425,
+        10640
+       ],
+       2
+      ]
+     ],
+     "duman": [
+      0.45,
+      0
+     ],
+     "bez": [
+      [
+       0.5,
+       0.42,
+       0.31
+      ],
+      [
+       0.4,
+       0.32,
+       0.22
+      ],
+      [
+       0.58,
+       0.51,
+       0.4
+      ],
+      [
+       0.3,
+       0.22,
+       0.15
+      ],
+      [
+       0.44,
+       0.35,
+       0.22
+      ],
+      [
+       0.35,
+       0.29,
+       0.2
+      ],
+      [
+       0.52,
+       0.44,
+       0.3
+      ],
+      [
+       0.24,
+       0.17,
+       0.11
+      ],
+      [
+       0.42,
+       0.2,
+       0.13
+      ],
+      [
+       0.46,
+       0.4,
+       0.31
+      ]
+     ],
+     "ic_hayvan": [
+      [
+       "koyun",
+       [
+        9279.4,
+        10694.6
+       ]
+      ],
+      [
+       "keci",
+       [
+        9226.4,
+        10701.6
+       ]
+      ],
+      [
+       "okuz",
+       [
+        9262.8,
+        10703.6
+       ]
+      ],
+      [
+       "kopek",
+       [
+        9285.6,
+        10688.6
        ]
       ]
      ]

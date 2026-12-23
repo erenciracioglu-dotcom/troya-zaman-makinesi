@@ -327,6 +327,34 @@
     },
     "tr": "Tarlaların yeri ve sınırı hayalidir. Ürünler değil: en çok gernik ve siyez buğdayı ekiliyordu; ardından incir, üzüm ve baklagiller geliyordu.",
     "en": "The fields and their edges are placed by imagination. The crops are not: emmer and einkorn wheat were grown most, followed by figs, grapes and pulses."
+   },
+   "III–V": {
+    "k": "riehl2014",
+    "y": "s. 745, 748–749",
+    "urun": {
+     "1": {
+      "tr": "arpa",
+      "en": "barley"
+     },
+     "2": {
+      "tr": "gernik ve siyez buğdayı",
+      "en": "emmer and einkorn"
+     },
+     "3": {
+      "tr": "nadas",
+      "en": "fallow"
+     },
+     "4": {
+      "tr": "baklagil",
+      "en": "pulses"
+     },
+     "5": {
+      "tr": "otlak",
+      "en": "pasture"
+     }
+    },
+    "tr": "Tarlaların yeri ve sınırı hayalidir. Ürünler Erken Tunç Çağı bulgularından: gernik ve siyez buğdayı, incir, üzüm, baklagil. Troya III’ün küplerinde kömürleşmiş buğday, bezelye ve yağlı tohum vardı (Ünlüsoy s. 176).",
+    "en": "The fields and their edges are placed by imagination. The crops follow Early Bronze Age finds: emmer and einkorn wheat, figs, grapes, pulses. The jars of Troy III held charred wheat, peas and oil seeds (Ünlüsoy p. 176)."
    }
   }
  },
@@ -346,6 +374,12 @@
     "y": "s. 741–742",
     "tr": "Ağaçların yeri hayalidir. Odun kömürlerinde yaprak döken meşe baskındır; tepenin çevresi bu dönemde sonrakinden daha ormanlıktı.",
     "en": "The trees are placed by imagination. Deciduous oak dominates the charcoal; the country around the hill was more wooded in this period than later."
+   },
+   "III–V": {
+    "k": "riehl2014",
+    "y": "s. 748–749",
+    "tr": "Ağaçların yeri hayalidir. Seyrelmesi değil: polenlere göre orman MÖ 2286–2151 dolaylarında, Troya IV’ün başında belirgin biçimde azaldı, maki arttı.",
+    "en": "The trees are placed by imagination. The thinning is not: the pollen shows a clear drop in woodland around 2286–2151 BC, at the start of Troy IV, while scrub increased."
    }
   }
  },
@@ -383,6 +417,20 @@
      ],
      "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları ve bakır iğneler. Evlerde ip eğriliyor, kumaş dokunuyordu.",
      "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights and copper pins. Thread was spun and cloth woven in the houses."
+    },
+    "III–V": {
+     "k": [
+      [
+       "blum2012",
+       "s. 418–420"
+      ],
+      [
+       "unlusoy2010",
+       "s. 176"
+      ]
+     ],
+     "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları, bakır iğneler ve kemik bızlar. Evlerde ip eğriliyor, kumaş ve deri işleniyordu.",
+     "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights, copper pins and bone awls. Thread was spun, and cloth and leather were worked in the houses."
     }
    }
   },
@@ -419,6 +467,20 @@
      ],
      "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları ve bakır iğneler. Evlerde ip eğriliyor, kumaş dokunuyordu.",
      "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights and copper pins. Thread was spun and cloth woven in the houses."
+    },
+    "III–V": {
+     "k": [
+      [
+       "blum2012",
+       "s. 418–420"
+      ],
+      [
+       "unlusoy2010",
+       "s. 176"
+      ]
+     ],
+     "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları, bakır iğneler ve kemik bızlar. Evlerde ip eğriliyor, kumaş ve deri işleniyordu.",
+     "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights, copper pins and bone awls. Thread was spun, and cloth and leather were worked in the houses."
     }
    }
   },
@@ -455,6 +517,20 @@
      ],
      "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları ve bakır iğneler. Evlerde ip eğriliyor, kumaş dokunuyordu.",
      "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights and copper pins. Thread was spun and cloth woven in the houses."
+    },
+    "III–V": {
+     "k": [
+      [
+       "blum2012",
+       "s. 418–420"
+      ],
+      [
+       "unlusoy2010",
+       "s. 176"
+      ]
+     ],
+     "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları, bakır iğneler ve kemik bızlar. Evlerde ip eğriliyor, kumaş ve deri işleniyordu.",
+     "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights, copper pins and bone awls. Thread was spun, and cloth and leather were worked in the houses."
     }
    }
   },
@@ -491,6 +567,20 @@
      ],
      "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları ve bakır iğneler. Evlerde ip eğriliyor, kumaş dokunuyordu.",
      "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights and copper pins. Thread was spun and cloth woven in the houses."
+    },
+    "III–V": {
+     "k": [
+      [
+       "blum2012",
+       "s. 418–420"
+      ],
+      [
+       "unlusoy2010",
+       "s. 176"
+      ]
+     ],
+     "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları, bakır iğneler ve kemik bızlar. Evlerde ip eğriliyor, kumaş ve deri işleniyordu.",
+     "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights, copper pins and bone awls. Thread was spun, and cloth and leather were worked in the houses."
     }
    }
   },
@@ -527,6 +617,20 @@
      ],
      "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları ve bakır iğneler. Evlerde ip eğriliyor, kumaş dokunuyordu.",
      "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights and copper pins. Thread was spun and cloth woven in the houses."
+    },
+    "III–V": {
+     "k": [
+      [
+       "blum2012",
+       "s. 418–420"
+      ],
+      [
+       "unlusoy2010",
+       "s. 176"
+      ]
+     ],
+     "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları, bakır iğneler ve kemik bızlar. Evlerde ip eğriliyor, kumaş ve deri işleniyordu.",
+     "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights, copper pins and bone awls. Thread was spun, and cloth and leather were worked in the houses."
     }
    }
   },
@@ -563,6 +667,20 @@
      ],
      "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları ve bakır iğneler. Evlerde ip eğriliyor, kumaş dokunuyordu.",
      "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights and copper pins. Thread was spun and cloth woven in the houses."
+    },
+    "III–V": {
+     "k": [
+      [
+       "blum2012",
+       "s. 418–420"
+      ],
+      [
+       "unlusoy2010",
+       "s. 176"
+      ]
+     ],
+     "tr": "Okunan kaynaklarda bu dönemin giysisini gösteren bir buluntu yok; kılık bütünüyle bizim. Bilinen şu: ağırşaklar, dokuma ağırlıkları, bakır iğneler ve kemik bızlar. Evlerde ip eğriliyor, kumaş ve deri işleniyordu.",
+     "en": "Nothing in the sources read shows what people wore in this period; the dress is ours alone. What is known: spindle whorls, loom weights, copper pins and bone awls. Thread was spun, and cloth and leather were worked in the houses."
     }
    }
   },
@@ -590,6 +708,11 @@
      "k": [],
      "tr": "Yükü ve kılığı hayalidir. Bu dönemde yükün nasıl taşındığına dair okunan kaynaklarda bilgi yok.",
      "en": "The load and the dress are imagined. The sources read say nothing about how goods were carried in this period."
+    },
+    "III–V": {
+     "k": [],
+     "tr": "Yükü ve kılığı hayalidir. Bu dönemde yükün nasıl taşındığına dair okunan kaynaklarda bilgi yok.",
+     "en": "The load and the dress are imagined. The sources read say nothing about how goods were carried in this period."
     }
    }
   },
@@ -614,6 +737,16 @@
    "en": "The woman is imagined, the water is not. A spring lay about 200 m south-west of the citadel, and a deep well was found inside the north-east tower.",
    "donem": {
     "I,II,III": {
+     "k": [
+      [
+       "jablonkarose2004",
+       "s. 619"
+      ]
+     ],
+     "tr": "Kadın hayalidir. Tepenin güneybatısında, yaklaşık 200 m ötede bir kaynak vardı; suyun oradan geldiği tahmin.",
+     "en": "The woman is imagined. There was a spring about 200 m south-west of the hill; that the water came from there is a guess."
+    },
+    "III–V": {
      "k": [
       [
        "jablonkarose2004",
@@ -668,6 +801,16 @@
      ],
      "tr": "Bu koyun hayalidir, koyun beslendiği değil. Koyun ve keçi tepenin arkasındaki dik vadilerde otlatılıyordu.",
      "en": "This sheep is imagined; sheep-keeping is not. Sheep and goats grazed the steep valleys behind the hill."
+    },
+    "III–V": {
+     "k": [
+      [
+       "blum2012",
+       "s. 418"
+      ]
+     ],
+     "tr": "Bu koyun hayalidir, koyun beslendiği değil: kemikleri Troya IV ve V’in çöplerinden çıkıyor.",
+     "en": "This sheep is imagined; sheep-keeping is not: their bones come from the rubbish of Troy IV and V."
     }
    }
   },
@@ -696,6 +839,16 @@
      ],
      "tr": "Bu keçi hayalidir, keçi beslendiği değil. Koyun ve keçi tepenin arkasındaki dik vadilerde otlatılıyordu.",
      "en": "This goat is imagined; goat-keeping is not. Sheep and goats grazed the steep valleys behind the hill."
+    },
+    "III–V": {
+     "k": [
+      [
+       "blum2012",
+       "s. 418"
+      ]
+     ],
+     "tr": "Bu keçi hayalidir, keçi beslendiği değil: kemikleri Troya IV ve V’in çöplerinden çıkıyor.",
+     "en": "This goat is imagined; goat-keeping is not: their bones come from the rubbish of Troy IV and V."
     }
    }
   },
@@ -728,6 +881,16 @@
      ],
      "tr": "Bu hayvan hayalidir, sığır beslendiği değil. Erken Tunç Çağı’nda sığır, sofranın önemli bir bölümünü sağlıyordu.",
      "en": "This animal is imagined; cattle-keeping is not. In the Early Bronze Age cattle supplied an important share of the food."
+    },
+    "III–V": {
+     "k": [
+      [
+       "blum2012",
+       "s. 418–419"
+      ]
+     ],
+     "tr": "Bu hayvan hayalidir, sığır beslendiği değil. Troya V’te av hayvanları azalır, sığır ve domuz öne çıkar.",
+     "en": "This animal is imagined; cattle-keeping is not. In Troy V game declines, and cattle and pigs come to the fore."
     }
    }
   },
@@ -776,6 +939,20 @@
      ],
      "tr": "Bu domuz hayalidir. Kemikleri ise ilk evrelerde çok: domuzların çevredeki meşe ormanlarında palamutla semirtildiği düşünülüyor.",
      "en": "This pig is imagined. Its bones, though, are plentiful in the first phases: pigs are thought to have been fattened on acorns in the oak woods around."
+    },
+    "III–V": {
+     "k": [
+      [
+       "blum2012",
+       "s. 418"
+      ],
+      [
+       "riehl2014",
+       "s. 751"
+      ]
+     ],
+     "tr": "Bu domuz hayalidir. Kemikleri ise bu dönemde dikkat çekecek kadar çok: domuz çabuk ürer, zor zamanda sofrayı doldurur.",
+     "en": "This pig is imagined. Its bones, though, are strikingly common in this period: pigs breed fast and fill the table in hard times."
     }
    }
   },
@@ -804,6 +981,16 @@
      ],
      "tr": "Bu geyik hayalidir. Alageyik, Troya’dan önceki köylerde sofranın önemli bir parçasıydı; sonra payı azaldı. Troya I için ayrı bir sayı bulamadık.",
      "en": "This deer is imagined. Fallow deer had been an important part of the diet in the villages before Troy, and their share then fell. We found no separate figure for Troy I."
+    },
+    "III–V": {
+     "k": [
+      [
+       "blum2012",
+       "s. 418"
+      ]
+     ],
+     "tr": "Bu geyik hayalidir. Troya IV’te av hayvanlarının kemikleri birdenbire artıyor; iklimin ve çevrenin değişmesine bağlanıyor.",
+     "en": "This deer is imagined. In Troy IV the bones of wild animals suddenly increase; a changing climate and landscape is given as the reason."
     }
    }
   },
@@ -843,6 +1030,11 @@
      "k": [],
      "tr": "Köpek hayalidir. Okunan kaynaklarda bu dönem için köpek kemiği anılmıyor.",
      "en": "The dog is imagined. The sources read mention no dog bones for this period."
+    },
+    "III–V": {
+     "k": [],
+     "tr": "Köpek hayalidir. Okunan kaynaklarda bu dönem için köpek kemiği anılmıyor.",
+     "en": "The dog is imagined. The sources read mention no dog bones for this period."
     }
    }
   },
@@ -875,6 +1067,16 @@
      ],
      "tr": "Okunan kaynaklarda Troya’dan bir tekne buluntusu yok; biçimi hayalidir. Ama buradakilerin açık denizde de balık tuttuğu biliniyor, demek ki tekneleri vardı. Yelken kullanıp kullanmadıklarını bilmediğimiz için kürekli bir kayık koyduk.",
      "en": "The sources read mention no boat finds from Troy, and the shape is imagined. But the people here are known to have fished in the open sea too, so they had boats. We do not know whether they used sails, so this one is paddled."
+    },
+    "III–V": {
+     "k": [
+      [
+       "jablonka2014b",
+       "s. 246"
+      ]
+     ],
+     "tr": "Okunan kaynaklarda Troya’dan bir tekne buluntusu yok; biçimi hayalidir. Yelken kullanıp kullanmadıklarını bilmediğimiz için kürekli bir kayık koyduk.",
+     "en": "The sources read mention no boat finds from Troy, and the shape is imagined. We do not know whether they used sails, so this one is paddled."
     }
    }
   },
@@ -914,6 +1116,16 @@
      ],
      "tr": "Dumanın yeri hayalidir. Evlerin arasında yemek artıkları ve küçük odun kömürü parçaları bulundu: ocak yakılıyordu.",
      "en": "Where the smoke rises is imagined. Remains of meals and small bits of charcoal were found between the houses: hearths burned here."
+    },
+    "III–V": {
+     "k": [
+      [
+       "blum2012",
+       "s. 81–110"
+      ]
+     ],
+     "tr": "Dumanın yeri hayalidir. Hemen her evde bir ocak ya da kubbeli fırın bulundu; sokaklar kül doluydu.",
+     "en": "Where the smoke rises is imagined. Nearly every house had a hearth or a domed oven, and the lanes were full of ash."
     }
    }
   },
@@ -942,6 +1154,16 @@
      ],
      "tr": "Bu ağacın yeri hayalidir. Türü değil: ilk evrelerin odun kömürlerinde yaprak döken meşe baskındır. Orman Troya I’den III’e doğru azalır.",
      "en": "This tree is placed by imagination. Its species is not: deciduous oak dominates the charcoal of the first phases. The woodland shrinks from Troy I to III."
+    },
+    "III–V": {
+     "k": [
+      [
+       "riehl2014",
+       "s. 748–749"
+      ]
+     ],
+     "tr": "Bu ağacın yeri hayalidir. Ova çamurundaki polenler, Troya IV’ün başında ormanın birden seyreldiğini gösteriyor.",
+     "en": "This tree is placed by imagination. Pollen from the mud of the plain shows that the woodland thinned out suddenly at the start of Troy IV."
     }
    }
   },
@@ -962,6 +1184,16 @@
    "en": "This tree is placed by imagination. Olive stones are known at Troy from phase II and the olive is on the Late Bronze Age plant list; how much was grown is not clear.",
    "donem": {
     "I,II,III": {
+     "k": [
+      [
+       "riehl2014",
+       "s. 745"
+      ]
+     ],
+     "tr": "Bu ağacın yeri hayalidir. Zeytin çekirdekleri Troya’da ilk kez IIa evresinde görülür; ne kadar yetiştirildiği belli değil.",
+     "en": "This tree is placed by imagination. Olive stones first appear at Troy in phase IIa; how much was grown is not clear."
+    },
+    "III–V": {
      "k": [
       [
        "riehl2014",
@@ -998,6 +1230,16 @@
      ],
      "tr": "Bu ağacın yeri hayalidir. Irmak boylarında söğüt, kavak ve ılgın yetiştiği bitki kalıntılarından biliniyor.",
      "en": "This tree is placed by imagination. Plant remains show that willow, poplar and tamarisk grew along the rivers."
+    },
+    "III–V": {
+     "k": [
+      [
+       "riehl2014",
+       "s. 749"
+      ]
+     ],
+     "tr": "Bu ağacın yeri hayalidir. Bu dönemde ırmak boyundaki ağaçlardan daha çok odun kesildiği kömürlerden anlaşılıyor; belki başka yerde odun azalmıştı.",
+     "en": "This tree is placed by imagination. The charcoal shows that more wood was cut along the rivers in this period; perhaps wood had grown scarce elsewhere."
     }
    }
   },
@@ -1026,6 +1268,16 @@
      ],
      "tr": "Bu çalının yeri hayalidir. Troya I–III’te açık alan ve maki bitkileri azdı; çevre daha çok ormanlıktı.",
      "en": "This bush is placed by imagination. In Troy I–III plants of open ground and scrub were few; the surroundings were mostly wooded."
+    },
+    "III–V": {
+     "k": [
+      [
+       "riehl2014",
+       "s. 748–749"
+      ]
+     ],
+     "tr": "Bu çalının yeri hayalidir. Maki bitkilerinin çoğaldığı ise kesin: Troya IV’le birlikte ağaçlar azalıyor, dikenli çalılar ve açık alan bitkileri artıyor.",
+     "en": "This bush is placed by imagination. That scrub was spreading is certain: from Troy IV on the trees dwindle, and thorny shrubs and plants of open ground increase."
     }
    }
   }
