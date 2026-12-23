@@ -4,3 +4,5 @@ araclar/.venv/
 __pycache__/
 _*.tgz
 test/cikti/
+arastirma/osm/
+_p.tgz

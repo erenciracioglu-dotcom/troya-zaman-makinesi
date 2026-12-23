@@ -1,15 +1,15 @@
 // Kesit yuzu: dusey duzlemde her noktanin hangi katmana dustugunu yuzeylerden hesaplar.
 import * as T from '../varlik/kutuphane/three.module.js';
-import {ORTAK,GOK_LUT,ISIK,ZEMIN} from './glsl.js';
+import {ORTAK,GOK_LUT,ISIK,ZEMIN,KATMAN_RENK} from './glsl.js';
 import {DOKU_GLSL} from './arazi.js';
-export const KATMAN_RENK=[[.44,.375,.275],[.255,.205,.155],[.46,.285,.205],[.53,.455,.325],[.395,.325,.225],[.565,.495,.355],[.645,.605,.495],[.325,.225,.170],[.475,.395,.280],[.575,.525,.420],[.715,.690,.620]];
+export {KATMAN_RENK} from './glsl.js';
 export class Kesit{
   constructor(arazi,ort,tanim){
     this.arazi=arazi;this.acik=false;this.o={cx:0,cz:0,aci:Math.PI/2+.0876,it:0};
     const g=new T.PlaneGeometry(1,1,700,1);const U={...ort,...arazi.u,...tanim.doku,uKt:{value:new T.Vector4(0,0,1,0)},uKR:{value:KATMAN_RENK.map(a=>new T.Vector3(...a))},uTb:{value:11.5},uVurgu:{value:-1}};this.U=U;
     const yz=`vec2 ks(float s){return uKt.xy+uKt.zw*s;}`;
     this.m=new T.ShaderMaterial({glslVersion:T.GLSL3,uniforms:U,side:T.DoubleSide,defines:{GOLGE_ORNEK:tanim.GO||8},vertexShader:ORTAK+ZEMIN+`uniform vec4 uKt;uniform float uTb;`+yz+`out vec3 vP;out float vS;out float vT;void main(){float u=position.x*2.;float s=sign(u)*(abs(u)<.6?abs(u)/.6*170.:170.+(abs(u)-.6)/.4*2400.);vec2 p=ks(s);float h=max(zeminH(p),uKiyiK.w);float t=h;if(uYil>1871.&&abs(s)<188.)t=max(h,cekA(p,11.)+uCekK.w);vec3 P=vec3(p.x,mix(uTb,t,position.y+.5),p.y);vP=P;vS=s;vT=h;gl_Position=projectionMatrix*viewMatrix*vec4(P,1.);}`,
-      fragmentShader:ORTAK+GOK_LUT+ISIK+ZEMIN+DOKU_GLSL+`in vec3 vP;in float vS;in float vT;layout(location=0) out vec4 o;uniform vec3 uKR[11];uniform vec4 uKt;uniform float uVurgu;uniform float uTb;float kt(float a){return a>14.5?1.:a>12.5?2.:a;}
+      fragmentShader:ORTAK+GOK_LUT+ISIK+ZEMIN+DOKU_GLSL+`in vec3 vP;in float vS;in float vT;layout(location=0) out vec4 o;uniform vec3 uKR[11];uniform vec4 uKt;uniform float uVurgu;uniform float uTb;float kt(float a){return a>17.5?12.:a>16.5?10.:a>15.5?6.:a>14.5?1.:a>12.5?2.:a;}
       void main(){vec2 p=vP.xz;float y=vP.y,cur=max(zeminH(p),uKiyiK.w);float g1=fbm2(vec2(vS,y)*.9),g2=vg2(vec2(vS,y)*6.);bool ic=max(abs(p.x),abs(p.y))<190.;float S[11];int son=int(max(kt(uCekK.x),uCekK.z>.5?kt(uCekK.y):kt(uCekK.x))+.5);bool kazi=uYil>1871.;float ust=cur;int kat=-1;float kal=0.;
         if(ic){int n=min(son,10);float mn=kazi?cekA(p,11.)+uCekK.w:cur;for(int k=10;k>=0;k--){if(k>n)continue;float a=cekA(p,float(k))+uCekK.w;mn=min(mn,a);S[k]=mn;}float dal=(g1-.5)*.16;for(int k=0;k<=n;k++){if(y<=S[k]+(k<n?dal:0.)){kat=k;kal=k>0?S[k]-S[k-1]:9.;break;}}if(kat<0)kat=min(n+1,10);if(kat==0&&y<S[0]-1.1-g1*.7)kat=-2;}
         else kat=y<cur-1.4-g1?-2:0;

@@ -18,8 +18,18 @@ class Harita{
   doldur(i0,i1,j0,j1,ad,f,deger,kanal){const D=this.d;if(ad<2){for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){const v=f(i,j)*deger,o=(j*MN+i)*4+kanal;if(v>D[o])D[o]=v;}return;}
     const nx=Math.ceil((i1-i0)/ad)+1,ny=Math.ceil((j1-j0)/ad)+1,G=new Float32Array(nx*ny);for(let y=0;y<ny;y++)for(let x=0;x<nx;x++)G[y*nx+x]=f(i0+x*ad,j0+y*ad)*deger;for(let j=j0;j<=j1;j++){const gy=(j-j0)/ad,y=Math.min(ny-2,gy|0),v=gy-y;for(let i=i0;i<=i1;i++){const gx=(i-i0)/ad,x=Math.min(nx-2,gx|0),u=gx-x,q=y*nx+x;const w=ny<2||nx<2?G[0]:(G[q]*(1-u)+G[q+1]*u)*(1-v)+(G[q+nx]*(1-u)+G[q+nx+1]*u)*v,o=(j*MN+i)*4+kanal;if(w>D[o])D[o]=w;}}}
 }
+// bugunku oren yeri ve kazi yillari. r ciplak toprak ve patika, g cakil, b tarla yasagi, a asfalt. Cizgiler haritadan (veri/osm_bugun.json), kazi alanlari kayitlardan
+function maskeBugun(cevre,q){const v=cevre.v,O=v.osm,g=q.bugun,cik={},kap=A=>[...A,A[0]],bg=g.asama==='bugun',KZ=v.yapilar.filter(e=>e.tur==='kazi_alani'&&e.kat.includes(g.asama));
+  for(const [ad,boy] of[['C',384],['O',2560]]){const H=new Harita(boy);H.poli(g.yasak,255,2,9);H.hat(kap(g.yasak),14,255,2,6);
+    if(!bg){for(const e of KZ){H.poli(e.alan,235,0,1.1);H.hat(kap(e.alan),3.4,170,0,1.6);}for(const y of g.patika||[])H.hat(yumusat(y.n,4),y.w,y.d??215,0,.8);for(const p of g.ciplak||[])H.poli(p.p,p.d??200,0,p.b??2);}
+    else{for(const p of g.ciplak||[]){H.poli(p.p,p.d??230,0,p.b??1);if(p.g)H.poli(p.p,p.g,1,p.b??1);}
+      for(const w of O.yol){const ah=w.t==='ahsap'||w.ahsap,A=w.n;H.hat(A,ah?1.9:2.5,ah?235:250,0,ah?.35:.55);if(!ah)H.hat(A,2.5,w.t==='tas'?96:74,1,.5);H.hat(A,7,255,2,2);}
+      for(const s of O.sokak){const as=s.t!=='toprak';H.hat(s.n,s.w+(as?2.6:.4),as?205:235,0,as?.9:.8);if(as)H.hat(s.n,s.w,255,3,.35);H.hat(s.n,s.w+7,255,2,2.4);}
+      for(const b of O.bina){const h={c:[b[0],b[1]],l:b[2],w:b[3],a:b[4]};if(Math.hypot(b[0]-9300,b[1]-10700)>1500)continue;H.poli(kose(h,1.6),190,0,1.4);H.poli(kose(h,7),105,0,3);H.poli(kose(h,9),255,2,5);}}
+    cik[ad]=H.d;}
+  return cik;}
 export function maskeUret(cevre,id,asagi){
-  const q=cevre.al(id),L=cevre.v.yapilar,cik={};if(!id)return null;const kap=A=>[...A,A[0]];
+  const q=cevre.al(id),L=cevre.v.yapilar,cik={};if(!id)return null;if(q.bugun)return maskeBugun(cevre,q);const kap=A=>[...A,A[0]];
   for(const [ad,boy] of[['C',384],['O',2560]]){const H=new Harita(boy),kale=q.kale,al=asagi==='genis'||!q.mahalleler.some(m=>m.gorus)?q.alan:null;
     // b: tarla yasagi (yerlesme ve cevresi)
     if(q.alan){H.poli(q.alan,255,2,14);H.hat(q.alan,30,255,2,14);}if(kale){H.hat(kale,46,255,2,14);H.poli(kale,255,2,14);}for(const e of q.mezar){H.poli(e.alan,255,2,14);H.hat(kap(e.alan),26,255,2,14);}for(const y of q.yollar)H.hat(y.n,y.w+5,235,2,2.6);

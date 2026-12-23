@@ -18,9 +18,9 @@ let F16=null;
 function f16Tablo(){if(F16)return F16;F16=new Float32Array(65536);for(let i=0;i<65536;i++){const s=i&0x8000?-1:1,e=(i>>10)&31,f=i&1023;F16[i]=e===0?s*f*Math.pow(2,-24):(e===31?(f?NaN:s*Infinity):s*(1+f/1024)*Math.pow(2,e-15));}return F16;}
 async function yari(u){const h=new Uint16Array(await ikili(u));const t=f16Tablo(),f=new Float32Array(h.length);for(let i=0;i<h.length;i++)f[i]=t[h[i]];return {h,f};}
 export async function yukle(ilerle=()=>{}){
-  const [yapilar,evreler,kiyi,kaynaklar,tartisma,arazi,doga,notEn]=await Promise.all([js('veri/yapilar.json'),js('veri/evreler.json'),js('veri/kiyi.json'),js('veri/kaynaklar.json'),js('veri/tartismalar.json'),js('varlik/arazi/arazi.json'),js('veri/doga.json'),js('veri/notlar_en.json')]);
+  const [yapilar,evreler,kiyi,kaynaklar,tartisma,arazi,doga,notEn,osm]=await Promise.all([js('veri/yapilar.json'),js('veri/evreler.json'),js('veri/kiyi.json'),js('veri/kaynaklar.json'),js('veri/tartismalar.json'),js('varlik/arazi/arazi.json'),js('veri/doga.json'),js('veri/notlar_en.json'),js('veri/osm_bugun.json')]);
   ilerle(.15);
   const [cek,orta,uzak,ufuk,kb,ova]=await Promise.all(['cekirdek','orta','uzak','ufuk','kiyi','ova'].map(a=>yari(`varlik/arazi/${a}.bin`)));
   ilerle(.4);
-  return {yapilar:yapilar.yapilar,evreler:evreler.evreler,altevreler:evreler.altevreler||[],olaylar:evreler.olaylar,cevreTakvimi:evreler.cevre_takvimi,kiyi,kaynaklar,tartisma,arazi,doga,notEn:notEn.notlar,ham:{cek,orta,uzak,ufuk,kiyi:kb,ova}};
+  return {yapilar:yapilar.yapilar,evreler:evreler.evreler,altevreler:evreler.altevreler||[],olaylar:evreler.olaylar,cevreTakvimi:evreler.cevre_takvimi,kiyi,kaynaklar,tartisma,arazi,doga,notEn:notEn.notlar,osm,ham:{cek,orta,uzak,ufuk,kiyi:kb,ova}};
 }

@@ -4,7 +4,7 @@ import {Yerlesim} from './yerlesim.js';
 import {uretici,paketle,cizgiPaketi} from './ince.js';
 import {maskeUret} from './maske_uret.js';
 import {agacUret,canliUret,dumanUret} from './cevre_uret.js';
-import {Cevre} from '../cevre.js';
+import {Cevre,buyukParsel} from '../cevre.js';
 import {Ortu} from '../ortu.js';
 let C=null;
 export function inceUret(C,evre,taban,atla=[]){ // C: {v,arazi,yerlesim,durak,guven}
@@ -15,7 +15,7 @@ export function inceUret(C,evre,taban,atla=[]){ // C: {v,arazi,yerlesim,durak,gu
   const L=[];for(const [k,o] of y)L.push({k,evre:o.evre,grup:o.grup,P:paketle(o.Y,id=>C.guven[id]==='KANITLI'),cizgi:cizgiPaketi(o.Y.ez)});return {evre,L,yeni,engel,doseme,hata};
 }
 // evrenin cevresi: zemin maskesi, agaclar, canlilar, dumanlar
-export function cevreUret(C,d){const {arazi,cevre}=C,q=cevre.al(d.id),o={id:d.id,asagi:d.asagi};if(!d.id)return o;arazi.zamanla(q.yil);const m=maskeUret(cevre,d.id,d.asagi);arazi.maske=m;arazi.tarlaR=cevre.takvim('tarla',q.yil);o.maske=m;if(d.canli){o.agac=agacUret(C,d.id,d.kalite);o.canli=canliUret(C,d.id,d.engel);o.duman=dumanUret(C,d.id);}return o;}
+export function cevreUret(C,d){const {arazi,cevre}=C,q=cevre.al(d.id),o={id:d.id,asagi:d.asagi};if(!d.id)return o;arazi.zamanla(q.yil);const m=maskeUret(cevre,d.id,d.asagi);arazi.maske=m;arazi.tarlaR=cevre.takvim('tarla',q.yil);arazi.tarlaK=buyukParsel(q.yil);o.maske=m;if(d.canli){o.agac=agacUret(C,d.id,d.kalite);o.canli=canliUret(C,d.id,d.engel);o.duman=dumanUret(C,d.id);}return o;}
 // istekleri isler; donus: [yanit, aktarilacak tamponlar]
 export function isle(d){
   if(d.tur==='kur'){const v=d.v,arazi=d.arazi||new Arazi(v,{}),Y=d.yer||new Yerlesim(v.yapilar,arazi,v.evreler);if(!d.yer)Object.assign(Y,d.yerlesim);if(!d.arazi)arazi.u.uIrmak={value:{userData:d.irmak}};C={v,arazi,yerlesim:Y,durak:d.durak,guven:d.guven,cevre:d.cevre||new Cevre(v,Y),ortu:new Ortu(arazi,{uGur:{value:{userData:d.gur}}})};return [{},[]];}

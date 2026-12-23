@@ -31,7 +31,7 @@ export const HARAP={
   kt(F,s0,s1,t0,t1,y0,y1,dk,o={}){const c=M(F,(s0+s1)/2,(t0+t1)/2);let L=this.hz(c[0],c[1]);if(y0>L-.05)return;if(y1-y0>1.9&&Math.abs(s1-s0)<1.4&&Math.abs(t1-t0)<2)L=y0+(Math.min(y1,L)-y0)*this.r.a(.12,.75);Yunan.kt.call(this,F,s0,s1,t0,t1,y0,Math.min(y1,L),dk,o);},
   kapakD(P,y,dk,olc,ton,asagi){const m=this.ortaD(P);if(asagi||y>this.hz(m[0],m[1])+.3)return;Yunan.kapakD.call(this,P,y,dk,olc,ton,asagi);},
   heykel(c,y,h,p,o){if(!this.e.harap.heykel)return;const a=this.Y.n;Yunan.heykel.call(this,c,y,h,p,o);this.koru.push([a,this.Y.n]);},
-  engel(a,b,k,y0,yk,yh,pT,pU){const m=kar(a,b,.5),L=Math.max(this.hz(...a),this.hz(...b),this.hz(...m));if(y0>L)return;this.engelAsil?.(a,b,k,y0,Math.min(yk,L),Math.min(yh,L),pT,pU);},
+  engel(a,b,k,y0,yk,yh,pT,pU){if(pT>=900000)return;/* cizilmeyen parca yolu da kapatmaz */const m=kar(a,b,.5),L=Math.max(this.hz(...a),this.hz(...b),this.hz(...m));if(y0>L)return;this.engelAsil?.(a,b,k,y0,Math.min(yk,L),Math.min(yh,L),pT,pU);},
   kayit(e,o){if(o.tur==='doseme')this.kayitAsil?.(e,o);}
 };
 export const Yikik={

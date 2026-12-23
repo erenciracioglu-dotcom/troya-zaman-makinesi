@@ -314,6 +314,48 @@
    "lisans": "telifli; görsel alınmadı",
    "erisim": "Yalnız arama sonucunda görünen bölüm okundu. Bir gezi yazarının sayfası; kazı raporu değil.",
    "url": "https://followinghadrian.com/2024/07/18/summer-ad-124-hadrian-tours-asia-visits-cyzicus-and-troy-and-hunts-a-she-bear-hadrian1900/"
+  },
+  "osm": {
+   "kisa": "OpenStreetMap",
+   "tam": "OpenStreetMap katkıcıları, Hisarlık ve çevresinin harita verisi (23 Aralık 2026 günü alındı).",
+   "tam_en": "OpenStreetMap contributors, map data for Hisarlık and its surroundings (taken on 23 December 2026).",
+   "url": "https://www.openstreetmap.org/#map=17/39.9572/26.2389",
+   "lisans": "© OpenStreetMap katkıcıları, Open Database License (ODbL) 1.0. Bu projedeki süzülmüş kopyası: veri/osm_bugun.json",
+   "erisim": "ören yeri, köy ve ova için yol, duvar, pano, ağaç ve yapı çizgileri"
+  },
+  "commons": {
+   "kisa": "Ören yeri fotoğrafları",
+   "kisa_en": "Photographs of the site",
+   "tam": "Wikimedia Commons, “Troy” başlıklı ören yeri fotoğrafları (42 fotoğrafa bakıldı; örneğin “Troy citadel wall 7719.jpg”, “Troy Schliemann trench 7753.jpg”, “Troy ramp 7771.jpg”, “Troy Odeion 7841.jpg”, “Troy Bouleuterion 7855 panorama.jpg”, “Troy Roman bath 2724.jpg”).",
+   "tam_en": "Wikimedia Commons, photographs of the site filed under “Troy” (42 were looked at, among them “Troy citadel wall 7719.jpg”, “Troy Schliemann trench 7753.jpg”, “Troy ramp 7771.jpg”, “Troy Odeion 7841.jpg”, “Troy Bouleuterion 7855 panorama.jpg”, “Troy Roman bath 2724.jpg”).",
+   "url": "https://commons.wikimedia.org/wiki/Category:Troy",
+   "lisans": "yalnız bakıldı; hiçbir fotoğraf kopyalanmadı",
+   "erisim": "biçim, yükseklik ve renk için; ölçü aletiyle değil, gözle"
+  },
+  "catipano": {
+   "kisa": "Çatının bilgi panosu",
+   "kisa_en": "Information board of the roof",
+   "tam": "Troya ören yeri, Troya II suru ve koruma çatısı panosu (fotoğraf: Wikimedia Commons, “Troy citadel wall 7719.jpg”).",
+   "tam_en": "Site of Troy, board on the Troy II wall and its protective roof (photograph: Wikimedia Commons, “Troy citadel wall 7719.jpg”).",
+   "url": "https://commons.wikimedia.org/wiki/File:Troy_citadel_wall_7719.jpg",
+   "lisans": "yalnız metni okundu, fotoğraf kullanılmadı",
+   "erisim": "pano metni"
+  },
+  "aslan2010": {
+   "kisa": "Aslan 2010",
+   "tam": "R. Aslan, Troia’da Koruma Uygulamaları ve Ören Yerinin Sunumu. TÜBA-KED 8 (2010) 175–182.",
+   "url": "https://dergipark.org.tr/tr/download/article-file/1356622",
+   "lisans": "açık erişim (DergiPark)",
+   "erisim": "gezi yolu, panolar ve çatıyla ilgili bölümler (s. 177–179)"
+  },
+  "muzekayit": {
+   "kisa": "Troya Müzesi üstüne yazılar",
+   "kisa_en": "Articles on the Troy Museum",
+   "tam": "Troya Müzesi: Wikipedia, ArchDaily ve Dezeen sayfaları (küp 32 × 32 m, paslı çelik kaplama, dört kat; açılış 10 Ekim 2018).",
+   "tam_en": "Troy Museum: pages on Wikipedia, ArchDaily and Dezeen (cube of 32 × 32 m, clad in rusted steel, four floors; opened 10 October 2018).",
+   "url": "https://en.wikipedia.org/wiki/Troy_Museum",
+   "lisans": "yalnız bilgi alındı; görsel alınmadı",
+   "erisim": "arama sonuçları ve sayfa özetleri"
   }
  },
  "ulasilamayan": [
@@ -575,6 +617,41 @@
    "neden": "İlion’un piskoposları 9. yüzyıla kadar anılıyor, ama kazıda bu dönemden yalnız mezarlar çıktı.",
    "k": "dorpfeld1902",
    "y": "s. 593"
+  },
+  {
+   "evre": "Bugün",
+   "ad": "Girişteki tahta at",
+   "neden": "1975’te yapılmış çağdaş bir sanat yapıtı (İzzet Senemoğlu). Telifli olduğu için modellemedik; yerinde boş alan ve panosu var.",
+   "k": "osm",
+   "y": "“Troya Atı” panosu"
+  },
+  {
+   "evre": "Bugün",
+   "ad": "VI. evrenin kuzeybatı suru ile VI A ve VI B evleri",
+   "neden": "1890’larda açıldılar. Haritada ve bakabildiğimiz fotoğraflarda görünmüyorlar; bugünkü durumları okuduğumuz kaynaklarda yazmıyor.",
+   "k": "dorpfeld1902",
+   "y": "Levha V"
+  },
+  {
+   "evre": "Bugün",
+   "ad": "Büyük tiyatronun ve kent surunun bugün açıkta duran taşları",
+   "neden": "Kazıldıkları yazıyor, ama bugün ne kadarının göründüğünü gösteren bir plan ya da fotoğraf bulamadık. Tiyatronun yeri sahnede ağaçlı bir çukur.",
+   "k": "rose2014",
+   "y": "s. 195"
+  },
+  {
+   "evre": "Bugün",
+   "ad": "Ören yerini çeviren tel çit",
+   "neden": "2007’de konduğu yazıyor; çizgisi haritada yok.",
+   "k": "jablonkapernicka2009",
+   "y": "s. 4–5"
+  },
+  {
+   "evre": "Bugün",
+   "ad": "Küp bahçesi: girişteki büyük saklama küpleri ve su boruları",
+   "neden": "Fotoğraflarda görünüyor, haritada yeri işaretli değil.",
+   "k": "commons",
+   "y": "“Troy pithos garden 7671.jpg”"
   }
  ]
 }

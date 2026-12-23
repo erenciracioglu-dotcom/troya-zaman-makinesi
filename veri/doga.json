@@ -411,6 +411,34 @@
     },
     "tr": "Tarlaların yeri, sınırı ve ürünü hayalidir. Caesar kentin topraklarını genişletti; surun dışında tarlalar ve mezarlıklar vardı.",
     "en": "The fields, their edges and their crops are imagined. Caesar enlarged the land of the city; outside the wall lay fields and graves."
+   },
+   "Bugün": {
+    "k": "commons",
+    "y": "ovanın göründüğü fotoğraflar",
+    "urun": {
+     "1": {
+      "tr": "arpa",
+      "en": "barley"
+     },
+     "2": {
+      "tr": "buğday",
+      "en": "wheat"
+     },
+     "3": {
+      "tr": "sürülmüş tarla",
+      "en": "ploughed field"
+     },
+     "4": {
+      "tr": "sulanan tarla",
+      "en": "irrigated field"
+     },
+     "5": {
+      "tr": "otlak",
+      "en": "pasture"
+     }
+    },
+    "tr": "Tarlaların yeri, sınırı ve ürünü hayalidir. Fotoğraflarda ova baştan başa ekili, parseller eski çağlardakinden çok daha büyük.",
+    "en": "The fields, their edges and their crops are imagined. In the photographs the plain is tilled from end to end, in plots far larger than in antiquity."
    }
   }
  },
@@ -448,6 +476,12 @@
     "y": "s. 751",
     "tr": "Ağaçların yeri hayalidir. Roma çağının ormanı için okuduğumuz kaynaklarda sayı yok.",
     "en": "The trees are placed by imagination. The sources we read give no figures for the woodland of Roman times."
+   },
+   "Bugün": {
+    "k": "jablonka2011",
+    "y": "s. 8–9",
+    "tr": "Tepedeki ağaçların bir bölümü haritadan, kalanı fotoğraflara göre. Uzaktaki ağaçlar hayalidir.",
+    "en": "Some of the trees on the hill come from the map, the rest follow photographs. The trees farther off are imagined."
    }
   }
  },
@@ -589,6 +623,11 @@
      ],
      "tr": "Bu kişi hayalidir, kılığı da. İlion Roma çağında bir ziyaret kentiydi: gezginler Homeros’un anlattığı yerleri görmeye geliyor, rehberler her soruya bir cevap buluyordu.",
      "en": "This person is imagined, and so is the dress. In Roman times Ilion was a place people came to see: travellers sought out the spots Homer tells of, and the guides had an answer for everything."
+    },
+    "Bugün": {
+     "k": [],
+     "tr": "Bu çoban hayalidir.",
+     "en": "This shepherd is imagined."
     }
    }
   },
@@ -1059,6 +1098,11 @@
      "k": [],
      "tr": "Bu koyun hayalidir. Roma çağı için okunan kaynaklarda koyun kemiği anılmıyor.",
      "en": "This sheep is imagined. The sources read mention no sheep bones for Roman times."
+    },
+    "Bugün": {
+     "k": [],
+     "tr": "Bu koyun hayalidir.",
+     "en": "This sheep is imagined."
     }
    }
   },
@@ -1112,6 +1156,11 @@
      "k": [],
      "tr": "Bu keçi hayalidir. Roma çağı için okunan kaynaklarda keçi kemiği anılmıyor.",
      "en": "This goat is imagined. The sources read mention no goat bones for Roman times."
+    },
+    "Bugün": {
+     "k": [],
+     "tr": "Bu keçi hayalidir.",
+     "en": "This goat is imagined."
     }
    }
   },
@@ -1178,6 +1227,11 @@
      ],
      "tr": "Bu hayvan hayalidir. Athena’nın bayramında sığır kurban edilirdi; bayram en son Marcus Aurelius çağının paralarında görünüyor.",
      "en": "This animal is imagined. Cattle were sacrificed at the festival of Athena; it is last seen on the coins of the time of Marcus Aurelius."
+    },
+    "Bugün": {
+     "k": [],
+     "tr": "Bu hayvan hayalidir.",
+     "en": "This animal is imagined."
     }
    }
   },
@@ -1381,6 +1435,11 @@
      "k": [],
      "tr": "Köpek hayalidir. Roma çağı için okunan kaynaklarda köpek kemiği anılmıyor.",
      "en": "The dog is imagined. The sources read mention no dog bones for Roman times."
+    },
+    "Bugün": {
+     "k": [],
+     "tr": "Bu köpek hayalidir.",
+     "en": "This dog is imagined."
     }
    }
   },
@@ -1550,6 +1609,20 @@
      "k": [],
      "tr": "Bu meşenin yeri hayalidir. Roma çağının bitkileri için okuduğumuz kaynaklarda sayı yok.",
      "en": "This oak is placed by imagination. The sources we read give no figures for the plants of Roman times."
+    },
+    "Bugün": {
+     "k": [
+      [
+       "jablonka2011",
+       "s. 8–9"
+      ],
+      [
+       "osm",
+       "ağaç işaretleri"
+      ]
+     ],
+     "tr": "Bu ağaç bir tahmin. Tepedeki ağaçların bir bölümü haritada tek tek işaretli, kalanı fotoğraflara bakılarak kondu; türü ve boyu yaklaşık. Tepede en çok meşe ve incir var.",
+     "en": "This tree is a guess. Some of the trees on the hill are marked one by one on the map, the rest were placed after photographs; kind and height are approximate. Oaks and figs are the commonest trees here."
     }
    }
   },
@@ -1598,6 +1671,20 @@
      "k": [],
      "tr": "Bu zeytinin yeri hayalidir. Roma çağının bitkileri için okuduğumuz kaynaklarda sayı yok.",
      "en": "This olive is placed by imagination. The sources we read give no figures for the plants of Roman times."
+    },
+    "Bugün": {
+     "k": [
+      [
+       "jablonka2011",
+       "s. 8–9"
+      ],
+      [
+       "osm",
+       "ağaç işaretleri"
+      ]
+     ],
+     "tr": "Bu ağaç bir tahmin. Tepedeki ağaçların bir bölümü haritada tek tek işaretli, kalanı fotoğraflara bakılarak kondu; türü ve boyu yaklaşık. Tepede en çok meşe ve incir var.",
+     "en": "This tree is a guess. Some of the trees on the hill are marked one by one on the map, the rest were placed after photographs; kind and height are approximate. Oaks and figs are the commonest trees here."
     }
    }
   },
@@ -1646,6 +1733,20 @@
      "k": [],
      "tr": "Bu söğüdün yeri hayalidir. Roma çağının bitkileri için okuduğumuz kaynaklarda sayı yok.",
      "en": "This willow is placed by imagination. The sources we read give no figures for the plants of Roman times."
+    },
+    "Bugün": {
+     "k": [
+      [
+       "jablonka2011",
+       "s. 8–9"
+      ],
+      [
+       "osm",
+       "ağaç işaretleri"
+      ]
+     ],
+     "tr": "Bu ağaç bir tahmin. Tepedeki ağaçların bir bölümü haritada tek tek işaretli, kalanı fotoğraflara bakılarak kondu; türü ve boyu yaklaşık. Tepede en çok meşe ve incir var.",
+     "en": "This tree is a guess. Some of the trees on the hill are marked one by one on the map, the rest were placed after photographs; kind and height are approximate. Oaks and figs are the commonest trees here."
     }
    }
   },
@@ -1694,8 +1795,89 @@
      "k": [],
      "tr": "Bu çalının yeri hayalidir. Roma çağının bitkileri için okuduğumuz kaynaklarda sayı yok.",
      "en": "This bush is placed by imagination. The sources we read give no figures for the plants of Roman times."
+    },
+    "Bugün": {
+     "k": [],
+     "tr": "Bu çalı hayalidir; yamaçların çalılarla kaplı olduğunu fotoğraflar gösteriyor.",
+     "en": "This bush is imagined; the photographs show that scrub covers the slopes."
     }
    }
+  },
+  "gezgin": {
+   "g": "HAYALİ",
+   "tur_g": "HAYALİ",
+   "k": [],
+   "tr": "Bu ziyaretçi hayalidir. Gezdiği yol değil: çizgisi haritadan alındı.",
+   "en": "This visitor is imagined. The path is not: its line comes from the map.",
+   "ad": {
+    "tr": "Ziyaretçi",
+    "en": "Visitor"
+   }
+  },
+  "gezgin2": {
+   "g": "HAYALİ",
+   "tur_g": "HAYALİ",
+   "k": [],
+   "tr": "Bu ziyaretçi hayalidir. Gezdiği yol değil: çizgisi haritadan alındı.",
+   "en": "This visitor is imagined. The path is not: its line comes from the map.",
+   "ad": {
+    "tr": "Ziyaretçi",
+    "en": "Visitor"
+   }
+  },
+  "gezginK": {
+   "g": "HAYALİ",
+   "tur_g": "HAYALİ",
+   "k": [],
+   "tr": "Bu ziyaretçi hayalidir. Gezdiği yol değil: çizgisi haritadan alındı.",
+   "en": "This visitor is imagined. The path is not: its line comes from the map.",
+   "ad": {
+    "tr": "Ziyaretçi",
+    "en": "Visitor"
+   }
+  },
+  "gezginE": {
+   "g": "HAYALİ",
+   "tur_g": "HAYALİ",
+   "k": [],
+   "tr": "Bu ziyaretçi hayalidir. Gezdiği yol değil: çizgisi haritadan alındı.",
+   "en": "This visitor is imagined. The path is not: its line comes from the map.",
+   "ad": {
+    "tr": "Ziyaretçi",
+    "en": "Visitor"
+   }
+  },
+  "amele": {
+   "g": "HAYALİ",
+   "tur_g": "ÇIKARIM",
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 21–22"
+    ]
+   ],
+   "ad": {
+    "tr": "Kazı işçisi",
+    "en": "Workman on the dig"
+   },
+   "tr": "Bu işçi hayalidir. 1894’te burada ortalama 120 kişi çalışıyordu; çoğu Rum’du. Bazılarının Schliemann’dan kalma lakapları vardı: yoklamada Agamemnon ya da Akhilleus diye çağrılınca gururla “burada” derlerdi.",
+   "en": "This workman is imagined. In 1894 about 120 people worked here on average, most of them Greeks. Some still had the nicknames Schliemann had given them: called Agamemnon or Achilles at the roll-call, they answered “here” with pride."
+  },
+  "ameleY": {
+   "g": "HAYALİ",
+   "tur_g": "ÇIKARIM",
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 21–22"
+    ]
+   ],
+   "ad": {
+    "tr": "Kazı işçisi",
+    "en": "Workman on the dig"
+   },
+   "tr": "Bu işçi hayalidir. 1894’te burada ortalama 120 kişi çalışıyordu; çoğu Rum’du. Bazılarının Schliemann’dan kalma lakapları vardı: yoklamada Agamemnon ya da Akhilleus diye çağrılınca gururla “burada” derlerdi.",
+   "en": "This workman is imagined. In 1894 about 120 people worked here on average, most of them Greeks. Some still had the nicknames Schliemann had given them: called Agamemnon or Achilles at the roll-call, they answered “here” with pride."
   }
  }
 }

@@ -1,6 +1,7 @@
 // Zemin maskeleri ve gurultu dokusu. Yol, ev ve sur cizgileri veri dosyasindan tuvale cizilir.
 import * as T from '../varlik/kutuphane/three.module.js';
 import {yumusat,MN} from './uretec/maske_uret.js';
+import {buyukParsel} from './cevre.js';
 export function gurultuDoku(){
   const N=512;let s=12345;const R=()=>{s=Math.imul(s^s>>>15,s|1);s^=s+Math.imul(s^s>>>7,s|61);return((s^s>>>14)>>>0)/4294967296;};const kat=(m)=>{const t=new Float32Array(m*m);for(let i=0;i<t.length;i++)t[i]=R();return t;};
   const ekle=(o,k,m,a)=>{const t=kat(m),q=m/N;for(let y=0;y<N;y++){const fy=y*q,j=fy|0,v=fy-j,V=v*v*(3-2*v),j0=j%m*m,j1=(j+1)%m*m;for(let x=0;x<N;x++){const fx=x*q,i=fx|0,u=fx-i,U=u*u*(3-2*u),i0=i%m,i1=(i+1)%m;const p=t[j0+i0]+(t[j0+i1]-t[j0+i0])*U,r=t[j1+i0]+(t[j1+i1]-t[j1+i0])*U;o[(y*N+x)*4+k]+=a*(p+(r-p)*V);}}};
@@ -25,5 +26,5 @@ export class Maskeler{
   temizle(){for(const k of[...this.depo.keys()])this.at(k);this.onceki=null;}
   hazir(id){return !id||this.depo.has(id);}
   // yila gore iki maske ve karisim; hazir olmayan evre icin eldeki en yakin kullanilir
-  sec(y){const g=this.cevre.gecis(y),U=this.arazi.u,al=id=>{if(!id)return this.bos;const q=this.depo.get(id);if(q)q.son=++this.say;return q||this.onceki||this.bos;},a=al(g.a),b=g.k>0?al(g.b):a;U.uMaskeC.value=a.tC;U.uMaskeO.value=a.tO;U.uMaskeC2.value=b.tC;U.uMaskeO2.value=b.tO;U.uEvreZ.value.set(this.arazi.tarlaR=this.cevre.takvim('tarla',y),0,0,g.k);this.arazi.maske=g.k<.5?a:b;if(this.arazi.maske.id)this.onceki=this.arazi.maske;this.arazi.maskeIz=a.id+(a.sira||0)+'>'+b.id+(b.sira||0)+'@'+g.k.toFixed(3)+'|'+U.uEvreZ.value.x.toFixed(0);}
+  sec(y){const g=this.cevre.gecis(y),U=this.arazi.u,al=id=>{if(!id)return this.bos;const q=this.depo.get(id);if(q)q.son=++this.say;return q||this.onceki||this.bos;},a=al(g.a),b=g.k>0?al(g.b):a;U.uMaskeC.value=a.tC;U.uMaskeO.value=a.tO;U.uMaskeC2.value=b.tC;U.uMaskeO2.value=b.tO;U.uEvreZ.value.set(this.arazi.tarlaR=this.cevre.takvim('tarla',y),this.arazi.tarlaK=buyukParsel(y),0,g.k);this.arazi.maske=g.k<.5?a:b;if(this.arazi.maske.id)this.onceki=this.arazi.maske;this.arazi.maskeIz=a.id+(a.sira||0)+'>'+b.id+(b.sira||0)+'@'+g.k.toFixed(3)+'|'+U.uEvreZ.value.x.toFixed(0)+U.uEvreZ.value.y.toFixed(2);}
 }

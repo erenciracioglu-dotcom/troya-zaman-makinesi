@@ -283,7 +283,10 @@ Kaynakta sayı verilmediği için bunlar tahmindir; kartta mavi görünür.
 
 ### Bugün
 
-- yükseklik: 5,5 m — Koruma çatısı
+- üst kenarın kırık payı: 0,45–0,7 m (üst kenarın kırık payı) — Doğu suru, h kulesi ile VI S kapısı arası (bugün); Teraslı yapı VI M (“Saray”) (bugün); Ev VI E (bugün) ve 4 kayıt daha
+- üst kenarın kırık payı: 0,35–0,8 m — Güneydoğu suru, VI T kapısı ile h kulesi arası (bugün); Doğu suru, VI S kapısının kuzeyi (bugün); Güney suru, VI U kapısı ile VI T kapısı arası (bugün) ve 11 kayıt daha
+- yükseklik: 3,6 m (yalnız taban ölçüleri haritadan; yükseklik tahmin) — Giriş yapıları
+- yükseklik: 5,4 m (yalnız taban ölçüleri haritadan) — Tevfikiye köyü
 
 ## 4. Canlılar, bitkiler, tarlalar
 
@@ -296,6 +299,7 @@ Tek tek hepsi hayalidir. Aşağıda, türü için de kanıt bulunamayanlar var; 
 - **Eşek**: Okunan kaynaklarda Troya VI için eşek kemiği anılmıyor. Ama Tunç Çağı kervanları eşekle yürüyordu: kalayı Assur’dan Kültepe’ye eşekler taşıdı. Sahneye oradan girdi.
 - **Köpek**: Okunan kaynaklarda Troya VI için köpek kemiği anılmıyor. Blum, çöpe atılmış kemiklerin tipik işareti olarak köpek dişi izlerini sayar.
 - **Kuş**: Kuşlar bütünüyle hayalidir. Bunun için bir kaynak aranmadı.
+- **Ziyaretçi, Ziyaretçi, Ziyaretçi, Ziyaretçi**: Bu ziyaretçi hayalidir. Gezdiği yol değil: çizgisi haritadan alındı.
 - **Tarla sınırları**: Tarlaların yeri ve sınırı hayalidir. Ürünler değil: Troya VI’dan başlayarak arpa öne çıkıyor, nohut ilk kez bu evrede görülüyor. Nemli yer otları, ırmağa yakın düzlüklerin de ekildiğini gösteriyor.
 - **Karamenderes (Skamandros)** (ÇIKARIM): Irmağın o günkü yatağı bilinmiyor. Çizgi, yükseklik modelinde izlenen yatağı koyun ucuna bağlar.
 - **Dümrek (Simoeis)** (ÇIKARIM): Dümrek çayının Tunç Çağı yatağı bilinmiyor; vadinin ortasından koya bağlandı.
@@ -336,3 +340,8 @@ Bunlar için kaynak var; çelişki, belirsizlik ya da sadelik yüzünden çizilm
 - **Kentin 14 km ötesindeki su kemeri** (Troya IX): Sahnenin dışında kalıyor. Kentin içindeki su boruları da toprağın altında olduğu için görünmüyor. (Dörpfeld 1902, s. 637)
 - **Batı terasının güneyindeki küçük odalı yapı** (Troya IX): Levha VII’de çizili, metinde anlatılmıyor. (Dörpfeld 1902, Levha VII)
 - **MS 500’den sonraki piskoposluk kenti** (Troya IX): İlion’un piskoposları 9. yüzyıla kadar anılıyor, ama kazıda bu dönemden yalnız mezarlar çıktı. (Dörpfeld 1902, s. 593)
+- **Girişteki tahta at** (Troya Bugün): 1975’te yapılmış çağdaş bir sanat yapıtı (İzzet Senemoğlu). Telifli olduğu için modellemedik; yerinde boş alan ve panosu var. (OpenStreetMap, “Troya Atı” panosu)
+- **VI. evrenin kuzeybatı suru ile VI A ve VI B evleri** (Troya Bugün): 1890’larda açıldılar. Haritada ve bakabildiğimiz fotoğraflarda görünmüyorlar; bugünkü durumları okuduğumuz kaynaklarda yazmıyor. (Dörpfeld 1902, Levha V)
+- **Büyük tiyatronun ve kent surunun bugün açıkta duran taşları** (Troya Bugün): Kazıldıkları yazıyor, ama bugün ne kadarının göründüğünü gösteren bir plan ya da fotoğraf bulamadık. Tiyatronun yeri sahnede ağaçlı bir çukur. (Rose 2014, s. 195)
+- **Ören yerini çeviren tel çit** (Troya Bugün): 2007’de konduğu yazıyor; çizgisi haritada yok. (Jablonka – Pernicka 2009, s. 4–5)
+- **Küp bahçesi: girişteki büyük saklama küpleri ve su boruları** (Troya Bugün): Fotoğraflarda görünüyor, haritada yeri işaretli değil. (Ören yeri fotoğrafları, “Troy pithos garden 7671.jpg”)

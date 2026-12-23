@@ -83,9 +83,40 @@ def isci(ad,ek=None):
 def kup_basta(s):s.koni([1.70,1.72,1.80,1.90,1.97,2.01,2.05,2.06],[.05,.075,.13,.14,.09,.055,.075,.070],[.05,.075,.13,.14,.09,.055,.075,.070],5,.0,1).el((0,1.695,-.005),(.075,.020,.075),2,.0,1)
 def cuval(s):s.el((-.17,1.52,-.05),(.15,.13,.26),5,.0,0,don=(.35,'z'))
 def muhafiz(s):s.kap((-.262,.0,.13),(-.262,2.05,.13),.013,.013,5,.0,0).el((-.262,2.02,.13),(.022,.085,.008),5,.0,0).koni([1.60,1.66,1.72,1.76],[.092,.086,.060,.018],[.102,.096,.066,.018],5,.0,1);[s.koni([.62,.80,1.05,1.28,1.36],[.10,.215,.170,.215,.10],[.030]*5,4,.0,0,cz=.235,cx=.14)]
+# --- kazi yillarinin iscisi ve bugunun ziyaretcisi
+def pantolon(s,r=1.0,bol=0.):
+    s.el((0,.945,-.004),(.150*r+bol*.25,.105,.108*r+bol*.2),2,.03,0)
+    for i,x in((6,1),(7,-1)):
+        if bol: s.kap((x*.082,.92,0),(x*.108,.52,.012),.098+bol*.35,.098+bol,2,.05,i).kap((x*.108,.52,.012),(x*.098,.36,-.004),.096+bol,.060,2,.03,i+2).kap((x*.098,.36,-.004),(x*.095,.10,-.016),.048,.040,1,.012,i+2)
+        else: s.kap((x*.086,.92,0),(x*.092,.50,.008),.088*r,.066*r,2,.035,i).kap((x*.092,.50,.005),(x*.094,.085,-.014),.063*r,.054*r,2,.015,i+2)
+        s.kap((x*.094,.050,-.036),(x*.105,.034,.130),.043,.037,4,.012,i+2)
+def tisort(s,cins,uzun=False):
+    om=.186 if cins=='e' else .158
+    s.koni([.90,1.02,1.18,1.30,1.415],[.172,.166,.182,.186,.112] if cins=='e' else [.176,.150,.158,.166,.098],[.128,.120,.126,.126,.080] if cins=='e' else [.132,.114,.126,.136,.072],1,.02,0,.02,7)
+    for i,x in((0,1),(1,-1)):
+        s.kap((x*(om-.012),1.366,-.012),(x*(om+.050),1.115,-.022),.060,.050,1,.03,2+i)
+        if uzun:s.kap((x*(om+.050),1.115,-.022),(x*(om+.057),.905,.040),.048,.040,1,.02,4+i)
+def kasket(s):s.koni([1.622,1.645,1.690,1.712],[.093,.094,.074,.030],[.104,.105,.082,.034],5,.0,1,cz=-.012).el((0,1.636,.112),(.066,.009,.052),5,.0,1,don=(.16,'x'))
+def hasirsapka(s):s.koni([1.628,1.660,1.708,1.724],[.094,.090,.078,.040],[.106,.100,.086,.044],5,.0,1,cz=-.012).el((0,1.634,-.008),(.185,.011,.195),5,.0,1,don=(-.06,'x'))
+def sirtcanta(s):s.el((0,1.215,-.178),(.128,.185,.076),5,.0,0).el((0,1.13,-.235),(.095,.090,.040),5,.0,0);[s.kap((x*.105,1.385,-.085),(x*.112,1.12,.085),.017,.016,5,.0,0) for x in(1,-1)]
+def fes(s):s.koni([1.628,1.650,1.742,1.752],[.092,.090,.070,.060],[.103,.100,.076,.064],5,.0,1,cz=-.012).kap((0,1.752,-.012),(.035,1.70,-.095),.007,.010,3,.0,1)
+def kufe(s):s.koni([1.05,1.12,1.44,1.47],[.125,.150,.190,.184],[.085,.100,.125,.120],4,.0,0,cz=-.215);[s.kap((x*.100,1.390,-.075),(x*.118,1.10,.080),.014,.013,4,.0,0) for x in(1,-1)]
+def gezgin(ad,cins='e',ek=(),uzun=False,etek=False):
+    s=S((-.46,-.02,-.42),(.46,1.82,.42),.0115);govde(s,cins,1)
+    if etek:s.koni([.50,.70,.90,1.00],[.215,.196,.172,.146],[.196,.176,.140,.114],2,.02,20,.05,10);[s.kap((x*.094,.050,-.036),(x*.105,.034,.130),.043,.037,4,.012,i) for i,x in((8,1),(9,-1))]
+    else:pantolon(s,1.0 if cins=='e' else .92)
+    tisort(s,cins,uzun);sac(s,cins)
+    for e in ek:e(s)
+    return s.bitir(ad,(2600,640),insan_kemik(.85 if etek else 1))
+def amele(ad,ek=()):
+    s=S((-.46,-.02,-.46),(.46,1.84,.42),.0115);govde(s,'e',1);pantolon(s,1.0,.055);tisort(s,'e',True);s.koni([.955,1.06],[.180,.176],[.134,.130],2,.004,0);sac(s,'e');s.el((0,1.548,.082),(.046,.013,.022),3,.006,1);fes(s)
+    for e in ek:e(s)
+    return s.bitir(ad,(2600,640),insan_kemik(1))
+YENI={'gezgin':lambda:gezgin('gezgin','e',(kasket,sirtcanta)),'gezgin2':lambda:gezgin('gezgin2','e',(),False),'gezginK':lambda:gezgin('gezginK','k',(hasirsapka,)),'gezginE':lambda:gezgin('gezginE','k',(),False,True),'amele':lambda:amele('amele'),'ameleY':lambda:amele('ameleY',(kufe,))}
 YALNIZ=set(sys.argv[3].split(',')) if len(sys.argv)>3 else None
 B=[]
-if YALNIZ is None:B+=[erkek('erkek'),erkek('genc',.60,False),erkek('ihtiyar',.22),kadin('kadin'),kadin('ortulu',True),kadin('testili',False,kup_basta),isci('isci'),isci('yuklu',cuval),erkek('muhafiz',.58,True,muhafiz)]
+if YALNIZ is not None:B_yeni=[f() for a,f in YENI.items() if a in YALNIZ]
+if YALNIZ is None:B+=[f() for f in YENI.values()]+[erkek('erkek'),erkek('genc',.60,False),erkek('ihtiyar',.22),kadin('kadin'),kadin('ortulu',True),kadin('testili',False,kup_basta),isci('isci'),isci('yuklu',cuval),erkek('muhafiz',.58,True,muhafiz)]
 # dort ayaklilar; kemik 0 govde, 1 bas-boyun, 2..5 bacaklar (sol on, sag on, sol arka, sag arka), +4 alt bacak: 6..9
 # malzeme: 1 post, 2 semer bezi, 3 yele/kuyruk, 4 boynuz/toynak, 5 yuk, 6 goz, 7 acik renk (burun, karin)
 def dort(ad,o,ek=None,h=.013,yun=0,hedef=(3000,560)):
@@ -168,5 +199,5 @@ H=[dort('koyun',dict(L=.80,H=.70,g=(.228,.226),ense=(.800,.480),burun=(.655,.650
  dort('geyik',dict(L=1.10,H=.86,g=(.160,.185),ense=(1.130,.700),burun=(1.000,.905),boy=(.115,.060),kafa=(.064,.034),bac=(.060,.032,.0195),acik=1,ust=.12),geyik,.0105),
  dort('boynuzlu',dict(L=1.16,H=.92,g=(.170,.195),ense=(1.215,.735),burun=(1.080,.950),boy=(.128,.068),kafa=(.069,.037),bac=(.063,.034,.0205),acik=1,ust=.66),boynuzlu,.0110)]
 if YALNIZ is not None:
-    J=json.load(open(f'{C}/canli.json'));B=J['insan'];E={h['ad']:h for h in J['hayvan']};E.update({h['ad']:h for h in H if h});H=[E[a] for a in dict.fromkeys([h['ad'] for h in J['hayvan']]+[h['ad'] for h in H if h])]
+    J=json.load(open(f'{C}/canli.json'));I={h['ad']:h for h in J['insan']};I.update({h['ad']:h for h in B_yeni});B=list(I.values());E={h['ad']:h for h in J['hayvan']};E.update({h['ad']:h for h in H if h});H=[E[a] for a in dict.fromkeys([h['ad'] for h in J['hayvan']]+[h['ad'] for h in H if h])]
 json.dump({'aciklama':'Bu projede uretildi; hayali figurler.','insan':B,'hayvan':H},open(f'{C}/canli.json','w'),indent=1)

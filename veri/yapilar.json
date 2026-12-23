@@ -819,7 +819,11 @@
 1
 ],
 "son_tur": "yeniden_kurulus",
-"ayakta": -2499.75
+"ayakta": -2499.75,
+"kazi": {
+"bugun": false,
+"devir": 1871
+}
 },
 {
 "id": "I.sur.kuzey.m",
@@ -2080,7 +2084,11 @@
 "taban": 25.25,
 "malzeme": "moloz tas, kerpic, duz toprak dam",
 "son_tur": "yeniden_kurulus",
-"ayakta": -2499.75
+"ayakta": -2499.75,
+"kazi": {
+"bugun": false,
+"devir": 1871
+}
 },
 {
 "id": "I.kapi.dogu",
@@ -4028,7 +4036,8 @@
 "konum_pm": 0.6,
 "kazi": {
 "yil": 1872,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "son_tur": "yeniden_kurulus",
 "ayakta": -2607.75
@@ -15686,7 +15695,11 @@
 1
 ],
 "son_tur": "yeniden_kurulus",
-"ayakta": -2390.75
+"ayakta": -2390.75,
+"kazi": {
+"bugun": false,
+"devir": 1871
+}
 },
 {
 "id": "II.b.burc.orta",
@@ -16891,7 +16904,11 @@
 ],
 "k": 1.3
 }
-]
+],
+"kazi": {
+"bugun": false,
+"devir": 1871
+}
 },
 {
 "id": "II.sur.dogu",
@@ -17985,7 +18002,11 @@
 "ucsuz": [
 0,
 1
-]
+],
+"kazi": {
+"bugun": false,
+"devir": 1871
+}
 },
 {
 "id": "II.a.kapi.FN",
@@ -19437,7 +19458,11 @@
 10703.98
 ]
 }
-]
+],
+"kazi": {
+"bugun": false,
+"devir": 1871
+}
 },
 {
 "id": "II.kapi.FJ",
@@ -19633,7 +19658,11 @@
 }
 },
 "malzeme": "kirectasi plaka doseme",
-"konum_pm": 0.7
+"konum_pm": 0.7,
+"kazi": {
+"bugun": false,
+"devir": 1871
+}
 },
 {
 "id": "II.a.16",
@@ -34772,7 +34801,8 @@
 "ustmalz": "kerpic",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "doku": {
 "alt": "kirectasi",
@@ -35027,7 +35057,8 @@
 "ustmalz": "tas",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "doku": {
 "alt": "kirectasi",
@@ -35228,7 +35259,8 @@
 "ustmalz": "tas",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "doku": {
 "alt": "kirectasi",
@@ -35431,7 +35463,8 @@
 "ustmalz": "tas",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "doku": {
 "alt": "kirectasi",
@@ -35646,7 +35679,8 @@
 "ustmalz": "tas",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "doku": {
 "alt": "kirectasi",
@@ -35846,7 +35880,7 @@
 "ustmalz": "kerpic",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false
 },
 "doku": {
 "alt": "kirectasi",
@@ -36300,7 +36334,8 @@
 },
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "ayakta": -250
 },
@@ -36510,7 +36545,8 @@
 },
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "ayakta": -250
 },
@@ -36532,7 +36568,8 @@
 "malzeme": "kirectasi",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "ad": {
 "tr": "Güney kapısının dikili taşı (doğudaki)",
@@ -36638,7 +36675,8 @@
 "malzeme": "kirectasi",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "ad": {
 "tr": "Güney kapısının dikili taşı (batıdaki)",
@@ -36926,7 +36964,8 @@
 },
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "ayakta": -250,
 "kirik": 22.0
@@ -37018,7 +37057,8 @@
 "malzeme": "tas orgu, kaya",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 }
 },
 {
@@ -37128,7 +37168,8 @@
 "malzeme": "kirectasi soveler, ahsap kanat",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 }
 },
 {
@@ -37252,7 +37293,8 @@
 "malzeme": "kirectasi soveler, ahsap kanat",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 }
 },
 {
@@ -37371,7 +37413,8 @@
 "malzeme": "kirectasi soveler, ahsap kanat",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "profil": {
 "w": 4.0,
@@ -37750,7 +37793,8 @@
 "malzeme": "kirectasi duvar, kerpic ust duvar, duz toprak dam",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "ocak": {
 "c": [
@@ -37918,7 +37962,8 @@
 "malzeme": "kirectasi duvar, kerpic ust duvar, duz toprak dam",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 }
 },
 {
@@ -38134,7 +38179,8 @@
 "malzeme": "kirectasi duvar, kerpic ust duvar, duz toprak dam",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "istinat": {
 "n": [
@@ -38332,7 +38378,8 @@
 "malzeme": "kirectasi duvar, kerpic ust duvar, duz toprak dam",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "kolon": [
 [
@@ -38537,7 +38584,8 @@
 "malzeme": "kirectasi duvar, kerpic ust duvar, duz toprak dam",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "kolon": [
 [
@@ -38771,7 +38819,8 @@
 "malzeme": "kirectasi duvar, kerpic ust duvar, duz toprak dam",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "istinat": {
 "n": [
@@ -38979,7 +39028,8 @@
 "malzeme": "kirectasi duvar, kerpic ust duvar, duz toprak dam",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "kolon": [
 [
@@ -39311,7 +39361,8 @@
 "malzeme": "kirectasi duvar, kerpic ust duvar, duz toprak dam",
 "kazi": {
 "yil": 1936,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "kolon": [
 [
@@ -42743,7 +42794,8 @@
 "malzeme": "kirectasi",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "profil": {
 "w": 4.2,
@@ -65124,7 +65176,8 @@
 "malzeme": "kirectasi",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 }
 },
 {
@@ -65206,64 +65259,6 @@
 "yil": 1894,
 "bugun": false
 }
-},
-{
-"id": "B.cati",
-"evre": "Bugün",
-"tur": "cati_modern",
-"ad": {
-"tr": "Koruma çatısı",
-"en": "Protective roof"
-},
-"zaman": {
-"yapim": [
-2002,
-2003
-],
-"son": [
-9999,
-9999
-]
-},
-"parca": {
-"govde": {
-"g": "KANITLI",
-"k": "jablonka2014a",
-"y": "s. 178",
-"tr": "2002–2003'te kerpiç duvarın tek korunmuş parçası üstüne yapılan koruma çatısı.",
-"en": "Roof built in 2002–2003 over the only surviving stretch of mudbrick wall."
-}
-},
-"cati": [
-[
-9320,
-10690
-],
-[
-9336,
-10704
-],
-[
-9347,
-10692
-],
-[
-9331,
-10677
-]
-],
-"olcu": {
-"yukseklik": {
-"d": 5.5,
-"b": "m",
-"k": "jablonka2014a",
-"y": "s. 178",
-"g": "HAYALİ"
-}
-},
-"taban": 31.0,
-"malzeme": "celik, branda",
-"konum_pm": 6
 },
 {
 "id": "VIIb.dogu",
@@ -74694,7 +74689,7 @@
 "malzeme": "dik konmus tas temel, moloz tas duvar, duz toprak dam",
 "kazi": {
 "yil": 2007,
-"bugun": true
+"bugun": false
 },
 "sur": [
 [
@@ -129569,7 +129564,7 @@
 "malzeme": "mermer, kirectasi, kiremit",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false
 },
 "son_tur": "savas"
 },
@@ -129776,7 +129771,7 @@
 "malzeme": "kirectasi, mermer, kiremit",
 "kazi": {
 "yil": 1893,
-"bugun": true
+"bugun": false
 },
 "son_tur": "savas"
 },
@@ -129947,7 +129942,8 @@
 "malzeme": "mermer; temel kirectasi",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 },
 "son_tur": "savas"
 },
@@ -130040,7 +130036,7 @@
 "malzeme": "kirectasi, mermer",
 "kazi": {
 "yil": 1893,
-"bugun": true
+"bugun": false
 }
 },
 {
@@ -131471,7 +131467,7 @@
 "malzeme": "yumusak kirectasi, disi sert tas",
 "kazi": {
 "yil": 1893,
-"bugun": true
+"bugun": false
 }
 },
 {
@@ -137704,7 +137700,7 @@
 "malzeme": "sert kirectasi",
 "kazi": {
 "yil": 1882,
-"bugun": true
+"bugun": false
 }
 },
 {
@@ -137879,7 +137875,7 @@
 "malzeme": "kirectasi, mermer, kiremit",
 "kazi": {
 "yil": 1893,
-"bugun": true
+"bugun": false
 },
 "son_tur": "savas"
 },
@@ -138003,7 +137999,7 @@
 "malzeme": "kirectasi, siva, kiremit",
 "kazi": {
 "yil": 1992,
-"bugun": true
+"bugun": false
 },
 "son_tur": "savas"
 },
@@ -138120,7 +138116,7 @@
 "malzeme": "kirectasi, siva, kiremit",
 "kazi": {
 "yil": 1992,
-"bugun": true
+"bugun": false
 },
 "son_tur": "savas"
 },
@@ -138441,7 +138437,7 @@
 "malzeme": "kirectasi",
 "kazi": {
 "yil": 1992,
-"bugun": true
+"bugun": false
 },
 "son_tur": "savas",
 "baslik": 0
@@ -138508,7 +138504,7 @@
 "malzeme": "kirectasi",
 "kazi": {
 "yil": 1992,
-"bugun": true
+"bugun": false
 },
 "son_tur": "savas"
 },
@@ -138589,7 +138585,7 @@
 "malzeme": "kirectasi",
 "kazi": {
 "yil": 1992,
-"bugun": true
+"bugun": false
 },
 "son_tur": "savas"
 },
@@ -138655,7 +138651,7 @@
 "malzeme": "kirectasi",
 "kazi": {
 "yil": 1992,
-"bugun": true
+"bugun": false
 },
 "son_tur": "savas"
 },
@@ -138726,7 +138722,7 @@
 "malzeme": "kirectasi",
 "kazi": {
 "yil": 1992,
-"bugun": true
+"bugun": false
 },
 "son_tur": "savas"
 },
@@ -138792,7 +138788,7 @@
 "malzeme": "kirectasi",
 "kazi": {
 "yil": 1992,
-"bugun": true
+"bugun": false
 },
 "son_tur": "savas"
 },
@@ -138885,7 +138881,7 @@
 "malzeme": "mermer",
 "kazi": {
 "yil": 1935,
-"bugun": true
+"bugun": false
 },
 "son_tur": "savas",
 "kucuk": 1
@@ -138940,7 +138936,7 @@
 "malzeme": "kirectasi",
 "kazi": {
 "yil": 1935,
-"bugun": true
+"bugun": false
 },
 "son_tur": "savas"
 },
@@ -142449,7 +142445,7 @@ null
 "malzeme": "moloz tas",
 "kazi": {
 "yil": 1893,
-"bugun": true
+"bugun": false
 }
 },
 {
@@ -142532,7 +142528,7 @@ null
 "malzeme": "moloz tas",
 "kazi": {
 "yil": 1893,
-"bugun": true
+"bugun": false
 }
 },
 {
@@ -159837,7 +159833,7 @@ null
 "malzeme": "mermer, kirectasi, kiremit",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false
 },
 "yok": [
 "temel"
@@ -160033,7 +160029,7 @@ null
 "malzeme": "kirectasi, mermer, kiremit",
 "kazi": {
 "yil": 1893,
-"bugun": true
+"bugun": false
 },
 "yok": [
 "temel"
@@ -160193,7 +160189,7 @@ null
 "malzeme": "mermer; temel kirectasi",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false
 },
 "yok": [
 "temel"
@@ -160400,7 +160396,7 @@ null
 "malzeme": "kirectasi, mermer, kiremit",
 "kazi": {
 "yil": 1893,
-"bugun": true
+"bugun": false
 },
 "yok": [
 "temel",
@@ -161096,7 +161092,8 @@ null
 "malzeme": "kirectasi, kirec harci, kiremit",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false,
+"devir": 1871
 }
 },
 {
@@ -161229,7 +161226,7 @@ null
 "malzeme": "yumusak kirectasi, siva, kiremit",
 "kazi": {
 "yil": 1894,
-"bugun": true
+"bugun": false
 }
 },
 {
@@ -161627,7 +161624,7 @@ null
 "malzeme": "kirectasi, kiremit",
 "kazi": {
 "yil": 1893,
-"bugun": true
+"bugun": false
 }
 },
 {
@@ -162012,7 +162009,8 @@ null
 "konum_pm": 1.5,
 "kazi": {
 "yil": 1937,
-"bugun": true
+"bugun": false,
+"devir": 1932
 }
 },
 {
@@ -163081,7 +163079,7 @@ null
 "malzeme": "kirectasi, siva, kiremit",
 "kazi": {
 "yil": 1992,
-"bugun": true
+"bugun": false
 },
 "yok": [
 "temel"
@@ -163193,7 +163191,7 @@ null
 "malzeme": "kirectasi, siva, kiremit",
 "kazi": {
 "yil": 1992,
-"bugun": true
+"bugun": false
 },
 "yok": [
 "temel"
@@ -164021,6 +164019,5504 @@ null
 }
 ]
 }
+},
+{
+"id": "B.kazi.ilk",
+"ad": {
+"tr": "İlk kazı: kuzeybatı köşesi",
+"en": "The first dig: north-west corner"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1869.4,
+1870
+]
+},
+"alan": [
+[
+9193,
+10722
+],
+[
+9201,
+10732
+],
+[
+9216,
+10741
+],
+[
+9231,
+10744
+],
+[
+9234,
+10735
+],
+[
+9222,
+10727
+],
+[
+9209,
+10717
+],
+[
+9199,
+10712
+]
+],
+"kim": "Schliemann",
+"yillar": [
+1870,
+1871
+],
+"kat": [
+"B73",
+"B94",
+"bugun"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "Schliemann’ın ilk kazması Nisan 1870’te buraya indi. Toprağın sahibi iki Kumkaleliyle çekişince durdu; Ekim 1871’de izinle geri döndü.",
+"en": "Schliemann’s first spade went in here in April 1870. He stopped after a quarrel with the two men of Kumkale who owned the land, and came back with permission in October 1871.",
+"k": "dorpfeld1902",
+"y": "s. 2"
+}
+}
+},
+{
+"id": "B.kazi.yarma",
+"ad": {
+"tr": "Schliemann’ın büyük yarması",
+"en": "Schliemann’s great trench"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1871.4,
+1872
+]
+},
+"alan": [
+[
+9250,
+10764
+],
+[
+9251.5,
+10750
+],
+[
+9254,
+10738
+],
+[
+9256,
+10726
+],
+[
+9257.5,
+10717
+],
+[
+9261,
+10706
+],
+[
+9264.5,
+10690
+],
+[
+9281.5,
+10690
+],
+[
+9281,
+10706
+],
+[
+9280,
+10716
+],
+[
+9278.5,
+10726
+],
+[
+9277.5,
+10734
+],
+[
+9277,
+10747
+],
+[
+9283,
+10758
+],
+[
+9288,
+10766
+]
+],
+"kim": "Schliemann",
+"yillar": [
+1872,
+1873
+],
+"kat": [
+"B73",
+"B94",
+"bugun"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "Tepeyi kuzeyden güneye bıçak gibi kesen yarma. Schliemann Homeros’un kentini en dipte sanıyordu; yoluna çıkan duvarları ölçülmeden söktürdü. İlk tasarısı uygulansaydı tepenin neredeyse dörtte biri yok olacaktı.",
+"en": "The cut that slices the mound from north to south. Schliemann thought Homer’s city lay at the very bottom and had the walls in his way torn out unmeasured. His first plan, had he carried it out, would have destroyed almost a quarter of the hill.",
+"k": "dorpfeld1902",
+"y": "s. 2–6, Fig. 1–2, 7"
+}
+}
+},
+{
+"id": "B.kazi.sahanlik",
+"ad": {
+"tr": "Kuzey sahanlığı",
+"en": "The northern platform"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1871.4,
+1872
+]
+},
+"alan": [
+[
+9249,
+10756
+],
+[
+9312,
+10757
+],
+[
+9314,
+10772
+],
+[
+9312,
+10790
+],
+[
+9300,
+10797
+],
+[
+9258,
+10797
+],
+[
+9248,
+10788
+]
+],
+"kim": "Schliemann",
+"yillar": [
+1872,
+1872
+],
+"kat": [
+"B73",
+"B94",
+"bugun"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "Nisan 1872’de kuzey yamacında açılan geniş basamak. İşçiler tepeye buradan girdi, toprağı da buradan aşağı döktü.",
+"en": "The broad terrace cut into the northern slope in April 1872. The workmen drove into the hill from here and tipped the earth down from here.",
+"k": "dorpfeld1902",
+"y": "s. 2–5, Fig. 2"
+}
+}
+},
+{
+"id": "B.kazi.tapinak",
+"ad": {
+"tr": "Athena Tapınağı’nın altındaki yarma",
+"en": "The cut beneath the Temple of Athena"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1871.4,
+1872
+]
+},
+"alan": [
+[
+9312,
+10744
+],
+[
+9318,
+10738
+],
+[
+9338,
+10736
+],
+[
+9345,
+10742
+],
+[
+9345,
+10760
+],
+[
+9340,
+10784
+],
+[
+9316,
+10786
+],
+[
+9312,
+10772
+]
+],
+"kim": "Schliemann",
+"yillar": [
+1872,
+1872
+],
+"kat": [
+"B73",
+"B94",
+"bugun"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "Haziran 1872’de tam tapınağın altında açılan 30 metre genişliğindeki ikinci yarma. Güneş tanrısı Helios’lu kabartma burada çıktı. Tapınağın o gün hâlâ duran kesme taş temelleri daha derine inmek için söküldü.",
+"en": "A second cut, 30 metres wide, opened in June 1872 right beneath the temple. The relief of the sun god Helios came from here. The ashlar foundations of the temple, still standing then, were pulled out to go deeper.",
+"k": "dorpfeld1902",
+"y": "s. 6"
+}
+}
+},
+{
+"id": "B.kazi.guneyyarma",
+"ad": {
+"tr": "Güney yarması",
+"en": "The southern trench"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1871.4,
+1872
+]
+},
+"alan": [
+[
+9264.5,
+10690
+],
+[
+9280,
+10690
+],
+[
+9284,
+10670
+],
+[
+9281,
+10650
+],
+[
+9278,
+10634
+],
+[
+9268,
+10632
+],
+[
+9265,
+10650
+],
+[
+9266,
+10668
+]
+],
+"kim": "Schliemann",
+"yillar": [
+1872,
+1872
+],
+"kat": [
+"B73",
+"B94",
+"bugun"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "Büyük yarmayla buluşsun diye güneyden açılan hendek. VI M evinin güzel köşesi burada göründü; Schliemann korunsun istedi, ama o yokken Çıplak köylüleri taşlarını söküp evlerine götürdü.",
+"en": "The trench dug from the south to meet the great one. The fine corner of House VI M came to light here; Schliemann wanted it kept, but while he was away the villagers of Çıplak pulled it down and built their houses with it.",
+"k": "dorpfeld1902",
+"y": "s. 4–5, Fig. 2"
+}
+}
+},
+{
+"id": "B.kazi.fm",
+"ad": {
+"tr": "“Priamos’un evi” ve hazine",
+"en": "“Priam’s house” and the treasure"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1872.4,
+1873
+]
+},
+"alan": [
+[
+9224,
+10694
+],
+[
+9232,
+10704
+],
+[
+9244,
+10709
+],
+[
+9262,
+10701
+],
+[
+9270,
+10692
+],
+[
+9268,
+10676
+],
+[
+9258,
+10668
+],
+[
+9246,
+10668
+],
+[
+9234,
+10676
+]
+],
+"kim": "Schliemann",
+"yillar": [
+1873,
+1873
+],
+"kat": [
+"B73",
+"B94",
+"bugun"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "Haziran 1873’e kadar açılan alan: Troya II’nin güneybatı kapısı ve hazinenin bulunduğu yer. Schliemann kapıya Skaia Kapısı, üstündeki küçük evlere Priamos’un sarayı dedi. Hazine aslında kerpiç surun içine örülmüştü ve Homeros’un anlattığı savaştan bin yıldan çok daha eskiydi.",
+"en": "The area opened up to June 1873: the south-west gate of Troy II and the place where the treasure lay. Schliemann called the gate the Scaean Gate and the small houses over it Priam’s palace. The treasure had in fact been built into the mudbrick wall, and it was more than a thousand years older than the war Homer sang of.",
+"k": "dorpfeld1902",
+"y": "s. 7–8, Fig. 3"
+}
+}
+},
+{
+"id": "B.kazi.kule",
+"ad": {
+"tr": "“Büyük kule” ve FN kapısı",
+"en": "The “Great Tower” and Gate FN"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1871.4,
+1872
+]
+},
+"alan": [
+[
+9266,
+10693
+],
+[
+9306,
+10693
+],
+[
+9319,
+10690
+],
+[
+9318,
+10676
+],
+[
+9305,
+10672
+],
+[
+9306,
+10658
+],
+[
+9291,
+10656
+],
+[
+9289,
+10672
+],
+[
+9268,
+10679
+]
+],
+"kim": "Schliemann",
+"yillar": [
+1872,
+1873
+],
+"kat": [
+"B73",
+"B94",
+"bugun"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "Schliemann yan yana iki Troya II surunu 12 metre kalınlığında tek bir duvar sandı ve Homeros’un büyük kulesini bulduğunu yazdı.",
+"en": "Schliemann took two walls of Troy II, side by side, for a single wall 12 metres thick, and wrote that he had found Homer’s great tower.",
+"k": "dorpfeld1902",
+"y": "s. 6–8"
+}
+}
+},
+{
+"id": "B.kazi.dogu73",
+"ad": {
+"tr": "Doğuya uzanan uzun hendek",
+"en": "The long trench to the east"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1872.4,
+1873
+]
+},
+"alan": [
+[
+9305,
+10689
+],
+[
+9345,
+10669
+],
+[
+9387,
+10646
+],
+[
+9384,
+10640
+],
+[
+9342,
+10662
+],
+[
+9304,
+10682
+]
+],
+"kim": "Schliemann",
+"yillar": [
+1873,
+1873
+],
+"kat": [
+"B73"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "Tepenin güneydoğu köşesine kadar giden hendek. Troya VI’nın surunu burada bulmaması için bir neden yoktu; ama yeterince derine inmediği için üstünden geçti.",
+"en": "The trench that ran to the south-east corner of the hill. There was no reason why it should miss the wall of Troy VI, but it did not go deep enough and passed over it.",
+"k": "dorpfeld1902",
+"y": "s. 8"
+}
+}
+},
+{
+"id": "B.kazi.ic",
+"ad": {
+"tr": "Kale içinin Troya II’ye kadar açılması",
+"en": "Clearing the citadel down to Troy II"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1877.4,
+1878
+]
+},
+"alan": [
+[
+9250,
+10757
+],
+[
+9234,
+10731
+],
+[
+9236,
+10723
+],
+[
+9240,
+10711
+],
+[
+9239,
+10704
+],
+[
+9250,
+10694
+],
+[
+9262,
+10684
+],
+[
+9288,
+10674
+],
+[
+9292,
+10664
+],
+[
+9308,
+10668
+],
+[
+9326,
+10678
+],
+[
+9337,
+10683
+],
+[
+9343.5,
+10694
+],
+[
+9341,
+10702
+],
+[
+9331,
+10706
+],
+[
+9326,
+10716
+],
+[
+9326,
+10736
+],
+[
+9318,
+10758
+],
+[
+9300,
+10758
+],
+[
+9285,
+10754
+],
+[
+9268,
+10760
+]
+],
+"kim": "Schliemann, Dörpfeld",
+"yillar": [
+1878,
+1890
+],
+"kat": [
+"B94",
+"bugun"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "1878’den 1890’a kadar süren kazılarda tepenin içi Troya II’nin tabanına kadar indirildi; III., IV. ve V. kentlerin büyük bölümü bu yüzden yok. Schliemann katmanlar sonradan da görülebilsin diye birkaç toprak kütlesini kazmadan bıraktı.",
+"en": "In the campaigns of 1878 to 1890 the inside of the mound was taken down to the floor of Troy II, which is why most of the third, fourth and fifth cities are gone. Schliemann left a few blocks of earth standing so that the layers could still be seen.",
+"k": "dorpfeld1902",
+"y": "s. 10–16, 25; Levha IV, VIII"
+}
+}
+},
+{
+"id": "B.kazi.dogu",
+"ad": {
+"tr": "Troya VI’nın doğu evleri",
+"en": "The eastern houses of Troy VI"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1892.4,
+1893
+]
+},
+"alan": [
+[
+9355,
+10733
+],
+[
+9375,
+10738
+],
+[
+9386,
+10728
+],
+[
+9390,
+10712
+],
+[
+9393,
+10698
+],
+[
+9391,
+10688
+],
+[
+9386,
+10694
+],
+[
+9382,
+10680
+],
+[
+9377,
+10667
+],
+[
+9370,
+10654
+],
+[
+9361,
+10641
+],
+[
+9352,
+10634
+],
+[
+9340,
+10632
+],
+[
+9340,
+10650
+],
+[
+9345,
+10664
+],
+[
+9343.5,
+10684
+],
+[
+9345,
+10694
+],
+[
+9343,
+10704
+],
+[
+9345,
+10715
+]
+],
+"kim": "Dörpfeld",
+"yillar": [
+1893,
+1894
+],
+"kat": [
+"B94",
+"bugun"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "Schliemann’ın ölümünden sonra Dörpfeld kazıyı tepenin kenarına taşıdı ve Homeros’un çağına denk gelen kaleyi, Troya VI’yı buldu.",
+"en": "After Schliemann’s death Dörpfeld moved the dig to the edge of the hill and found the citadel that matches Homer’s age: Troy VI.",
+"k": "dorpfeld1902",
+"y": "s. 17–23; Levha V, VIII"
+}
+}
+},
+{
+"id": "B.kazi.dogudis",
+"ad": {
+"tr": "Doğu surunun dış yüzü",
+"en": "The outer face of the east wall"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1892.4,
+1893
+]
+},
+"alan": [
+[
+9383.7,
+10727.5
+],
+[
+9394,
+10728
+],
+[
+9397,
+10716
+],
+[
+9400,
+10700
+],
+[
+9398,
+10688
+],
+[
+9393,
+10672
+],
+[
+9389,
+10660
+],
+[
+9384,
+10650
+],
+[
+9374,
+10646
+],
+[
+9368,
+10646.6
+],
+[
+9364.6,
+10648.4
+],
+[
+9369.4,
+10657.4
+],
+[
+9373.8,
+10667.6
+],
+[
+9376.3,
+10673.0
+],
+[
+9378.9,
+10680.7
+],
+[
+9381.4,
+10689.5
+],
+[
+9383.6,
+10697.8
+],
+[
+9385.6,
+10701.8
+],
+[
+9388.9,
+10702.7
+],
+[
+9387.2,
+10707.1
+],
+[
+9385.5,
+10713.5
+],
+[
+9384.0,
+10723
+]
+],
+"kim": "Dörpfeld, Blegen",
+"yillar": [
+1893,
+1937
+],
+"kat": [
+"B94",
+"bugun"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "Doğu surunun önündeki dolgu bu kazılarda boşaltıldı.",
+"en": "The fill in front of the east wall was cleared in these campaigns.",
+"k": "dorpfeld1902",
+"y": "Levha V; Beilage 16"
+}
+}
+},
+{
+"id": "B.kazi.kdkule",
+"ad": {
+"tr": "Kuzeydoğu burcunun açılması",
+"en": "Clearing the north-east bastion"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1892.4,
+1893
+]
+},
+"alan": [
+[
+9374,
+10740
+],
+[
+9378,
+10752
+],
+[
+9390,
+10756
+],
+[
+9402,
+10746
+],
+[
+9404,
+10728
+],
+[
+9394,
+10726
+],
+[
+9388,
+10726
+],
+[
+9378,
+10728
+]
+],
+"kim": "Dörpfeld, Korfmann",
+"yillar": [
+1893,
+1995
+],
+"kat": [
+"B94",
+"bugun"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "Burcun önü ve içindeki kuyu bu kazılarda ortaya çıktı.",
+"en": "The front of the bastion and the well inside it came to light in these campaigns.",
+"k": "dorpfeld1902",
+"y": "s. 144–150"
+}
+}
+},
+{
+"id": "B.kazi.guney",
+"ad": {
+"tr": "Güney suru, güney kapısı ve Direkli Ev",
+"en": "The south wall, the South Gate and the Pillar House"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1892.4,
+1893
+]
+},
+"alan": [
+[
+9284,
+10661
+],
+[
+9334,
+10661
+],
+[
+9342,
+10633
+],
+[
+9344,
+10616
+],
+[
+9330,
+10608
+],
+[
+9314,
+10612
+],
+[
+9316,
+10622
+],
+[
+9300,
+10625
+],
+[
+9288,
+10628
+],
+[
+9285,
+10640
+]
+],
+"kim": "Dörpfeld, Blegen",
+"yillar": [
+1893,
+1938
+],
+"kat": [
+"bugun"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "Direkli Ev’i 1932–1938 arasında Carl Blegen’in Cincinnati ekibi buldu; güney kapısını da onlar temizledi.",
+"en": "Carl Blegen’s team from Cincinnati found the Pillar House between 1932 and 1938, and cleared the South Gate.",
+"k": "thumm2014",
+"y": "s. 128, Abb. 17, 20"
+}
+}
+},
+{
+"id": "B.kazi.bati",
+"ad": {
+"tr": "Batı suru, VI A, VI B ve VI M",
+"en": "The west wall, VI A, VI B and VI M"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1889.4,
+1890
+]
+},
+"alan": [
+[
+9196,
+10706
+],
+[
+9204,
+10716
+],
+[
+9222,
+10712
+],
+[
+9236,
+10700
+],
+[
+9244,
+10690
+],
+[
+9240,
+10676
+],
+[
+9262,
+10672
+],
+[
+9266,
+10664
+],
+[
+9264,
+10650
+],
+[
+9246,
+10650
+],
+[
+9230,
+10657
+],
+[
+9216,
+10660
+],
+[
+9196,
+10650
+],
+[
+9182,
+10654
+],
+[
+9180,
+10676
+],
+[
+9190,
+10690
+]
+],
+"kim": "Dörpfeld, Korfmann",
+"yillar": [
+1890,
+2001
+],
+"kat": [
+"B94",
+"bugun"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "1890’da kapının önünde üst üste yedi yapı katı sayıldı. VI A ile VI B’nin yanındaki Miken çömlekleri, Troya II’nin Homeros’un kenti olamayacağını gösterdi.",
+"en": "In 1890 seven building levels were counted in front of the gate. Mycenaean pottery beside VI A and VI B showed that Troy II could not be Homer’s city.",
+"k": "dorpfeld1902",
+"y": "s. 16–17; Levha V, VIII"
+}
+}
+},
+{
+"id": "B.kazi.kutsal",
+"ad": {
+"tr": "Batı kutsal alanı",
+"en": "The western sanctuary"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1931.4,
+1932
+]
+},
+"alan": [
+[
+9134,
+10656
+],
+[
+9140,
+10676
+],
+[
+9166,
+10682
+],
+[
+9190,
+10690
+],
+[
+9204,
+10680
+],
+[
+9212,
+10664
+],
+[
+9230,
+10654
+],
+[
+9226,
+10642
+],
+[
+9208,
+10630
+],
+[
+9196,
+10632
+],
+[
+9176,
+10642
+],
+[
+9158,
+10634
+],
+[
+9140,
+10640
+]
+],
+"kim": "Blegen, Rose",
+"yillar": [
+1932,
+2005
+],
+"kat": [
+"bugun"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "Kutsal alan, eski kazılardan kalan toprak yığınları kaldırılınca Blegen’in ekibine göründü. 1988’den sonra Brian Rose’un ekibi yeniden inceledi.",
+"en": "The sanctuary showed itself to Blegen’s team once the spoil of the earlier digs had been cleared away. After 1988 Brian Rose’s team studied it again.",
+"k": "thumm2014",
+"y": "s. 129; Rose 2014, s. 195"
+}
+}
+},
+{
+"id": "B.kazi.odeion",
+"ad": {
+"tr": "Odeionun açılması",
+"en": "Clearing the odeion"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1931.4,
+1932
+]
+},
+"alan": [
+[
+9281,
+10626
+],
+[
+9290,
+10631
+],
+[
+9305,
+10631
+],
+[
+9314,
+10625
+],
+[
+9316,
+10612
+],
+[
+9314,
+10594
+],
+[
+9282,
+10594
+],
+[
+9280,
+10612
+]
+],
+"kim": "Blegen",
+"yillar": [
+1932,
+1938
+],
+"kat": [
+"bugun"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "Schliemann 1873’te arka duvarına rastlamış, onu Lysimakhos’un surundan bir parça sanmıştı. Dörpfeld tanıdı ama kazmadı; Blegen’in ekibi açtı.",
+"en": "Schliemann had struck its back wall in 1873 and took it for a piece of the wall of Lysimachus. Dörpfeld recognised it but did not dig it; Blegen’s team cleared it.",
+"k": "thumm2014",
+"y": "s. 129; Dörpfeld 1902, s. 9, 234"
+}
+}
+},
+{
+"id": "B.kazi.meclis",
+"ad": {
+"tr": "Meclis binasının açılması",
+"en": "Clearing the council house"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1892.4,
+1893
+]
+},
+"alan": [
+[
+9336,
+10652
+],
+[
+9345,
+10655
+],
+[
+9374,
+10648
+],
+[
+9379,
+10640
+],
+[
+9372,
+10616
+],
+[
+9360,
+10618
+],
+[
+9338,
+10626
+],
+[
+9334,
+10640
+]
+],
+"kim": "Dörpfeld, Rose",
+"yillar": [
+1893,
+1991
+],
+"kat": [
+"bugun"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "Dörpfeld’in ortaya çıkardığı salon 1991’de yeniden kazıldı.",
+"en": "The hall that Dörpfeld uncovered was dug again from 1991.",
+"k": "dorpfeld1902",
+"y": "s. 230–234; Rose 2014, s. 195"
+}
+}
+},
+{
+"id": "B.kazi.hamam",
+"ad": {
+"tr": "Roma hamamının açılması",
+"en": "Clearing the Roman bath"
+},
+"tur": "kazi_alani",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1931.4,
+1932
+]
+},
+"alan": [
+[
+9256,
+10597
+],
+[
+9288,
+10597
+],
+[
+9289,
+10564
+],
+[
+9257,
+10564
+]
+],
+"kim": "Blegen",
+"yillar": [
+1932,
+1934
+],
+"kat": [
+"bugun"
+],
+"malzeme": [],
+"olcu": {},
+"parca": {
+"alan": {
+"g": "KANITLI",
+"tr": "Hamam, agoranın güneyinde Blegen’in ekibinin bulduğu yapılardan biri.",
+"en": "The bath is one of the buildings Blegen’s team found south of the agora.",
+"k": "thumm2014",
+"y": "s. 129"
+}
+}
+},
+{
+"id": "B.k.VI.sur.dogu",
+"ad": {
+"tr": "Doğu suru, h kulesi ile VI S kapısı arası (bugün)",
+"en": "East wall between tower VI h and gate VI S (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.55,
+"b": "m",
+"k": "commons",
+"y": "“Troy east wall general view 7683.jpg”",
+"g": "HAYALİ",
+"n": "üst kenarın kırık payı"
+}
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"tr": "Doğu surunun bugün ayakta duran bölümü. Alttaki eğimli kireçtaşı duvarın üstünde, sonradan eklenmiş dik duvarın iki metre kadarı hâlâ yerinde. Düşey dişler taşa oyulmuş; ne işe yaradıkları tartışılıyor.",
+"en": "The stretch of the east wall that still stands. On top of the sloping limestone base about two metres of the later upright wall are still in place. The vertical offsets were cut into the stone; what they were for is debated.",
+"k": "dorpfeld1902",
+"y": "s. 116–121; Levha V"
+},
+"ust_alt": {
+"g": "KANITLI",
+"tr": "Doğu surunun bugün ayakta duran bölümü. Alttaki eğimli kireçtaşı duvarın üstünde, sonradan eklenmiş dik duvarın iki metre kadarı hâlâ yerinde. Düşey dişler taşa oyulmuş; ne işe yaradıkları tartışılıyor.",
+"en": "The stretch of the east wall that still stands. On top of the sloping limestone base about two metres of the later upright wall are still in place. The vertical offsets were cut into the stone; what they were for is debated.",
+"k": "dorpfeld1902",
+"y": "s. 116–118"
+}
+},
+"ana": "VI.sur.dogu",
+"c": [
+9381.55,
+10680.78
+],
+"malzeme": "kirectasi",
+"taban": [
+28.3,
+28.4,
+28.55,
+28.83,
+29.3
+]
+},
+{
+"id": "B.k.VI.sur.guneydogu",
+"ad": {
+"tr": "Güneydoğu suru, VI T kapısı ile h kulesi arası (bugün)",
+"en": "South-east wall between gate VI T and tower VI h (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.6,
+"b": "m",
+"k": "commons",
+"y": "“Troy east wall general view 7683.jpg”",
+"g": "HAYALİ"
+}
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"tr": "Güneydoğu surundan açıkta kalan kısa parça. Devamı meclis binasının altında.",
+"en": "The short exposed piece of the south-east wall. The rest runs under the council house.",
+"k": "dorpfeld1902",
+"y": "s. 116–121; Levha V"
+},
+"ust_alt": {
+"g": "KANITLI",
+"tr": "Güneydoğu surundan açıkta kalan kısa parça. Devamı meclis binasının altında.",
+"en": "The short exposed piece of the south-east wall. The rest runs under the council house.",
+"k": "dorpfeld1902",
+"y": "s. 117–118"
+}
+},
+"ana": "VI.sur.guneydogu",
+"c": [
+9355.84,
+10638.74
+],
+"malzeme": "kirectasi",
+"taban": [
+29.0,
+28.7,
+28.3,
+28.0,
+28.05,
+28.2
+],
+"araliklar": [
+[
+4,
+5
+]
+]
+},
+{
+"id": "B.k.VI.sur.dogukuzey",
+"ad": {
+"tr": "Doğu suru, VI S kapısının kuzeyi (bugün)",
+"en": "East wall north of gate VI S (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.8,
+"b": "m",
+"k": "commons",
+"y": "“Troy east gate 7699.jpg”",
+"g": "HAYALİ"
+}
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"tr": "Doğu kapısından kuzeydoğu burcuna giden sur. Kapının dışında iki duvar üst üste biner, aralarındaki dar yol bugün de yürünüyor.",
+"en": "The wall from the east gate to the north-east bastion. Outside the gate two walls overlap, and visitors still walk the narrow lane between them.",
+"k": "dorpfeld1902",
+"y": "s. 116–121; Levha V"
+},
+"ust_alt": {
+"g": "KANITLI",
+"tr": "Doğu kapısından kuzeydoğu burcuna giden sur. Kapının dışında iki duvar üst üste biner, aralarındaki dar yol bugün de yürünüyor.",
+"en": "The wall from the east gate to the north-east bastion. Outside the gate two walls overlap, and visitors still walk the narrow lane between them.",
+"k": "dorpfeld1902",
+"y": "s. 116–118"
+}
+},
+"ana": "VI.sur.dogukuzey",
+"c": [
+9389.81,
+10708.74
+],
+"malzeme": "kirectasi",
+"taban": [
+28.9,
+28.7,
+28.4,
+28.3,
+28.1,
+27.7,
+27.3
+],
+"tepe": [
+32.1,
+32.0,
+31.7,
+31.3,
+31.0,
+31.0,
+31.2
+],
+"icyuz": [
+[
+0,
+3
+]
+]
+},
+{
+"id": "B.k.VI.sur.guneybati",
+"ad": {
+"tr": "Güney suru, VI U kapısı ile VI T kapısı arası (bugün)",
+"en": "South wall between gates VI U and VI T (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.7,
+"b": "m",
+"k": "commons",
+"y": "“Troy great fortification wall 7811.jpg”",
+"g": "HAYALİ"
+}
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"tr": "Güneybatı surunun iki yerde görünen bölümleri: batı kapısının yanı ve güney kapısının batısı. Arada kalan kısım toprağın altında.",
+"en": "The south-west wall shows in two places: beside the west gate and west of the south gate. The part in between is still underground.",
+"k": "dorpfeld1902",
+"y": "s. 121–123; Levha V"
+}
+},
+"ana": "VI.sur.guneybati",
+"c": [
+9262.89,
+10641.24
+],
+"malzeme": "kirectasi",
+"taban": [
+27.0,
+22.97,
+23.9,
+24.4,
+24.7,
+24.9,
+25.0,
+25.1,
+25.7,
+26.3,
+26.8,
+27.4,
+28.0,
+28.6
+],
+"araliklar": [
+[
+0,
+3
+],
+[
+10,
+13
+]
+]
+},
+{
+"id": "B.k.VI.sur.bati",
+"ad": {
+"tr": "Batı suru (bugün)",
+"en": "West wall (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.8,
+"b": "m",
+"k": "commons",
+"y": "“Troy great fortification wall 7811.jpg”",
+"g": "HAYALİ"
+}
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"tr": "Batı surunun alt bölümü. Taşları doğudakinden daha küçük ve kaba; Dörpfeld bu yüzden onu daha eski saydı.",
+"en": "The lower part of the west wall. Its stones are smaller and rougher than in the east, which is why Dörpfeld thought it older.",
+"k": "dorpfeld1902",
+"y": "s. 113–114; Levha V"
+}
+},
+"ana": "VI.sur.bati",
+"c": [
+9212.09,
+10682.49
+],
+"malzeme": "kirectasi",
+"taban": [
+27.6,
+28.2,
+28.9,
+29.4,
+29.7
+]
+},
+{
+"id": "B.k.VI.kule.h",
+"ad": {
+"tr": "Doğu kulesi VI h (bugün)",
+"en": "East tower VI h (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.5,
+"b": "m",
+"k": "commons",
+"y": "“Troy east tower 7688.jpg”",
+"g": "HAYALİ"
+}
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"tr": "Doğu surunun ortasındaki kule. İç odası ve alt duvarları duruyor; duvarlar sura doğru basamak basamak yükseliyor.",
+"en": "The tower in the middle of the east wall. Its inner room and lower walls survive, rising in steps towards the citadel wall.",
+"k": "dorpfeld1902",
+"y": "s. 139–141; Levha V"
+},
+"ust_alt": {
+"g": "KANITLI",
+"tr": "Doğu surunun ortasındaki kule. İç odası ve alt duvarları duruyor; duvarlar sura doğru basamak basamak yükseliyor.",
+"en": "The tower in the middle of the east wall. Its inner room and lower walls survive, rising in steps towards the citadel wall.",
+"k": "dorpfeld1902",
+"y": "s. 141–142; Fig. 50"
+}
+},
+"ana": "VI.kule.h",
+"c": [
+9377.49,
+10659.31
+],
+"malzeme": "kirectasi",
+"taban": 28.2,
+"ust": [
+33.6,
+32.6,
+30.8,
+30.9
+],
+"oda": 30.0
+},
+{
+"id": "B.k.VI.kule.i",
+"ad": {
+"tr": "Güney kulesi VI i (bugün)",
+"en": "South tower VI i (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.55,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "HAYALİ"
+}
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"tr": "Güney kapısının yanındaki kule. Önündeki dikili taşlar da yerinde.",
+"en": "The tower beside the south gate. The standing stones in front of it are still in place.",
+"k": "dorpfeld1902",
+"y": "s. 133–134; Fig. 44; Levha V"
+}
+},
+"ana": "VI.kule.i",
+"c": [
+9324.64,
+10623.89
+],
+"malzeme": "kirectasi",
+"taban": 28.7,
+"ust": [
+31.9,
+31.4,
+30.7,
+30.5,
+31.9,
+32.2,
+32.1
+],
+"oda": 30.6
+},
+{
+"id": "B.k.VI.kule.g",
+"ad": {
+"tr": "Kuzeydoğu kulesi VI g (bugün)",
+"en": "North-east bastion VI g (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.7,
+"b": "m",
+"k": "commons",
+"y": "“Hisarlık (Troy).jpg”",
+"g": "HAYALİ"
+}
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"tr": "Kuzeydoğu burcu. Dokuz metrelik taş duvarın bir bölümü ve içindeki derin kuyu bugün de görülüyor.",
+"en": "The north-east bastion. Part of its nine-metre stone wall and the deep well inside it can still be seen.",
+"k": "dorpfeld1902",
+"y": "s. 144–150; Fig. 54; Levha V"
+},
+"ust_alt": {
+"g": "KANITLI",
+"tr": "Kuzeydoğu burcu. Dokuz metrelik taş duvarın bir bölümü ve içindeki derin kuyu bugün de görülüyor.",
+"en": "The north-east bastion. Part of its nine-metre stone wall and the deep well inside it can still be seen.",
+"k": "dorpfeld1902",
+"y": "s. 147, 149–150"
+}
+},
+"ana": "VI.kule.g",
+"c": [
+9386.61,
+10734.87
+],
+"malzeme": "kirectasi",
+"taban": 18.9,
+"ust": [
+27.6,
+27.9,
+27.2,
+26.8,
+27.0,
+27.4,
+27.6,
+28.0,
+28.2
+],
+"oda": 26.7
+},
+{
+"id": "B.k.VI.kuyu.Bb",
+"ad": {
+"tr": "Kale kuyusu B b (bugün)",
+"en": "Citadel well B b (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Burcun içindeki dört köşe kuyu.",
+"en": "The square well inside the bastion.",
+"k": "dorpfeld1902",
+"y": "s. 144–147; Fig. 53"
+}
+},
+"ana": "VI.kuyu.Bb",
+"c": [
+9382.49,
+10736.32
+],
+"malzeme": "tas orgu, kaya",
+"taban": 26.5
+},
+{
+"id": "B.k.VI.M",
+"ad": {
+"tr": "Teraslı yapı VI M (“Saray”) (bugün)",
+"en": "Terraced building VI M (\"Palace House\") (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.45,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "HAYALİ",
+"n": "üst kenarın kırık payı"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "“VI M” evi. Kale içindeki en iyi korunmuş yapı: beş metrelik teras duvarı bugün de iki kat boyunda.",
+"en": "House VI M, the best preserved building in the citadel: its five-metre terrace wall still stands two storeys high.",
+"k": "dorpfeld1902",
+"y": "s. 155–160; Levha V"
+},
+"istinat": {
+"g": "KANITLI",
+"tr": "“VI M” evi. Kale içindeki en iyi korunmuş yapı: beş metrelik teras duvarı bugün de iki kat boyunda.",
+"en": "House VI M, the best preserved building in the citadel: its five-metre terrace wall still stands two storeys high.",
+"k": "dorpfeld1902",
+"y": "s. 155–160; Levha V"
+}
+},
+"ana": "VI.M",
+"c": [
+9254.02,
+10664.28
+],
+"malzeme": "kirectasi duvar, kerpic ust duvar, duz toprak dam",
+"taban": 34.65
+},
+{
+"id": "B.k.VI.E",
+"ad": {
+"tr": "Ev VI E (bugün)",
+"en": "House VI E (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.7,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "HAYALİ",
+"n": "üst kenarın kırık payı"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "“VI E” evinin taş temelleri ve teras duvarı.",
+"en": "The stone footings and terrace wall of House VI E.",
+"k": "dorpfeld1902",
+"y": "s. 164–169; Levha V"
+},
+"istinat": {
+"g": "KANITLI",
+"tr": "“VI E” evinin taş temelleri ve teras duvarı.",
+"en": "The stone footings and terrace wall of House VI E.",
+"k": "dorpfeld1902",
+"y": "s. 164–169; Levha V"
+}
+},
+"ana": "VI.E",
+"c": [
+9366.67,
+10696.27
+],
+"malzeme": "kirectasi duvar, kerpic ust duvar, duz toprak dam",
+"taban": 34.4
+},
+{
+"id": "B.k.VI.F",
+"ad": {
+"tr": "Direkli ev VI F (bugün)",
+"en": "Columned house VI F (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.65,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "HAYALİ",
+"n": "üst kenarın kırık payı"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "“VI F” evi. İçinde ahşap direklerin oturduğu taş kaideler görülür.",
+"en": "House VI F. The stone bases that carried its wooden posts can be seen inside.",
+"k": "dorpfeld1902",
+"y": "s. 162–164; Levha V"
+},
+"istinat": {
+"g": "KANITLI",
+"tr": "“VI F” evi. İçinde ahşap direklerin oturduğu taş kaideler görülür.",
+"en": "House VI F. The stone bases that carried its wooden posts can be seen inside.",
+"k": "dorpfeld1902",
+"y": "s. 162–164; Levha V"
+},
+"kolon": {
+"g": "KANITLI",
+"tr": "“VI F” evi. İçinde ahşap direklerin oturduğu taş kaideler görülür.",
+"en": "House VI F. The stone bases that carried its wooden posts can be seen inside.",
+"k": "jablonkapernicka2009",
+"y": "Abb. 20"
+}
+},
+"ana": "VI.F",
+"c": [
+9360.58,
+10682.77
+],
+"malzeme": "kirectasi duvar, kerpic ust duvar, duz toprak dam",
+"taban": 34.6
+},
+{
+"id": "B.k.VI.G",
+"ad": {
+"tr": "Ev VI G (bugün)",
+"en": "House VI G (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.55,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "HAYALİ",
+"n": "üst kenarın kırık payı"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "“VI G” evinin temelleri.",
+"en": "The footings of House VI G.",
+"k": "dorpfeld1902",
+"y": "s. 161–162; Levha V"
+},
+"kolon": {
+"g": "KANITLI",
+"tr": "“VI G” evinin temelleri.",
+"en": "The footings of House VI G.",
+"k": "jablonkapernicka2009",
+"y": "Abb. 20"
+}
+},
+"ana": "VI.G",
+"c": [
+9355.53,
+10662.56
+],
+"malzeme": "kirectasi duvar, kerpic ust duvar, duz toprak dam",
+"taban": 33.6
+},
+{
+"id": "B.k.VI.C",
+"ad": {
+"tr": "Sütunlu salon VI C (bugün)",
+"en": "Columned hall VI C (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.5,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "HAYALİ",
+"n": "üst kenarın kırık payı"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "“VI C” evinin temelleri; ortada bir sıra sütun kaidesi.",
+"en": "The footings of House VI C, with a row of column bases down the middle.",
+"k": "dorpfeld1902",
+"y": "s. 170–174; Levha V"
+},
+"kolon": {
+"g": "KANITLI",
+"tr": "“VI C” evinin temelleri; ortada bir sıra sütun kaidesi.",
+"en": "The footings of House VI C, with a row of column bases down the middle.",
+"k": "dorpfeld1902",
+"y": "s. 170–174; Levha V"
+}
+},
+"ana": "VI.C",
+"c": [
+9353.58,
+10702.58
+],
+"malzeme": "kirectasi duvar, kerpic ust duvar, duz toprak dam",
+"taban": 35.3
+},
+{
+"id": "B.k.VI.direkli",
+"ad": {
+"tr": "Direkli yapı (Pillar House) (bugün)",
+"en": "Pillar House (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.6,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "HAYALİ",
+"n": "üst kenarın kırık payı"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Direkli Ev. Çatıyı taşıyan taş direklerden biri hâlâ insan boyuna yakın.",
+"en": "The Pillar House. One of the stone pillars that carried its roof still stands almost as tall as a person.",
+"k": "jablonkapernicka2009",
+"y": "Abb. 20; s. 4"
+},
+"kolon": {
+"g": "KANITLI",
+"tr": "Direkli Ev. Çatıyı taşıyan taş direklerden biri hâlâ insan boyuna yakın.",
+"en": "The Pillar House. One of the stone pillars that carried its roof still stands almost as tall as a person.",
+"k": "jablonkapernicka2009",
+"y": "Abb. 20; s. 4"
+}
+},
+"ana": "VI.direkli",
+"c": [
+9315.45,
+10641.7
+],
+"malzeme": "kirectasi duvar, kerpic ust duvar, duz toprak dam",
+"taban": 33.0
+},
+{
+"id": "B.k.VI.A",
+"ad": {
+"tr": "Ev VI A (bugün)",
+"en": "House VI A (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+],
+"son": [
+1905,
+1950
+],
+"n": "Ne zaman örtüldüğü bilinmiyor; yıl hayali."
+},
+"olcu": {
+"dusme": {
+"d": 0.4,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "HAYALİ"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Dörpfeld’in 1890’larda açtığı ev. Bugün haritada da bakabildiğimiz fotoğraflarda da görünmüyor; otla kaplandığı ya da yeniden örtüldüğü sanılıyor.",
+"en": "A house Dörpfeld uncovered in the 1890s. It shows neither on the map nor in the photographs we could look at; it has probably been overgrown or reburied.",
+"k": "dorpfeld1902",
+"y": "s. 151–153; Levha V"
+}
+},
+"ana": "VI.A",
+"c": [
+9219.28,
+10687.9
+],
+"malzeme": "kirectasi duvar, kerpic ust duvar, duz toprak dam",
+"taban": 30.86,
+"ayakta": 1905
+},
+{
+"id": "B.k.VI.B",
+"ad": {
+"tr": "Ev VI B (bugün)",
+"en": "House VI B (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+],
+"son": [
+1905,
+1950
+],
+"n": "Ne zaman örtüldüğü bilinmiyor; yıl hayali."
+},
+"olcu": {
+"dusme": {
+"d": 0.4,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "HAYALİ"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Dörpfeld’in 1890’larda açtığı ev. Bugün haritada da bakabildiğimiz fotoğraflarda da görünmüyor; otla kaplandığı ya da yeniden örtüldüğü sanılıyor.",
+"en": "A house Dörpfeld uncovered in the 1890s. It shows neither on the map nor in the photographs we could look at; it has probably been overgrown or reburied.",
+"k": "dorpfeld1902",
+"y": "s. 153–155; Levha V"
+}
+},
+"ana": "VI.B",
+"c": [
+9222.6,
+10715.34
+],
+"malzeme": "kirectasi duvar, kerpic ust duvar, duz toprak dam",
+"taban": 32.2,
+"ayakta": 1905
+},
+{
+"id": "B.k.VI.kapi.S",
+"ad": {
+"tr": "Doğu kapısı VI S (bugün)",
+"en": "East gate VI S (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Doğu kapısı. Ziyaretçiler kaleye bugün de buradan girer.",
+"en": "The east gate. Visitors still enter the citadel here.",
+"k": "dorpfeld1902",
+"y": "s. 126–129; Fig. 40; Levha V"
+}
+},
+"ana": "VI.kapi.S",
+"c": [
+9386.25,
+10700.05
+],
+"malzeme": "kirectasi soveler, ahsap kanat",
+"taban": 30.6
+},
+{
+"id": "B.k.VI.kapi.T",
+"ad": {
+"tr": "Güney kapısı VI T (ana kapı) (bugün)",
+"en": "South gate VI T (main gate) (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Güney kapısı. Troya VI’nın ana girişi sayılıyor.",
+"en": "The south gate, taken for the main entrance of Troy VI.",
+"k": "dorpfeld1902",
+"y": "s. 131–135, 138; Fig. 44; Levha V"
+}
+},
+"ana": "VI.kapi.T",
+"c": [
+9334.2,
+10630.9
+],
+"malzeme": "kirectasi soveler, ahsap kanat",
+"taban": 30.7
+},
+{
+"id": "B.k.VI.kapi.U",
+"ad": {
+"tr": "Batı kapısı VI U (bugün)",
+"en": "West gate VI U (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Batı kapısı. Troya VIIa’da duvarla kapatılmıştı.",
+"en": "The west gate. It was walled up in Troy VIIa.",
+"k": "dorpfeld1902",
+"y": "s. 135–137; Fig. 46; Levha V"
+}
+},
+"ana": "VI.kapi.U",
+"c": [
+9219.8,
+10668.4
+],
+"malzeme": "kirectasi soveler, ahsap kanat",
+"taban": 29.7
+},
+{
+"id": "B.k.VI.doseme.T",
+"ad": {
+"tr": "Güney kapısı yolunun döşemesi (bugün)",
+"en": "Paving of the south gate road (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Güney kapısından yukarı çıkan taş döşeli sokak.",
+"en": "The paved street leading up through the south gate.",
+"k": "dorpfeld1902",
+"y": "s. 132–133; Fig. 44"
+}
+},
+"ana": "VI.doseme.T",
+"c": [
+9336.59,
+10621.66
+],
+"malzeme": "kirectasi"
+},
+{
+"id": "B.k.VI.dikili.m",
+"ad": {
+"tr": "Güney kapısının dikili taşı (doğudaki) (bugün)",
+"en": "Standing stone at the South Gate (east) (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {},
+"parca": {
+"dikilitas": {
+"g": "KANITLI",
+"tr": "Güney kulesinin önündeki dikili taş. Ne için dikildiği bilinmiyor.",
+"en": "One of the standing stones in front of the south tower. Why they were set up is unknown.",
+"k": "dorpfeld1902",
+"y": "s. 134–135, Fig. 44–45"
+},
+"kaide": {
+"g": "KANITLI",
+"tr": "Güney kulesinin önündeki dikili taş. Ne için dikildiği bilinmiyor.",
+"en": "One of the standing stones in front of the south tower. Why they were set up is unknown.",
+"k": "dorpfeld1902",
+"y": "s. 135, Fig. 45"
+}
+},
+"ana": "VI.dikili.m",
+"c": [
+9334.16,
+10619.11
+],
+"malzeme": "kirectasi"
+},
+{
+"id": "B.k.VI.dikili.n",
+"ad": {
+"tr": "Güney kapısının dikili taşı (batıdaki) (bugün)",
+"en": "Standing stone at the South Gate (west) (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {},
+"parca": {
+"dikilitas": {
+"g": "KANITLI",
+"tr": "Güney kulesinin önündeki dikili taş. Ne için dikildiği bilinmiyor.",
+"en": "One of the standing stones in front of the south tower. Why they were set up is unknown.",
+"k": "dorpfeld1902",
+"y": "s. 134–135, Fig. 44"
+}
+},
+"ana": "VI.dikili.n",
+"c": [
+9330.99,
+10618.36
+],
+"malzeme": "kirectasi"
+},
+{
+"id": "B.k.I.sira",
+"ad": {
+"tr": "Yan yana uzun evler (bugün)",
+"en": "Long houses in a row (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.35,
+"b": "m",
+"k": "commons",
+"y": "“Troy Schliemann trench 7757.jpg”",
+"g": "HAYALİ"
+},
+"korunan": {
+"d": 0.8,
+"b": "m",
+"k": "dorpfeld1902",
+"y": "s. 42–47; Fig. 7",
+"g": "ÇIKARIM"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Yarmanın dibindeki paralel duvarlar: Troya I’in uzun evleri. Tepenin en eski yapıları bunlar.",
+"en": "The parallel walls at the bottom of the trench: the long houses of Troy I, the oldest buildings on the hill.",
+"k": "dorpfeld1902",
+"y": "s. 44–48; Fig. 7–9"
+}
+},
+"ana": "I.sira",
+"c": [
+9267.69,
+10730.07
+],
+"malzeme": "tas temel, kerpic, camur siva, duz toprak dam",
+"taban": 25.4,
+"kat": [
+"B73",
+"B94",
+"bugun"
+]
+},
+{
+"id": "B.k.I.sur.guneydogu",
+"ad": {
+"tr": "Troya I suru, güneydoğu (bugün)",
+"en": "Wall of Troy I, south-east (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.7,
+"b": "m",
+"k": "commons",
+"y": "“Troy Schliemann trench 7757.jpg”",
+"g": "HAYALİ"
+}
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"tr": "Troya I’in güney suru. Moloz taştan örülmüş, dışa doğru eğimli.",
+"en": "The south wall of Troy I, built of rubble and sloping outwards.",
+"k": "unlusoy2010",
+"y": "Plan 6"
+}
+},
+"ana": "I.sur.guneydogu",
+"c": [
+9320.96,
+10716.7
+],
+"malzeme": "moloz tas, camur harc; ustu kerpic",
+"taban": [
+24.7,
+24.8,
+25.2,
+25.8,
+25.8,
+25.0,
+24.4
+],
+"araliklar": [
+[
+0,
+2
+]
+],
+"kat": [
+"B73",
+"B94",
+"bugun"
+]
+},
+{
+"id": "B.k.I.kapi.guney",
+"ad": {
+"tr": "Güney kapısı (bugün)",
+"en": "South gate (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"korunan": {
+"d": 1.6,
+"b": "m",
+"k": "unlusoy2010",
+"y": "Plan 6",
+"g": "ÇIKARIM",
+"n": "yan duvarların bugünkü yüksekliği fotoğraflardan tahmin"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Troya I’in güney kapısının iki yan duvarı.",
+"en": "The two side walls of the south gate of Troy I.",
+"k": "sahoglu2020",
+"y": "ders 10, Troia I d; Ünlüsoy Plan 6"
+}
+},
+"ana": "I.kapi.guney",
+"c": [
+9296.0,
+10704.4
+],
+"malzeme": "moloz tas, kerpic, duz toprak dam",
+"taban": 25.25
+},
+{
+"id": "B.k.II.b.sur.guney",
+"ad": {
+"tr": "Genişletilen kalenin suru, güney (bugün)",
+"en": "Wall of the enlarged citadel, south (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.8,
+"b": "m",
+"k": "commons",
+"y": "“Troy Schliemann trench 7760.jpg”",
+"g": "HAYALİ"
+}
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"tr": "Schliemann’ın “büyük kule” sandığı iki surdan kuzeydeki.",
+"en": "The northern of the two walls that Schliemann took for the “Great Tower”.",
+"k": "dorpfeld1902",
+"y": "s. 61–62; Fig. 14; Plan 8"
+}
+},
+"ana": "II.b.sur.guney",
+"c": [
+9262.33,
+10689.12
+],
+"malzeme": "moloz tas kaide, hatilli kerpic, kil siva",
+"taban": [
+23.4,
+24.9,
+25.5,
+25.6,
+25.5
+],
+"araliklar": [
+[
+2,
+4
+]
+],
+"kat": [
+"B73",
+"B94",
+"bugun"
+]
+},
+{
+"id": "B.k.II.sur.guney",
+"ad": {
+"tr": "Son sur, güney (bugün)",
+"en": "The last wall, south (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.8,
+"b": "m",
+"k": "commons",
+"y": "“Troy Schliemann trench 7760.jpg”",
+"g": "HAYALİ"
+}
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"tr": "Schliemann’ın “büyük kule” sandığı iki surdan güneydeki ve FO kapısına uzanan bölümü.",
+"en": "The southern of the two walls that Schliemann took for the “Great Tower”, running on to Gate FO.",
+"k": "unlusoy2010",
+"y": "s. 133; Taf. 101–103; Plan 12"
+}
+},
+"ana": "II.sur.guney",
+"c": [
+9288.34,
+10672.76
+],
+"malzeme": "moloz tas kaide, hatilli kerpic, kil siva",
+"taban": [
+27.4,
+26.6,
+25.6,
+25.6,
+25.9,
+27.6,
+28.8
+],
+"araliklar": [
+[
+1,
+6
+]
+],
+"kat": [
+"B73",
+"B94",
+"bugun"
+],
+"tepe": [
+30.5,
+30.0,
+29.6,
+29.6,
+29.9,
+30.2,
+30.4
+]
+},
+{
+"id": "B.k.II.sur.bati",
+"ad": {
+"tr": "Son sur, batı (bugün)",
+"en": "The last wall, west (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"dusme": {
+"d": 0.55,
+"b": "m",
+"k": "commons",
+"y": "“Troy ramp 7771.jpg”",
+"g": "HAYALİ"
+}
+},
+"parca": {
+"alt": {
+"g": "KANITLI",
+"tr": "Rampanın solundaki Troya II suru. Eğimli moloz taş kaide duruyor, üstündeki kerpiç duvar yok.",
+"en": "The Troy II wall to the left of the ramp. The sloping rubble base stands; the mudbrick wall on top is gone.",
+"k": "dorpfeld1902",
+"y": "s. 71–72, 79; Levha IV"
+}
+},
+"ana": "II.sur.bati",
+"c": [
+9240.1,
+10707.42
+],
+"malzeme": "moloz tas kaide, hatilli kerpic, kil siva",
+"taban": [
+28.4,
+27.0,
+26.6,
+26.4,
+26.3,
+26.4
+],
+"araliklar": [
+[
+2,
+5
+]
+],
+"kat": [
+"B73",
+"B94",
+"bugun"
+]
+},
+{
+"id": "B.k.II.kapi.FM",
+"ad": {
+"tr": "Güneybatı kapısı FM (bugün)",
+"en": "South-west gate FM (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"korunan": {
+"d": 0.85,
+"b": "m",
+"k": "commons",
+"y": "“Troy ramp 7771.jpg”",
+"g": "ÇIKARIM",
+"n": "kapı duvarlarının bugünkü yüksekliği fotoğraflardan"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Rampanın çıktığı kapı. Schliemann burayı Homeros’un Skaia Kapısı sandı.",
+"en": "The gate at the top of the ramp. Schliemann took it for Homer’s Scaean Gate.",
+"k": "unlusoy2010",
+"y": "s. 135; Dörpfeld s. 69–72, Fig. 19–21"
+}
+},
+"ana": "II.kapi.FM",
+"c": [
+9254.49,
+10696.41
+],
+"malzeme": "tas temel, ahsap hatilli kerpic, duz toprak dam",
+"taban": 29.85,
+"yalniz": [
+"batı",
+"doğu",
+"dış kapı",
+"iç kapı",
+"kule batı",
+"kule doğu"
+]
+},
+{
+"id": "B.k.II.rampa",
+"ad": {
+"tr": "FM kapısının taş rampası (bugün)",
+"en": "Paved ramp of gate FM (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1870.4,
+1871.0
+]
+},
+"olcu": {
+"korkuluk_yukseklik": {
+"d": 0.42,
+"b": "m",
+"k": "commons",
+"y": "“Troy ramp 7771.jpg”",
+"g": "ÇIKARIM",
+"n": "yan duvarların bugünkü yüksekliği"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Taş döşeli rampa. Schliemann hazineyi bunun birkaç adım ötesinde buldu. Döşemenin bir bölümü sonradan onarıldı.",
+"en": "The stone-paved ramp. Schliemann found his treasure a few steps from here. Part of the paving has since been repaired.",
+"k": "dorpfeld1902",
+"y": "s. 68–69; Fig. 19; Ünlüsoy s. 136"
+},
+"korkuluk": {
+"g": "KANITLI",
+"tr": "Taş döşeli rampa. Schliemann hazineyi bunun birkaç adım ötesinde buldu. Döşemenin bir bölümü sonradan onarıldı.",
+"en": "The stone-paved ramp. Schliemann found his treasure a few steps from here. Part of the paving has since been repaired.",
+"k": "dorpfeld1902",
+"y": "s. 68"
+}
+},
+"ana": "II.rampa",
+"c": [
+9244.31,
+10682.03
+],
+"malzeme": "kirectasi plaka doseme"
+},
+{
+"id": "B.k.IX.odeion",
+"ad": {
+"tr": "Odeion (küçük tiyatro) (bugün)",
+"en": "Odeion (small theatre) (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1936.4,
+1938
+]
+},
+"olcu": {},
+"parca": {
+"temel": {
+"g": "KANITLI",
+"tr": "Odeion: konser ve toplantı salonu. Oturma sıraları onarıldı; arada bir burada hâlâ gösteri yapılıyor.",
+"en": "The Odeion, a hall for music and meetings. Its rows of seats have been repaired, and performances are still held here now and then.",
+"k": "dorpfeld1902",
+"y": "s. 234; Jablonka 2014, Abb. 51"
+},
+"oturma": {
+"g": "KANITLI",
+"tr": "Odeion: konser ve toplantı salonu. Oturma sıraları onarıldı; arada bir burada hâlâ gösteri yapılıyor.",
+"en": "The Odeion, a hall for music and meetings. Its rows of seats have been repaired, and performances are still held here now and then.",
+"k": "dorpfeld1902",
+"y": "s. 234"
+}
+},
+"ana": "IX.odeion",
+"c": [
+9297.5,
+10616.7
+],
+"malzeme": "kirectasi, kirec harci, kiremit",
+"taban": 30.5,
+"cikar": [
+"govde",
+"sahne",
+"cati",
+"heykel"
+],
+"ekolcu": {
+"korunan_sira": 8,
+"yukseklik": 3.1
+},
+"bozuk": {
+"taban": 30.5,
+"en_az": 0.5,
+"en_cok": 4.3,
+"olcek": 7,
+"us": 0.55,
+"dis": 1.1
+}
+},
+{
+"id": "B.k.VIII.propylon",
+"ad": {
+"tr": "Kutsal alanın kapısı (IX D) (bugün)",
+"en": "Gateway of the precinct (IX D) (today)"
+},
+"tur": "kalinti",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1889.4,
+1890
+]
+},
+"olcu": {},
+"parca": {
+"temel": {
+"g": "KANITLI",
+"tr": "Athena Tapınağı alanına girilen kapı yapısının temelleri.",
+"en": "The foundations of the gateway to the precinct of Athena.",
+"k": "dorpfeld1902",
+"y": "s. 212; Fig. 79; Levha VII"
+}
+},
+"ana": "VIII.propylon",
+"c": [
+9330.92,
+10666.1
+],
+"malzeme": "mermer; temel kirectasi",
+"taban": 36.2,
+"cikar": [
+"govde",
+"kolon"
+],
+"bozuk": {
+"taban": 35.4,
+"en_az": 0.02,
+"en_cok": 0.75,
+"olcek": 3.5,
+"us": 1.6,
+"dis": 0.9
+}
+},
+{
+"id": "B.d.megaron",
+"ad": {
+"tr": "Troya II megaronlarının temelleri",
+"en": "Footings of the Troy II megara"
+},
+"tur": "kuru_duvar",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1892.4,
+1893
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 0.42,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "ÇIKARIM",
+"n": "fotoğraflardan tahmin"
+},
+"kalinlik": {
+"d": 1.1,
+"b": "m",
+"k": "osm",
+"y": "",
+"g": "ÇIKARIM",
+"n": "haritada yalnız çizgi var; kalınlık tahmin"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Kale içindeki büyük salonlu yapıların taş temelleri. Yerleri haritadan; hangisinin hangi yapıya ait olduğu tam eşleşmiyor.",
+"en": "Stone footings of the great halled buildings inside the citadel. Their places come from the map; not every line can be matched to a building.",
+"k": "osm",
+"y": "“Troia II” duvar çizgileri"
+}
+},
+"osm": [
+666487677,
+666487678,
+666487679,
+666487680,
+666487681,
+666487682,
+666487675
+],
+"c": [
+9289.52,
+10741.21
+],
+"malzeme": "kirectasi"
+},
+{
+"id": "B.d.kapiFN",
+"ad": {
+"tr": "Güney kapıları ile “Büyük Kule” arasındaki duvarlar",
+"en": "Walls between the south gates and the “Great Tower”"
+},
+"tur": "kuru_duvar",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1892.4,
+1893
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 0.62,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "ÇIKARIM",
+"n": "fotoğraflardan tahmin"
+},
+"kalinlik": {
+"d": 0.95,
+"b": "m",
+"k": "osm",
+"y": "",
+"g": "ÇIKARIM",
+"n": "haritada yalnız çizgi var; kalınlık tahmin"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Yarmanın doğusunda, gezi yolunun altında kalan duvarlar. Troya II’nin üst üste yapılmış kapılarından artakalanlar.",
+"en": "Walls beneath the visitor path east of the trench: what is left of the gates of Troy II, built one over another.",
+"k": "osm",
+"y": "duvar çizgileri"
+}
+},
+"osm": [
+666490681,
+666490682,
+666490683
+],
+"c": [
+9308.02,
+10686.75
+],
+"malzeme": "kirectasi"
+},
+{
+"id": "B.d.ada",
+"ad": {
+"tr": "Toprak sütununun çevresindeki örgü",
+"en": "Stonework around the earth pillar"
+},
+"tur": "kuru_duvar",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1990,
+1995
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 1.5,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "ÇIKARIM",
+"n": "fotoğraflardan tahmin"
+},
+"kalinlik": {
+"d": 0.5,
+"b": "m",
+"k": "osm",
+"y": "",
+"g": "ÇIKARIM",
+"n": "haritada yalnız çizgi var; kalınlık tahmin"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Schliemann’ın kazmadan bıraktığı toprak kütlesini ayakta tutan modern taş örgü.",
+"en": "Modern stonework that keeps the block of earth Schliemann left standing from collapsing.",
+"k": "osm",
+"y": "istinat çizgileri"
+}
+},
+"osm": [
+1409554522,
+1409554526
+],
+"c": [
+9305.87,
+10712.46
+],
+"malzeme": "kirectasi",
+"blok": {
+"h": [
+0.1,
+0.2
+],
+"l": [
+0.18,
+0.42
+],
+"kaba": 1
+}
+},
+{
+"id": "B.d.rampayan",
+"ad": {
+"tr": "Rampanın batısındaki istinat duvarları",
+"en": "Retaining walls west of the ramp"
+},
+"tur": "kuru_duvar",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1990,
+1995
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 1.1,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "ÇIKARIM",
+"n": "fotoğraflardan tahmin"
+},
+"kalinlik": {
+"d": 0.55,
+"b": "m",
+"k": "osm",
+"y": "",
+"g": "ÇIKARIM",
+"n": "haritada yalnız çizgi var; kalınlık tahmin"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Rampanın yanındaki çukurun kenarını tutan duvarlar.",
+"en": "Walls holding the edge of the pit beside the ramp.",
+"k": "osm",
+"y": "istinat çizgileri"
+}
+},
+"osm": [
+1409554512,
+1409554514
+],
+"c": [
+9235.75,
+10696.58
+],
+"malzeme": "kirectasi",
+"blok": {
+"h": [
+0.1,
+0.2
+],
+"l": [
+0.18,
+0.42
+],
+"kaba": 1
+}
+},
+{
+"id": "B.d.batikucuk",
+"ad": {
+"tr": "Rampa kuzeyindeki küçük duvarlar",
+"en": "Small walls north of the ramp"
+},
+"tur": "kuru_duvar",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1892.4,
+1893
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 0.45,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "ÇIKARIM",
+"n": "fotoğraflardan tahmin"
+},
+"kalinlik": {
+"d": 0.7,
+"b": "m",
+"k": "osm",
+"y": "",
+"g": "ÇIKARIM",
+"n": "haritada yalnız çizgi var; kalınlık tahmin"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Haritada işaretli iki kısa duvar. Hangi evreden oldukları okuduğumuz kaynaklarda yazmıyor.",
+"en": "Two short walls marked on the map. The sources we read do not say which phase they belong to.",
+"k": "osm",
+"y": "duvar çizgileri"
+}
+},
+"osm": [
+666490695,
+666490697
+],
+"c": [
+9236.88,
+10710.9
+],
+"malzeme": "kirectasi"
+},
+{
+"id": "B.d.kutsal.ust",
+"ad": {
+"tr": "Batı Kutsal Alanı: üst avlunun duvarı",
+"en": "Western Sanctuary: wall of the upper court"
+},
+"tur": "kuru_duvar",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1932.4,
+1935
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 1.7,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "ÇIKARIM",
+"n": "fotoğraflardan tahmin"
+},
+"kalinlik": {
+"d": 0.8,
+"b": "m",
+"k": "osm",
+"y": "",
+"g": "ÇIKARIM",
+"n": "haritada yalnız çizgi var; kalınlık tahmin"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Yunan ve Roma çağında tapınılan alanın doğu duvarı.",
+"en": "The east wall of the ground where people worshipped in Greek and Roman times.",
+"k": "rose2014",
+"y": "s. 195–199, Abb. 1"
+}
+},
+"osm": [
+666487658
+],
+"c": [
+9216.9,
+10655.37
+],
+"malzeme": "kirectasi"
+},
+{
+"id": "B.d.kutsal",
+"ad": {
+"tr": "Batı Kutsal Alanı’nın duvarları",
+"en": "Walls of the Western Sanctuary"
+},
+"tur": "kuru_duvar",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1991,
+1995
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 0.72,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "ÇIKARIM",
+"n": "fotoğraflardan tahmin"
+},
+"kalinlik": {
+"d": 0.62,
+"b": "m",
+"k": "osm",
+"y": "",
+"g": "ÇIKARIM",
+"n": "haritada yalnız çizgi var; kalınlık tahmin"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Üst üste kurulmuş küçük tapınakların ve teras duvarlarının temelleri. Yerleri haritadan.",
+"en": "Footings of small temples and terrace walls, built one over another. Their places come from the map.",
+"k": "rose2014",
+"y": "s. 195–199, Abb. 1"
+}
+},
+"osm": [
+666490684,
+666490685,
+666490686,
+666490687,
+666490702,
+666490704,
+666490707,
+666490709,
+666490711,
+666490713,
+666490716,
+666490718,
+666490720,
+666490723,
+666490725,
+666490727
+],
+"c": [
+9187.2,
+10663.73
+],
+"malzeme": "kirectasi"
+},
+{
+"id": "B.d.stoa",
+"ad": {
+"tr": "Tapınak avlusunu çeviren galerinin temeli",
+"en": "Foundation of the colonnade round the temple court"
+},
+"tur": "kuru_duvar",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1892.4,
+1893
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 0.9,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "ÇIKARIM",
+"n": "fotoğraflardan tahmin"
+},
+"kalinlik": {
+"d": 1.6,
+"b": "m",
+"k": "osm",
+"y": "",
+"g": "ÇIKARIM",
+"n": "haritada yalnız çizgi var; kalınlık tahmin"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Galerinin yalnız birkaç parçası görünüyor; kalanı yolun ve otların altında.",
+"en": "Only a few pieces of the colonnade show; the rest lies under the path and the grass.",
+"k": "dorpfeld1902",
+"y": "s. 219–227; Levha VI"
+}
+},
+"osm": [],
+"c": [
+9379.36,
+10684.6
+],
+"malzeme": "kirectasi",
+"cizgi": [
+{
+"n": [
+[
+9360.8,
+10647.2
+],
+[
+9376.2,
+10644.4
+]
+],
+"k": 1.6,
+"h": 0.85
+},
+{
+"n": [
+[
+9392.6,
+10723.5
+],
+[
+9400.8,
+10722.4
+]
+],
+"k": 2.3,
+"h": 0.8,
+"y": 30.6,
+"dus": 0.6
+},
+{
+"n": [
+[
+9401.4,
+10714.4
+],
+[
+9402.8,
+10725.4
+]
+],
+"k": 2.4,
+"h": 1.0,
+"y": 30.6,
+"dus": 0.7
+},
+{
+"n": [
+[
+9345.0,
+10650.9
+],
+[
+9355.3,
+10648.6
+]
+],
+"k": 1.8,
+"h": 0.8
+}
+],
+"blok": {
+"h": [
+0.38,
+0.5
+],
+"l": [
+0.8,
+1.4
+],
+"d": 0.6
+}
+},
+{
+"id": "B.d.meclisdis",
+"ad": {
+"tr": "Meclis binasının çevresindeki duvarlar",
+"en": "Walls around the council house"
+},
+"tur": "kuru_duvar",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1892.4,
+1893
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 0.6,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "ÇIKARIM",
+"n": "fotoğraflardan tahmin"
+},
+"kalinlik": {
+"d": 0.8,
+"b": "m",
+"k": "osm",
+"y": "",
+"g": "ÇIKARIM",
+"n": "haritada yalnız çizgi var; kalınlık tahmin"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Meclis binasının batısındaki duvarlar. Yerleri haritadan.",
+"en": "Walls west of the council house. Their places come from the map.",
+"k": "osm",
+"y": "duvar çizgileri"
+}
+},
+"osm": [
+666487667,
+666487664
+],
+"c": [
+9334.68,
+10638.2
+],
+"malzeme": "kirectasi"
+},
+{
+"id": "B.d.meclis",
+"ad": {
+"tr": "Meclis binası (Bouleuterion) (bugün)",
+"en": "Council house (Bouleuterion) (today)"
+},
+"tur": "kuru_duvar",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1892.4,
+1893
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 0.7,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "ÇIKARIM",
+"n": "fotoğraflardan tahmin"
+},
+"kalinlik": {
+"d": 1.5,
+"b": "m",
+"k": "osm",
+"y": "",
+"g": "ÇIKARIM",
+"n": "haritada yalnız çizgi var; kalınlık tahmin"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Meclis binası. Kesme taş temelleri, önündeki mermer basamaklar ve oturma sıralarının ortasındaki mermer yay duruyor.",
+"en": "The council house. Its ashlar foundations survive, with the marble steps in front and the curved row of marble at the middle of the seating.",
+"k": "dorpfeld1902",
+"y": "s. 230–234; Levha VII"
+}
+},
+"osm": [],
+"c": [
+9353.81,
+10631.02
+],
+"malzeme": "kirectasi",
+"cizgi": [
+{
+"n": [
+[
+9346.2,
+10651.4
+],
+[
+9373.2,
+10644.6
+]
+],
+"h": 0.75
+},
+{
+"n": [
+[
+9373.2,
+10644.6
+],
+[
+9367.4,
+10620.6
+]
+],
+"h": 0.7
+},
+{
+"n": [
+[
+9367.4,
+10620.6
+],
+[
+9340.2,
+10627.6
+]
+],
+"h": 0.62
+},
+{
+"n": [
+[
+9340.2,
+10627.6
+],
+[
+9346.2,
+10651.4
+]
+],
+"h": 0.8
+},
+{
+"n": [
+[
+9367.9,
+10619.2
+],
+[
+9339.6,
+10626.4
+]
+],
+"k": 0.8,
+"h": 0.42,
+"dus": 0.3,
+"mermer": 1
+},
+{
+"n": [
+[
+9367.7,
+10618.4
+],
+[
+9339.4,
+10625.6
+]
+],
+"k": 0.8,
+"h": 0.2,
+"dus": 0.2,
+"mermer": 1
+},
+{
+"n": [
+[
+9341.4,
+10633.9
+],
+[
+9350.8,
+10631.3
+]
+],
+"k": 1.2,
+"h": 0.5
+},
+{
+"n": [
+[
+9358.6,
+10629.1
+],
+[
+9368.4,
+10626.6
+]
+],
+"k": 1.2,
+"h": 0.45
+},
+{
+"n": [
+[
+9358.6,
+10629.1
+],
+[
+9359.5,
+10632.7
+],
+[
+9358.9,
+10635.5
+],
+[
+9356.5,
+10637.1
+],
+[
+9353.4,
+10636.6
+],
+[
+9351.8,
+10634.2
+],
+[
+9350.8,
+10631.3
+]
+],
+"k": 0.62,
+"h": 0.46,
+"dus": 0.16,
+"mermer": 1
+},
+{
+"n": [
+[
+9347.9,
+10623.4
+],
+[
+9337.0,
+10622.2
+],
+[
+9336.8,
+10625.4
+]
+],
+"k": 0.8,
+"h": 0.35
+}
+],
+"blok": {
+"h": [
+0.34,
+0.46
+],
+"l": [
+0.8,
+1.5
+],
+"d": 0.5
+}
+},
+{
+"id": "B.d.hamam",
+"ad": {
+"tr": "Roma hamamı (bugün)",
+"en": "Roman bath (today)"
+},
+"tur": "kuru_duvar",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1932.4,
+1934
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 0.62,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "ÇIKARIM",
+"n": "fotoğraflardan tahmin"
+},
+"kalinlik": {
+"d": 1.15,
+"b": "m",
+"k": "osm",
+"y": "",
+"g": "ÇIKARIM",
+"n": "haritada yalnız çizgi var; kalınlık tahmin"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Hamamın duvarlarından kalan alçak sıralar. Çizgileri haritadan; kalınlık ve yükseklik fotoğraftan tahmin.",
+"en": "Low courses left of the walls of the bath. Their lines come from the map; thickness and height are judged from a photograph.",
+"k": "thumm2014",
+"y": "s. 129"
+}
+},
+"osm": [
+666487659,
+666487660,
+666487661,
+666487662,
+666487663
+],
+"c": [
+9270.95,
+10580.65
+],
+"malzeme": "kirectasi",
+"blok": {
+"h": [
+0.18,
+0.34
+],
+"l": [
+0.32,
+0.85
+],
+"kaba": 1
+}
+},
+{
+"id": "B.d.IXB",
+"ad": {
+"tr": "IX B yapısının duvarları",
+"en": "Walls of building IX B"
+},
+"tur": "kuru_duvar",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1892.4,
+1893
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 0.5,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "ÇIKARIM",
+"n": "fotoğraflardan tahmin"
+},
+"kalinlik": {
+"d": 1.1,
+"b": "m",
+"k": "osm",
+"y": "",
+"g": "ÇIKARIM",
+"n": "haritada yalnız çizgi var; kalınlık tahmin"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Dörpfeld’in “IX B” dediği Roma yapısından iki duvar.",
+"en": "Two walls of the Roman building Dörpfeld called IX B.",
+"k": "dorpfeld1902",
+"y": "s. 234; Levha VI"
+}
+},
+"osm": [
+666487665,
+666487666
+],
+"c": [
+9290.75,
+10649.3
+],
+"malzeme": "kirectasi"
+},
+{
+"id": "B.d.guneydisi",
+"ad": {
+"tr": "Güney surunun dibindeki duvar",
+"en": "Wall at the foot of the south wall"
+},
+"tur": "kuru_duvar",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1892.4,
+1893
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 0.5,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "ÇIKARIM",
+"n": "fotoğraflardan tahmin"
+},
+"kalinlik": {
+"d": 0.7,
+"b": "m",
+"k": "osm",
+"y": "",
+"g": "ÇIKARIM",
+"n": "haritada yalnız çizgi var; kalınlık tahmin"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Haritada işaretli duvar. Hangi evreden olduğu okuduğumuz kaynaklarda yazmıyor.",
+"en": "A wall marked on the map. The sources we read do not say which phase it belongs to.",
+"k": "osm",
+"y": "duvar çizgileri"
+}
+},
+"osm": [
+666490693
+],
+"c": [
+9265.12,
+10628.55
+],
+"malzeme": "kirectasi"
+},
+{
+"id": "B.d.asagi",
+"ad": {
+"tr": "Aşağı şehirdeki kazı alanlarının duvarları",
+"en": "Walls in the lower-city digs"
+},
+"tur": "kuru_duvar",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1892.4,
+1893
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 0.5,
+"b": "m",
+"k": "commons",
+"y": "",
+"g": "ÇIKARIM",
+"n": "fotoğraflardan tahmin"
+},
+"kalinlik": {
+"d": 0.6,
+"b": "m",
+"k": "osm",
+"y": "",
+"g": "ÇIKARIM",
+"n": "haritada yalnız çizgi var; kalınlık tahmin"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Kalenin güneyindeki tarlada açılan kazı alanlarından duvarlar. Yerleri haritadan.",
+"en": "Walls from the digs in the field south of the citadel. Their places come from the map.",
+"k": "osm",
+"y": "duvar çizgileri"
+}
+},
+"osm": [
+666492317,
+666492318,
+666492319,
+666492320
+],
+"c": [
+9394.73,
+10475.82
+],
+"malzeme": "kirectasi"
+},
+{
+"id": "B.sunak",
+"ad": {
+"tr": "Athena sunağının temeli",
+"en": "Foundation of the altar of Athena"
+},
+"tur": "tas_blok",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1892.4,
+1893
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 0.95,
+"b": "m",
+"k": "commons",
+"y": "“Troy 7714.jpg”",
+"g": "ÇIKARIM",
+"n": "fotoğraftaki üç sıra taştan tahmin"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Büyük sunaktan kalan taş temel. Altındaki kuzeydoğu burcunu açmak için bir bölümü kaldırıldı.",
+"en": "The stone foundation left of the great altar. Part of it was removed to uncover the bastion beneath.",
+"k": "dorpfeld1902",
+"y": "s. 228–229; Levha VI"
+}
+},
+"bloklar": [
+{
+"p": [
+[
+9373.3,
+10724.0
+],
+[
+9380.7,
+10723.2
+],
+[
+9381.2,
+10728.2
+],
+[
+9373.9,
+10729.6
+]
+],
+"y0": 35.6,
+"h": 1.35
+}
+],
+"c": [
+9377,
+10726
+],
+"malzeme": "kirectasi, mermer"
+},
+{
+"id": "B.sunaklar",
+"ad": {
+"tr": "Batı Kutsal Alanı’nın sunakları",
+"en": "Altars of the Western Sanctuary"
+},
+"tur": "tas_blok",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1932.4,
+1935
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 0.7,
+"b": "m",
+"k": "commons",
+"y": "“Troy sanctuary 7790 panorama.jpg”",
+"g": "ÇIKARIM",
+"n": "fotoğraflardan tahmin"
+}
+},
+"parca": {
+"tas": {
+"g": "KANITLI",
+"tr": "Alçak sunak tabanları. Kurbanlar bunların üstünde yakılırdı.",
+"en": "Low altar platforms. Sacrifices were burned on them.",
+"k": "rose2014",
+"y": "s. 195–199, Abb. 1"
+}
+},
+"bloklar": [
+{
+"osm": 666490688,
+"h": 0.55
+},
+{
+"osm": 666490689,
+"h": 0.75
+},
+{
+"osm": 666490691,
+"h": 0.5
+}
+],
+"c": [
+9211,
+10648
+],
+"malzeme": "kirectasi, mermer"
+},
+{
+"id": "B.kaideler",
+"ad": {
+"tr": "Odeionun arkasındaki sütun kaideleri",
+"en": "Column bases behind the Odeion"
+},
+"tur": "kaideler",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1936.4,
+1938
+]
+},
+"olcu": {
+"cap": {
+"d": 0.86,
+"b": "m",
+"k": "commons",
+"y": "“Troy Odeion 7841.jpg”",
+"g": "ÇIKARIM"
+}
+},
+"parca": {
+"kaide": {
+"g": "ÇIKARIM",
+"tr": "Sahne binasının arkasında bir sıra mermer sütun kaidesi. Sayısı fotoğraftan, araları odeion planından.",
+"en": "A row of marble column bases behind the stage building. Their number comes from a photograph, their spacing from the plan of the Odeion.",
+"k": "commons",
+"y": "“Troy Odeion 7841.jpg”"
+}
+},
+"yer": [
+[
+9289.57,
+10607.05
+],
+[
+9292.84,
+10606.62
+],
+[
+9296.12,
+10606.19
+],
+[
+9299.39,
+10605.76
+],
+[
+9302.66,
+10605.33
+]
+],
+"c": [
+9295,
+10607
+],
+"malzeme": "mermer"
+},
+{
+"id": "B.sahne",
+"ad": {
+"tr": "Odeionun ahşap sahnesi",
+"en": "Wooden stage of the Odeion"
+},
+"tur": "ahsap_sahne",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2008.6,
+2009
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 1.15,
+"b": "m",
+"k": "commons",
+"y": "“Troy Odeion 7843.jpg”",
+"g": "ÇIKARIM",
+"n": "sahnenin yüksekliği fotoğraftan"
+}
+},
+"parca": {
+"sahne": {
+"g": "KANITLI",
+"tr": "Modern ahşap sahne. 2009’da yenilendi.",
+"en": "A modern wooden stage, renewed in 2009.",
+"k": "jablonka2011",
+"y": "s. 8–9"
+}
+},
+"dik": {
+"c": [
+9296.83,
+10611.64
+],
+"l": 17.0,
+"w": 3.0,
+"a": -7.5
+},
+"merdiven": [
+-0.42,
+0.42
+],
+"taban": 30.5,
+"malzeme": "ahsap"
+},
+{
+"id": "B.hamamtas",
+"ad": {
+"tr": "Hamamın sütunları",
+"en": "Columns of the bath"
+},
+"tur": "kaideler",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1932.4,
+1934
+]
+},
+"olcu": {
+"cap": {
+"d": 0.72,
+"b": "m",
+"k": "commons",
+"y": "“Troy Roman bath 2724.jpg”",
+"g": "ÇIKARIM"
+}
+},
+"parca": {
+"kaide": {
+"g": "ÇIKARIM",
+"tr": "Hamamda ayakta duran sütun parçası ve kaideler. Yerleri fotoğraftan yaklaşık.",
+"en": "A standing column stump and bases in the bath. Their places are approximate, from a photograph.",
+"k": "commons",
+"y": "“Troy Roman bath 2724.jpg”"
+}
+},
+"yer": [
+[
+9272.4,
+10584.0,
+null,
+1.7
+],
+[
+9277.0,
+10583.4,
+null,
+0
+],
+[
+9268.4,
+10580.6,
+null,
+0
+]
+],
+"c": [
+9272,
+10583
+],
+"malzeme": "mermer"
+},
+{
+"id": "B.mermer",
+"ad": {
+"tr": "Tapınağın ve galerilerin mermerleri",
+"en": "Marble from the temple and the colonnades"
+},
+"tur": "tas_parca",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1889.4,
+1893
+]
+},
+"olcu": {},
+"parca": {
+"moloz": {
+"g": "ÇIKARIM",
+"tr": "Yapılardan sökülmüş ya da devrilmiş mermer parçaları. Yerleri haritadaki kalıntı alanlarına ve fotoğraflara göre yaklaşık.",
+"en": "Pieces of marble pulled out of the buildings or fallen from them. Their places are approximate, after the areas marked on the map and the photographs.",
+"k": "osm",
+"y": "“kalıntı” alanları"
+}
+},
+"yigin": [
+{
+"ad": "a",
+"alan": [
+[
+9326,
+10707.5
+],
+[
+9333,
+10707
+],
+[
+9350,
+10717
+],
+[
+9347,
+10722.5
+],
+[
+9330,
+10713
+]
+],
+"adet": 16,
+"tas": "mermer",
+"tambur": 2,
+"yaricap": 0.42,
+"pay": 0
+},
+{
+"ad": "b",
+"alan": [
+[
+9325,
+10716
+],
+[
+9338,
+10721.5
+],
+[
+9337,
+10723.5
+],
+[
+9324.5,
+10718
+]
+],
+"adet": 9,
+"tas": "mermer",
+"pay": 0
+},
+{
+"ad": "c",
+"alan": [
+[
+9356,
+10718
+],
+[
+9362,
+10722
+],
+[
+9359,
+10724
+]
+],
+"adet": 5,
+"tas": "mermer",
+"pay": 0.4
+},
+{
+"ad": "m",
+"alan": [
+[
+9343,
+10622
+],
+[
+9366,
+10616.6
+],
+[
+9367,
+10618.6
+],
+[
+9344,
+10624.4
+]
+],
+"adet": 9,
+"tas": "mermer",
+"pay": 0.6
+}
+],
+"c": [
+9338,
+10714
+],
+"malzeme": "mermer"
+},
+{
+"id": "B.mermer2",
+"ad": {
+"tr": "Kutsal alanın, odeionun ve hamamın mermerleri",
+"en": "Marble from the sanctuary, the Odeion and the bath"
+},
+"tur": "tas_parca",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1932.4,
+1938
+]
+},
+"olcu": {},
+"parca": {
+"moloz": {
+"g": "ÇIKARIM",
+"tr": "Yapılardan sökülmüş ya da devrilmiş mermer parçaları. Yerleri haritadaki kalıntı alanlarına ve fotoğraflara göre yaklaşık.",
+"en": "Pieces of marble pulled out of the buildings or fallen from them. Their places are approximate, after the areas marked on the map and the photographs.",
+"k": "osm",
+"y": "“kalıntı” alanları"
+}
+},
+"yigin": [
+{
+"ad": "d",
+"alan": [
+[
+9212,
+10641
+],
+[
+9222,
+10642
+],
+[
+9220,
+10649
+],
+[
+9212,
+10650
+]
+],
+"adet": 8,
+"tas": "mermer",
+"pay": 0.3
+},
+{
+"ad": "e",
+"alan": [
+[
+9300,
+10604
+],
+[
+9330,
+10607
+],
+[
+9330,
+10601
+],
+[
+9301,
+10598
+]
+],
+"adet": 14,
+"tas": "mermer",
+"tambur": 4,
+"yaricap": 0.36,
+"pay": 0
+},
+{
+"ad": "h",
+"alan": [
+[
+9263,
+10581
+],
+[
+9280,
+10579
+],
+[
+9281,
+10586
+],
+[
+9264,
+10588
+]
+],
+"adet": 8,
+"tas": "mermer",
+"tambur": 3,
+"yaricap": 0.34,
+"pay": -0.5
+}
+],
+"c": [
+9300,
+10604
+],
+"malzeme": "mermer"
+},
+{
+"id": "B.cati",
+"ad": {
+"tr": "Koruma çatısı",
+"en": "Protective roof"
+},
+"tur": "cati_modern",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2002.4,
+2003.6
+],
+"n": "Jablonka 2014a ve bilgi panosu 2002–2003 yılını, Aslan 2010 (s. 178–179) 2001’i verir."
+},
+"olcu": {
+"ust_kot": {
+"d": 38.0,
+"b": "m",
+"k": "jablonka2014a",
+"y": "s. 178",
+"g": "ÇIKARIM",
+"n": "1870’teki tepe yüzeyinin kotu"
+}
+},
+"parca": {
+"ortu": {
+"g": "KANITLI",
+"tr": "Kerpici yağmurdan koruyan gergin örtü. Tepesi, kazıdan önce tepenin yükseldiği yeri gösterecek biçimde tasarlandı.",
+"en": "A stretched roof that keeps the rain off the mudbrick. It was designed so that its top shows how high the hill stood before the digging.",
+"k": "catipano",
+"y": "6 numaralı pano"
+},
+"celik": {
+"g": "ÇIKARIM",
+"tr": "Örtüyü taşıyan kafes kirişler. Sayısı ve yayı fotoğraflardan.",
+"en": "The lattice girders that carry the roof. Their number and curve come from photographs.",
+"k": "commons",
+"y": "“Troy citadel wall reconstruction 7721.jpg”"
+}
+},
+"osm": [
+353431681
+],
+"kemer": [
+{
+"a": [
+9322.1,
+10684.3
+],
+"b": [
+9322.4,
+10698.7
+],
+"h": -1.6
+},
+{
+"a": [
+9329.4,
+10680.9
+],
+"b": [
+9337.8,
+10703.0
+],
+"h": 0.55
+},
+{
+"a": [
+9338.3,
+10677.0
+],
+"b": [
+9345.7,
+10690.4
+],
+"h": -0.9
+}
+],
+"direk": [
+{
+"a": [
+9320.6,
+10699.6
+],
+"b": [
+9322.2,
+10698.4
+],
+"y": 35.4,
+"halat": [
+[
+9317.6,
+10702.0
+]
+]
+},
+{
+"a": [
+9338.9,
+10705.4
+],
+"b": [
+9338.0,
+10703.2
+],
+"y": 36.2,
+"halat": [
+[
+9340.6,
+10708.0
+]
+]
+}
+],
+"c": [
+9333,
+10691
+],
+"malzeme": "celik, germe ortu"
+},
+{
+"id": "B.kerpic",
+"ad": {
+"tr": "Onarılmış Troya II suru",
+"en": "The rebuilt wall of Troy II"
+},
+"tur": "kerpic_duvar",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2001.4,
+2003
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 4.0,
+"b": "m",
+"k": "catipano",
+"y": "6 numaralı pano",
+"g": "KANITLI"
+},
+"kalinlik": {
+"d": 3.2,
+"b": "m",
+"k": "commons",
+"y": "“Megaron - Troy, Hisarlık, Çanakkale Province, Turkey - October 8, 2025.jpg”",
+"g": "ÇIKARIM"
+}
+},
+"parca": {
+"kerpic": {
+"g": "KANITLI",
+"tr": "Yanmış kerpiç surun günümüze kalan tek parçası bunun içinde. Korunsun diye yeni kerpiçle kaplandı ve 4 metreye kadar yükseltildi.",
+"en": "The only surviving piece of the burnt mudbrick wall is inside this. To protect it, it was encased in new mudbricks and raised to 4 metres.",
+"k": "catipano",
+"y": "6 numaralı pano"
+},
+"tas": {
+"g": "ÇIKARIM",
+"tr": "Kerpicin altındaki taş kaide.",
+"en": "The stone footing under the mudbrick.",
+"k": "commons",
+"y": "“Megaron - Troy, Hisarlık, Çanakkale Province, Turkey - October 8, 2025.jpg”"
+}
+},
+"duvar": [
+{
+"n": [
+[
+9328.4,
+10683.9
+],
+[
+9333.0,
+10689.6
+],
+[
+9338.0,
+10695.9
+]
+],
+"k": 3.2,
+"y1": [
+34.5,
+35.1,
+34.9
+],
+"kizil": 1,
+"tas": 0.45,
+"dus": 0.7
+},
+{
+"n": [
+[
+9325.3,
+10682.6
+],
+[
+9328.0,
+10683.6
+]
+],
+"k": 2.6,
+"y1": [
+33.3,
+33.9
+],
+"kizil": 1,
+"tas": 0.4,
+"dus": 0.9
+}
+],
+"c": [
+9333,
+10690
+],
+"malzeme": "kerpic"
+},
+{
+"id": "B.megaronduvar",
+"ad": {
+"tr": "Çatının altındaki megaron",
+"en": "The megaron under the roof"
+},
+"tur": "kerpic_duvar",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2001.4,
+2003
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 1.5,
+"b": "m",
+"k": "catipano",
+"y": "6 numaralı pano",
+"g": "KANITLI"
+},
+"kalinlik": {
+"d": 0.9,
+"b": "m",
+"k": "commons",
+"y": "“Megaron - Troy, Hisarlık, Çanakkale Province, Turkey - October 8, 2025.jpg”",
+"g": "ÇIKARIM"
+}
+},
+"parca": {
+"kerpic": {
+"g": "KANITLI",
+"tr": "Çatının altındaki evin duvarları; yeni kerpiçle 1,5 metreye kadar yükseltildi. Tam yerleri yayımlanmış bir plandan değil, fotoğraflardan.",
+"en": "The walls of the house under the roof, raised to 1.5 metres with new mudbrick. Their exact places come from photographs, not from a published plan.",
+"k": "catipano",
+"y": "6 numaralı pano"
+},
+"tas": {
+"g": "ÇIKARIM",
+"tr": "Taş temel.",
+"en": "Stone footing.",
+"k": "commons",
+"y": "“Megaron - Troy, Hisarlık, Çanakkale Province, Turkey - October 8, 2025.jpg”"
+}
+},
+"duvar": [
+{
+"n": [
+[
+9323.6,
+10692.6
+],
+[
+9327.6,
+10697.6
+]
+],
+"k": 0.9,
+"y1": [
+32.1,
+32.3
+],
+"kizil": 1,
+"tas": 0.5,
+"dus": 0.45
+},
+{
+"n": [
+[
+9329.0,
+10699.3
+],
+[
+9330.6,
+10701.2
+]
+],
+"k": 0.9,
+"y1": [
+32.2,
+32.4
+],
+"kizil": 1,
+"tas": 0.6,
+"dus": 0.3
+},
+{
+"n": [
+[
+9323.6,
+10692.6
+],
+[
+9327.4,
+10689.4
+]
+],
+"k": 0.9,
+"y1": [
+32.0,
+31.6
+],
+"kizil": 1,
+"tas": 0.5,
+"dus": 0.5
+},
+{
+"n": [
+[
+9331.4,
+10694.2
+],
+[
+9334.6,
+10698.2
+]
+],
+"k": 0.9,
+"y1": [
+32.0,
+32.3
+],
+"kizil": 1,
+"tas": 0.5,
+"dus": 0.5
+}
+],
+"c": [
+9328,
+10695
+],
+"malzeme": "kerpic"
+},
+{
+"id": "B.teras",
+"ad": {
+"tr": "Yamacı tutan kerpiç teraslar",
+"en": "Mudbrick terraces holding the slope"
+},
+"tur": "kerpic_duvar",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2001.4,
+2003
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 2.6,
+"b": "m",
+"k": "commons",
+"y": "“Troy citadel wall reconstruction 7721.jpg”",
+"g": "ÇIKARIM",
+"n": "önündeki yol hizasından; fotoğraftan tahmin"
+}
+},
+"parca": {
+"kerpic": {
+"g": "ÇIKARIM",
+"tr": "Kazı çukurunun dik kenarını tutan gri kerpiç örgü. Biçimi fotoğraflardan.",
+"en": "Grey mudbrick that holds the steep edge of the dig. Its shape comes from photographs.",
+"k": "commons",
+"y": "“Troy citadel wall reconstruction 7721.jpg”"
+}
+},
+"duvar": [
+{
+"n": [
+[
+9326.6,
+10701.6
+],
+[
+9337.4,
+10697.9
+]
+],
+"sev": 0.3,
+"y1": [
+35.0,
+35.6
+],
+"dus": 0.6
+},
+{
+"n": [
+[
+9342.6,
+10695.0
+],
+[
+9335.7,
+10685.0
+],
+[
+9331.6,
+10680.2
+]
+],
+"sev": 0.34,
+"y1": [
+35.6,
+35.3,
+34.4
+],
+"dus": 0.6
+}
+],
+"c": [
+9335,
+10693
+],
+"malzeme": "kerpic"
+},
+{
+"id": "B.yol",
+"ad": {
+"tr": "Ahşap gezi yolu",
+"en": "Wooden visitor path"
+},
+"tur": "gezi_yolu",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1997,
+1998
+],
+"n": "İlk ahşap yol 1988–1991’de yapıldı (Aslan 2010, s. 177); üç dilli panolarıyla bugünkü ağ 1998’den (Jablonka 2014a, s. 178), 2009–2010’da yenilendi (Jablonka vd. 2011, s. 8–9)."
+},
+"olcu": {
+"genislik": {
+"d": 2.0,
+"b": "m",
+"k": "commons",
+"y": "“Troy citadel wall reconstruction 7721.jpg”",
+"g": "ÇIKARIM",
+"n": "fotoğraflardan tahmin"
+},
+"korkuluk": {
+"d": 1.0,
+"b": "m",
+"k": "commons",
+"y": "“Troy citadel wall reconstruction 7721.jpg”",
+"g": "ÇIKARIM"
+},
+"direk_ara": {
+"d": 1.9,
+"b": "m",
+"k": "commons",
+"y": "“Troy citadel wall reconstruction 7721.jpg”",
+"g": "ÇIKARIM"
+}
+},
+"parca": {
+"doseme": {
+"g": "KANITLI",
+"tr": "Ziyaretçiyi kalıntıların üstünden geçiren ahşap yol. Çizgisi haritadan; yüksekliği yer yer tahmin.",
+"en": "The wooden path that takes visitors over the ruins. Its line comes from the map; its height is partly a guess.",
+"k": "jablonka2014a",
+"y": "s. 178; OpenStreetMap"
+},
+"korkuluk": {
+"g": "ÇIKARIM",
+"tr": "Ahşap dikmeli, halatlı korkuluk. Biçimi fotoğraflardan.",
+"en": "A railing of wooden posts and rope. Its shape comes from photographs.",
+"k": "commons",
+"y": "“Troy citadel wall reconstruction 7721.jpg”"
+}
+},
+"c": [
+9320,
+10680
+],
+"malzeme": "ahsap"
+},
+{
+"id": "B.pano",
+"ad": {
+"tr": "Bilgi panoları",
+"en": "Information boards"
+},
+"tur": "pano",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1997.4,
+1998
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 0.95,
+"b": "m",
+"k": "commons",
+"y": "“Troy east wall general view 7683.jpg”",
+"g": "ÇIKARIM"
+},
+"en": {
+"d": 1.3,
+"b": "m",
+"k": "commons",
+"y": "“Troy east wall general view 7683.jpg”",
+"g": "ÇIKARIM"
+},
+"boy": {
+"d": 0.92,
+"b": "m",
+"k": "commons",
+"y": "“Troy east wall general view 7683.jpg”",
+"g": "ÇIKARIM"
+}
+},
+"parca": {
+"direk": {
+"g": "KANITLI",
+"tr": "Üç dilde yazılmış bilgi panoları: Türkçe, Almanca, İngilizce. Yerleri ve adları haritadan; üstlerindeki yazı ve resim burada yalnız benzetme.",
+"en": "Information boards in three languages: Turkish, German and English. Their places and titles come from the map; the text and pictures on them here are only a likeness.",
+"k": "jablonka2014a",
+"y": "s. 178; OpenStreetMap"
+}
+},
+"c": [
+9320,
+10680
+],
+"malzeme": "metal levha"
+},
+{
+"id": "B.levha",
+"ad": {
+"tr": "Katman levhaları",
+"en": "Layer markers"
+},
+"tur": "levha",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1997.4,
+1998
+]
+},
+"olcu": {},
+"parca": {
+"levha": {
+"g": "ÇIKARIM",
+"tr": "Güney yarmasının yüzüne çakılmış, hangi kentin toprağı olduğunu söyleyen küçük levhalar. Fotoğraflarda birkaçı görünüyor; yükseklikleri sahnedeki katman yüzeylerinden hesaplandı.",
+"en": "Small plates fixed to the face of the southern trench, saying which city each layer of earth belongs to. The photographs show a few of them; their heights were worked out from the layer surfaces in the scene.",
+"k": "commons",
+"y": "“Troy Schliemann trench 7760.jpg”"
+}
+},
+"levhalar": [
+{
+"no": "IX",
+"y": 37.5,
+"c": [
+9274.0,
+10688.5
+],
+"d": [
+9290.0,
+10688.5
+]
+},
+{
+"no": "III",
+"y": 31.7,
+"c": [
+9274.0,
+10684.5
+],
+"d": [
+9290.0,
+10684.5
+]
+},
+{
+"no": "II",
+"y": 29.9,
+"c": [
+9274.0,
+10692.5
+],
+"d": [
+9290.0,
+10692.5
+]
+},
+{
+"no": "I",
+"y": 27.5,
+"c": [
+9274.0,
+10703.0
+],
+"d": [
+9290.0,
+10703.0
+]
+},
+{
+"no": "IV",
+"y": 33.0,
+"c": [
+9274.0,
+10676.5
+],
+"d": [
+9290.0,
+10676.5
+]
+},
+{
+"no": "V",
+"y": 34.4,
+"c": [
+9274.0,
+10668.5
+],
+"d": [
+9290.0,
+10668.5
+]
+},
+{
+"no": "VI",
+"y": 35.3,
+"c": [
+9274.0,
+10661.5
+],
+"d": [
+9290.0,
+10661.5
+]
+},
+{
+"no": "VII",
+"y": 36.0,
+"c": [
+9274.0,
+10656.5
+],
+"d": [
+9290.0,
+10656.5
+]
+},
+{
+"no": "VIII",
+"y": 36.7,
+"c": [
+9274.0,
+10651.5
+],
+"d": [
+9290.0,
+10651.5
+]
+}
+],
+"c": [
+9280,
+10680
+],
+"malzeme": "metal levha"
+},
+{
+"id": "B.bank",
+"ad": {
+"tr": "Oturma yerleri",
+"en": "Benches"
+},
+"tur": "bank",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2006.4,
+2007
+]
+},
+"olcu": {},
+"parca": {
+"bank": {
+"g": "ÇIKARIM",
+"tr": "Yol boyuna 2007’de banklar kondu. Sayıları ve yerleri tahmin.",
+"en": "Benches were set along the path in 2007. Their number and places are a guess.",
+"k": "jablonkapernicka2009",
+"y": "s. 4–5"
+}
+},
+"yer": [
+[
+9366.2,
+10725.4
+],
+[
+9404.4,
+10632.0
+],
+[
+9342.6,
+10618.6
+],
+[
+9309.2,
+10612.9
+],
+[
+9214.6,
+10638.0
+],
+[
+9322.0,
+10724.6
+]
+],
+"c": [
+9340,
+10660
+],
+"malzeme": "ahsap, celik"
+},
+{
+"id": "B.giris",
+"ad": {
+"tr": "Giriş yapıları",
+"en": "Entrance buildings"
+},
+"tur": "koy",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1995,
+2008
+]
+},
+"olcu": {
+"yukseklik": {
+"d": 3.6,
+"b": "m",
+"k": "osm",
+"y": "",
+"g": "HAYALİ",
+"n": "yalnız taban ölçüleri haritadan; yükseklik tahmin"
+}
+},
+"parca": {
+"ev": {
+"g": "ÇIKARIM",
+"tr": "Gişe, dükkân, kazı evi ve depolar. Yerleri ve tabanları haritadan; yükseklikleri ve cepheleri tahmin.",
+"en": "Ticket office, shop, dig house and stores. Places and ground plans come from the map; heights and façades are a guess.",
+"k": "osm",
+"y": "yapı çizgileri"
+}
+},
+"bolge": [
+9400,
+9540,
+10560,
+10740
+],
+"bicimi": {
+"kat": 1
+},
+"c": [
+9470,
+10670
+],
+"malzeme": "tugla, beton, kiremit"
+},
+{
+"id": "B.koy",
+"ad": {
+"tr": "Tevfikiye köyü",
+"en": "The village of Tevfikiye"
+},
+"tur": "koy",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+1928,
+1965
+],
+"n": "Köyün kuruluş yılı okuduğumuz kaynaklarda yazmıyor; yıl hayali."
+},
+"olcu": {
+"yukseklik": {
+"d": 5.4,
+"b": "m",
+"k": "osm",
+"y": "",
+"g": "HAYALİ",
+"n": "yalnız taban ölçüleri haritadan"
+}
+},
+"parca": {
+"ev": {
+"g": "ÇIKARIM",
+"tr": "Bugünkü köy. Evlerin yeri ve boyu haritadan; yüksekliği, çatısı ve pencereleri tahmin.",
+"en": "Today’s village. The places and sizes of the houses come from the map; heights, roofs and windows are a guess.",
+"k": "osm",
+"y": "yapı çizgileri"
+},
+"cami": {
+"g": "ÇIKARIM",
+"tr": "Köyün camisi. Yeri haritadan, biçimi tahmin.",
+"en": "The village mosque. Its place comes from the map, its shape is a guess.",
+"k": "osm",
+"y": "yapı çizgisi"
+}
+},
+"bolge": [
+9780,
+11150,
+10000,
+11100
+],
+"cami": 1,
+"c": [
+10350,
+10720
+],
+"malzeme": "tugla, beton, kiremit"
+},
+{
+"id": "B.muze",
+"ad": {
+"tr": "Troya Müzesi",
+"en": "The Troy Museum"
+},
+"tur": "muze",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2013,
+2018
+]
+},
+"olcu": {
+"kenar": {
+"d": 32,
+"b": "m",
+"k": "muzekayit",
+"y": "ArchDaily, Dezeen",
+"g": "KANITLI"
+},
+"yukseklik": {
+"d": 16,
+"b": "m",
+"k": "muzekayit",
+"y": "ArchDaily, Dezeen",
+"g": "ÇIKARIM",
+"n": "dört katlı olduğu biliniyor; metre olarak yükseklik bulunamadı"
+}
+},
+"parca": {
+"kup": {
+"g": "KANITLI",
+"tr": "Paslı çelikle kaplı küp biçimli müze, ören yerinin 800 metre doğusunda. 2018’de açıldı.",
+"en": "A cube clad in rusted steel, 800 metres east of the site. It opened in 2018.",
+"k": "muzekayit",
+"y": "ArchDaily, Dezeen"
+}
+},
+"c": [
+10190.4,
+10366.3
+],
+"malzeme": "celik"
 }
 ],
 "olcu_duzeltme": 10

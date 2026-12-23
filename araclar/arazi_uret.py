@@ -90,6 +90,7 @@ def yuzey(ad):
         q=DG[[np.min(np.hypot(P[:,0]-a,P[:,1]-b))>14 for a,b,_ in DG]]; q=q[dval(dVI,q[:,0],q[:,1])<(6 if ad!='1870' else -8)]
         if ad in('III','IV','V'): pass
         z=rbf(np.vstack([P,q,CAPA]))
+        if ad=='1870': z=nd.gaussian_filter(z,5.0)      # bin yilda akip yumusamis tepe
     for e in YJ:                                         # teras duvarlari: zemin duvarin arkasinda basamak yapar
         if e['tur']=='teras' and e['evre']==ad:
             for h in e['hatlar']: z=basamakla(z,h)
@@ -123,10 +124,29 @@ SIRA=['dogal','I','II','III','IV','V','VI','VIIa','VIIb','VIII','IX','1870']
 for ad in SIRA[1:]: S[ad]=yuzey(ad)
 S['VIIb']=kuyu_ac(S['VIIb'],'VIIb.kuyu.Bb')
 # birikim: genc evrenin zemini eskisinin altina inemez (kazi ve bilincli tesviye disinda) -> yalniz kucuk tutarsizliklari duzelt
-z=S['1870'].copy(); KAZI=[]
-for kz in ZJ['kazi']:
-    d=poli(kz['alan']); q=np.array(kz['kot'],float); f=RBFInterpolator(q[:,:2],q[:,2],kernel='linear',neighbors=len(q)); t=f(np.c_[Rg.ravel(),Hg.ravel()]).reshape(Rg.shape); w=sm(-0.2,kz['kenar'],d); z=np.minimum(z,z*(1-w)+t*w); KAZI.append(w)
-S['bugun']=kuyu_ac(karistir(nd.gaussian_filter(z,0.7)),'VI.kuyu.Bb'); SIRA.append('bugun')
+_r=np.random.default_rng(1871); gz_=lambda sg:(lambda a:a/a.std())(nd.gaussian_filter(_r.normal(size=X.shape),sg)); GZ1,GZ2=gz_(6.5),gz_(2.6)   # kenarlarin ve tabanin duzensizligi
+def kaz(z,kat):
+    """o tarihe kadar kazilan alanlar: verilen kota iner. tam: hem indirir hem doldurur; kaynak: kot baska bir evrenin zemininden; ada: kazilmadan birakilan toprak"""
+    for q in ZJ['yigin']:                                # atik toprak yelpazeleri once konur, kazi sonra acilir
+        if kat not in q['kat']: continue
+        k_=np.array(q['kot'],float); f=RBFInterpolator(k_[:,:2],k_[:,2],kernel='linear',neighbors=len(k_)); t=f(np.c_[Rg.ravel(),Hg.ravel()]).reshape(Rg.shape); w=sm(-.3,q['kenar'],poli(q['alan'])+GZ1*1.1); z=z+np.maximum(0,t-z)*w*q['pay'][kat]
+    bg_=kat=='bugun'
+    for q0 in ZJ['kazi']:
+        if kat not in q0['kat']: continue
+        ana={**q0,**q0['bugun']} if bg_ and q0.get('bugun') else q0
+        for q in [ana]+[c for c in q0.get('cukur',[]) if kat in c.get('kat',q0['kat'])]:      # cukur: ayni kazinin daha derin ya da dar bolumu
+            d=poli(q['alan'])+(GZ1*.62+GZ2*.24 if bg_ else GZ1*.30+GZ2*.12)*(.45 if q['kenar']<1.8 else 1)*(.5 if q['kenar']<1.2 else 1)
+            if q.get('kot'): k_=np.array(q['kot'],float); f=RBFInterpolator(k_[:,:2],k_[:,2],kernel='linear',neighbors=len(k_)); t=f(np.c_[Rg.ravel(),Hg.ravel()]).reshape(Rg.shape)
+            else: t=S[q['kaynak']]+q.get('ek',0)
+            t=t+GZ2*(.07 if bg_ else .10); ken=q['kenar']*(1 if bg_ else .42)      # yeni acilmis kenar dik, bugunku kenar akmis
+            w=sm(-0.2,ken,d) if not q.get('tam') else sm(-ken,ken*.5,d); AD=[a_ for a_ in q.get('ada',[]) if kat in a_.get('kat',[kat])]
+            for a_ in AD:
+                da=poli(a_['alan']); w=w*(1-sm(-a_['kenar']*(1 if bg_ else .6),0.1,da))
+            z=z*(1-w)+t*w if q.get('tam') else np.minimum(z,z*(1-w)+t*w)
+            for a_ in AD:
+                if bg_ and a_.get('kot'): da=poli(a_['alan']); z=np.where(da>-a_['kenar']-1.5,np.minimum(z,a_['kot']+GZ1*.28),z)
+    return z
+S['bugun']=S['1870']; SIRA.append('bugun')          # asagida, butun kaynak yuzeyler hazir olunca kazilir
 for a in('IIa','IIb','Io'): S[a]=yuzey(a);SIRA.append(a)          # Troya II'nin alt evreleri: sira numaralari degismesin diye sonda
 # Troya VI'nin basi: tepe hala Troya V'in zemininde; yalniz once kurulan bati suru ile VI A ve VI B'nin cevresi yeni kota yukselir
 w=np.zeros(X.shape)
@@ -143,6 +163,20 @@ for q in ZJ['yuzeyler']['IXr'].get('yol',[]): z=yolla(z,q)
 for q in ZJ['yuzeyler']['IXr'].get('dolgu',[]):
     w=sm(-.1,.9,poli(q['alan'],1.8)); ax_,ay_=sdk2yer(q['a'][0],q['a'][1]); bx_,by_=sdk2yer(q['b'][0],q['b'][1]); t_=np.clip(((X-ax_)*(bx_-ax_)+(Y-ay_)*(by_-ay_))/((bx_-ax_)**2+(by_-ay_)**2),0,1); z=z*(1-w)+(q['a'][2]+(q['b'][2]-q['a'][2])*t_)*w
 S['IXr']=karistir(z); SIRA.append('IXr')
+def govde(z,kat):
+    """gorunen kalintinin govdesi: n dis cizgi, ic arka cizgi, kot (dugum basina ust); toprak bu kotu asmaz"""
+    for q in ZJ.get('govde',[]):
+        if kat not in q['kat']: continue
+        P_=np.array(q['n'],float); I_=np.array(q['ic'],float); d=poli(np.r_[P_,I_[::-1]]); w=sm(-q.get('pay',.9),.15,d)
+        if w.max()<=0: continue
+        en=np.full(z.shape,1e9); t=np.zeros(z.shape); M=(P_+I_)/2
+        for j in range(len(M)-1):
+            v=M[j+1]-M[j]; u=np.clip(((Rg-M[j,0])*v[0]+(Hg-M[j,1])*v[1])/(v@v),0,1); e=np.hypot(Rg-M[j,0]-v[0]*u,Hg-M[j,1]-v[1]*u); t=np.where(e<en,q['kot'][j]+(q['kot'][j+1]-q['kot'][j])*u,t); en=np.minimum(en,e)
+        z=np.minimum(z,z*(1-w)+t*w)
+    return z
+bz=govde(nd.gaussian_filter(kaz(S['1870'].copy(),'bugun'),0.7),'bugun'); S['bugun']=kuyu_ac(karistir(nd.gaussian_filter(bz,.35)),'VI.kuyu.Bb')
+# kazi yillari: 1873 sonu (Schliemann) ve 1894 sonu (Dorpfeld)
+for k_ in('B73','B94'): S[k_]=karistir(nd.gaussian_filter(govde(nd.gaussian_filter(kaz(S['1870'].copy(),k_),.45),k_),.3)); SIRA.append(k_)
 A=np.stack([S[a] for a in SIRA]).astype(np.float32); KAY=20.0
 (A-KAY).astype(np.float16).tofile(CIK+'cekirdek.bin')
 (O).astype(np.float16).tofile(CIK+'orta.bin'); (U).astype(np.float16).tofile(CIK+'uzak.bin')

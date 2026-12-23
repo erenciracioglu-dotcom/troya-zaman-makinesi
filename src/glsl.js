@@ -1,4 +1,6 @@
 // Butun malzemelerin paylastigi GLSL: isik, golge, sis, kesit, kanit dalgasi, zemin yuksekligi.
+// kesitte ve kazi yuzlerinde her kentin toprak rengi (0: ana toprak, I..IX: 1..10)
+export const KATMAN_RENK=[[.44,.375,.275],[.255,.205,.155],[.46,.285,.205],[.53,.455,.325],[.395,.325,.225],[.565,.495,.355],[.645,.605,.495],[.325,.225,.170],[.475,.395,.280],[.575,.525,.420],[.715,.690,.620]];
 export const ORTAK = /* glsl */`
 precision highp float; precision highp int; precision highp sampler2D; precision highp sampler2DArray; precision highp sampler2DShadow;
 #define PI 3.14159265
@@ -114,7 +116,8 @@ float zeminH(vec2 p){return yerOku(p).r+20.;}
 // irmak yatagi (rg: isaretli ve mutlak uzaklik, b: yari genislik) ve tarla deseni: arazi ve ot ayni islevi kullanir
 export const YERORTU = /* glsl */`
 // tur: 1 arpa, 2 bugday, 3 nadas, 4 baklagil, 5 otlak; y kenara uzaklik, z sira yonu, w rastgele
-vec4 tarla(vec2 p){vec2 w=vec2(vg2(p*.0045),vg2(p*.0045+11.3))-.5;vec2 b=floor((p+w*150.)/360.);float an=(rast2(b+3.)-.5)*1.2+.3;float c=cos(an),s=sin(an);vec2 q=mat2(c,-s,s,c)*p+(vec2(vg2(p*.013+5.1),vg2(p*.013+17.7))-.5)*15.;vec2 B=mix(vec2(44.,27.),vec2(82.,46.),rast2(b+8.));float sat=floor(q.y/B.y),fy=fract(q.y/B.y),X=q.x/B.x+rast2(vec2(sat,b.x*7.+b.y*3.));float sut=floor(X),fx=fract(X);vec2 id=vec2(sut,sat)+b*31.;float r=rast2(id);float kd=min(min(fx,1.-fx)*B.x,min(fy,1.-fy)*B.y);return vec4(r<.42?1.:(r<.54?2.:(r<.74?3.:(r<.83?4.:5.))),kd,an+(rast2(id+5.)>.5?0.:1.5708),rast2(id+11.));}
+uniform vec4 uEvreZ; // x tarla siniri (m), y bugunku buyuk parseller (0/1), w iki evre maskesinin karisimi
+vec4 tarla(vec2 p0){float bk=1.-.60*uEvreZ.y;vec2 p=p0*bk;vec2 w=vec2(vg2(p*.0045),vg2(p*.0045+11.3))-.5;vec2 b=floor((p+w*150.)/360.);float an=(rast2(b+3.)-.5)*1.2+.3;float c=cos(an),s=sin(an);vec2 q=mat2(c,-s,s,c)*p+(vec2(vg2(p*.013+5.1),vg2(p*.013+17.7))-.5)*15.;vec2 B=mix(vec2(44.,27.),vec2(82.,46.),rast2(b+8.));float sat=floor(q.y/B.y),fy=fract(q.y/B.y),X=q.x/B.x+rast2(vec2(sat,b.x*7.+b.y*3.));float sut=floor(X),fx=fract(X);vec2 id=vec2(sut,sat)+b*31.;float r=rast2(id);float kd=min(min(fx,1.-fx)*B.x,min(fy,1.-fy)*B.y);return vec4(r<.42?1.:(r<.54?2.:(r<.74?3.:(r<.83?4.:5.))),kd/bk,an+(rast2(id+5.)>.5?0.:1.5708),rast2(id+11.));}
 uniform sampler2D uOC,uOO,uOU;
 vec4 ortu(vec2 p){float m=max(abs(p.x),abs(p.y)); if(m<191.4) return texture(uOC,p/384.+.5); vec4 u=texture(uOU,p/24576.+.5); if(m<1270.) u=mix(texture(uOO,p/2560.+.5),u,smoothstep(1190.,1268.,m)); return u;}
 vec3 otRengi(vec2 p,float nem){float g2=fbmB(p*.021+7.),g=vg2(p*.31);vec3 kuru=mix(vec3(.37,.285,.145),vec3(.47,.375,.20),g2),yes=mix(vec3(.105,.135,.040),vec3(.175,.195,.065),g2);float y=doygun(uMevsim.x*.82+nem*.62-uMevsim.y*.34+(g-.5)*.22);return mix(kuru,yes,y);}
@@ -127,12 +130,20 @@ vec3 irmak(vec2 p){vec2 q=kyuv(p);if(q.x<0.||q.y<0.||q.x>1.||q.y>1.)return vec3(
 // ortu: x ciplak/cignenmis, y tarla payi, z calilik, w nem
 vec4 ortuHam(vec2 p,vec3 z,float eg){
   float g1=fbm2(p*.0042),g2=fbmB(p*.021+7.),r0=length(p);float kiy=max(-z.z,0.),ova=z.y;
-  float cip=0.,yas_=0.;
-  {float m=max(abs(p.x),abs(p.y));vec4 mo=m<1270.?mix(texture(uMaskeO,p/2560.+.5),texture(uMaskeO2,p/2560.+.5),uEvreZ.w):vec4(0);if(m<191.){vec4 mc=mix(texture(uMaskeC,p/384.+.5),texture(uMaskeC2,p/384.+.5),uEvreZ.w);mo=mix(mo,mc,smoothstep(191.,178.,m));}cip=smoothstep(.12,.72,mo.r+(g2-.5)*.34*step(.02,mo.r));yas_=mo.b;}
+  float cip=0.,yas_=0.,asf=0.;
+  {float m=max(abs(p.x),abs(p.y));vec4 mo=m<1270.?mix(texture(uMaskeO,p/2560.+.5),texture(uMaskeO2,p/2560.+.5),uEvreZ.w):vec4(0);if(m<191.){vec4 mc=mix(texture(uMaskeC,p/384.+.5),texture(uMaskeC2,p/384.+.5),uEvreZ.w);mo=mix(mo,mc,smoothstep(191.,178.,m));}cip=smoothstep(.12,.72,mo.r+(g2-.5)*.34*step(.02,mo.r));yas_=mo.b;asf=smoothstep(.25,.75,mo.a)*uEvreZ.y;}
   float nem=ova*smoothstep(1500.,150.,kiy)*.75+smoothstep(.5,.72,g1)*.25;vec3 ir=irmak(p);nem=max(nem,ova*smoothstep(130.,8.,ir.x));
   float bat=ova*smoothstep(620.,90.,kiy);
-  float tz=(1.-yas_)*smoothstep(.115,.055,eg)*(1.-smoothstep(uEvreZ.x*.65,uEvreZ.x+1.,r0))*(1.-bat)*(1.-cip);tz*=smoothstep(.62,.54,g1)*mix(1.,.8,ova);tz*=smoothstep(12.,26.,ir.x);
+  float tz=(1.-yas_)*smoothstep(.115,.055,eg)*(1.-smoothstep(uEvreZ.x*.65,uEvreZ.x+1.,r0))*(1.-bat)*(1.-cip);tz*=smoothstep(mix(.62,.82,uEvreZ.y),mix(.54,.73,uEvreZ.y),g1)*mix(1.,.8,ova);/* bugun cayir ve calilik da surulu */tz*=smoothstep(12.,26.,ir.x);
   float cal=smoothstep(.47,.62,g1+.30*(g2-.5)+smoothstep(.03,.16,eg)*.22+smoothstep(1800.,6000.,r0)*.05)*(1.-ova)*(1.-cip)*(1.-tz);
-  return vec4(cip,tz,cal,doygun(nem));
+  return vec4(max(cip,asf),mix(tz,1.,asf),cal*(1.-asf),doygun(nem));/* asfalt: x ve y birlikte 1 (baska hicbir yerde ikisi birden yuksek olmaz) */
 }
+`;
+// kazilmis dik yuzde katmanlar: kesit moduyla ayni yuzeylerden. xyz renk, w katman sinirina yakinlik
+// katman kotlari kose golgelendiricide okunur (vK0..vK2): parca golgelendiricide 16 doku siniri dolu
+const v3=a=>'vec3('+a.map(x=>x.toFixed(3)).join(',')+')';
+export const KATMAN_YUZ = /* glsl */`
+const vec3 KTR[11]=vec3[11](${KATMAN_RENK.map(v3).join(',')});
+in vec4 vK0,vK1,vK2;
+vec4 katmanYuz(float y){float S[11]=float[11](vK0.x,vK0.y,vK0.z,vK0.w,vK1.x,vK1.y,vK1.z,vK1.w,vK2.x,vK2.y,vK2.z);float ci=0.;int kat=-1;for(int k=10;k>=0;k--){if(y<=S[k])kat=k;ci=max(ci,exp(-abs(y-S[k])*13.));}return vec4(kat<0?vec3(.40,.335,.245):KTR[kat],ci);}
 `;
