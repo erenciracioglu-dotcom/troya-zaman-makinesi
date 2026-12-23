@@ -1,0 +1,87 @@
+// Yangin, duman, toz ve kivilcim. Hepsi yilin islevidir: zaman cubugu geri cekilince alev de geri sarar.
+// Yayilma yerleri elle konmaz: yanan ya da cokven yapilarin kendi aglarindan (cati, duvar) alan oraninda orneklenir.
+import * as T from '../varlik/kutuphane/three.module.js';
+import {ORTAK,GOK_LUT,ISIK,ZEMIN} from './glsl.js';
+import {Rast} from './uretec/yigin.js';
+export const ATES=6;
+const kis=(x,a,b)=>x<a?a:x>b?b:x,yum=(a,b,x)=>{const t=kis((x-a)/((b-a)||1e-6),0,1);return t*t*(3-2*t);};
+// yangin 1; toz payi: deprem ve yanginda cokme gurultulu, sokum ve terk edilmede az
+const TOZ=[.34,.62,1,0];
+// yapinin tamami degil, yalniz yikilan turler yayar
+const SUS=new Set(['hendek','mezarlik','doseme','yol','kuyu','tarla']);
+// yapi.js icindeki yikSira ile ayni
+const yikSira=(x,z,no,rs,s)=>.60*(.44*((no*.618034)%1)+.40*(.5+.5*Math.sin(x*.21+no*1.7)*Math.sin(z*.19+no*2.3))+.16*rs)+.04*(1-s);
+export class Olay{
+  constructor(c){Object.assign(this,c);this.grup=new T.Group();this.L=this.kumele();this.kur();/* ilk yanginda takilmasin: malzemeler acilistan sonra arka planda derlenir (ana.js) */this.on=new T.Group();for(const [m,A] of[[this.mAlev,{iA:4,iB:4,iC:4}],[this.mDuman,{iA:4,iB:4,iC:2}],[this.mToz,{iA:4,iB:4}]]){const g=new T.InstancedBufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute([0,0,0,0,0,0,0,0,0],3));for(const k in A)g.setAttribute(k,new T.InstancedBufferAttribute(new Float32Array(A[k]),A[k]));g.instanceCount=0;const o=new T.Mesh(g,m);o.frustumCulled=false;this.on.add(o);}}
+  // birbirine yakin yillarda ayni turden biten yapilar tek olaydir
+  kumele(){const P=this.yapilar.parcalar,R=new Map();P.forEach((p,no)=>{const e=p.e,z=p.q?.zaman?{...e.zaman,...p.q.zaman}:e.zaman;if(!z.son||SUS.has(e.tur))return;const s=this.yapilar.satir(p);let t=Math.round(s[10]);const ez=e.zaman.son;/* yanginla biten yapinin yillar sonra sokulen kaidesi yanmaz */if(t===1&&ez&&Math.abs(z.son[0]-ez[0])>8)t=0;if(z.son[0]>1800)return;if(s[10]>1.6&&s[10]<1.9||t>2)return;const a=s[2],b=s[3];if(a>8e3||b<=a)return;/* ayni yapinin parcalari ayri zamanlarda yikilabilir */const k=e._i+'|'+Math.round(a)+'|'+Math.round(b);let r=R.get(k);if(!r)R.set(k,r={i:e._i,e,t,a,b,tb:s[7],P:[]});r.a=Math.min(r.a,a);r.b=Math.max(r.b,b);r.P.push(no);});
+    const L=[];for(const r of[...R.values()].sort((x,y)=>x.a-y.a)){const y=r.t===1?1:0;let g=L.find(q=>q.yan===y&&Math.abs(q.a-r.a)<=(y?3:6)&&Math.abs(q.b-r.b)<=(y?4:12));if(!g)L.push(g={yan:y,a:r.a,b:r.b,R:[]});g.a=Math.min(g.a,r.a);g.b=Math.max(g.b,r.b);g.R.push(r);}
+    return L;}
+  kur(){const U={...this.ort,...this.arazi.u,uEkran:this.yapilar.U.uEkran},bas='#define KOSE\n'+ORTAK+GOK_LUT+ISIK;
+    // sis payi: eklenen isik havada soner
+    const GEC='float gecis(vec3 P){return clamp(sis(vec3(1.),P).g-sis(vec3(0.),P).g,0.,1.);}';
+    this.mAlev=new T.ShaderMaterial({glslVersion:T.GLSL3,uniforms:U,transparent:true,depthWrite:false,side:T.DoubleSide,blending:T.CustomBlending,blendSrc:T.OneFactor,blendDst:T.OneMinusSrcAlphaFactor,blendSrcAlpha:T.ZeroFactor,blendDstAlpha:T.OneFactor,
+      vertexShader:bas+GEC+/* glsl */`in vec4 iA,iB,iC;out vec2 vK;flat out vec4 vS;uniform vec4 uEkran;
+void main(){float su=max(iB.y-iB.x,.05),g=smoothstep(iB.x,iB.x+su*.22,uYil)*(1.-smoothstep(iB.y-su*.42,iB.y,uYil));vK=position.xy;vS=vec4(0.);gl_Position=vec4(2.,2.,2.,1.);
+  vec3 C=iA.xyz;if(g<.004||kanitIci(C)>.5||kesildi(C))return;C.y=mix(C.y,iB.z,smoothstep(iC.x,iC.y,uYil));vec3 D=uGoz-C;float u=length(D);vec3 W=D/max(u,1e-3),r=normalize(vec3(W.z,0.,-W.x)+vec3(1e-5,0.,0.)),up=normalize(mix(vec3(0.,1.,0.),cross(W,r),smoothstep(.35,.95,abs(W.y))*.8));
+  float F=uSH[0].g*4.4+uGunesR.g*.030+.055;
+  if(iC.z>.5){ // kivilcim: sicak havayla doner, soner
+    float om=2.2+iB.w*2.6,a=fract(uSaniye/om+iB.w*7.3);C+=vec3(uRuzgar.x,0.,uRuzgar.y)*uRuzgar.z*(1.5*a+5.5*a*a);C.y+=a*(5.+9.*iB.w)*iA.w;C.xz+=vec2(sin(a*11.+iB.w*40.),cos(a*9.+iB.w*23.))*(.3+1.5*a);float s=max(.045,u*.0011/uEkran.z);vec3 P=C+(r*position.x+up*position.y)*s;vS=vec4(-1.,F*2.2*g*smoothstep(0.,.05,a)*pow(1.-a,1.4)*(.5+.5*sin(uSaniye*(11.+iB.w*9.)+iB.w*60.))*min(1.,.045/s*2.4)*gecis(P),0.,0.);gl_Position=projectionMatrix*viewMatrix*vec4(P,1.);return;}
+  float yp=.82+.12*sin(uSaniye*(2.3+iB.w*3.1)+iB.w*50.)+.06*sin(uSaniye*7.7+iB.w*90.),s=iA.w*(.35+.65*g)*yp;up=normalize(up+vec3(uRuzgar.x,0.,uRuzgar.y)*uRuzgar.z*.30*(1.-smoothstep(.5,.95,abs(W.y))));
+  float en=.62+.30*iC.w;vec3 P=C+r*position.x*s*en+up*(position.y*.5+.45)*s*1.5;P+=W*min(.35,u*.2);vS=vec4(iB.w,F*mix(.55,1.,g)*gecis(P)*smoothstep(.35,1.6,u),g,clamp(s*en/1.7,.75,2.6));gl_Position=projectionMatrix*viewMatrix*vec4(P,1.);vec4 z=projectionMatrix*viewMatrix*vec4(P+W*min(min(.6+s*.5,2.6),u*.3),1.);gl_Position.z=z.z/z.w*gl_Position.w;/* derinligi biraz one alinir: duvara saplanan alev ucgen kesilmesin */}`,
+      fragmentShader:ORTAK+/* glsl */`in vec2 vK;flat in vec4 vS;layout(location=0) out vec4 o;
+void main(){if(vS.x<-.5){float d=length(vK);float a=smoothstep(1.,.25,d);if(a<.02)discard;o=vec4(vec3(1.,.42,.10)*vS.y*a,0.);return;}
+  vec2 p=vec2(vK.x,vK.y*.5+.5);float t=uSaniye*.62+vS.x*13.;
+  float gn=vS.w,n=fbm2(vec2(p.x*.9*gn+vS.x*61.,p.y*1.15-t*1.35)),m=fbmB(vec2(p.x*2.1*gn+vS.x*37.,p.y*2.1-t*2.4)),k=vg2(vec2(p.x*4.6*gn+vS.x*91.,p.y*4.2-t*5.2));
+  float x=p.x+(n-.5)*1.15*p.y+(k-.5)*.16*p.y,ke=smoothstep(1.,.30,abs(x)),h=ke*(.16+1.18*smoothstep(.26,.76,fbm2(vec2(x*1.45*gn+vS.x*23.,t*.55+vS.x*9.)))); // h: o noktadaki dilin boyu
+  float I=1.05*(1.-p.y/max(h,.03))+(m-.5)*1.55+(k-.5)*.75;
+  float a=smoothstep(.04,.62,I)*smoothstep(0.,.16,p.y-.42*x*x*(.6+.8*n))*smoothstep(1.,.80,p.y)*ke;if(a<.012)discard;/* tabani yuvarlak, tepesi karenin kenarinda kesilmez */
+  vec3 c=mix(vec3(1.,.105,.008),vec3(1.,.33,.045),smoothstep(.08,.62,I));c=mix(c,vec3(1.,.66,.24),smoothstep(.60,1.45,I)*(1.-.6*p.y));o=vec4(c*a*vS.y*(.50+.62*smoothstep(.1,1.2,I)),a*.74);}`});
+    // duman ve toz ayni kume golgelendirmesini kullanir: kabarik kure, gunese bakan yani aydinlik
+    const FS=bas+ZEMIN+/* glsl */`in vec2 vK;in vec3 vP;flat in vec3 vL;in vec3 vC;in vec3 vG;in vec4 vS;layout(location=0) out vec4 o;
+void main(){float d=length(vK);if(d>=1.)discard;float n=fbm2(vK*1.55+vS.y),n2=fbmB(vK*3.4+vS.y*1.7+uSaniye*.02);float q=n*.66+n2*.34,a=vS.x*smoothstep(1.,.20,d+(q-.5)*1.15)*(.42+1.05*q);if(a<.004)discard;
+  if(vS.z>0.)a*=smoothstep(-.10,vS.z,vP.y-zeminH(vP.xz));vec3 N=normalize(vec3(vK*1.05+(vec2(fbm2(vK*1.55+vS.y+vec2(.35,0.)),fbm2(vK*1.55+vS.y+vec2(0.,.35)))-n)*-2.2,sqrt(max(.06,1.-d*d))));float l=dot(N,vL);
+  vec3 c=vC+vG*(.16+.84*pow(clamp(l*.5+.5,0.,1.),1.7));o=vec4(c*a,a);}`,ORT={glslVersion:T.GLSL3,uniforms:U,transparent:true,depthWrite:false,blending:T.CustomBlending,blendSrc:T.OneFactor,blendDst:T.OneMinusSrcAlphaFactor,blendSrcAlpha:T.ZeroFactor,blendDstAlpha:T.OneFactor,fragmentShader:FS};
+    // bakis yonune donuk kare; L: gunes yonu kare uzayinda. sis ikiye bolunur ki isik payi da sonsun
+    const KARE=/* glsl */`void kareKur(vec3 C,float R,float don,vec3 alb,vec3 ek){vec3 V=normalize(uGoz-C),r=normalize(cross(vec3(0.,1.,0.),V)+vec3(1e-5,0.,0.)),u=cross(V,r);float c=cos(don),s=sin(don);vec2 q=mat2(c,s,-s,c)*position.xy;vP=C+(r*q.x+u*q.y)*R;vK=position.xy;vec2 g=vec2(dot(r,uGunes),dot(u,uGunes));vL=vec3(mat2(c,-s,s,c)*g,dot(V,uGunes));vec3 G=alb*uGunesR*smoothstep(-.03,.08,uGunes.y)*.30;float t=gecis(C);vG=G*t;vC=sis(alb*ortam(vec3(0.,1.,0.))*.80+ek,C);gl_Position=projectionMatrix*viewMatrix*vec4(vP,1.);}`;
+    const DIS='out vec2 vK;out vec3 vP;flat out vec3 vL;out vec3 vC;out vec3 vG;out vec4 vS;';
+    this.mDuman=new T.ShaderMaterial({...ORT,vertexShader:bas+GEC+DIS+KARE+/* glsl */`in vec4 iA,iB;in vec2 iC; // A: yer, buyukluk. B: faz, tohum, bas, son (yil). C: olayin bir saniyesi kac yil, alev payi
+void main(){gl_Position=vec4(2.,2.,2.,1.);vC=vG=vP=vec3(0.);vL=vec3(0.);vS=vec4(0.);vK=position.xy;vec3 C=iA.xyz;if(uYil<iB.z||kanitIci(C)>.5||kesildi(C))return;float s=iA.w,om=13.+iB.y*7.,a=fract(uSaniye/om+iB.x);
+  float g=smoothstep(a,a+.22,(uYil-iB.z)/(iC.x*2.7))*(1.-smoothstep(a-.42,a+.50,(uYil-iB.w)/(iC.x*4.6)));if(g<.004)return;
+  float H=26.+20.*s,rz=length(uRuzgar.xy)*uRuzgar.z;C.y+=H*pow(a,.86)*(1.-.18*a);C.xz+=uRuzgar.xy*rz*H*(.24*a+1.05*a*a);C.xz+=(vec2(vg2(vec2(a*3.2+iB.y*31.,uSaniye*.05)),vg2(vec2(a*3.2+iB.y*31.+9.,uSaniye*.05+3.)))-.5)*(1.6*s+17.*a);float R=s*(1.15+6.4*pow(a,.86)),u=distance(C,uGoz);
+  float al=smoothstep(0.,.030,a)*pow(1.-a,1.2)*.86*g*smoothstep(R*.55,R*1.9,u);if(al<.004)return;vec3 alb=mix(vec3(.050,.043,.039),vec3(.225,.212,.200),pow(a,.70));float F=(uSH[0].g*5.2+.055)*iC.y*g*(1.-smoothstep(iB.w-iC.x*3.2,iB.w-iC.x*1.4,uYil));
+  kareKur(C,R,iB.y*6.28+a*2.2*(iB.y>.5?1.:-1.),alb,vec3(1.,.27,.055)*F*(.055*exp(-a*14.)+.006*exp(-a*3.)));vS=vec4(al,iB.y*37.+a*1.3,0.,0.);}`});
+    this.mToz=new T.ShaderMaterial({...ORT,vertexShader:bas+GEC+DIS+KARE+/* glsl */`in vec4 iA,iB; // A: yer, buyukluk. B: tohum, bas (yil), omur (yil), siddet
+void main(){gl_Position=vec4(2.,2.,2.,1.);vC=vG=vP=vec3(0.);vL=vec3(0.);vS=vec4(0.);vK=position.xy;float a=(uYil-iB.y)/iB.z;vec3 C=iA.xyz;if(a<=0.||a>=1.||kanitIci(C)>.5||kesildi(C))return;float s=iA.w,rz=length(uRuzgar.xy)*uRuzgar.z;
+  C.y+=s*(.25+1.15*pow(a,.55));C.xz+=uRuzgar.xy*rz*s*2.3*a+vec2(sin(iB.x*91.),cos(iB.x*57.))*s*.9*pow(a,.5);C.xz+=vec2(sin(uSaniye*.35+iB.x*40.),cos(uSaniye*.31+iB.x*70.))*.25;float R=s*(.55+1.95*pow(a,.5)),u=distance(C,uGoz);
+  float al=smoothstep(0.,.07,a)*pow(1.-a,1.35)*iB.w*smoothstep(R*.35,R*1.6,u);if(al<.004)return;kareKur(C,R,iB.x*6.28+a*.9+uSaniye*.03,mix(vec3(.40,.325,.235),vec3(.50,.430,.335),a),vec3(0.));vS=vec4(al,iB.x*53.+a*.5,1.1+s*.25,0.);}`});}
+  // --- yayilma yerleri: ilk gerektiginde yapi aglarindan orneklenir
+  hazirla(g){if(g.hazir)return;g.hazir=true;const Q=this.yapilar,ev=new Set(g.R.map(r=>r.e.evre)),X=g.R.map(r=>({r,A:0,n:0,k:0})),r=new Rast('olay'+Math.round(g.a*10)),PI=new Int32Array(Q.parcalar.length).fill(-1),W=[];g.R.forEach((q,j)=>{for(const i of q.P){PI[i]=j;W[i]=[q.a,q.b];}});
+    const gez=f=>{for(const b of Q.parca){if(!ev.has(b.evre)||!b.m[0]||b.grup&&b.grup!==Q.asagi)continue;const G=b.m[0].geometry,P=G.attributes.position?.array,B=G.attributes.aBil?.array,D=G.attributes.aDoku?.array,ix=G.index?.array;if(!P||!B||!ix)continue;for(let t=0;t<ix.length;t+=3){const a=ix[t],id=(B[a*4]+.5|0)+2048*(B[a*4+2]*.5+.01|0),e=PI[id];if(e===undefined||e<0)continue;const c=ix[t+1],d=ix[t+2],ax=P[a*3],ay=P[a*3+1],az=P[a*3+2],bx=P[c*3]-ax,by=P[c*3+1]-ay,bz=P[c*3+2]-az,cx=P[d*3]-ax,cy=P[d*3+1]-ay,cz=P[d*3+2]-az,nx=by*cz-bz*cy,ny=bz*cx-bx*cz,nz=bx*cy-by*cx,A=.5*Math.hypot(nx,ny,nz);if(!(A>.02))continue;f(X[e],id,A,Math.abs(ny)/(2*A),[ax,ay,az,bx,by,bz,cx,cy,cz],D?D[a*4+2]:0);}}};
+    // cati ve kerpic yanar; tas kaide yanmaz
+    const pay=(ny,L)=>g.yan?((L>=0&&L<2||L>=42&&L<54)?.18:1)*(ny>.6?1.25:.7):(ny>.6?.7:1);
+    gez((x,id,A,ny,_,L)=>{x.A+=A*pay(ny,L);});const K=this.tanim.kalite,S=X.filter(x=>x.A>1),genis=S.reduce((s,x)=>s+x.A,0)>12000;let top=0;for(const x of S)top+=x.k=Math.pow(x.A,.72)*(genis&&!/insula|ada$|sur|istinat/.test(x.r.e.tur)?4:1);/* genis kentte alev ve toz tapinak, galeri gibi buyuk yapilarda toplanir */if(!top){g.bos=true;return;}
+    const NA=g.yan?Math.min([420,860,1500][K],Math.round(S.reduce((s,x)=>s+x.A,0)/9)+8):0,Ao=S.reduce((s,x)=>s+x.A,0)/Math.max(1,NA),olc=g.yan?kis(Math.sqrt(Ao/16),1,2.5):1;/* genis kentte az sayida ama buyuk alev */const NT=Math.min([240,560,1000][K],Math.round(top/2.2)+6);for(const x of S){x.a=NA*x.k/top;x.t=NT*x.k/top;}
+    const al=[],tz=[];gez((x,id,A,ny,q,L)=>{if(!x.k)return;const p=A*pay(ny,L)/x.A;for(const [n,O] of[[x.a,al],[x.t,tz]]){let m=n*p;m=Math.floor(m)+(r.r()<m%1?1:0);for(let i=0;i<m;i++){let u=r.r(),v=r.r();if(u+v>1){u=1-u;v=1-v;}O.push([q[0]+q[3]*u+q[6]*v,q[1]+q[4]*u+q[7]*v,q[2]+q[5]*u+q[8]*v,id,ny,x.r]);}}});
+    const kare=n=>{const q=new T.InstancedBufferGeometry();q.setAttribute('position',new T.Float32BufferAttribute([-1,-1,0,1,-1,0,1,1,0,-1,1,0],3));q.setIndex([0,1,2,0,2,3]);q.instanceCount=n;return q;},ek=(q,ad,a,m)=>q.setAttribute(ad,new T.InstancedBufferAttribute(a,m)),ag=(q,m,no,tur)=>{const o=new T.Mesh(q,m);o.frustumCulled=false;o.renderOrder=no;o.userData.tur=tur;o.visible=false;this.grup.add(o);return o;};
+    const sn=g.sn=Math.min(g.yan?2.2:9,Math.max(.25,this.sn?.((g.a+g.b)/2)||1)); // bir oynatma saniyesi kac yil
+    const taban=x=>Math.min(x[5].tb,x[1]);
+    if(al.length){const kv=Math.round(al.length*.45),n=al.length+kv,A=new Float32Array(n*4),B=new Float32Array(n*4),C=new Float32Array(n*4);g.E=[];const RZ=[.6,-.8];let u0=1e9,u1=-1e9;for(const x of al){const u=x[0]*RZ[0]+x[2]*RZ[1];u0=Math.min(u0,u);u1=Math.max(u1,u);}al.forEach((x,i)=>{const [a,b]=W[x[3]]||[g.a,g.b],d=b-a,q=r.r(),s=(q<.62?r.a(1.2,2.4):q<.93?r.a(2.4,4.2):r.a(4.2,6.4))*(x[4]>.6?1.08:.86)*(1+(olc-1)*.8),yy=(x[0]*RZ[0]+x[2]*RZ[1]-u0)/(u1-u0+1),/* ates ruzgarla ilerler */gn=(olc-1)/1.5,t0=a-Math.min(.5,d*.12)*r.r()+d*(.44*yy+.20*r.r())*(1-.42*gn),t1=t0+d*(q<.62?r.a(.30,.50):r.a(.40,.66))*(1+.85*gn);/* yangin ilerler: her yer ayni anda yanmaz. Genis kentte alev seyrek, omru uzun */A.set([x[0],x[1]-.12*s,x[2],s],i*4);B.set([t0,t1,taban(x)+.1,r.r()],i*4);C.set([a+d*.25,a+d*.92,0,r.r()],i*4);g.E.push([x[0],x[1],x[2],s,t0,t1]);});for(let i=0;i<kv;i++){const k=Math.floor(r.r()*al.length),o=(al.length+i)*4;A.set(A.subarray(k*4,k*4+4),o);A[o+3]=r.a(.7,1.35);B.set([B[k*4],B[k*4+1],B[k*4+2],r.r()],o);C.set([C[k*4],C[k*4+1],1,0],o);}const q=kare(n);ek(q,'iA',A,4);ek(q,'iB',B,4);ek(q,'iC',C,4);g.mA=ag(q,this.mAlev,945,'alev');
+      // duman sutunlari: 16 m'lik karelerde toplanan alev
+      const H=new Map();for(const e of g.E){const hu=16*olc,k=Math.floor(e[0]/hu)+','+Math.floor(e[2]/hu);let h=H.get(k);if(!h)H.set(k,h={w:0,x:0,y:-1e9,z:0,a:1e9,b:-1e9});const w=e[3]*e[3];h.w+=w;h.x+=e[0]*w;h.z+=e[2]*w;h.y=Math.max(h.y,e[1]);h.a=Math.min(h.a,e[4]);h.b=Math.max(h.b,e[5]);}
+      const Z=[...H.values()].sort((a,b)=>b.w-a.w).slice(0,Math.round([30,56,90][K]*Math.min(1.7,olc))),np=[9,13,18][K],m=Z.length*np,a=new Float32Array(m*4),b=new Float32Array(m*4),c=new Float32Array(m*2);Z.forEach((h,i)=>{const s=kis(.75+.16*Math.sqrt(h.w),1,2.4+.7*olc);for(let k=0;k<np;k++){const o=i*np+k;a.set([h.x/h.w+r.a(-1.5,1.5),h.y+.4,h.z/h.w+r.a(-1.5,1.5),s],o*4);b.set([(k+r.r()*.7)/np,r.r(),h.a,h.b+sn*.8],o*4);c.set([sn,1],o*2);}});const d=kare(m);ek(d,'iA',a,4);ek(d,'iB',b,4);ek(d,'iC',c,2);g.mD=ag(d,this.mDuman,950,'olayduman');
+      this.kumeIsik(g);}
+    if(tz.length){const n=tz.length,A=new Float32Array(n*4),B=new Float32Array(n*4);tz.forEach((x,i)=>{const [a,b]=W[x[3]]||[g.a,g.b],d=b-a,yb=taban(x),yk=Math.max(0,x[1]-yb);A.set([x[0],yb+.2+yk*.25*r.r(),x[2],kis(1.5+yk*.42,1.6,4.6)*r.a(.75,1.25)],i*4);B.set([r.r(),a+d*(yikSira(x[0],x[2],x[5].i,r.r(),r.r())+.16),sn*r.a(1.9,3.3),TOZ[x[5].t]*r.a(.55,.95)],i*4);});const q=kare(n);ek(q,'iA',A,4);ek(q,'iB',B,4);g.mT=ag(q,this.mToz,948,'toz');}
+    g.t0=g.a-Math.max(.6,(g.b-g.a)*.2);g.t1=g.b+sn*7+.5;}
+  // alevlerin cevreye verdigi isik: en cok ATES sabit kaynak (yer degistirmez, titrer)
+  kumeIsik(g){const E=g.E,n=Math.min(ATES,Math.max(1,Math.ceil(E.length/12))),M=[];for(let i=0;i<n;i++){const e=E[Math.floor((i+.5)/n*E.length)];M.push([e[0],e[1],e[2]]);}let Y=[];for(let t=0;t<8;t++){Y=M.map(()=>[0,0,0,0]);for(const e of E){let en=0,u=1e18;M.forEach((m,i)=>{const q=(m[0]-e[0])**2+(m[2]-e[2])**2;if(q<u){u=q;en=i;}});const w=e[3]*e[3],y=Y[en];y[0]+=e[0]*w;y[1]+=e[1]*w;y[2]+=e[2]*w;y[3]+=w;e[6]=en;}Y.forEach((y,i)=>{if(y[3])M[i]=[y[0]/y[3],y[1]/y[3],y[2]/y[3]];});}
+    /* isik kumenin ortasina degil, alevin en sik oldugu yere konur: genis kentte orta nokta bos tarlaya duser */
+    g.I=M.map((m,i)=>{const C=E.filter(e=>e[6]===i),ad=Math.max(1,Math.floor(C.length/70)),yak=(a,b)=>(a[0]-b[0])**2+(a[2]-b[2])**2<784;let en=C[0],ep=-1;for(let k=0;k<C.length;k+=ad){let p=0;for(const e of C)if(yak(e,C[k]))p+=e[3]*e[3];if(p>ep){ep=p;en=C[k];}}if(!en)return {x:m[0],y:m[1]+1.6,z:m[2],E:[]};const Q=C.filter(e=>yak(e,en));let x=0,y=0,z=0,w=0;for(const e of Q){const q=e[3]*e[3];x+=e[0]*q;y+=e[1]*q;z+=e[2]*q;w+=q;}return {x:x/w,y:y/w+1.6,z:z/w,E:Q};});}
+  // her gorunum icin: yil olaya yakinsa ac, isik kaynaklarini doldur. Uzaktaki olaylar bosta kurulur
+  guncelle(yil,goz){const U=this.ort.uAtes.value,G=this.ort.uAtesG.value;let n=0;const ac=[];for(const g of this.L){if(yil<g.a-60||yil>g.b+40){if(g.mA)g.mA.visible=g.mD.visible=false;if(g.mT)g.mT.visible=false;continue;}if(!g.hazir){if(yil>g.a-2&&yil<g.b+25||!this._bu){this._bu=1;this.hazirla(g);}else continue;}if(g.bos)continue;const v=yil>g.t0&&yil<g.t1;if(g.mA)g.mA.visible=g.mD.visible=v;if(g.mT)g.mT.visible=v;if(v)ac.push(g);}
+    this._bu=0;G.set(0,0,0,0);const s=this.ort.uSaniye.value,F=this.ort.uSH.value[0].y*5.2+.055,kn=this.ort.uKanit.value.x>.5||this.ort.uKesit.value.w>-1e8;
+    if(!kn)for(const g of ac)if(g.I)for(const q of g.I){if(n>=ATES)break;let w=0;for(const e of q.E){const d=Math.max(.05,e[5]-e[4]);w+=e[3]*e[3]*yum(e[4],e[4]+d*.22,yil)*(1-yum(e[5]-d*.42,e[5],yil));}if(w<.3)continue;w*=F*.20*(.86+.09*Math.sin(s*7.3+n*2.1)+.06*Math.sin(s*12.7+n*5.3));U[n++].set(q.x,q.y,q.z,w);}
+    G.x=n;G.y=90;this.siddet=n?U.reduce((a,q,i)=>i<n?a+q.w/(60+(q.x-goz.x)**2+(q.y-goz.y)**2+(q.z-goz.z)**2):a,0)/F:0;return ac.length;}
+  // sayfa bosken siradaki olaylari kurar: zaman ilerlerken takilma olmasin
+  onceden(yil){const S=this.L.filter(g=>!g.hazir&&g.a>yil-5&&g.a<yil+260).sort((a,b)=>a.a-b.a);if(S.length)this.hazirla(S[0]);}
+}

@@ -1,6 +1,6 @@
 # Troya Zaman Makinesi — durum
 
-Son güncelleme: 23 Aralık 2026. Aşama: **Troya I'den bugünkü ören yerine kadar bütün evreler son kalitede; sırada geçişler, anlatımlı tur ve ilk açılışın küçültülmesi var.**
+Son güncelleme: 24 Aralık 2026. Aşama: **istenen bütün aşamalar bitti: evreler, geçişler, anlatımlı tur ve ilk açılışın küçültülmesi.** Bundan sonrası düzeltme ve ek istekler.
 
 Yayında: https://erenciracioglu-dotcom.github.io/troya-zaman-makinesi/ (23 Aralık 2026'dan beri, istek üzerine).
 
@@ -20,8 +20,11 @@ Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere s
 10. **Troya VIII son kalitede.** 860 yıl dört ayrı görünümle gösteriliyor. MÖ 690: eski surun dibinde 28 taş çember, üstlerinde yanan ateşler, yeniden kurulan Teras Evi. MÖ 530: beş yüzyıldan sonra tümüyle taştan yapılan ilk bina, iki sunak ve kuyuya inen gizli merdiven. MÖ 335: Alexandros'un gördüğü köy, eski surun üstünde yamalı duvar ve yuvarlak kuleler. MÖ 110: 72 hektarlık surlu kent. Athena Tapınağı Dörpfeld'in blok ölçülerinden kuruldu; çevresinde sütunlu galeriler, kapı yapısı, büyük sunak ve adak heykelleri, dışarıda Meclis binası, tiyatro ve batı kutsal alanı var. Sokak düzeni ve surun hattı yayımlanmış plandan; 94 yapı adasının içindeki evler hayali.
 11. **Troya IX son kalitede.** Roma'nın "ata toprağı" üç ayrı görünümle gösteriliyor. MÖ 48: Fimbria'nın yaktığı kent. Tapınağın kırık sütunları arasında Athena heykeli ayakta (Livius'un anlattığı söylenti), sokakların çoğu yıkıntı, birkaç mahallede yeniden oturuluyor. MS 150: onarılmış kutsal alan, saçağında Augustus'un adı yazılı tapınak, çatılı küçük tiyatro (Odeion), mozaik döşemeli hamam, Hektor'un tapınağı. MS 355: imparator Julianus'un geldiği yıl; sunaklarda ateş hâlâ yanıyor, dev Akhilleus heykeli dikili, güneyde sütunlu avlulu büyük evler var. Yıkıntılar ayrı bir model değil: aynı yapının kaydından kırılarak üretiliyor.
 12. **Bugünkü ören yeri son kalitede.** Dört ayrı yılla gösteriliyor. 1870: koyunların otladığı el değmemiş tepe. 1873: Schliemann'ın kuzeyden güneye açtığı yarma, "Priamos'un evi" ve hazinenin çıktığı yer; kazı yüzünde katmanlar kendi toprak rengiyle görünüyor. 1894: Dörpfeld'in açtığı doğu suru ve evler. 2026: ahşap gezi yolu, 23 bilgi panosu, Troya II surunun üstündeki koruma çatısı, onarılmış kerpiç, odeion ve ahşap sahnesi, köy ve müze. Kalıntılar ayrı modeller değil: her biri asıl kaydının planından ve ölçülerinden kırık hâliyle üretiliyor. Ziyaretçi yolu baştan sona yürünebiliyor.
-13. **Arayüz.** Kuşbakışı, serbest uçuş, yürüyüş; kanıt modu; kesit; iki dönemi yan yana gösterme; tartışmalar; Türkçe ve İngilizce. Duvar, insan, hayvan, ağaç, tekne, ırmak, tarla: neye tıklasan kaynağı ve güven düzeyi çıkıyor.
-14. **Testler.**
+13. **Geçişler.** Zaman oynarken yapılar ev ev kuruluyor ve ev ev yıkılıyor. Yangında alev bir uçtan ötekine ilerliyor, duman rüzgârla sürükleniyor, kerpiç kızarıp kararıyor; depremde duvarlar sırayla çöküp toz kaldırıyor; terkte toprak kalıntıyı örtüyor. Hangi yıkımın yangınla, hangisinin sarsıntıyla gösterileceği kaynaktan geliyor. 40 olayın her biri için kısa bir yazı çıkıyor: ne olduğu, ne kadar emin olunduğu, kaynağı ve sayfası. Oynatma olaylarda yavaşlıyor, boş yüzyılları hızlı geçiyor; baştan sona yaklaşık 6 dakika. Shift+← ve Shift+→ olaydan olaya atlar, yazılar ayarlardan kapatılabilir.
+14. **Anlatımlı tur.** 28 durak, Türkçe 8 dakika 35 saniye, İngilizce 8 dakika 18 saniye. Ses, altyazı, zaman, ışık ve kamera birlikte akıyor; kanıt modu ve kesit turda kendiliğinden açılıyor. Boşluk durdurur, sahneyi sürükleyince kamera serbest kalır, sürdürünce tur kaldığı yerden devam eder. Metin `araclar/tur_metin.py` içinde, her durağın kaynağı ve sayfasıyla. Duraklar ve kamera `araclar/tur.py`, seslendirme `araclar/tur_ses.py`.
+15. **İlk açılış küçüldü.** Bilgisayarda 64 MB yerine yaklaşık 14 MB iniyor ve sahne açılıyor; tam boy dokular (yaklaşık 29 MB) kullanıcı bakınırken arkadan geliyor. Telefonda yalnız ilk 14 MB iner. Yükseklik verisi kayıpsız sıkıştırıldı: açılınca bit bit aynı.
+16. **Arayüz.** Kuşbakışı, serbest uçuş, yürüyüş; kanıt modu; kesit; iki dönemi yan yana gösterme; tartışmalar; Türkçe ve İngilizce. Duvar, insan, hayvan, ağaç, tekne, ırmak, tarla: neye tıklasan kaynağı ve güven düzeyi çıkıyor.
+17. **Testler.**
    - `node test/olcu.mjs`: sahnedeki ölçüleri veri dosyasıyla karşılaştırır. 1365 kayıt, 4785 ölçüm, hepsi tutuyor; havada duran duvar ya da temel yok. Kartta adı olmayan ölçü kalmadı mı, ona da bakar.
    - `node test/tikla.mjs`: 33 canlı ve zemin türünü, bugünkü ören yerinde de 47 parça türünü ekranda tıklar, kartını denetler; 80'i de geçiyor. Yapı parçalarının kaynağını da sayar.
    - `node test/kapi.mjs`: her evin kapısına yürüyüp içeri girmeyi dener. I'de 107'nin hepsi, II'de 199'un hepsi, III–V'te 56'nın 55'i, VI'da 965'in 960'ı, VIIa'da 124'ün 122'si, VIIb'de 138'in hepsi, VIII'de 8'in hepsi geçiliyor.
@@ -32,6 +35,7 @@ Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere s
    - `node test/denetim.mjs`: bakış yönü, ters çevirme, zıplama ve fare kilidini gerçek sayfada dener.
    - `node test/hiz.mjs`: kare hızını ölçer. Sonuçlar `test/sonuc/hiz.json`.
    - `node test/oynat.mjs`: zamanı baştan sona oynatır, takılan kareleri yazar.
+   - `node test/tur.mjs`: turu gerçek hızında oynatır; her durakta kare hızını, ses kaymasını ve altyazıyı yazar. `--dene` ile düğme ve tuşları sınar, 20 denemenin 20'si geçiyor.
    - `python araclar/atif_denetle.py`: KANITLI ölçüleri kaynağın sayfa metninde arar (Dörpfeld, Ünlüsoy). Metinde bulunamayanlar sayfası açılıp gözle denetlendi; gerekçeleri `araclar/atif_gozle.json` içinde.
 
 ## Kare hızı
@@ -55,19 +59,29 @@ Bugünkü ören yeri: Intel'de 15–41, aynı anda ölçülen Troya IX 13–60 (
 
 - "Orta güçte dizüstü" yerine bu bilgisayarın Intel tümleşik grafiği kullanıldı; başka bir makinede denenmedi.
 - RTX'te sınırsız ölçüm son düzeltmelerden önce, 02:44'te alındı. 04:56'daki tekrarında arka planda çalışan başka bir Python işi ekran kartını %98 dolduruyordu; o koşulda 58–118 çıktı.
-- Zaman oynatma (`node test/oynat.mjs`, RTX 5080): MÖ 2920'den MS 1942'ye kadar iki parça hâlinde izlendi, hata vermeden 120 kareyle aktı. 50 ms'yi aşan 9 kare var; çoğu MÖ 570 dolayında, en uzunu 185 ms.
+
+**Hareket hâlinde (24 Aralık 2026).** Zaman akarken ve tur oynarken, 1920×1080'de, gerçekten çizilen kareler sayıldı. Ölçüm boyunca bilgisayarda başka bir iş ekran kartını %70–100 dolduruyordu; boş bilgisayarda sonuç daha iyi olmalı.
+
+| Ne ölçüldü | RTX 5080, yüksek ayar | Intel tümleşik, orta ayar |
+|---|---|---|
+| Anlatımlı turun tamamı | 63–104 kare; 26 kare 50 ms'yi aştı, en uzunu 137 ms | 27–62 kare; 248 kare 50 ms'yi aştı, en uzunu 118 ms |
+| Zamanı baştan sona oynatma (371 s) | ortalama 75 kare; 65 kare 50 ms'yi aştı, en uzunu 197 ms | ortalama 39 kare; 547 kare 50 ms'yi aştı, en uzunu 129 ms |
+| Troya VI, altı sabit görüntü | – | 36–62 kare (aynı anda ölçülen önceki sürüm 19–41) |
+
+- Tümleşik grafikte en ağır yerler Troya VI ve VIIa'nın bütün kaleyi gösteren geniş görüntüleri: 22–30 kare.
+- Ses kayması bütün duraklarda 0,11 saniyenin altında.
 
 ## Kalan
 
-1. Geçişler: yapım, yangın, yıkım, terk, yeniden kurulma. Şimdi yalnız kaba hâli var.
-2. 8 dakikalık anlatımlı tur ve metinleri, iki dilde.
-3. İlk açılışta inen dosyaları küçültme.
-4. Troya IX'da 66 kanıtlı ya da sayfalı ölçünün 24'ü metinde, 22'si sayfada gözle, 20'si planda ölçülerek doğrulandı; 16'sı başka yayınlardan. Troya VIII'de 30 kanıtlı Dörpfeld ölçüsünün 12'si metinde, 18'i sayfadaki ölçekli çizimde ya da gözle doğrulandı; 16'sı planda ölçüldü, 32'si başka yayınlardan. Troya I'de 47 kanıtlı ölçünün 24'ü metinde, 6'sı sayfada gözle, 6'sı planda ölçülerek, 11'i başka yayınlarda doğrulandı. Troya III–V'te 31 kanıtlı ölçünün 14'ü metinde, 16'sı sayfada gözle, 1'i başka yayında doğrulandı. Troya II'de 190 kanıtlı ölçünün 130'u metinde, 32'si sayfada gözle, 28'i planda ölçülerek doğrulandı. Troya VI'da denetlenmemiş ölçü kalmadı: 57'si metinde, 34'ü sayfada gözle, 19'u levhada ölçülerek, 22'si başka yayınlarda doğrulandı.
+1. Gerçek bir telefonda ve başka bir dizüstünde denemek; ikisi de bu bilgisayardan yapılamıyor.
+2. İstersen projeyi GitHub sayfanın listesine eklemek. Kendiliğinden eklenmedi.
+3. Aşağıdaki "Bilinen hatalar".
+
+Ölçülerin denetimi: Troya IX'da 66 kanıtlı ya da sayfalı ölçünün 24'ü metinde, 22'si sayfada gözle, 20'si planda ölçülerek doğrulandı; 16'sı başka yayınlardan. Troya VIII'de 30 kanıtlı Dörpfeld ölçüsünün 12'si metinde, 18'i sayfadaki ölçekli çizimde ya da gözle doğrulandı; 16'sı planda ölçüldü, 32'si başka yayınlardan. Troya I'de 47 kanıtlı ölçünün 24'ü metinde, 6'sı sayfada gözle, 6'sı planda ölçülerek, 11'i başka yayınlarda doğrulandı. Troya III–V'te 31 kanıtlı ölçünün 14'ü metinde, 16'sı sayfada gözle, 1'i başka yayında doğrulandı. Troya II'de 190 kanıtlı ölçünün 130'u metinde, 32'si sayfada gözle, 28'i planda ölçülerek doğrulandı. Troya VI'da denetlenmemiş ölçü kalmadı: 57'si metinde, 34'ü sayfada gözle, 19'u levhada ölçülerek, 22'si başka yayınlarda doğrulandı.
 
 ## Bilinen hatalar
 
-- Zaman oynatılırken MÖ 570 dolayında (Troya VIII'in yüzeyi hazırlanırken) kısa bir takılma var.
-- Bugünkü kesitte Schliemann yarmasının kenarı dişli görünüyor.
+- Bugünkü kesitte, kazılmadan bırakılan dar toprak sütunlarının kenarı dişli görünüyor.
 - Troya VIII ve IX'un gemileri için kaynak okunmadı; denizde hâlâ Tunç Çağı teknesi var, kartında yazıyor.
 - Yunan ve Roma kentinin sıradan evlerinin kapısı kapalı; içlerine girilmiyor. Geç Roma'nın büyük evlerine giriliyor.
 - Kuzeydoğu burcunun içi Yunan çağında 32,20 m'ye kadar doluydu (Dörpfeld s. 204). Burcun ayakta kalan taş duvarı 28–29 m'de bittiği için sahnede dolgu duvara doğru eğimli iniyor.
@@ -140,7 +154,11 @@ Bugünkü ören yeri: Intel'de 15–41, aynı anda ölçülen Troya IX 13–60 (
 - Kanıt modunda KANITLI parçalar soluk taş rengi, ÇIKARIM kehribar cam, HAYALİ mavi çizgi. İnsan, hayvan ve ağaçlar da mavi çizgiye döner.
 - Doğu surunun taş işçiliği 1902'de basılan kazı fotoğrafına (Dörpfeld 1902, Beilage 16) bakılarak ayarlandı.
 - GitHub'da herkese açık (23 Aralık 2026'da istendi). Bitmemiş evrelerde "taslak" notu görünür.
-- Arazi ve model dosyaları sıkıştırılmış olarak iner; telefonda ve "Hızlı" ayarda dokular yarım boydur (`python araclar/yayin_hazirla.py`). İlk açılış telefonda yaklaşık 21 MB, bilgisayarda yaklaşık 60 MB.
+- **Sayfa her makinede yarım boy dokularla açılır** (`python araclar/yayin_hazirla.py --doku`). Tam boy dokular AVIF biçiminde sonradan gelir; AVIF açamayan tarayıcı eski JPG dosyalarını alır. Telefonda, "Hızlı" ayarda ve veri tasarrufu açıkken tam boy inmez.
+- **Çözünürlük yalnız ekran kartı yetişmeyince düşer.** Dizüstü kartlar yük azken yavaşladığı için süreleri uzun ölçülüyordu; güçlü kartta görüntü boşuna bulanıklaşıyordu. Artık kare kaçıyorsa ve süren iş karttaysa düşüyor.
+- **Yıkımların türü tek tek denetlendi.** 111 kayıtta tür evreden yanlış devralınmıştı; örneğin sökülen bir yapı yanıyordu. Her biri kaynağa göre düzeltildi (`araclar/anlar.py`).
+- **Tur bir hikâye anlatır ama kesinlik satmaz.** Bilinmeyen yerde "bilmiyoruz" der. Troya Savaşı durağında "Belki" der ve sebebini söyler.
+- **Turun sesi yapay zekâ ile üretildi** (MiniMax Speech 2.8 HD, senin MiniMax planından). İnsan sesi değildir; yardım penceresinde yazıyor.
 - Telefonda çözünürlük ve ayrıntı kendiliğinden düşer; yürüyüş ve uçuşta ekranda çubuk çıkar. Gerçek bir telefonda henüz ölçülmedi.
 
 ## Belgeler
@@ -151,4 +169,4 @@ Bugünkü ören yeri: Intel'de 15–41, aynı anda ölçülen Troya IX 13–60 (
 
 ## Sıradaki adım
 
-Bugünkü ören yeri: kazılan duvarların gerçek kalıntıları, Schliemann yarması, yürüyüş yolu ve kazı alanlarının bugünkü hâli.
+Senin denemen: sitede "Anlatımlı tur" düğmesine bas ya da oynat düğmesiyle zamanı akıt. Gördüğün kusuru söylersen oradan sürerim.

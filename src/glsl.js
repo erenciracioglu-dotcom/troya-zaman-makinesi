@@ -61,10 +61,14 @@ vec3 brdf(vec3 N,vec3 V,vec3 L,vec3 alb,float ru,float f0){
   vec3 H=normalize(V+L); float nl=doygun(dot(N,L)),nv=max(dot(N,V),1e-3),nh=doygun(dot(N,H)),vh=doygun(dot(V,H)); float a=max(ru*ru,.02),a2=a*a; float d=a2/(PI*kare(nh*nh*(a2-1.)+1.)); float k=a*.5; float g=1./((nl*(1.-k)+k)*(nv*(1.-k)+k)); float f=f0+(1.-f0)*pow(1.-vh,5.);
   return (alb/PI*(1.-f)+vec3(d*g*f*.25))*nl;
 }
+// yangin alevlerinin cevreye verdigi isik (olay.js). uAtes: yer, guc; uAtesG: x kaynak sayisi, y yumusatma
+uniform vec4 uAtes[6]; uniform vec4 uAtesG;
+vec3 atesIsik(vec3 P,vec3 N){float c=0.;for(int i=0;i<6;i++){if(float(i)>=uAtesG.x)break;vec3 d=uAtes[i].xyz-P;float r2=dot(d,d);c+=uAtes[i].w/(r2+uAtesG.y)*(.40+.60*doygun(dot(N,d)*inversesqrt(r2+1.)));}return c*vec3(1.,.36,.095);}
 // dogrudan isik payini alfaya yazar: ekran uzayi golgelemesi yalniz ortam isigini karartir
 vec4 aydinlat(vec3 P,vec3 N,vec3 alb,float ru,float ao,float gl){
   vec3 V=normalize(uGoz-P); vec3 d=brdf(N,V,uGunes,alb,ru,.04)*uGunesR*gl; float mic=mix(1.,smoothstep(0.,.55,ao),.5); d*=mic;
   ao=clamp(ao,.02,1.);vec3 aoR=pow(vec3(ao),1./(1.+alb*.9)); vec3 a=alb*ortam(N)*aoR; vec3 R=reflect(-V,N); float asa=mix(.08,1.,smoothstep(-.34,.02,R.y));/* asagi bakan yuz gogu degil yeri yansitir */ R.y=abs(R.y); float fr=.04+.96*pow(1.-doygun(dot(N,V)),5.); a+=gokRengi(R)*fr*(1.-ru)*.5*ao*asa;
+  if(uAtesG.x>.5)a+=alb*atesIsik(P,N)*mix(.55,1.,ao);
   float pd=dot(d,vec3(.3,.6,.1)),pa=dot(a,vec3(.3,.6,.1)); return vec4(d+a,pd/(pd+pa+1e-5));
 }
 vec3 sis(vec3 c,vec3 P){
@@ -109,7 +113,7 @@ export const ZEMIN = /* glsl */`
 uniform sampler2D uYC,uYO,uYU;   // r kot-20, g ova, b kiyiya uzaklik, a irmaga uzaklik
 uniform vec4 uKiyiK; uniform vec4 uCekK; uniform sampler2DArray uCek;
 float cekA(vec2 p,float k){return texture(uCek,vec3(p.x/384.+.5,.5+p.y/384.,k)).r;}
-vec4 yerOku(vec2 p){float m=max(abs(p.x),abs(p.y)); if(m<191.4) return texture(uYC,p/384.+.5); vec4 u=texture(uYU,p/24576.+.5); if(m<1270.) u=mix(texture(uYO,p/2560.+.5),u,smoothstep(1190.,1268.,m)); return u;}
+vec4 yerOku(vec2 p){float m=max(abs(p.x),abs(p.y)); vec4 u; if(m<191.4) u=texture(uYC,p/384.+.5); else {u=texture(uYU,p/24576.+.5); if(m<1270.) u=mix(texture(uYO,p/2560.+.5),u,smoothstep(1190.,1268.,m));} return u;}
 vec3 zemin(vec2 p){vec4 q=yerOku(p);return vec3(q.r+20.,q.g,q.b);}
 float zeminH(vec2 p){return yerOku(p).r+20.;}
 `;

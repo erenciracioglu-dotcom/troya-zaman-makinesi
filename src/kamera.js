@@ -52,6 +52,7 @@ export class Kamera{
   // bu noktadaki toprak, kapali bir dosemenin ustunde kaldigi icin cizilmiyor mu?
   kesik(x,z,yil=this.D.yil){const h=this.arazi.yukseklik(x,z);return this.dosIcinde(x,z,yil).some(d=>d.y<h&&yil<kapaliSon(d.e.zaman)&&kapaliMi(d));}
   guncelle(dt,yil){
+    if(this.sur){/* tur kamerayi kendisi tasir */const K=this.kam,o=this.sur;this.gecis=null;this.v.set(0,0,0);K.position.copy(o.p);K.quaternion.copy(o.q);this.fov=this.fovH=K.fov=o.fov;const y=K.position.y-this.arazi.yukseklik(K.position.x,K.position.z);K.userData.yuk=y;K.near=kis(y*.02,.12,6);K.far=90000;K.updateProjectionMatrix();K.updateMatrixWorld();return;}
     const g=(...a)=>a.some(k=>this.tus.has(k));const il=(g('KeyW','ArrowUp')?1:0)-(g('KeyS','ArrowDown')?1:0)+this.cubuk[1],ya=(g('KeyD','ArrowRight')?1:0)-(g('KeyA','ArrowLeft')?1:0)+this.cubuk[0],yu=(g('KeyE','Space')?1:0)-(g('KeyQ')?1:0),hz=g('ShiftLeft','ShiftRight');if(il||ya||yu)this.D.dokundu?.();
     this.fov+=(this.fovH-this.fov)*(1-Math.exp(-dt*7));
     if(this.mod==='kus'){const s=this.kh.u*.55*dt*(hz?2.5:1),c=Math.cos(this.kh.yaw),n=Math.sin(this.kh.yaw);if(il||ya){this.kh.hx+=(ya*c-il*n)*s;this.kh.hz+=(-ya*n-il*c)*s;}if(yu)this.kh.yaw+=yu*dt*.9;const zy=this.arazi.yukseklik(this.kh.hx,this.kh.hz)+Math.min(4,this.kh.u*.01);this.kh.hy+=(zy-this.kh.hy)*(1-Math.exp(-dt*4));const f=1-Math.exp(-dt*9);for(const k in this.k)this.k[k]+=(this.kh[k]-this.k[k])*f;}

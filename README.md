@@ -6,11 +6,14 @@
 
 Tarayıcıda gezilen bir Troya: aynı tepe, yaklaşık 3500 yıl. Zaman çubuğunu çektikçe surlar yükselir, şehir yanar, üstüne yenisi kurulur ve deniz geri çekilir. Herhangi bir duvara tıklayınca nereden bilindiği ve ne kadar emin olunduğu çıkar.
 
-**Şu anki durum:** Troya I'den bugünkü ören yerine kadar bütün evreler son hâlinde. Kazıların kendisi de gösteriliyor: 1870'te el değmemiş tepe, 1873'te Schliemann'ın yarması, 1894'te Dörpfeld'in kazısı. Sırada anlatımlı tur ve ilk açılışın küçültülmesi var. Ayrıntı: [DURUM.md](DURUM.md).
+**Neler var:** Troya I'den bugünkü ören yerine kadar bütün evreler, aralarındaki yapım, yangın, deprem ve terk; 1870'te el değmemiş tepe, 1873'te Schliemann'ın yarması, 1894'te Dörpfeld'in kazısı. Zaman akarken her olayın kısa bir yazısı ve kaynağı çıkar. **Anlatımlı tur** düğmesi, seslendirilmiş 8 dakikalık bir hikâyeyle bütün tepeyi gezdirir (Türkçe ve İngilizce).
+
+**Tuşlar:** 1 kuşbakışı, 2 uçuş, 3 yürüyüş, K kanıt modu, X kesit, C iki dönemi yan yana, O oynat, T tur, Shift+← ve Shift+→ olaydan olaya. Ayrıntı: [DURUM.md](DURUM.md).
 
 | | |
 |---|---|
 | ![Doğu suru](belgeler/gorsel/dogu-suru.jpg) | ![Güney kapısı](belgeler/gorsel/guney-kapisi.jpg) |
+| ![Troya VIIa yanıyor, MÖ 1180 dolayları](belgeler/gorsel/yangin.jpg) | ![Anlatımlı turdan bir an](belgeler/gorsel/tur.jpg) |
 | ![Aşağı şehir](belgeler/gorsel/asagi-sehir.jpg) | ![Kanıt modu](belgeler/gorsel/kanit-modu.jpg) |
 | ![Athena Tapınağı, MÖ 110](belgeler/gorsel/athena-tapinagi.jpg) | ![İlion ve agorası](belgeler/gorsel/ilion.jpg) |
 | ![Yakılmış tapınakta ayakta kalan Athena, MÖ 48](belgeler/gorsel/yikinti.jpg) | ![Odeion ve kutsal alan, MS 150](belgeler/gorsel/roma.jpg) |
@@ -36,6 +39,7 @@ Yapılar elle çizilmez; `veri/yapilar.json` dosyasındaki ölçülerden üretil
 - Kaynağı bulunamayanlar: [belgeler/KAYNAK_BULUNAMAYANLAR.md](belgeler/KAYNAK_BULUNAMAYANLAR.md)
 - Arazi: Copernicus DEM GLO-30, bu proje için değiştirildi. *produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved*
 - Bugünkü ören yerinin yolları, panoları, ağaçları, duvar çizgileri ve köy: © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları. Bu veriden türetilen `veri/osm_bugun.json` da aynı lisansla, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) ile paylaşılıyor.
+- Turun sesi yapay zekâ ile üretildi (MiniMax Speech 2.8 HD).
 - Dokular ve bitkiler: Poly Haven (CC0). three.js (MIT). Alegreya ve Alegreya Sans (SIL OFL 1.1).
 
 ---
@@ -46,8 +50,10 @@ Yapılar elle çizilmez; `veri/yapilar.json` dosyasındaki ölçülerden üretil
 
 A walk through Troy in the browser: one hill, about 3,500 years. Drag the time bar and walls rise, the city burns, a new one is built on top and the sea draws back. Click any wall to see how it is known and how certain that is.
 
-**Current state:** every phase from Troy I to the site as it is today is finished. The excavations are part of the story too: the untouched hill in 1870, Schliemann's trench in 1873, Dörpfeld's dig in 1894. A narrated tour and a smaller first download come next.
+**What is in it:** every phase from Troy I to the site as it is today, and the building, burning, shaking and abandonment in between; the untouched hill in 1870, Schliemann's trench in 1873, Dörpfeld's dig in 1894. As time runs, each event gets a short caption with its source. The **Guided tour** button tells the whole story in 8 narrated minutes, in English or Turkish.
+
+**Keys:** 1 bird's-eye view, 2 fly, 3 walk, K evidence mode, X cross-section, C two periods side by side, O play, T tour, Shift+← and Shift+→ jump from event to event.
 
 Every part is marked **proven** (found in excavation), **inferred** (a reasonable guess) or **imagined** (fills a gap, no evidence). Evidence mode (key K) shows them as solid, translucent and wireframe.
 
-To run it locally: `node araclar/sunucu.mjs --ac`. Sources and licences: [belgeler/KAYNAKLAR_VE_LISANSLAR.md](belgeler/KAYNAKLAR_VE_LISANSLAR.md) (in Turkish) and the Help panel of the site. Map data for today's site © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors; the filtered copy in `veri/osm_bugun.json` is shared under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+To run it locally: `node araclar/sunucu.mjs --ac`. The tour's voice is synthetic (MiniMax Speech 2.8 HD). Sources and licences: [belgeler/KAYNAKLAR_VE_LISANSLAR.md](belgeler/KAYNAKLAR_VE_LISANSLAR.md) (in Turkish) and the Help panel of the site. Map data for today's site © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors; the filtered copy in `veri/osm_bugun.json` is shared under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).

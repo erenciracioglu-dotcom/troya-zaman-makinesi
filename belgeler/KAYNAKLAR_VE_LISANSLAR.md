@@ -68,6 +68,11 @@ Kıyı çizgileri Jablonka 2014b, Abb. 10 haritalarından bu proje için elle sa
 - İnsan, hayvan ve tekne modelleri bu projede üretildi (`araclar/canli_uret.py`, `src/hava.js`).
 - Yapıların tümü veri dosyasından üretilir (`src/uretec/`).
 
+## Anlatımlı turun sesi
+
+- Metin bu proje için, yukarıdaki yayınlardan yazıldı; her durağın kaynağı ve sayfası `araclar/tur_metin.py` içinde.
+- Ses yapay zekâ ile üretildi: MiniMax Speech 2.8 HD, hazır sesler Turkish_CalmWoman ve English_CalmWoman (`araclar/tur_ses.py`). Dosyalar `varlik/ses/` altında.
+
 ## Yazılım ve yazı tipleri
 
 - three.js r188 — MIT (`varlik/kutuphane/three-LISANS.txt`).

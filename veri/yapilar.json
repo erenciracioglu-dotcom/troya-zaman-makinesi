@@ -42520,7 +42520,8 @@
 ],
 "olcu": {},
 "malzeme": "gomu kaplari",
-"konum_pm": 8
+"konum_pm": 8,
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.kaynak",
@@ -42569,7 +42570,8 @@
 },
 "taban": 19.0,
 "malzeme": "kaya oyma",
-"konum_pm": 6
+"konum_pm": 6,
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.doseme.S",
@@ -117516,7 +117518,8 @@
 "doku": {
 "alt": "moloz",
 "ust": "kerpic"
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "III.maket.1",
@@ -123376,7 +123379,8 @@
 2.47
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.2",
@@ -123490,7 +123494,8 @@
 2.47
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.3",
@@ -123636,7 +123641,8 @@
 2.75
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.4",
@@ -123814,7 +123820,8 @@
 2.53
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.5",
@@ -123976,7 +123983,8 @@
 2.94
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.6",
@@ -124130,7 +124138,8 @@
 2.82
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.7",
@@ -124284,7 +124293,8 @@
 2.69
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.8",
@@ -124414,7 +124424,8 @@
 2.58
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.9",
@@ -124464,7 +124475,8 @@
 2.48
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.10",
@@ -124626,7 +124638,8 @@
 2.77
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.11",
@@ -124772,7 +124785,8 @@
 2.96
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.12",
@@ -124910,7 +124924,8 @@
 2.55
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.13",
@@ -125032,7 +125047,8 @@
 2.92
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.14",
@@ -125162,7 +125178,8 @@
 2.95
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.15",
@@ -125292,7 +125309,8 @@
 2.64
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.16",
@@ -125406,7 +125424,8 @@
 2.45
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.17",
@@ -125488,7 +125507,8 @@
 2.81
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.18",
@@ -125602,7 +125622,8 @@
 2.48
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.19",
@@ -125708,7 +125729,8 @@
 2.95
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.20",
@@ -125846,7 +125868,8 @@
 2.47
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.21",
@@ -125984,7 +126007,8 @@
 2.53
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.maket.22",
@@ -126034,7 +126058,8 @@
 2.45
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VI.yol.erken",
@@ -126304,7 +126329,8 @@
 "w": 1.5
 }
 ],
-"malzeme": "toprak"
+"malzeme": "toprak",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "III.yol.ic",
@@ -130037,7 +130063,8 @@
 "kazi": {
 "yil": 1893,
 "bugun": false
-}
+},
+"son_tur": "deprem"
 },
 {
 "id": "VIII.kuyu.a",
@@ -130242,7 +130269,8 @@
 "kazi": {
 "yil": 1996,
 "bugun": false
-}
+},
+"son_tur": "deprem"
 },
 {
 "id": "VIII.sur.kuzeydogu",
@@ -130507,7 +130535,8 @@
 "kazi": {
 "yil": 1996,
 "bugun": false
-}
+},
+"son_tur": "deprem"
 },
 {
 "id": "VIII.sur.dogu",
@@ -130745,7 +130774,8 @@
 "kazi": {
 "yil": 1996,
 "bugun": false
-}
+},
+"son_tur": "deprem"
 },
 {
 "id": "VIII.sur.guney",
@@ -131049,7 +131079,8 @@
 "kazi": {
 "yil": 1996,
 "bugun": false
-}
+},
+"son_tur": "deprem"
 },
 {
 "id": "VIII.sur.bati",
@@ -131296,7 +131327,8 @@
 "kazi": {
 "yil": 1996,
 "bugun": false
-}
+},
+"son_tur": "deprem"
 },
 {
 "id": "VIII.duvar.kuzey",
@@ -131380,7 +131412,8 @@
 "kazi": {
 "yil": 1872,
 "bugun": false
-}
+},
+"son_tur": "deprem"
 },
 {
 "id": "VIII.duvar.kd",
@@ -131468,7 +131501,8 @@
 "kazi": {
 "yil": 1893,
 "bugun": false
-}
+},
+"son_tur": "deprem"
 },
 {
 "id": "VIII.duvar.dogu",
@@ -131533,7 +131567,8 @@
 "kazi": {
 "yil": 1893,
 "bugun": false
-}
+},
+"son_tur": "deprem"
 },
 {
 "id": "VIII.doseme.sunak",
@@ -131595,7 +131630,8 @@
 "kazi": {
 "yil": 1893,
 "bugun": false
-}
+},
+"son_tur": "deprem"
 },
 {
 "id": "VIII.adak.k",
@@ -132221,7 +132257,8 @@
 "w": 7.0
 }
 ],
-"malzeme": "tas, cakil"
+"malzeme": "tas, cakil",
+"son_tur": "deprem"
 },
 {
 "id": "VIII.yol.2",
@@ -132285,7 +132322,8 @@
 "w": 6.5
 }
 ],
-"malzeme": "tas, cakil"
+"malzeme": "tas, cakil",
+"son_tur": "deprem"
 },
 {
 "id": "VIII.yol.3",
@@ -132401,7 +132439,8 @@
 "w": 6.0
 }
 ],
-"malzeme": "tas, cakil"
+"malzeme": "tas, cakil",
+"son_tur": "deprem"
 },
 {
 "id": "VIII.yol.4",
@@ -132517,7 +132556,8 @@
 "w": 5.6
 }
 ],
-"malzeme": "tas, cakil"
+"malzeme": "tas, cakil",
+"son_tur": "deprem"
 },
 {
 "id": "VIII.yol.5",
@@ -132737,7 +132777,8 @@
 "w": 4.8
 }
 ],
-"malzeme": "tas, cakil"
+"malzeme": "tas, cakil",
+"son_tur": "deprem"
 },
 {
 "id": "VIII.ada.1",
@@ -137701,7 +137742,8 @@
 "kazi": {
 "yil": 1882,
 "bugun": false
-}
+},
+"son_tur": "deprem"
 },
 {
 "id": "VIII.meclis",
@@ -139819,7 +139861,8 @@ null
 "a": 28
 },
 "taban": 28.93,
-"malzeme": "moloz tas, kul"
+"malzeme": "moloz tas, kul",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.g.kaide",
@@ -139876,7 +139919,8 @@ null
 "a": -64
 },
 "taban": 28.95,
-"malzeme": "kirectasi"
+"malzeme": "kirectasi",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.g.daireler",
@@ -140136,7 +140180,8 @@ null
 "kazi": {
 "yil": 1935,
 "bugun": false
-}
+},
+"son_tur": "deprem_tartismali"
 },
 {
 "id": "VIII.g.teras",
@@ -140219,7 +140264,8 @@ null
 "taban": 28.0,
 "dk": "kaba",
 "baslik": 0,
-"malzeme": "moloz tas"
+"malzeme": "moloz tas",
+"son_tur": "deprem_tartismali"
 },
 {
 "id": "VIII.g.oval",
@@ -140347,7 +140393,8 @@ null
 "kazi": {
 "yil": 2003,
 "bugun": false
-}
+},
+"son_tur": "deprem_tartismali"
 },
 {
 "id": "VIII.g.ev.850",
@@ -140792,7 +140839,8 @@ null
 -30
 ]
 ],
-"malzeme": "cesitli"
+"malzeme": "cesitli",
+"son_tur": "deprem_tartismali"
 },
 {
 "id": "VIII.g.maket.1",
@@ -140866,7 +140914,8 @@ null
 2.38
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "deprem_tartismali"
 },
 {
 "id": "VIII.g.maket.2",
@@ -140932,7 +140981,8 @@ null
 2.47
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "deprem_tartismali"
 },
 {
 "id": "VIII.g.maket.3",
@@ -140998,7 +141048,8 @@ null
 2.59
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "deprem_tartismali"
 },
 {
 "id": "VIII.g.maket.4",
@@ -141064,7 +141115,8 @@ null
 2.4
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "deprem_tartismali"
 },
 {
 "id": "VIII.g.maket.5",
@@ -141122,7 +141174,8 @@ null
 2.45
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "deprem_tartismali"
 },
 {
 "id": "VIII.a.kult",
@@ -141323,7 +141376,8 @@ null
 "kazi": {
 "yil": 1935,
 "bugun": false
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.a.sunak.b",
@@ -141385,7 +141439,8 @@ null
 "kazi": {
 "yil": 1935,
 "bugun": false
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.a.duvar",
@@ -141458,7 +141513,8 @@ null
 "kazi": {
 "yil": 1935,
 "bugun": false
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.a.duvar.egri",
@@ -141551,7 +141607,8 @@ null
 "kazi": {
 "yil": 1935,
 "bugun": false
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.a.ev.bati1",
@@ -141716,7 +141773,8 @@ null
 "kazi": {
 "yil": 1893,
 "bugun": false
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.a.ev.bati3",
@@ -141881,7 +141939,8 @@ null
 "kazi": {
 "yil": 1893,
 "bugun": false
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.a.ev.bati4",
@@ -142046,7 +142105,8 @@ null
 "kazi": {
 "yil": 1893,
 "bugun": false
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.a.ev.dogu",
@@ -142211,7 +142271,8 @@ null
 "kazi": {
 "yil": 1893,
 "bugun": false
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.a.ev.dogu2",
@@ -142376,7 +142437,8 @@ null
 "kazi": {
 "yil": 1893,
 "bugun": false
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.a.merdiven",
@@ -142446,7 +142508,8 @@ null
 "kazi": {
 "yil": 1893,
 "bugun": false
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.a.merdiven.duvar",
@@ -142529,7 +142592,8 @@ null
 "kazi": {
 "yil": 1893,
 "bugun": false
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.a.maket.athena",
@@ -142579,7 +142643,8 @@ null
 4.6
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.a.maket.1",
@@ -142653,7 +142718,8 @@ null
 2.79
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.a.maket.2",
@@ -142719,7 +142785,8 @@ null
 2.69
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.a.maket.3",
@@ -142785,7 +142852,8 @@ null
 2.76
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.a.maket.4",
@@ -142851,7 +142919,8 @@ null
 2.4
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.a.maket.5",
@@ -142917,7 +142986,8 @@ null
 2.38
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.a.maket.6",
@@ -142983,7 +143053,8 @@ null
 2.45
 ]
 ],
-"malzeme": "maket"
+"malzeme": "maket",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.k.sur.dogu",
@@ -143111,7 +143182,8 @@ null
 "kazi": {
 "yil": 1893,
 "bugun": false
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.k.sur.guneydogu",
@@ -143214,7 +143286,8 @@ null
 "kazi": {
 "yil": 1893,
 "bugun": false
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.k.sur.guney",
@@ -143347,7 +143420,8 @@ null
 "kazi": {
 "yil": 1893,
 "bugun": false
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.k.sur.bati",
@@ -143445,7 +143519,8 @@ null
 "kazi": {
 "yil": 1893,
 "bugun": false
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.k.sur.rm",
@@ -143548,7 +143623,8 @@ null
 "kazi": {
 "yil": 1893,
 "bugun": false
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.k.sur.kuzey",
@@ -143661,7 +143737,8 @@ null
 "kazi": {
 "yil": 1893,
 "bugun": false
-}
+},
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.k.kule.g",
@@ -143744,7 +143821,8 @@ null
 "yay": [
 -115,
 75
-]
+],
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.k.kule.h",
@@ -143827,7 +143905,8 @@ null
 "yay": [
 -150,
 60
-]
+],
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.k.kule.u",
@@ -143910,7 +143989,8 @@ null
 "yay": [
 95,
 275
-]
+],
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.k.esya",
@@ -144022,7 +144102,8 @@ null
 -40
 ]
 ],
-"malzeme": "cesitli"
+"malzeme": "cesitli",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.g.yol.dis",
@@ -144211,7 +144292,8 @@ null
 "w": 2.0
 }
 ],
-"malzeme": "toprak"
+"malzeme": "toprak",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.g.yol.ic",
@@ -144359,7 +144441,8 @@ null
 "w": 1.8
 }
 ],
-"malzeme": "toprak"
+"malzeme": "toprak",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.yol.dis",
@@ -144612,7 +144695,8 @@ null
 "w": 3.6
 }
 ],
-"malzeme": "toprak"
+"malzeme": "toprak",
+"son_tur": "deprem"
 },
 {
 "id": "VIII.yol.aufgang",
@@ -144703,7 +144787,8 @@ null
 "w": 5.0
 }
 ],
-"malzeme": "tas levha"
+"malzeme": "tas levha",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "VIII.yol.bati",
@@ -144847,7 +144932,8 @@ null
 "pay": 13
 },
 "malzeme": "cakil, tas levha",
-"konum_pm": 40
+"konum_pm": 40,
+"son_tur": "deprem"
 },
 {
 "id": "IXy.tapinak",
@@ -148207,7 +148293,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.12",
@@ -148529,7 +148616,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.14",
@@ -148856,7 +148944,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.16",
@@ -149020,7 +149109,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.17",
@@ -149289,7 +149379,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.19",
@@ -150475,7 +150566,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.27",
@@ -150581,7 +150673,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.28",
@@ -151331,7 +151424,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.33",
@@ -151764,7 +151858,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.36",
@@ -151928,7 +152023,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.37",
@@ -152466,7 +152562,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.41",
@@ -152572,7 +152669,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.42",
@@ -152736,7 +152834,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.43",
@@ -153006,7 +153105,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.45",
@@ -153380,7 +153480,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.48",
@@ -153591,7 +153692,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.50",
@@ -154012,7 +154114,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.54",
@@ -154176,7 +154279,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.55",
@@ -154609,7 +154713,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.58",
@@ -155142,7 +155247,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.62",
@@ -155838,7 +155944,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.67",
@@ -156429,7 +156536,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.71",
@@ -157341,7 +157449,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.78",
@@ -157762,7 +157871,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.82",
@@ -158499,7 +158609,8 @@ null
 "bosluk": 0.42,
 "kirik": 1,
 "malzeme": "tas, kerpic, siva, kiremit",
-"dilim": "IXy"
+"dilim": "IXy",
+"son_tur": "yeniden_kurulus"
 },
 {
 "id": "IX.ada.88",

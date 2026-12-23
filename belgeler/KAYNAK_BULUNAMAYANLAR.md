@@ -345,3 +345,24 @@ Bunlar için kaynak var; çelişki, belirsizlik ya da sadelik yüzünden çizilm
 - **Büyük tiyatronun ve kent surunun bugün açıkta duran taşları** (Troya Bugün): Kazıldıkları yazıyor, ama bugün ne kadarının göründüğünü gösteren bir plan ya da fotoğraf bulamadık. Tiyatronun yeri sahnede ağaçlı bir çukur. (Rose 2014, s. 195)
 - **Ören yerini çeviren tel çit** (Troya Bugün): 2007’de konduğu yazıyor; çizgisi haritada yok. (Jablonka – Pernicka 2009, s. 4–5)
 - **Küp bahçesi: girişteki büyük saklama küpleri ve su boruları** (Troya Bugün): Fotoğraflarda görünüyor, haritada yeri işaretli değil. (Ören yeri fotoğrafları, “Troy pithos garden 7671.jpg”)
+
+## 6. Geçişlerde bizim kurduğumuz ayrıntılar
+
+Neyin yandığı, neyin çöktüğü ve neyin bırakıldığı kaynaktan geliyor. Nasıl olduğu ise şu noktalarda hayalidir:
+
+- **Yangının başladığı yer ve yönü**: Kaynaklar yanık tabakanın nerede bulunduğunu söyler, ateşin nereden geldiğini söylemez. Sahnede alev rüzgâr yönünde ilerler.
+- **Evlerin yıkılma sırası**: Hangi evin önce çöktüğü bilinmiyor; sıra hayalidir.
+- **Süre**: Bir yangın saatler, bir deprem dakikalar sürer; sahnede birkaç yıla yayılır. Zaman çubuğu yılla ilerlediği için başka türlü görünmezdi; tarihlerin kendisi de onlarca yıl oynayabilir.
+- **Evlerin yapım sırası**: Surların sırası biliniyor (Dörpfeld 1902, s. 124–125); evlerinki hayalidir.
+- **Toprağın kalıntıyı örtme hızı**: Kaynakta yok, hayalidir.
+
+Sonu tartışmalı olan ya da bilinmeyen evreler (sahnede yazıyla da belirtilir):
+
+- **Yangınsız bir son** (I): Bütün yerleşmeyi saran bir yangın izi yok. Dörpfeld düşman eline geçmiş ya da terk edilmiş olabileceğini yazar. Yeni kazılarda en üstteki evler yavaş yavaş Troya II’ye dönüşür. (Dörpfeld 1902, s. 48–49; Ünlüsoy s. 139–144)
+- **Nasıl bitti, bilmiyoruz** (III): Neden sona erdiği bilinmiyor. Dörpfeld bazı evlerde yangın izi buldu ama genel bir yangın görmedi; köyün bırakılıp yavaşça çöktüğünü düşündü. Ünlüsoy ise bir yangın felaketiyle yıkıldığını yazar. (Dörpfeld 1902, s. 102; Ünlüsoy s. 177–178)
+- **Sessiz bir geçiş** (V): Nasıl sona erdiği kesin bilinmiyor. Genel bir yangın yok. Dörpfeld’e göre yerini yavaş yavaş Troya VI’ya bıraktı; Blegen yeni gelenlerin karşı konulmadan yerleştiğini düşündü. (Dörpfeld 1902, s. 107; Blum 2012 s. 52–53)
+- **Deprem mi, savaş mı?** (VI): Yıkım. Blegen deprem der, Dörpfeld savaş diyordu; tartışma sürüyor. (Thumm-Doğrayan 2014, s. 104, 122)
+- **Troya Savaşı mı?** (VIIa): Yangınlı yıkım. Blegen bunu Troya Savaşı saydı; kesin kanıt yok. (Thumm-Doğrayan 2014, s. 122)
+- **Boşalan evler çöküyor** (VIIb): MÖ 1050 dolaylarında evler çöktü. Çoğu ondan önce boşaltılmıştı. Rose depremi olası görür, Dörpfeld ise şiddetli bir yıkım izi bulamadı. (Rose 2014, böl. 2, s. 45–46)
+- **Deprem mi, saldırı mı?** (VIIIg): MÖ 650 dolaylarında yıkım: sur dibine taşlar yığıldı, taş çemberler ve tapınak bırakıldı. Rose depremi daha olası görüyor; Aslan deprem ile saldırı arasında karar verilemeyeceğini yazıyor. (Aslan 2009, s. 37–40; Rose 2014k, s. 53–54)
+- **Tapınak çöküyor** (VIIIa): MÖ 520 ile 480 arasında büyük bir deprem Assos’taki tapınağı yıktı; Rose, Troya’nın tapınaklarının da o sırada çöktüğünü düşünüyor. Xerxes 480’de buraya geldiğinde karşısında yıkıntılar olmalı. (Rose 2014, böl. 2, s. 69)

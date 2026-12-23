@@ -4,6 +4,7 @@ import {ORTAK,GOK_LUT,ISIK} from './glsl.js';
 import {Ortu} from './ortu.js';
 import {ikili,getir} from './veri.js';
 import {yakinlik} from './canli.js';
+import {uzanti,kareBekle} from './doku.js';
 const TBN=`mat3 tbn(vec3 N,vec3 p,vec2 u){vec3 a=dFdx(p),b=dFdy(p);vec2 c=dFdx(u),d=dFdy(u);vec3 e=cross(b,N),f=cross(N,a);vec3 t=e*c.x+f*d.x,s=e*c.y+f*d.y;float m=inversesqrt(max(max(dot(t,t),dot(s,s)),1e-12));return mat3(t*m,s*m,N);}`;
 const RUZ=`vec3 ruzgarla(vec3 p,vec3 kok,float h,float yp,float tohum,float boy){float t=uSaniye;float g=vg2(kok.xz*.022-uRuzgar.xy*t*.10);float s=uRuzgar.z;p.xz+=uRuzgar.xy*h*h*boy*s*(.010+.035*g+.006*sin(t*1.3+tohum*40.));if(yp>=.99){float f=t*(4.5+3.*tohum)+dot(p,vec3(3.1,2.3,3.7));p+=vec3(sin(f),cos(f*1.3)*.7,sin(f*.8+1.))*.016*s*(.35+1.3*g)*(yp-.6);}return p;}`;
 const YAPRAK_ISIK=`vec4 yaprakIsik(vec3 P,vec3 N,vec3 alb,float ao,float gl,float ge){vec3 V=normalize(uGoz-P);vec4 c=aydinlat(P,N,alb,1.,ao,gl);float arka=doygun(dot(-N,uGunes)*.55+.30);float g=pow(doygun(dot(-V,uGunes)),3.);c.rgb+=uGunesR*alb*vec3(1.15,1.20,.55)*(arka*.16+g*.42)*gl*ge*mix(.35,1.,ao);return c;}`;
@@ -15,11 +16,13 @@ export class Bitki{
     await Promise.all(this.tur.map(async(t,i)=>{t.i=i;t.ag=await Promise.all([0,1].map(l=>oku(`varlik/bitki/${t.ad}_${l}.bin`)));t.boy=t.max[1];t.r=Math.max(-t.min[0],t.max[0],-t.min[2],t.max[2]);t.R=Math.max(t.r,t.boy/2)*1.05;}));
     await this.doku();this.malzeme();this.kartPisir();this.uzakKur();for(const m of this.aglar)this.grup.add(m);
   }
-  async doku(){
-    const S=this.kalite>0?1024:512,L=[];for(const t of this.tur){L.push([`${t.ad}_yaprak.webp`,`${t.ad}_yaprak_n.jpg`]);L.push([`${t.ad}_govde.jpg`,`${t.ad}_govde_n.jpg`]);}const R=this.rend,o={format:T.RGBAFormat,type:T.UnsignedByteType,minFilter:T.LinearMipmapLinearFilter,magFilter:T.LinearFilter,wrapS:T.RepeatWrapping,wrapT:T.RepeatWrapping,depthBuffer:false,generateMipmaps:false,anisotropy:4};
+  // once yarim boy kume; tam boy olan sayfa acildiktan sonra dokuBuyut ile gelir
+  async dokuBuyut(yavas=true){if(!this.tur||!this.U||this.kalite<1)return;const e=[this.rA,this.rB];await this.doku(1024,yavas);this.U.uBA.value=this.dA;this.U.uBN.value=this.dB;for(const r of e)r.dispose();}
+  async doku(S=512,yavas=false){
+    const L=[];for(const t of this.tur){L.push([`${t.ad}_yaprak.webp`,`${t.ad}_yaprak_n.jpg`]);L.push([`${t.ad}_govde.jpg`,`${t.ad}_govde_n.jpg`]);}const R=this.rend,o={format:T.RGBAFormat,type:T.UnsignedByteType,minFilter:T.LinearMipmapLinearFilter,magFilter:T.LinearFilter,wrapS:T.RepeatWrapping,wrapT:T.RepeatWrapping,depthBuffer:false,generateMipmaps:false,anisotropy:4};
     const A=new T.WebGLArrayRenderTarget(S,S,L.length,o),B=new T.WebGLArrayRenderTarget(S,S,L.length,o);const s=new T.Scene(),k=new T.OrthographicCamera(-1,1,1,-1,0,1),m=new T.ShaderMaterial({glslVersion:T.GLSL3,depthTest:false,depthWrite:false,uniforms:{a:{value:null}},vertexShader:'out vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:'precision highp float;in vec2 v;uniform sampler2D a;out vec4 o;void main(){o=texture(a,v);}'});const q=new T.Mesh(new T.PlaneGeometry(2,2),m);q.frustumCulled=false;s.add(q);
-    await Promise.all(L.map(async(F,i)=>{for(const [j,f] of F.entries()){const r=await getir((this.kalite>0?'varlik/bitki/':'varlik/bitki/k/')+f);const g=await createImageBitmap(await r.blob(),{premultiplyAlpha:'none',colorSpaceConversion:'none',imageOrientation:'none'});const t=new T.Texture(g);t.flipY=false;t.premultiplyAlpha=false;t.colorSpace=T.NoColorSpace;t.generateMipmaps=true;t.minFilter=T.LinearMipmapLinearFilter;t.needsUpdate=true;m.uniforms.a.value=t;const e=R.getRenderTarget();R.setRenderTarget(j?B:A,i);R.render(s,k);R.setRenderTarget(e);g.close?.();t.dispose();}}));
-    const gl=R.getContext();for(const r of[A,B]){gl.bindTexture(gl.TEXTURE_2D_ARRAY,R.properties.get(r.texture).__webglTexture);gl.generateMipmap(gl.TEXTURE_2D_ARRAY);gl.bindTexture(gl.TEXTURE_2D_ARRAY,null);}R.resetState();this.dA=A.texture;this.dB=B.texture;
+    await Promise.all(L.map(async(F,i)=>{for(const [j,f] of F.entries()){const r=await getir((S>512?'varlik/bitki/':'varlik/bitki/k/')+await uzanti(f));const g=await createImageBitmap(await r.blob(),{premultiplyAlpha:'none',colorSpaceConversion:'none',imageOrientation:'none'});const t=new T.Texture(g);t.flipY=false;t.premultiplyAlpha=false;t.colorSpace=T.NoColorSpace;t.generateMipmaps=true;t.minFilter=T.LinearMipmapLinearFilter;t.needsUpdate=true;if(yavas){R.initTexture(t);await kareBekle(1);}m.uniforms.a.value=t;const e=R.getRenderTarget();R.setRenderTarget(j?B:A,i);R.render(s,k);R.setRenderTarget(e);g.close?.();t.dispose();}}));
+    const gl=R.getContext();for(const r of[A,B]){if(yavas)await kareBekle(2);gl.bindTexture(gl.TEXTURE_2D_ARRAY,R.properties.get(r.texture).__webglTexture);gl.generateMipmap(gl.TEXTURE_2D_ARRAY);gl.bindTexture(gl.TEXTURE_2D_ARRAY,null);R.resetState();}this.dA=A.texture;this.dB=B.texture;this.rA=A;this.rB=B;m.dispose();q.geometry.dispose();
   }
   malzeme(){
     const U={...this.ort,uBA:{value:this.dA},uBN:{value:this.dB}};this.U=U;const D={GOLGE_ORNEK:this.tanim.GO||8};

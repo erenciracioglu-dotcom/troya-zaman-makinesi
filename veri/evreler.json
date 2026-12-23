@@ -327,7 +327,7 @@
     ],
     "basla": -2392,
     "yasam_bas": -2386,
-    "yasam_son": -2351.2,
+    "yasam_son": -2351.9,
     "alan": [
      [
       8992,
@@ -870,7 +870,8 @@
     },
     "basla": -1506,
     "gecis": 14,
-    "yasam_bas": -1490
+    "yasam_bas": -1490,
+    "yasam_son": -1299.9
    },
    "bicim": {
     "blok": {
@@ -1074,7 +1075,8 @@
       0.55,
       0.06
      ]
-    }
+    },
+    "yasam_son": -1181.9
    },
    "bicim": {
     "blok": {
@@ -2091,7 +2093,7 @@
     "basla": -268,
     "gecis": 26,
     "yasam_bas": -236,
-    "yasam_son": -87,
+    "yasam_son": -84.9,
     "yasam": {
      "yaya": [
       58,
@@ -3391,7 +3393,7 @@
     "basla": -20,
     "gecis": 18,
     "yasam_bas": 4,
-    "yasam_son": 496,
+    "yasam_son": 497.1,
     "bosalma": [
      506,
      640
@@ -5801,7 +5803,7 @@
     ],
     "basla": -2606,
     "yasam_bas": -2580,
-    "yasam_son": -2560.6,
+    "yasam_son": -2559.9,
     "gecis": 8,
     "yasam": {
      "yaya": [
@@ -6001,7 +6003,7 @@
     ],
     "basla": -2556,
     "yasam_bas": -2545,
-    "yasam_son": -2532.4,
+    "yasam_son": -2531.9,
     "gecis": 6,
     "yasam": {
      "yaya": [
@@ -6388,7 +6390,7 @@
     ],
     "basla": -2498,
     "yasam_bas": -2484,
-    "yasam_son": -2461.6,
+    "yasam_son": -2461.9,
     "alan": [
      [
       8992,
@@ -7664,7 +7666,7 @@
     "basla": -838,
     "gecis": 14,
     "yasam_bas": -822,
-    "yasam_son": -656,
+    "yasam_son": -654.9,
     "yasam": {
      "yaya": [
       16,
@@ -9848,7 +9850,7 @@
     "basla": 268,
     "gecis": 46,
     "yasam_bas": 272,
-    "yasam_son": 496,
+    "yasam_son": 497.1,
     "bosalma": [
      506,
      640
@@ -10108,6 +10110,10 @@
    "bas": 1868,
    "son": 1871.2,
    "durak": 1870,
+   "baslik": {
+    "tr": "Hisarlık tepesi",
+    "en": "The mound of Hisarlık"
+   },
    "ad": {
     "tr": "1870, kazıdan önce",
     "en": "1870, before the digging"
@@ -10566,6 +10572,10 @@
    "bas": 1871.2,
    "son": 1886,
    "durak": 1874,
+   "baslik": {
+    "tr": "Schliemann’ın kazısı",
+    "en": "Schliemann’s dig"
+   },
    "ad": {
     "tr": "1873, Schliemann’ın yarması",
     "en": "1873, Schliemann’s trench"
@@ -11174,6 +11184,10 @@
    "bas": 1886,
    "son": 1930,
    "durak": 1895,
+   "baslik": {
+    "tr": "Dörpfeld’in kazısı",
+    "en": "Dörpfeld’s dig"
+   },
    "ad": {
     "tr": "1894, Dörpfeld’in kazısı",
     "en": "1894, Dörpfeld’s dig"
@@ -11790,6 +11804,668 @@
      ]
     }
    }
+  }
+ ],
+ "anlar": [
+  {
+   "id": "ilk",
+   "yil": [
+    -2921,
+    -2880
+   ],
+   "bas": {
+    "tr": "İlk duvar",
+    "en": "The first wall"
+   },
+   "tr": "Körfezin kıyısındaki alçak sırta birkaç ev ve onları saran taş bir duvar yapıldı. Kim olduklarını, hangi dili konuştuklarını bilmiyoruz.",
+   "en": "On a low ridge above the bay people built a few houses and a stone wall around them. We do not know who they were or what language they spoke.",
+   "g": "KANITLI",
+   "k": "dorpfeld1902",
+   "y": "s. 43–47; Kayan 2014, s. 717"
+  },
+  {
+   "id": "son.Ib",
+   "yil": [
+    -2793,
+    -2772
+   ],
+   "bas": {
+    "tr": "Yerleşme büyüyor",
+    "en": "The settlement grows"
+   },
+   "tr": "Yerleşme güneye doğru büyüdü: ilk duvarın 7 m önüne yeni bir sur yapıldı.",
+   "en": "The settlement grew southwards: a new wall went up 7 m in front of the first.",
+   "g": "KANITLI",
+   "k": "dorpfeld1902",
+   "y": "s. 44–45"
+  },
+  {
+   "id": "son.Ij",
+   "yil": [
+    -2560.8,
+    -2555
+   ],
+   "bas": {
+    "tr": "Ambar yanıyor",
+    "en": "The granary burns"
+   },
+   "tr": "Yangın. Ambar içindeki buğdayla birlikte yandı; yanık toprak sonra yayılıp düzlendi. Kimin çıkardığı bilinmiyor.",
+   "en": "Fire. The granary burned with the wheat inside it, and the burnt earth was later spread out and levelled. Nobody knows who started it.",
+   "g": "KANITLI",
+   "k": "unlusoy2010",
+   "y": "s. 51, 69, 139",
+   "s": 5
+  },
+  {
+   "id": "son.Im",
+   "yil": [
+    -2532.8,
+    -2528
+   ],
+   "bas": {
+    "tr": "Büyük salon yanıyor",
+    "en": "The great hall burns"
+   },
+   "tr": "Büyük salon yandı. Yerine aynı planda, bu kez kerpiçten bir yenisi yapıldı.",
+   "en": "The great hall burned. A new one was built in its place on the same plan, this time of mudbrick.",
+   "g": "KANITLI",
+   "k": "unlusoy2010",
+   "y": "s. 54, 142"
+  },
+  {
+   "id": "son.I",
+   "yil": [
+    -2506,
+    -2497
+   ],
+   "bas": {
+    "tr": "Yangınsız bir son",
+    "en": "An end without a fire"
+   },
+   "tr": "Bütün yerleşmeyi saran bir yangın izi yok. Dörpfeld düşman eline geçmiş ya da terk edilmiş olabileceğini yazar. Yeni kazılarda en üstteki evler yavaş yavaş Troya II’ye dönüşür.",
+   "en": "There is no trace of a fire across the whole settlement. Dörpfeld writes that it may have been taken by an enemy or abandoned. In the newer excavations the topmost houses pass gradually into Troy II.",
+   "g": "BILINMIYOR",
+   "k": "dorpfeld1902",
+   "y": "s. 48–49; Ünlüsoy s. 139–144",
+   "tart": "i_gecis"
+  },
+  {
+   "id": "son.IIa",
+   "yil": [
+    -2462.7,
+    -2456.5
+   ],
+   "bas": {
+    "tr": "İlk kale yanıyor",
+    "en": "The first citadel burns"
+   },
+   "tr": "Yangın. Sur, iki kapı ve “IIa sarayı” yandı. Kimin çıkardığı bilinmiyor.",
+   "en": "Fire. The wall, both gates and the “IIa palace” burned. Nobody knows who started it.",
+   "g": "KANITLI",
+   "k": "unlusoy2010",
+   "y": "s. 131, 149",
+   "s": 5.5
+  },
+  {
+   "id": "son.IIb",
+   "yil": [
+    -2405,
+    -2389
+   ],
+   "bas": {
+    "tr": "Kale son kez büyüyor",
+    "en": "The citadel grows one last time"
+   },
+   "tr": "Kale son kez büyütüldü: eski sur söküldü, yeni kapılar ve büyük megaronlar yapıldı.",
+   "en": "The citadel was enlarged one last time: the old wall was taken down, and new gates and the great megara were built.",
+   "g": "KANITLI",
+   "k": "unlusoy2010",
+   "y": "s. 133–136, 163"
+  },
+  {
+   "id": "hazine",
+   "yil": [
+    -2357,
+    -2353.2
+   ],
+   "bas": {
+    "tr": "Surun dibinde altın",
+    "en": "Gold beside the wall"
+   },
+   "tr": "Schliemann bunları 1873’te bulup “Priamos’un hazinesi” dedi. Oysa Homeros’un anlattığı çağdan bin yıl eskiler.",
+   "en": "Schliemann found these in 1873 and called them “Priam’s treasure”. In fact they are a thousand years older than the age Homer describes.",
+   "g": "KANITLI",
+   "k": "unlusoy2010",
+   "y": "s. 28"
+  },
+  {
+   "id": "son.II",
+   "yil": [
+    -2352.7,
+    -2346
+   ],
+   "bas": {
+    "tr": "Büyük yangın",
+    "en": "The great fire"
+   },
+   "tr": "Büyük yangın: yaklaşık 2 m yanık moloz bıraktı. Kimin ya da neyin çıkardığı bilinmiyor.",
+   "en": "A great fire that left some 2 m of burnt debris. Who or what caused it is unknown.",
+   "g": "KANITLI",
+   "k": "dorpfeld1902",
+   "y": "s. 50",
+   "tart": "ii_sonu",
+   "s": 8.5
+  },
+  {
+   "id": "son.III",
+   "yil": [
+    -2205,
+    -2196
+   ],
+   "bas": {
+    "tr": "Nasıl bitti, bilmiyoruz",
+    "en": "How it ended, we do not know"
+   },
+   "tr": "Neden sona erdiği bilinmiyor. Dörpfeld bazı evlerde yangın izi buldu ama genel bir yangın görmedi; köyün bırakılıp yavaşça çöktüğünü düşündü. Ünlüsoy ise bir yangın felaketiyle yıkıldığını yazar.",
+   "en": "Why it ended is unknown. Dörpfeld found traces of fire in some houses but no general blaze, and thought the village was left to decay. Ünlüsoy writes that it was destroyed by a fire.",
+   "g": "TARTISMALI",
+   "k": "dorpfeld1902",
+   "y": "s. 102; Ünlüsoy s. 177–178",
+   "tart": "iii_son"
+  },
+  {
+   "id": "son.IV",
+   "yil": [
+    -1970,
+    -1952
+   ],
+   "bas": {
+    "tr": "Yeni bir düzen",
+    "en": "A new layout"
+   },
+   "tr": "Tek bir büyük felaket yok. Blegen’in beş katı ve yeni kazıların saydığı altı yıkım, yer yer çıkan yangınları ve onarımları anlatıyor. Sonra yerleşme yeniden düzenlendi.",
+   "en": "There was no single great disaster. Blegen’s five levels, and the six destructions counted by the newer digs, tell of fires here and there and of repairs. Then the settlement was laid out afresh.",
+   "g": "KANITLI",
+   "k": "blum2012",
+   "y": "s. 43–49, 418; Riehl s. 751"
+  },
+  {
+   "id": "son.V",
+   "yil": [
+    -1759,
+    -1741
+   ],
+   "bas": {
+    "tr": "Sessiz bir geçiş",
+    "en": "A quiet change"
+   },
+   "tr": "Nasıl sona erdiği kesin bilinmiyor. Genel bir yangın yok. Dörpfeld’e göre yerini yavaş yavaş Troya VI’ya bıraktı; Blegen yeni gelenlerin karşı konulmadan yerleştiğini düşündü.",
+   "en": "How it ended is not known for certain. There was no general fire. Dörpfeld thought it slowly gave way to Troy VI; Blegen imagined newcomers who settled without resistance.",
+   "g": "BILINMIYOR",
+   "k": "dorpfeld1902",
+   "y": "s. 107; Blum 2012 s. 52–53"
+  },
+  {
+   "id": "son.VIe",
+   "yil": [
+    -1502,
+    -1448
+   ],
+   "bas": {
+    "tr": "Büyük surlar yükseliyor",
+    "en": "The great walls go up"
+   },
+   "tr": "Bir yıkım izi okumadık. Evrenin ortasında büyük bir yapım dönemi başladı; teraslar, geniş evler ve surlar eski köyün yerini aldı.",
+   "en": "We read of no destruction. In the middle of the phase a great building programme began, and terraces, wide houses and city walls replaced the older village.",
+   "g": "KANITLI",
+   "k": "pavuk2014",
+   "y": "s. 875–876"
+  },
+  {
+   "id": "son.VI",
+   "yil": [
+    -1300.8,
+    -1287
+   ],
+   "bas": {
+    "tr": "Deprem mi, savaş mı?",
+    "en": "Earthquake or war?"
+   },
+   "tr": "Yıkım. Blegen deprem der, Dörpfeld savaş diyordu; tartışma sürüyor.",
+   "en": "Destruction. Blegen argued for an earthquake, Dörpfeld for war; the debate continues.",
+   "g": "TARTISMALI",
+   "k": "thumm2014",
+   "y": "s. 104, 122",
+   "tart": "vi_sonu",
+   "s": 9
+  },
+  {
+   "id": "viia_kalabalik",
+   "yil": [
+    -1286.5,
+    -1272
+   ],
+   "bas": {
+    "tr": "Herkes surların içine",
+    "en": "Everyone inside the walls"
+   },
+   "tr": "Yıkılan surlar yamandı, aralarına küçük evler sıkıştı. Erzak, ağzına kadar toprağa gömülen küplerde saklandı.",
+   "en": "The broken walls were patched and small houses crowded in between them. Food was kept in jars sunk to their rims in the floors.",
+   "g": "KANITLI",
+   "k": "dorpfeld1902",
+   "y": "s. 182–187, 192; Fig. 70"
+  },
+  {
+   "id": "son.VIIa",
+   "yil": [
+    -1182.8,
+    -1175
+   ],
+   "bas": {
+    "tr": "Troya Savaşı mı?",
+    "en": "The Trojan War?"
+   },
+   "tr": "Yangınlı yıkım. Blegen bunu Troya Savaşı saydı; kesin kanıt yok.",
+   "en": "Destruction by fire. Blegen took it for the Trojan War; there is no proof.",
+   "g": "TARTISMALI",
+   "k": "thumm2014",
+   "y": "s. 122",
+   "tart": "viia_sonu",
+   "s": 11
+  },
+  {
+   "id": "viib_gelen",
+   "yil": [
+    -1123,
+    -1104
+   ],
+   "bas": {
+    "tr": "Yeni gelenler mi?",
+    "en": "Newcomers?"
+   },
+   "tr": "Evlerin dibine dik taşlar konuyor, çanaklar çarksız, elde yapılıyor. Balkanlardakilere benziyorlar; Rose onları Trakyalı yerleşimcilere bağlar.",
+   "en": "Upright stones stand along the feet of the houses and pots are made by hand, without a wheel. They resemble those of the Balkans; Rose connects them with settlers from Thrace.",
+   "g": "TARTISMALI",
+   "k": "pavuk2014",
+   "y": "s. 877; Rose 2014k, s. 49",
+   "tart": "viib_gelenler"
+  },
+  {
+   "id": "son.VIIb",
+   "yil": [
+    -1056,
+    -1046
+   ],
+   "bas": {
+    "tr": "Boşalan evler çöküyor",
+    "en": "The emptied houses fall in"
+   },
+   "tr": "MÖ 1050 dolaylarında evler çöktü. Çoğu ondan önce boşaltılmıştı. Rose depremi olası görür, Dörpfeld ise şiddetli bir yıkım izi bulamadı.",
+   "en": "The houses fell in around 1050 BC. Most had been cleared out before that. Rose thinks an earthquake possible; Dörpfeld found no trace of a violent destruction.",
+   "g": "TARTISMALI",
+   "k": "rose2014k",
+   "y": "s. 45–46",
+   "tart": "viib_sonu"
+  },
+  {
+   "id": "cember",
+   "yil": [
+    -714,
+    -695
+   ],
+   "bas": {
+    "tr": "Kahramanlara şölen",
+    "en": "Feasts for the heroes"
+   },
+   "tr": "Yeni gelen Yunanlar yedi yüzyıllık surun dibine 28 taş çember döşedi. Üstlerinde ateş yakıp yiyip içtiler.",
+   "en": "The Greek newcomers laid 28 stone circles at the foot of a wall seven centuries old. On them they lit fires, ate and drank.",
+   "g": "KANITLI",
+   "k": "rose2014k",
+   "y": "s. 50–51; Fig. 2.4"
+  },
+  {
+   "id": "son.VIIIg",
+   "yil": [
+    -655.8,
+    -646
+   ],
+   "bas": {
+    "tr": "Deprem mi, saldırı mı?",
+    "en": "Earthquake or attack?"
+   },
+   "tr": "MÖ 650 dolaylarında yıkım: sur dibine taşlar yığıldı, taş çemberler ve tapınak bırakıldı. Rose depremi daha olası görüyor; Aslan deprem ile saldırı arasında karar verilemeyeceğini yazıyor.",
+   "en": "Destruction around 650 BC: stones came down at the foot of the wall, and the stone circles and the temple were given up. Rose thinks an earthquake more likely; Aslan writes that one cannot decide between earthquake and attack.",
+   "g": "TARTISMALI",
+   "k": "aslan2009",
+   "y": "s. 37–40; Rose 2014k, s. 53–54",
+   "tart": "viii_650"
+  },
+  {
+   "id": "son.VIIIa",
+   "yil": [
+    -504,
+    -496.5
+   ],
+   "bas": {
+    "tr": "Tapınak çöküyor",
+    "en": "The temple falls"
+   },
+   "tr": "MÖ 520 ile 480 arasında büyük bir deprem Assos’taki tapınağı yıktı; Rose, Troya’nın tapınaklarının da o sırada çöktüğünü düşünüyor. Xerxes 480’de buraya geldiğinde karşısında yıkıntılar olmalı.",
+   "en": "Between 520 and 480 BC a great earthquake threw down the temple at Assos; Rose thinks the temples of Troy fell then too. When Xerxes came here in 480 he must have found ruins.",
+   "g": "TARTISMALI",
+   "k": "rose2014k",
+   "y": "s. 69"
+  },
+  {
+   "id": "xerxes",
+   "yil": [
+    -481,
+    -479
+   ],
+   "bas": {
+    "tr": "Xerxes",
+    "en": "Xerxes"
+   },
+   "tr": "Pers kralı Yunanistan’a giderken yolundan saptı, tepeye çıktı ve Athena’ya bin sığır kurban etti.",
+   "en": "On his way to Greece the Persian king turned off the road, climbed the hill and sacrificed a thousand cattle to Athena.",
+   "g": "ANLATI",
+   "k": "dorpfeld1902",
+   "y": "s. 575 (Herodotos 7.43)"
+  },
+  {
+   "id": "alexandros",
+   "yil": [
+    -335,
+    -333
+   ],
+   "bas": {
+    "tr": "Alexandros",
+    "en": "Alexander"
+   },
+   "tr": "Asya’ya ayak basınca buraya çıktı. Kendi kalkanını Athena’ya bıraktı, tapınakta duran eski kalkanların en sağlamını aldı.",
+   "en": "As soon as he landed in Asia he came up here. He left his own shield to Athena and took the strongest of the old shields kept in the temple.",
+   "g": "ANLATI",
+   "k": "dorpfeld1902",
+   "y": "s. 576–577"
+  },
+  {
+   "id": "son.VIIIk",
+   "yil": [
+    -263,
+    -225
+   ],
+   "bas": {
+    "tr": "Tepenin başı kesiliyor",
+    "en": "The top of the hill is cut away"
+   },
+   "tr": "Yıkılmadı, yerini kente bıraktı. MÖ 3. yüzyılda tepenin ortası kazınıp düzlendi; eski evler ve tapınak atıldı, yerine büyük tapınak kuruldu.",
+   "en": "It was not destroyed; it gave way to a city. In the 3rd century BC the middle of the hill was cut down and levelled; the old houses and temple were cleared away and the great temple was built.",
+   "g": "KANITLI",
+   "k": "rose2014k",
+   "y": "s. 44; Rose 2014, s. 197–201",
+   "tart": "viii_revak"
+  },
+  {
+   "id": "son.VIII",
+   "yil": [
+    -86.6,
+    -80
+   ],
+   "bas": {
+    "tr": "Fimbria",
+    "en": "Fimbria"
+   },
+   "tr": "MÖ 85: Romalı komutan Fimbria kenti kuşatıp aldı ve yaktı. Batı kutsal alanında o günün yanık tabakası bulundu.",
+   "en": "85 BC: the Roman general Fimbria besieged, took and burned the city. The burnt layer of that day was found in the West Sanctuary.",
+   "g": "KANITLI",
+   "k": "rose2014",
+   "y": "s. 198; Dörpfeld 1902, s. 205",
+   "tart": "ix_yikim",
+   "s": 10
+  },
+  {
+   "id": "caesar",
+   "yil": [
+    -49,
+    -47
+   ],
+   "bas": {
+    "tr": "Caesar yıkıntıların arasında",
+    "en": "Caesar among the ruins"
+   },
+   "tr": "Pompeius’un peşindeyken kente uğradı. Fimbria’nın yaktığı yerler hâlâ duruyordu. Soyunu Troyalı Aineias’a bağlıyordu; kente toprak ve bağışıklık verdi.",
+   "en": "He stopped here while pursuing Pompey. What Fimbria had burned was still lying there. He traced his family back to Aeneas of Troy, and gave the city land and exemptions.",
+   "g": "ANLATI",
+   "k": "dorpfeld1902",
+   "y": "s. 589"
+  },
+  {
+   "id": "son.IXy",
+   "yil": [
+    -27,
+    -13
+   ],
+   "bas": {
+    "tr": "Augustus",
+    "en": "Augustus"
+   },
+   "tr": "Yıkılmadı, ayağa kaldırıldı. Caesar kentin topraklarını genişletip vergiden bağışladı; Augustus MÖ 22 ile 19 arasında buraya geldi ve tapınağı onarttı.",
+   "en": "It was not destroyed but raised up again. Caesar enlarged the city’s land and freed it from taxes; Augustus came here between 22 and 19 BC and had the temple repaired.",
+   "g": "KANITLI",
+   "k": "dorpfeld1902",
+   "y": "s. 224–226, 589",
+   "tart": "ix_augustus"
+  },
+  {
+   "id": "nero",
+   "yil": [
+    52,
+    55
+   ],
+   "bas": {
+    "tr": "Romalıların ata toprağı",
+    "en": "The Romans’ ancestral land"
+   },
+   "tr": "On altı yaşındaki Nero, Roma senatosunda Troyalılar için konuştu. İmparator Claudius kenti her türlü yükümlülükten bağışladı.",
+   "en": "Sixteen-year-old Nero spoke for the Trojans in the Roman senate. The emperor Claudius freed the city from every obligation.",
+   "g": "ANLATI",
+   "k": "dorpfeld1902",
+   "y": "s. 591"
+  },
+  {
+   "id": "hadrianus",
+   "yil": [
+    122.8,
+    126
+   ],
+   "bas": {
+    "tr": "Hadrianus",
+    "en": "Hadrian"
+   },
+   "tr": "Yolculuk eden imparator buraya da uğradı ve kahraman Aias’ın mezarını onarttı. Küçük tiyatronun da ondan sonra yenilendiği yazılıyor.",
+   "en": "The travelling emperor came here too and had the tomb of the hero Ajax repaired. The small theatre is said to have been renewed after his visit.",
+   "g": "ANLATI",
+   "k": "dorpfeld1902",
+   "y": "s. 591; Zöldföldi 2011"
+  },
+  {
+   "id": "caracalla",
+   "yil": [
+    213,
+    216
+   ],
+   "bas": {
+    "tr": "Caracalla",
+    "en": "Caracalla"
+   },
+   "tr": "Akhilleus’a özenen imparator, ordusuyla kahramanın mezarı çevresinde silahlı koşular yaptı ve kente onun dev bir tunç heykelini diktirdi.",
+   "en": "Imitating Achilles, the emperor ran in arms with his army around the hero’s tomb and set up a great bronze statue of him in the city.",
+   "g": "ANLATI",
+   "k": "dorpfeld1902",
+   "y": "s. 592; Schliemann 1881, s. 178–179"
+  },
+  {
+   "id": "gotlar",
+   "yil": [
+    266.3,
+    270
+   ],
+   "bas": {
+    "tr": "Gotlar",
+    "en": "The Goths"
+   },
+   "tr": "Bir Got akını kenti yağmaladı. Nerelerin yandığını bilmiyoruz; sahnedeki yangınların yeri hayalidir.",
+   "en": "A Gothic raid plundered the city. We do not know what burned; the places of the fires in the scene are imagined.",
+   "g": "ANLATI",
+   "k": "dorpfeld1902",
+   "y": "s. 592 (Iordanes)"
+  },
+  {
+   "id": "julianus",
+   "yil": [
+    354,
+    357
+   ],
+   "bas": {
+    "tr": "Sunaklar hâlâ yanıyor",
+    "en": "The altars are still burning"
+   },
+   "tr": "Sonradan imparator olan Julianus kenti gezdi. Hristiyan piskopos ona yağ sürülmüş Hektor heykelini ve hâlâ yanan sunakları gösterdi.",
+   "en": "Julian, later emperor, toured the city. The Christian bishop showed him the statue of Hector, freshly anointed, and altars still burning.",
+   "g": "ANLATI",
+   "k": "dorpfeld1902",
+   "y": "s. 592–593"
+  },
+  {
+   "id": "son.IX",
+   "yil": [
+    495.5,
+    505
+   ],
+   "bas": {
+    "tr": "Son deprem",
+    "en": "The last earthquake"
+   },
+   "tr": "MS 500 dolaylarında deprem: geç Roma evleri, çatı kiremitleri ve duvar taşları altında yıkılmış bulundu. Kentte 6. yüzyılın başından sonra yaşam sönüyor.",
+   "en": "An earthquake around AD 500: late Roman houses were found collapsed under their own walls and roof tiles. After the early 6th century life in the city fades.",
+   "g": "KANITLI",
+   "k": "jablonka2011",
+   "y": "s. 20–29",
+   "s": 9
+  },
+  {
+   "id": "bos",
+   "yil": [
+    640,
+    1500
+   ],
+   "bas": {
+    "tr": "Unutulan tepe",
+    "en": "The forgotten hill"
+   },
+   "tr": "Kentin adı yüzyıllarca yalnız piskopos listelerinde geçti. 1306’dan sonra tepe ıssız kaldı, toprak kalıntıları örttü.",
+   "en": "For centuries the city’s name appears only in lists of bishops. After 1306 the hill was deserted and earth covered the ruins.",
+   "g": "ANLATI",
+   "k": "dorpfeld1902",
+   "y": "s. 593",
+   "s": 7
+  },
+  {
+   "id": "ilkkazma",
+   "yil": [
+    1869.6,
+    1871.2
+   ],
+   "bas": {
+    "tr": "Nisan 1870: ilk kazma",
+    "en": "April 1870: the first spade"
+   },
+   "tr": "Schliemann kazmaya başladı, tarlanın sahipleriyle çekişince durdu. Ekim 1871’de izinle geri döndü.",
+   "en": "Schliemann began to dig, then stopped after a quarrel with the owners of the field. In October 1871 he came back with a permit.",
+   "g": "KAYIT",
+   "k": "dorpfeld1902",
+   "y": "s. 2"
+  },
+  {
+   "id": "yarma",
+   "yil": [
+    1871.3,
+    1873.8
+   ],
+   "bas": {
+    "tr": "Troya’yı ararken",
+    "en": "Searching for Troy"
+   },
+   "tr": "Homeros’un kentini en dipte sanıyordu. Tepeyi kuzeyden güneye yardı, yoluna çıkan duvarları ölçülmeden söktürdü.",
+   "en": "He believed Homer’s city lay at the very bottom. He cut the hill from north to south and had the walls in his way torn out unmeasured.",
+   "g": "KAYIT",
+   "k": "dorpfeld1902",
+   "y": "s. 2–6; Fig. 1–2"
+  },
+  {
+   "id": "mimar",
+   "yil": [
+    1881.6,
+    1883.4
+   ],
+   "bas": {
+    "tr": "Mimar geliyor",
+    "en": "The architect arrives"
+   },
+   "tr": "1882’de Wilhelm Dörpfeld kazıya katıldı. Üst üste duran kentler ilk kez düzgün biçimde ayrılmaya başladı.",
+   "en": "In 1882 Wilhelm Dörpfeld joined the dig. For the first time the cities lying on top of one another began to be told apart properly.",
+   "g": "KAYIT",
+   "k": "dorpfeld1902",
+   "y": "s. 11–13"
+  },
+  {
+   "id": "vi_bulundu",
+   "yil": [
+    1892.4,
+    1894.8
+   ],
+   "bas": {
+    "tr": "Homeros çağının surları",
+    "en": "The walls of Homer’s age"
+   },
+   "tr": "Schliemann ölmüştü. Dörpfeld tepenin kenarını kazdı ve büyük surları buldu: Homeros’un çağına denk gelen kale en dipte değil, çok daha yukarıdaydı.",
+   "en": "Schliemann had died. Dörpfeld dug the edge of the hill and found the great walls: the citadel of Homer’s age lay not at the bottom but far higher up.",
+   "g": "KAYIT",
+   "k": "dorpfeld1902",
+   "y": "s. 17–23; Levha V, VIII"
+  },
+  {
+   "id": "blegen",
+   "yil": [
+    1931.6,
+    1938.6
+   ],
+   "bas": {
+    "tr": "Blegen’in yedi yılı",
+    "en": "Blegen’s seven years"
+   },
+   "tr": "Cincinnati Üniversitesi’nden Carl Blegen’in ekibi 1932–1938 arasında kazdı ve dokuz kenti pek çok alt evreye ayırdı.",
+   "en": "From 1932 to 1938 Carl Blegen’s team from the University of Cincinnati dug here and divided the nine cities into many sub-phases.",
+   "g": "KAYIT",
+   "k": "thumm2014",
+   "y": "s. 104, 122–129"
+  },
+  {
+   "id": "korfmann",
+   "yil": [
+    1987.5,
+    2004
+   ],
+   "bas": {
+    "tr": "Tepenin dışı",
+    "en": "Beyond the hill"
+   },
+   "tr": "1988’de Manfred Korfmann kazıları yeniden başlattı. Hendekle çevrili geniş bir aşağı şehir gördü; büyüklüğü bugün de tartışılıyor.",
+   "en": "In 1988 Manfred Korfmann reopened the excavations. He saw a wide lower city ringed by a ditch; its size is still debated.",
+   "g": "KAYIT",
+   "k": "jablonka2014a",
+   "y": "s. 158; Jablonka ve Rose 2004, s. 620",
+   "tart": "asagi_sehir"
   }
  ]
 }

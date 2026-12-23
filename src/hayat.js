@@ -17,7 +17,7 @@ export class Hayat{
   gerek(yillar){const S=new Set();for(const y of yillar){const g=this.cevre.gecis(y);if(g.a)S.add(g.a);if(g.b)S.add(g.b);}return S;}
   tamam(yillar){let t=true;for(const id of this.gerek(yillar))if(!this.depo.has(id)||!this.maskeler.hazir(id)){this.iste(id);t=false;}return t;}
   guncelle(dt,goz,yil,kam,zorla){
-    const g=this.cevre.gecis(yil);if(g.a)this.iste(g.a);if(g.b)this.iste(g.b);
+    const g=this.cevre.gecis(yil);/* zamanda hizli giderken yalniz varilacak yil hazirlanir, aradaki evreler icin is acilmaz */{const h=this.hedef==null?g:this.cevre.gecis(this.hedef);if(h.a)this.iste(h.a);if(h.b)this.iste(h.b);}
     // bos kalinca komsu evreler onceden hazirlanir
     if(!this.bek.size&&!this.yapilar.bekleyen&&++this.sayac>90){const S=this.cevre.sira,i=S.indexOf(g.k<.5?g.a||g.b:g.b||g.a);for(const k of[1,-1]){const id=S[i+k];if(id&&!this.depo.has(id)){this.iste(id);break;}}}if(this.bek.size)this.sayac=0;this.sayac=this.sayac||0;
     let id=g.k<.5?g.a:g.b;const ag=id||g.b||g.a||this.son||this.cevre.sira[1];if(id)this.son=id;this.bitki.guncelle(goz,kam,ag);this.cim.guncelle(goz,zorla?400:3.5,id);this.canli.guncelle(dt,goz,yil,kam,id);this.hava.guncelle(dt,goz,yil,id);}

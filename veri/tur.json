@@ -1,0 +1,3477 @@
+{
+ "aciklama": "Anlatımlı tur. Metin ve sayfalar: araclar/tur_metin.py; kamera: araclar/tur.py. s: ses süresi (s), c: cümlelerin başlangıç ve bitiş anı.",
+ "duraklar": [
+  {
+   "ad": "tepe",
+   "yil": [
+    [
+     0,
+     2026
+    ],
+    [
+     1,
+     2026
+    ]
+   ],
+   "saat": 17.3,
+   "gun": 258,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      271,
+      117,
+      1250,
+      -0.95,
+      0.24,
+      44
+     ]
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      0,
+      10,
+      320,
+      -0.62,
+      0.34,
+      42
+     ]
+    }
+   ],
+   "k": [
+    [
+     "thumm2014",
+     "s. 104"
+    ],
+    [
+     "jablonka2014a",
+     "s. 158"
+    ]
+   ],
+   "s": {
+    "tr": 17.21,
+    "en": 18.54
+   },
+   "c": {
+    "tr": [
+     [
+      0.12,
+      3.18,
+      "Çanakkale’de, ovaya bakan alçak bir tepe."
+     ],
+     [
+      3.74,
+      4.82,
+      "Adı Hisarlık."
+     ],
+     [
+      5.36,
+      7.44,
+      "Uzaktan bakınca sıradan."
+     ],
+     [
+      8.04,
+      10.98,
+      "Ama içinde üst üste dokuz kent yatıyor."
+     ],
+     [
+      11.52,
+      14.92,
+      "Her biri, bir öncekinin yıkıntısı üstüne kuruldu."
+     ],
+     [
+      15.26,
+      16.96,
+      "Gel, zamanı geri saralım."
+     ]
+    ],
+    "en": [
+     [
+      0.16,
+      4.16,
+      "A low hill near Çanakkale, looking out over the plain."
+     ],
+     [
+      4.46,
+      6.32,
+      "Its name is Hisarlık."
+     ],
+     [
+      6.84,
+      9.02,
+      "From a distance it looks ordinary."
+     ],
+     [
+      9.54,
+      16.04,
+      "But nine cities lie inside it, one on top of the other, each built on the ruins of the last."
+     ],
+     [
+      16.26,
+      18.24,
+      "Come, let’s turn time back."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "geri",
+   "yil": [
+    [
+     0,
+     2026
+    ],
+    [
+     0.92,
+     -2926
+    ],
+    [
+     1,
+     -2926
+    ]
+   ],
+   "saat": 17.4,
+   "gun": 158,
+   "ek": 3.2,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      0,
+      10,
+      320,
+      -0.62,
+      0.34,
+      42
+     ]
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      -22,
+      -32,
+      190,
+      -0.52,
+      0.36,
+      42
+     ]
+    }
+   ],
+   "k": [
+    [
+     "kayan2014",
+     "s. 714–719"
+    ]
+   ],
+   "s": {
+    "tr": 6.19,
+    "en": 7.06
+   },
+   "c": {
+    "tr": [
+     [
+      0.22,
+      1.12,
+      "Beş bin yıl."
+     ],
+     [
+      1.76,
+      5.94,
+      "Duvarlar iniyor, tepe alçalıyor, deniz yaklaşıyor."
+     ]
+    ],
+    "en": [
+     [
+      0.1,
+      1.72,
+      "Five thousand years."
+     ],
+     [
+      2.32,
+      6.76,
+      "The walls sink, the hill shrinks, the sea comes closer."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "ilk",
+   "yil": [
+    [
+     0,
+     -2921
+    ],
+    [
+     0.28,
+     -2895
+    ],
+    [
+     0.85,
+     -2877
+    ],
+    [
+     1,
+     -2873
+    ]
+   ],
+   "saat": 17.4,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      -26,
+      -36,
+      170,
+      -0.5,
+      0.34,
+      42
+     ]
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      -38,
+      -42,
+      88,
+      -0.16,
+      0.32,
+      42
+     ]
+    }
+   ],
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 43–47"
+    ],
+    [
+     "kayan2014",
+     "s. 714"
+    ]
+   ],
+   "s": {
+    "tr": 18,
+    "en": 13.97
+   },
+   "c": {
+    "tr": [
+     [
+      0.16,
+      3.64,
+      "Başlangıçta tepe yok, yalnız alçak bir sırt var."
+     ],
+     [
+      4.22,
+      6.16,
+      "Deniz eteğine kadar sokuluyor."
+     ],
+     [
+      6.78,
+      11.66,
+      "Birkaç aile buraya taştan evler yapıyor, çevresine de bir duvar çeviriyor."
+     ],
+     [
+      12.28,
+      13.9,
+      "Kim olduklarını bilmiyoruz."
+     ],
+     [
+      14.16,
+      15,
+      "Yazıları yok."
+     ],
+     [
+      15.5,
+      17.72,
+      "Bize adlarını bırakmadılar."
+     ]
+    ],
+    "en": [
+     [
+      0.1,
+      4.44,
+      "In the beginning there is no hill, only a low ridge with the sea at its foot."
+     ],
+     [
+      4.98,
+      8.7,
+      "A few families build stone houses here and put a wall around them."
+     ],
+     [
+      9.26,
+      10.56,
+      "We do not know who they were."
+     ],
+     [
+      10.88,
+      11.82,
+      "They had no writing."
+     ],
+     [
+      12.14,
+      13.7,
+      "They left us no names."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "ambar",
+   "yil": [
+    [
+     0,
+     -2574
+    ],
+    [
+     0.26,
+     -2560.7
+    ],
+    [
+     0.86,
+     -2557.7
+    ],
+    [
+     1,
+     -2555
+    ]
+   ],
+   "saat": 19.3,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "y",
+     "v": [
+      1.8,
+      -52.66,
+      27.52,
+      -1.95,
+      -0.3,
+      72
+     ]
+    },
+    {
+     "f": 0.24,
+     "t": "y",
+     "v": [
+      2.4,
+      -52.9,
+      27.5,
+      -1.85,
+      -0.34,
+      68
+     ]
+    },
+    {
+     "f": 0.26,
+     "t": "k",
+     "v": [
+      5,
+      -54,
+      46,
+      -0.45,
+      0.42,
+      46
+     ],
+     "kes": true
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      2,
+      -46,
+      86,
+      0.02,
+      0.38,
+      44
+     ]
+    }
+   ],
+   "k": [
+    [
+     "unlusoy2010",
+     "s. 67–69, 139"
+    ]
+   ],
+   "s": {
+    "tr": 16.78,
+    "en": 17.06
+   },
+   "c": {
+    "tr": [
+     [
+      0.2,
+      3.44,
+      "Bu evlerden biri ambar, içi buğday dolu."
+     ],
+     [
+      3.98,
+      6.62,
+      "Bir gün yanıyor ve buğday kömüre dönüyor."
+     ],
+     [
+      7.06,
+      7.86,
+      "Kötü bir gün."
+     ],
+     [
+      8.56,
+      10.74,
+      "Ama kömürleşmiş tane çürümez."
+     ],
+     [
+      11.22,
+      16.5,
+      "Dört bin beş yüz yıl sonra kazıcılar o hasadı, yanmış odunların arasında bulacak."
+     ]
+    ],
+    "en": [
+     [
+      0.14,
+      3.08,
+      "One of these houses is a granary, full of wheat."
+     ],
+     [
+      3.8,
+      7.08,
+      "One day it burns, and the wheat turns to charcoal."
+     ],
+     [
+      7.32,
+      8.14,
+      "A bad day."
+     ],
+     [
+      8.78,
+      10.74,
+      "But charred grain does not rot."
+     ],
+     [
+      11.02,
+      16.8,
+      "Four and a half thousand years later, excavators will find that harvest among the burnt wood."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "rampa",
+   "yil": [
+    [
+     0,
+     -2403
+    ],
+    [
+     0.42,
+     -2388
+    ],
+    [
+     1,
+     -2372
+    ]
+   ],
+   "saat": 16.4,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      -14,
+      -10,
+      165,
+      -0.8,
+      0.4,
+      42
+     ]
+    },
+    {
+     "f": 0.4,
+     "t": "k",
+     "v": [
+      -40,
+      10,
+      70,
+      -0.72,
+      0.26,
+      46
+     ]
+    },
+    {
+     "f": 0.52,
+     "t": "g",
+     "v": [
+      -62.6,
+      37.0,
+      1.7,
+      -0.542,
+      0.1,
+      60
+     ],
+     "kes": true
+    },
+    {
+     "f": 0.72,
+     "t": "g",
+     "v": [
+      -57,
+      29,
+      1.8,
+      -0.5,
+      0.08,
+      60
+     ]
+    },
+    {
+     "f": 0.74,
+     "t": "y",
+     "v": [
+      -20.0,
+      -17.2,
+      32.12,
+      0.725,
+      0.0,
+      68
+     ],
+     "kes": true
+    },
+    {
+     "f": 1,
+     "t": "y",
+     "v": [
+      -21.2,
+      -15.9,
+      32.12,
+      0.6,
+      -0.03,
+      66
+     ]
+    }
+   ],
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 53, 68–69, 85–86"
+    ]
+   ],
+   "s": {
+    "tr": 16.99,
+    "en": 15.84
+   },
+   "c": {
+    "tr": [
+     [
+      0.2,
+      2.92,
+      "Küllerin üstüne bu kez bir kale kuruluyor."
+     ],
+     [
+      3.14,
+      8,
+      "Kalın surlar, taş döşeli dik bir rampa, içeride uzun salonlar."
+     ],
+     [
+      8.62,
+      12.46,
+      "En büyüğünün ortasındaki ocak dört metre genişliğinde."
+     ],
+     [
+      13.06,
+      16.68,
+      "Belli ki burada artık sözü geçen birileri var."
+     ]
+    ],
+    "en": [
+     [
+      0.14,
+      2.68,
+      "This time a citadel rises from the ashes."
+     ],
+     [
+      3.08,
+      8.56,
+      "Thick walls, a steep ramp paved with stone, long halls inside."
+     ],
+     [
+      8.88,
+      12.3,
+      "The hearth in the middle of the largest is four metres across."
+     ],
+     [
+      12.66,
+      15.62,
+      "Someone here clearly gives the orders now."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "hazine",
+   "kesgir": 1,
+   "yil": [
+    [
+     0,
+     -2355.6
+    ],
+    [
+     1,
+     -2353.6
+    ]
+   ],
+   "saat": 18.6,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "g",
+     "v": [
+      -73.5,
+      -7.5,
+      2.6,
+      -1.1,
+      -0.2,
+      58
+     ]
+    },
+    {
+     "f": 1,
+     "t": "g",
+     "v": [
+      -66.0,
+      -10.8,
+      1.55,
+      -0.95,
+      -0.62,
+      44
+     ]
+    }
+   ],
+   "k": [
+    [
+     "unlusoy2010",
+     "s. 28"
+    ],
+    [
+     "schliemann1881",
+     "s. 454"
+    ]
+   ],
+   "s": {
+    "tr": 17.64,
+    "en": 17.86
+   },
+   "c": {
+    "tr": [
+     [
+      0.18,
+      3.32,
+      "Surun dibindeki taş sandığa biri altın koyuyor."
+     ],
+     [
+      3.92,
+      7.38,
+      "İki taç, elli altı küpe, binlerce minik boncuk."
+     ],
+     [
+      8.06,
+      9.46,
+      "Bir daha dönüp almıyor."
+     ],
+     [
+      9.96,
+      15,
+      "Schliemann bunu 1873’te bulacak ve Homeros’un kralına yakıştıracak."
+     ],
+     [
+      15.46,
+      17.34,
+      "Bin yıl yanılacak."
+     ]
+    ],
+    "en": [
+     [
+      0.28,
+      3.98,
+      "Beside the wall, someone puts gold into a stone chest."
+     ],
+     [
+      4.22,
+      8.62,
+      "Two diadems, fifty-six earrings, thousands of tiny beads."
+     ],
+     [
+      8.84,
+      10.54,
+      "No one ever comes back for it."
+     ],
+     [
+      10.92,
+      15.08,
+      "In 1873 Schliemann will find it and give it to Homer’s king."
+     ],
+     [
+      15.58,
+      17.6,
+      "He will be a thousand years off."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "yangin2",
+   "yil": [
+    [
+     0,
+     -2352.4
+    ],
+    [
+     0.74,
+     -2350.0
+    ],
+    [
+     1,
+     -2347
+    ]
+   ],
+   "saat": 20.2,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      -13,
+      -11,
+      120,
+      -0.62,
+      0.3,
+      44
+     ]
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      -13,
+      -14,
+      185,
+      -0.1,
+      0.36,
+      44
+     ]
+    }
+   ],
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 50, 60"
+    ]
+   ],
+   "s": {
+    "tr": 12.42,
+    "en": 13.97
+   },
+   "c": {
+    "tr": [
+     [
+      0.16,
+      1.74,
+      "Sonra her şey yanıyor."
+     ],
+     [
+      2,
+      6.22,
+      "Ahşap damlar, salonlar, surun üstündeki yürüyüş yolu."
+     ],
+     [
+      6.5,
+      10.38,
+      "Geriye iki metre kalınlığında kül ve yanık toprak kalıyor."
+     ],
+     [
+      10.62,
+      12.16,
+      "Kimin yaktığını bilmiyoruz."
+     ]
+    ],
+    "en": [
+     [
+      0.14,
+      2.04,
+      "Then everything burns."
+     ],
+     [
+      2.52,
+      6.68,
+      "The timber roofs, the halls, the walkway on top of the wall."
+     ],
+     [
+      7.24,
+      11.08,
+      "What remains is ash and burnt earth, two metres thick."
+     ],
+     [
+      11.6,
+      13.68,
+      "We do not know who lit the fire."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "bosluk",
+   "yil": [
+    [
+     0,
+     -2338
+    ],
+    [
+     1,
+     -1790
+    ]
+   ],
+   "saat": 16.6,
+   "gun": 175,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      -12,
+      -11,
+      175,
+      -0.3,
+      0.42,
+      42
+     ]
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      -8,
+      0,
+      185,
+      0.42,
+      0.4,
+      42
+     ]
+    }
+   ],
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 100–107"
+    ]
+   ],
+   "s": {
+    "tr": 16.88,
+    "en": 16.78
+   },
+   "c": {
+    "tr": [
+     [
+      0.18,
+      2.66,
+      "Sonraki altı yüz yılı az biliyoruz."
+     ],
+     [
+      2.92,
+      4.58,
+      "Gri kutular bu yüzden var."
+     ],
+     [
+      4.84,
+      8.54,
+      "Burada evler vardı, ama neye benzediklerini söyleyemeyiz."
+     ],
+     [
+      8.8,
+      13.34,
+      "Schliemann aradığı kente ulaşmak için bu katmanları çizmeden kaldırttı."
+     ],
+     [
+      13.74,
+      16.62,
+      "Bilmediğimiz yeri süslemedik, boş bıraktık."
+     ]
+    ],
+    "en": [
+     [
+      0.2,
+      2.44,
+      "We know little about the next six hundred years."
+     ],
+     [
+      2.96,
+      4.68,
+      "That is why there are grey boxes."
+     ],
+     [
+      5.28,
+      8.12,
+      "There were houses here, but we cannot say what they looked like."
+     ],
+     [
+      8.52,
+      13.56,
+      "On his way to the city he wanted, Schliemann had these layers cleared away undrawn."
+     ],
+     [
+      14.06,
+      16.5,
+      "Where we do not know, we left it plain."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "surlar",
+   "yil": [
+    [
+     0,
+     -1504
+    ],
+    [
+     1,
+     -1430
+    ]
+   ],
+   "saat": 16.8,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      14,
+      24,
+      215,
+      0.62,
+      0.34,
+      44
+     ]
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      58,
+      26,
+      92,
+      1.02,
+      0.22,
+      48
+     ]
+    }
+   ],
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 107, 112–121"
+    ]
+   ],
+   "s": {
+    "tr": 18.58,
+    "en": 17.17
+   },
+   "c": {
+    "tr": [
+     [
+      0.16,
+      2.1,
+      "Şimdi ustalar geliyor."
+     ],
+     [
+      2.68,
+      4.6,
+      "Yontulmuş taşlar yükseliyor."
+     ],
+     [
+      5.28,
+      11.48,
+      "Duvar aşağı doğru kalınlaşıyor, dokuz metrede bir incecik bir köşeyle yön değiştiriyor."
+     ],
+     [
+      12.06,
+      14.06,
+      "Sonra kuleler ekleniyor."
+     ],
+     [
+      14.58,
+      18.32,
+      "Bu, Tunç Çağı Troya’sının en görkemli zamanı."
+     ]
+    ],
+    "en": [
+     [
+      0.18,
+      1.68,
+      "Now the masons arrive."
+     ],
+     [
+      2.24,
+      3.9,
+      "Dressed stone rises."
+     ],
+     [
+      4.42,
+      10.54,
+      "The wall thickens towards its foot and turns, every nine metres, with a slender offset."
+     ],
+     [
+      11.2,
+      12.56,
+      "Then towers are added."
+     ],
+     [
+      13.24,
+      16.88,
+      "This is Bronze Age Troy at its grandest."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "goz",
+   "yil": [
+    [
+     0,
+     -1310
+    ],
+    [
+     1,
+     -1310
+    ]
+   ],
+   "saat": 17.4,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "g",
+     "v": [
+      89.0,
+      47,
+      1.7,
+      0.12,
+      0.1,
+      58
+     ]
+    },
+    {
+     "f": 0.46,
+     "t": "g",
+     "v": [
+      90.2,
+      30,
+      1.7,
+      0.16,
+      0.1,
+      58
+     ]
+    },
+    {
+     "f": 0.48,
+     "t": "g",
+     "v": [
+      71.0,
+      29.4,
+      1.7,
+      -0.155,
+      0.05,
+      60
+     ],
+     "kes": true
+    },
+    {
+     "f": 1,
+     "t": "g",
+     "v": [
+      69.6,
+      17.6,
+      1.7,
+      -0.1,
+      0.04,
+      60
+     ]
+    }
+   ],
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 116–121"
+    ]
+   ],
+   "s": {
+    "tr": 16.7,
+    "en": 17.53
+   },
+   "c": {
+    "tr": [
+     [
+      0.14,
+      1.54,
+      "Göz hizasından bak."
+     ],
+     [
+      1.8,
+      3.66,
+      "Taş duvar altı metre yüksek."
+     ],
+     [
+      3.9,
+      5.28,
+      "Bugün de yerinde duruyor."
+     ],
+     [
+      5.52,
+      9.62,
+      "Kapıdan girince yol daralıyor, iki yanında evler sıralanıyor."
+     ],
+     [
+      9.88,
+      13.5,
+      "Dumanı, hayvanları, insanları biz koyduk."
+     ],
+     [
+      13.82,
+      16.5,
+      "Ama burada yaşayan birilerinin olduğu kesin."
+     ]
+    ],
+    "en": [
+     [
+      0.14,
+      1.44,
+      "Look at it from eye level."
+     ],
+     [
+      1.82,
+      3.88,
+      "The stone wall is six metres high."
+     ],
+     [
+      4.16,
+      5.56,
+      "It still stands today."
+     ],
+     [
+      6.08,
+      9.54,
+      "Past the gate the way narrows, with houses on both sides."
+     ],
+     [
+      9.86,
+      14.04,
+      "The smoke, the animals, the people: we put those in."
+     ],
+     [
+      14.76,
+      17.22,
+      "But that people lived here is certain."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "kanit",
+   "yil": [
+    [
+     0,
+     -1310
+    ],
+    [
+     1,
+     -1310
+    ]
+   ],
+   "saat": 16.8,
+   "gun": 158,
+   "kanit": [
+    0.2,
+    0.97
+   ],
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      10,
+      24,
+      150,
+      0.78,
+      0.34,
+      46
+     ]
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      8,
+      22,
+      200,
+      0.4,
+      0.4,
+      44
+     ]
+    }
+   ],
+   "k": [],
+   "s": {
+    "tr": 17.42,
+    "en": 15.23
+   },
+   "c": {
+    "tr": [
+     [
+      0.16,
+      2.86,
+      "Peki hangisi gerçek, hangisi tahmin?"
+     ],
+     [
+      3.46,
+      4.58,
+      "Kanıt modunu açalım."
+     ],
+     [
+      5.12,
+      6.96,
+      "Dolu kalanlar kazıda bulundu."
+     ],
+     [
+      7.66,
+      11.74,
+      "Yarı saydam olanlar, kalıntılara bakarak yaptığımız tahminler."
+     ],
+     [
+      12.46,
+      14.4,
+      "Tel çizgiler ise hayal."
+     ],
+     [
+      14.82,
+      17.14,
+      "Boşluk kalmasın diye koyduk."
+     ]
+    ],
+    "en": [
+     [
+      0.14,
+      2.54,
+      "So what is real, and what is a guess?"
+     ],
+     [
+      2.88,
+      4.62,
+      "Let’s turn on evidence mode."
+     ],
+     [
+      4.94,
+      7.2,
+      "What stays solid was found in the ground."
+     ],
+     [
+      7.44,
+      10.46,
+      "What turns to glass is our guess from the remains."
+     ],
+     [
+      10.7,
+      12.44,
+      "The wire lines are imagined."
+     ],
+     [
+      12.9,
+      14.96,
+      "We put them there to fill the gaps."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "asagi",
+   "yil": [
+    [
+     0,
+     -1310
+    ],
+    [
+     1,
+     -1310
+    ]
+   ],
+   "saat": 17.6,
+   "gun": 158,
+   "asagi": [
+    [
+     0,
+     "genis"
+    ],
+    [
+     0.5,
+     "dar"
+    ],
+    [
+     0.8,
+     "genis"
+    ]
+   ],
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      10,
+      150,
+      380,
+      0.42,
+      0.4,
+      46
+     ]
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      0,
+      190,
+      430,
+      0.05,
+      0.44,
+      46
+     ]
+    }
+   ],
+   "k": [
+    [
+     "jablonkarose2004",
+     "s. 620"
+    ],
+    [
+     "kolb2004",
+     "s. 600–605"
+    ]
+   ],
+   "s": {
+    "tr": 17.28,
+    "en": 15.7
+   },
+   "c": {
+    "tr": [
+     [
+      0.18,
+      3.08,
+      "Surların dışında ne kadar büyük bir şehir vardı?"
+     ],
+     [
+      3.88,
+      7.2,
+      "Kimi kazıcılar beş altı bin kişilik bir şehir görüyor."
+     ],
+     [
+      7.8,
+      10.7,
+      "Kimileri ise bin kişilik küçük bir yerleşme."
+     ],
+     [
+      11.44,
+      14.44,
+      "Toprağın pek azı kazıldı, tartışma sürüyor."
+     ],
+     [
+      14.88,
+      17.04,
+      "Sahnede ikisini de görebilirsin."
+     ]
+    ],
+    "en": [
+     [
+      0.12,
+      2.68,
+      "How big was the city outside the walls?"
+     ],
+     [
+      2.92,
+      6.1,
+      "Some excavators see five or six thousand people."
+     ],
+     [
+      6.66,
+      9.3,
+      "Others see a small settlement of about a thousand."
+     ],
+     [
+      9.58,
+      13.22,
+      "Very little of the ground has been dug, and the argument goes on."
+     ],
+     [
+      13.64,
+      15.42,
+      "In the scene you can see both."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "deprem",
+   "yil": [
+    [
+     0,
+     -1301.4
+    ],
+    [
+     1,
+     -1288.5
+    ]
+   ],
+   "saat": 17.2,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      30,
+      34,
+      120,
+      0.86,
+      0.28,
+      46
+     ]
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      20,
+      24,
+      165,
+      0.5,
+      0.36,
+      46
+     ]
+    }
+   ],
+   "k": [
+    [
+     "thumm2014",
+     "s. 104, 122"
+    ],
+    [
+     "dorpfeld1902",
+     "s. 181–182"
+    ]
+   ],
+   "s": {
+    "tr": 15.23,
+    "en": 14.33
+   },
+   "c": {
+    "tr": [
+     [
+      0.16,
+      2.52,
+      "Milattan önce 1300 dolayları."
+     ],
+     [
+      2.8,
+      6.6,
+      "Surların üstü devriliyor, evler birbiri ardına çöküyor."
+     ],
+     [
+      7.46,
+      9.38,
+      "Blegen, depremdi dedi."
+     ],
+     [
+      9.7,
+      11.58,
+      "Dörpfeld, düşman işi dedi."
+     ],
+     [
+      12.42,
+      14.96,
+      "Taşlar hâlâ kesin bir şey söylemiyor."
+     ]
+    ],
+    "en": [
+     [
+      0.16,
+      1.9,
+      "Around 1300 BC."
+     ],
+     [
+      1.9,
+      7.06,
+      "The tops of the walls topple, and the houses fall one after another."
+     ],
+     [
+      7.72,
+      9.38,
+      "Blegen said it was an earthquake."
+     ],
+     [
+      9.66,
+      11.22,
+      "Dörpfeld said it was an enemy."
+     ],
+     [
+      11.86,
+      14.06,
+      "The stones still give no clear answer."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "kalabalik",
+   "yil": [
+    [
+     0,
+     -1289
+    ],
+    [
+     0.42,
+     -1262
+    ],
+    [
+     1,
+     -1225
+    ]
+   ],
+   "saat": 16.2,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      30,
+      20,
+      150,
+      0.7,
+      0.44,
+      46
+     ]
+    },
+    {
+     "f": 0.5,
+     "t": "k",
+     "v": [
+      62,
+      6,
+      58,
+      1.05,
+      0.5,
+      48
+     ]
+    },
+    {
+     "f": 0.52,
+     "t": "y",
+     "v": [
+      76.9,
+      -2.9,
+      34.85,
+      -1.5,
+      -0.4,
+      70
+     ],
+     "kes": true
+    },
+    {
+     "f": 1,
+     "t": "y",
+     "v": [
+      77.5,
+      -2.8,
+      34.8,
+      -1.62,
+      -0.44,
+      68
+     ]
+    }
+   ],
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 182–187, 192"
+    ],
+    [
+     "mylonas1964",
+     "s. 355–358"
+    ]
+   ],
+   "s": {
+    "tr": 13.82,
+    "en": 12.31
+   },
+   "c": {
+    "tr": [
+     [
+      0.18,
+      1.34,
+      "İnsanlar gitmiyor."
+     ],
+     [
+      1.62,
+      6.44,
+      "Surları yamıyor, içeride buldukları her boşluğa küçük evler sıkıştırıyorlar."
+     ],
+     [
+      7.06,
+      10.46,
+      "Küpleri ağzına kadar toprağa gömüp erzak dolduruyorlar."
+     ],
+     [
+      10.94,
+      13.58,
+      "Sanki uzun bir bekleyişe hazırlanıyorlar."
+     ]
+    ],
+    "en": [
+     [
+      0.16,
+      1.4,
+      "The people do not leave."
+     ],
+     [
+      1.98,
+      5.56,
+      "They patch the walls and squeeze small houses into every gap."
+     ],
+     [
+      6.12,
+      9.54,
+      "They sink jars up to the rim in the floors and fill them with food."
+     ],
+     [
+      10.06,
+      12.06,
+      "As if they were getting ready for a long wait."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "savas",
+   "yil": [
+    [
+     0,
+     -1183.0
+    ],
+    [
+     1,
+     -1175.4
+    ]
+   ],
+   "saat": 20.4,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      14,
+      24,
+      130,
+      0.86,
+      0.28,
+      46
+     ]
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      6,
+      18,
+      205,
+      0.36,
+      0.34,
+      46
+     ]
+    }
+   ],
+   "k": [
+    [
+     "thumm2014",
+     "s. 122"
+    ],
+    [
+     "jablonka2014a",
+     "s. 175–177"
+    ]
+   ],
+   "s": {
+    "tr": 15.66,
+    "en": 13.36
+   },
+   "c": {
+    "tr": [
+     [
+      0.18,
+      3.78,
+      "Milattan önce 1180 dolayları."
+     ],
+     [
+      4.52,
+      5.14,
+      "Kale yanıyor."
+     ],
+     [
+      5.14,
+      6.66,
+      "Homeros’un anlattığı savaş bu muydu?"
+     ],
+     [
+      7.44,
+      7.94,
+      "Belki."
+     ],
+     [
+      8.42,
+      9.9,
+      "Belki başka bir savaştı."
+     ],
+     [
+      10.64,
+      12.66,
+      "Belki de öyle bir savaş hiç olmadı."
+     ],
+     [
+      13.38,
+      15.4,
+      "Kül, kimin yaktığını söylemez."
+     ]
+    ],
+    "en": [
+     [
+      0.16,
+      1.52,
+      "Around 1180 BC."
+     ],
+     [
+      1.52,
+      3.74,
+      "The citadel is burning."
+     ],
+     [
+      4.28,
+      6.02,
+      "Was this the war Homer told of?"
+     ],
+     [
+      6.28,
+      6.94,
+      "Perhaps."
+     ],
+     [
+      7.32,
+      8.68,
+      "Perhaps it was another war."
+     ],
+     [
+      8.96,
+      10.88,
+      "Perhaps there never was such a war."
+     ],
+     [
+      11.44,
+      13.1,
+      "Ash does not say who lit it."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "muhur",
+   "yil": [
+    [
+     0,
+     -1124
+    ],
+    [
+     0.5,
+     -1098
+    ],
+    [
+     1,
+     -1085
+    ]
+   ],
+   "saat": 17.0,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      30,
+      16,
+      165,
+      0.6,
+      0.42,
+      46
+     ]
+    },
+    {
+     "f": 0.46,
+     "t": "k",
+     "v": [
+      56,
+      4,
+      70,
+      0.85,
+      0.44,
+      48
+     ]
+    },
+    {
+     "f": 0.48,
+     "t": "y",
+     "v": [
+      -65.9,
+      34.3,
+      33.4,
+      -2.1,
+      -0.2,
+      58
+     ],
+     "kes": true
+    },
+    {
+     "f": 1,
+     "t": "y",
+     "v": [
+      -66.8,
+      32.8,
+      33.4,
+      -2.25,
+      -0.22,
+      56
+     ]
+    }
+   ],
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 194–195"
+    ],
+    [
+     "jablonka2014a",
+     "s. 167"
+    ]
+   ],
+   "s": {
+    "tr": 15.41,
+    "en": 13.9
+   },
+   "c": {
+    "tr": [
+     [
+      0.2,
+      2.86,
+      "Küllerin üstünde yine ocaklar tütüyor."
+     ],
+     [
+      3.42,
+      5.7,
+      "Duvar diplerine dik taşlar konuyor."
+     ],
+     [
+      6.3,
+      8.48,
+      "Bu, buralarda yeni bir âdet."
+     ],
+     [
+      9.12,
+      11.68,
+      "Bu katmandan küçücük bir mühür çıkacak."
+     ],
+     [
+      12.26,
+      15.1,
+      "Troya’nın Tunç Çağı’ndan kalan tek yazısı."
+     ]
+    ],
+    "en": [
+     [
+      0.12,
+      2.46,
+      "Hearths smoke again on top of the ashes."
+     ],
+     [
+      3.06,
+      7.2,
+      "Upright stones are set along the feet of the walls, a new custom here."
+     ],
+     [
+      7.72,
+      10.12,
+      "From this layer will come a tiny seal."
+     ],
+     [
+      10.64,
+      13.62,
+      "It is the only writing we have from Bronze Age Troy."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "cember",
+   "yil": [
+    [
+     0,
+     -703
+    ],
+    [
+     0.34,
+     -696
+    ],
+    [
+     1,
+     -688
+    ]
+   ],
+   "saat": 19.8,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      -90.8,
+      40.1,
+      60,
+      0.75,
+      0.4,
+      46
+     ]
+    },
+    {
+     "f": 0.34,
+     "t": "k",
+     "v": [
+      -91,
+      40.1,
+      40,
+      0.95,
+      0.3,
+      46
+     ]
+    },
+    {
+     "f": 0.36,
+     "t": "g",
+     "v": [
+      -88.4,
+      44.2,
+      1.6,
+      0.3,
+      -0.12,
+      60
+     ],
+     "kes": true
+    },
+    {
+     "f": 1,
+     "t": "g",
+     "v": [
+      -89.6,
+      41.4,
+      1.5,
+      0.34,
+      -0.14,
+      56
+     ]
+    }
+   ],
+   "k": [
+    [
+     "rose2014k",
+     "s. 50–51"
+    ]
+   ],
+   "s": {
+    "tr": 15.12,
+    "en": 15.48
+   },
+   "c": {
+    "tr": [
+     [
+      0.18,
+      1.46,
+      "Yüzyıllar geçiyor."
+     ],
+     [
+      1.96,
+      6.5,
+      "Yunanlar, yedi yüz yıllık surun dibine taştan çemberler diziyor."
+     ],
+     [
+      7.1,
+      9.74,
+      "Üstlerinde ateş yakıp yiyip içiyorlar."
+     ],
+     [
+      10.26,
+      14.84,
+      "Bu duvarların destandaki kahramanlardan kaldığına inanıyor olmalılar."
+     ]
+    ],
+    "en": [
+     [
+      0.18,
+      1.44,
+      "Centuries pass."
+     ],
+     [
+      2.08,
+      7.12,
+      "Greeks lay circles of stone at the foot of a wall seven hundred years old."
+     ],
+     [
+      7.78,
+      10.86,
+      "On them they light fires, eat and drink."
+     ],
+     [
+      11.54,
+      15.2,
+      "They must have believed that these walls belonged to the heroes of the legend."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "kizlar",
+   "yil": [
+    [
+     0,
+     -533
+    ],
+    [
+     1,
+     -524
+    ]
+   ],
+   "saat": 19.5,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      79.6,
+      -53.7,
+      44,
+      2.35,
+      0.5,
+      50
+     ]
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      79.6,
+      -54.2,
+      17,
+      2.86,
+      0.6,
+      50
+     ]
+    }
+   ],
+   "k": [
+    [
+     "rose2014k",
+     "s. 59–60"
+    ]
+   ],
+   "s": {
+    "tr": 22.0,
+    "en": 21.78
+   },
+   "c": {
+    "tr": [
+     [
+      0.14,
+      3.7,
+      "Her yıl Yunanistan’dan iki soylu kız gönderiliyor buraya."
+     ],
+     [
+      4.3,
+      6.54,
+      "Geceleyin, gizlice geliyorlar."
+     ],
+     [
+      7,
+      10.48,
+      "Bir yıl boyunca Athena’nın tapınağını temizliyorlar."
+     ],
+     [
+      10.98,
+      15.78,
+      "Bir atalarının, Troya düşerken o tapınakta işlediği suçun bedeli bu."
+     ],
+     [
+      16.48,
+      18.2,
+      "Tapınağın yerini bilmiyoruz."
+     ],
+     [
+      18.66,
+      21.74,
+      "Geriye bir kuyu ile şu basamaklar kaldı."
+     ]
+    ],
+    "en": [
+     [
+      0.16,
+      4.22,
+      "Every year two girls of noble birth are sent here from Greece."
+     ],
+     [
+      4.78,
+      7,
+      "They arrive in secret, by night."
+     ],
+     [
+      7.56,
+      10.06,
+      "For a year they clean the temple of Athena."
+     ],
+     [
+      10.52,
+      16.42,
+      "It is the price of a crime that, the story says, an ancestor committed there when Troy fell."
+     ],
+     [
+      16.84,
+      18.72,
+      "We do not know where that temple stood."
+     ],
+     [
+      19.02,
+      21.58,
+      "A well and these steps are all that is left."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "krallar",
+   "yil": [
+    [
+     0,
+     -481
+    ],
+    [
+     0.34,
+     -479
+    ],
+    [
+     0.46,
+     -337
+    ],
+    [
+     1,
+     -333
+    ]
+   ],
+   "saat": 17.6,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      1,
+      10,
+      230,
+      -0.8,
+      0.4,
+      42
+     ]
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      4,
+      8,
+      190,
+      -0.3,
+      0.42,
+      42
+     ]
+    }
+   ],
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 207, 575–577"
+    ]
+   ],
+   "s": {
+    "tr": 19.48,
+    "en": 18.47
+   },
+   "c": {
+    "tr": [
+     [
+      0.18,
+      1.8,
+      "Ünlü konuklar da geliyor."
+     ],
+     [
+      2.32,
+      6.68,
+      "Pers kralı Xerxes, Athena’ya bin sığır kurban ediyor."
+     ],
+     [
+      7.3,
+      16.4,
+      "Yüz elli yıl sonra Alexandros kendi kalkanını bırakıyor, tapınaktaki eski kalkanlardan birini alıp savaşa onunla gidiyor."
+     ],
+     [
+      16.9,
+      19.18,
+      "Bütün bunlar küçük bir köyde oluyor."
+     ]
+    ],
+    "en": [
+     [
+      0.1,
+      1.66,
+      "Famous visitors come too."
+     ],
+     [
+      2.42,
+      7.1,
+      "Xerxes, king of Persia, sacrifices a thousand cattle to Athena."
+     ],
+     [
+      7.64,
+      15.4,
+      "A century and a half later Alexander leaves his own shield, takes one of the old ones from the temple and carries it into battle."
+     ],
+     [
+      16.04,
+      18.24,
+      "All of this happens in a small village."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "tapinak",
+   "yil": [
+    [
+     0,
+     -264
+    ],
+    [
+     0.62,
+     -224
+    ],
+    [
+     1,
+     -140
+    ]
+   ],
+   "saat": 16.8,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      30,
+      6,
+      215,
+      -0.52,
+      0.42,
+      42
+     ]
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      45,
+      -4,
+      118,
+      -0.18,
+      0.4,
+      44
+     ]
+    }
+   ],
+   "k": [
+    [
+     "rose2014k",
+     "s. 44"
+    ],
+    [
+     "dorpfeld1902",
+     "s. 108"
+    ]
+   ],
+   "s": {
+    "tr": 18.79,
+    "en": 14.9
+   },
+   "c": {
+    "tr": [
+     [
+      0.16,
+      2.42,
+      "Köy büyüyor, kente dönüyor."
+     ],
+     [
+      3,
+      5.38,
+      "Ortaya mermer bir tapınak yapılacak."
+     ],
+     [
+      5.94,
+      8.56,
+      "Bunun için tepenin başı kesilip düzleniyor."
+     ],
+     [
+      9.22,
+      12.56,
+      "Eski kalenin ortası işte o zaman yok oluyor."
+     ],
+     [
+      13.02,
+      18.58,
+      "Kahramanların kentini onurlandırmak isterken, o kentin kalbini kazıyıp atıyorlar."
+     ]
+    ],
+    "en": [
+     [
+      0.12,
+      1.66,
+      "The village grows into a city."
+     ],
+     [
+      2.18,
+      6.92,
+      "A marble temple is to stand in the middle, so the top of the hill is cut off and levelled."
+     ],
+     [
+      7.42,
+      10.18,
+      "That is when the centre of the old citadel disappears."
+     ],
+     [
+      10.5,
+      14.7,
+      "Wanting to honour the city of the heroes, they scrape out its heart."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "fimbria",
+   "yil": [
+    [
+     0,
+     -85.7
+    ],
+    [
+     0.12,
+     -84.9
+    ],
+    [
+     0.64,
+     -83.2
+    ],
+    [
+     1,
+     -81
+    ]
+   ],
+   "saat": 20.1,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      45,
+      0,
+      125,
+      -0.35,
+      0.36,
+      44
+     ]
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      40,
+      60,
+      330,
+      -0.5,
+      0.38,
+      44
+     ]
+    }
+   ],
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 587–588"
+    ]
+   ],
+   "s": {
+    "tr": 18,
+    "en": 16.13
+   },
+   "c": {
+    "tr": [
+     [
+      0.16,
+      2.32,
+      "Milattan önce 85."
+     ],
+     [
+      3.1,
+      7.96,
+      "Romalı Fimbria kenti kuşatıyor, on birinci gün içeri giriyor ve yakıyor."
+     ],
+     [
+      8.72,
+      13.14,
+      "Anlatılana göre yıkıntının altında tek bir şey sağlam kalıyor."
+     ],
+     [
+      13.74,
+      15.34,
+      "Athena’nın eski heykeli."
+     ],
+     [
+      15.86,
+      17.72,
+      "Bunu bir işaret sayıyorlar."
+     ]
+    ],
+    "en": [
+     [
+      0.26,
+      1.78,
+      "85 BC."
+     ],
+     [
+      2.06,
+      7.34,
+      "The Roman Fimbria besieges the city, breaks in on the eleventh day and burns it."
+     ],
+     [
+      7.82,
+      11.9,
+      "The story says that one thing was left unharmed beneath the rubble."
+     ],
+     [
+      12.4,
+      14.08,
+      "The old statue of Athena."
+     ],
+     [
+      14.48,
+      15.88,
+      "People took it as a sign."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "roma",
+   "yil": [
+    [
+     0,
+     -48
+    ],
+    [
+     0.2,
+     -46
+    ],
+    [
+     0.42,
+     20
+    ],
+    [
+     0.5,
+     140
+    ],
+    [
+     1,
+     150
+    ]
+   ],
+   "saat": 16.9,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      45,
+      1,
+      120,
+      -0.38,
+      0.4,
+      44
+     ]
+    },
+    {
+     "f": 0.4,
+     "t": "k",
+     "v": [
+      43,
+      10,
+      160,
+      -0.24,
+      0.42,
+      44
+     ]
+    },
+    {
+     "f": 0.5,
+     "t": "k",
+     "v": [
+      32,
+      138,
+      430,
+      -0.45,
+      0.36,
+      42
+     ]
+    },
+    {
+     "f": 0.78,
+     "t": "k",
+     "v": [
+      20,
+      110,
+      250,
+      -0.62,
+      0.38,
+      44
+     ]
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      6,
+      86,
+      80,
+      -0.86,
+      0.42,
+      46
+     ]
+    }
+   ],
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 224–234, 589–590"
+    ]
+   ],
+   "s": {
+    "tr": 20.56,
+    "en": 17.96
+   },
+   "c": {
+    "tr": [
+     [
+      0.16,
+      4.52,
+      "Kırk yıla varmadan Caesar geliyor, yıkıntıların arasında dolaşıyor."
+     ],
+     [
+      5.08,
+      8.7,
+      "Romalılar kendilerini Troyalı Aineias’ın torunları sayıyor."
+     ],
+     [
+      9.2,
+      11.56,
+      "Ata yurdu yeniden ayağa kalkıyor."
+     ],
+     [
+      11.88,
+      16.3,
+      "Tapınak onarılıyor, küçük bir tiyatro, hamamlar yapılıyor."
+     ],
+     [
+      16.74,
+      20.32,
+      "Rehberler gelenlere destanın geçtiği yerleri gösteriyor."
+     ]
+    ],
+    "en": [
+     [
+      0.1,
+      3.68,
+      "Within forty years Caesar comes and walks among the ruins."
+     ],
+     [
+      4.2,
+      7.2,
+      "The Romans believe they descend from Aeneas of Troy."
+     ],
+     [
+      7.52,
+      9.6,
+      "The ancestral home is raised again."
+     ],
+     [
+      10.12,
+      14.14,
+      "The temple is repaired, a small theatre and baths are built."
+     ],
+     [
+      14.52,
+      17.74,
+      "Guides show visitors the places where the epic happened."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "julianus",
+   "yil": [
+    [
+     0,
+     355
+    ],
+    [
+     1,
+     355
+    ]
+   ],
+   "saat": 19.3,
+   "gun": 158,
+   "kam": [
+    {
+     "f": 0,
+     "t": "g",
+     "v": [
+      57.99,
+      165.5,
+      1.7,
+      0.0,
+      0.08,
+      62
+     ]
+    },
+    {
+     "f": 0.5,
+     "t": "g",
+     "v": [
+      56.6,
+      161,
+      1.7,
+      0.1,
+      0.07,
+      60
+     ]
+    },
+    {
+     "f": 0.52,
+     "t": "g",
+     "v": [
+      43.2,
+      160.43,
+      1.7,
+      -0.95,
+      0.12,
+      60
+     ],
+     "kes": true
+    },
+    {
+     "f": 1,
+     "t": "g",
+     "v": [
+      45.2,
+      159.6,
+      1.7,
+      -0.92,
+      0.13,
+      58
+     ]
+    }
+   ],
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 592–593"
+    ]
+   ],
+   "s": {
+    "tr": 19.84,
+    "en": 20.66
+   },
+   "c": {
+    "tr": [
+     [
+      0.18,
+      1.8,
+      "Yıl 355."
+     ],
+     [
+      2.12,
+      5.02,
+      "Geleceğin imparatoru Julianus kenti geziyor."
+     ],
+     [
+      5.34,
+      7.48,
+      "Rehberi bir Hristiyan piskopos."
+     ],
+     [
+      8.04,
+      12.48,
+      "Ama sunaklar hâlâ yanıyor, Hektor’un heykeli yağla parlıyor."
+     ],
+     [
+      12.98,
+      15.2,
+      "Bunda ne var, diyor piskopos."
+     ],
+     [
+      15.68,
+      19.56,
+      "Biz şehitlerimizi anıyoruz, onlar da kendi kahramanlarını."
+     ]
+    ],
+    "en": [
+     [
+      0.2,
+      2.36,
+      "The year is 355."
+     ],
+     [
+      2.94,
+      6.02,
+      "Julian, the future emperor, is touring the city."
+     ],
+     [
+      6.66,
+      8.28,
+      "His guide is a Christian bishop."
+     ],
+     [
+      8.68,
+      13.48,
+      "Yet the altars are still burning, and Hector’s statue shines with oil."
+     ],
+     [
+      13.78,
+      16.36,
+      "What is wrong with that, says the bishop."
+     ],
+     [
+      16.8,
+      18.24,
+      "We honour our martyrs."
+     ],
+     [
+      18.62,
+      20.42,
+      "They honour a hero of their own."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "son",
+   "yil": [
+    [
+     0,
+     495.7
+    ],
+    [
+     0.34,
+     503.5
+    ],
+    [
+     0.46,
+     560
+    ],
+    [
+     1,
+     1868
+    ]
+   ],
+   "saat": 17.4,
+   "gun": 158,
+   "ek": 1.5,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      42,
+      24,
+      150,
+      -0.36,
+      0.4,
+      44
+     ]
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      4,
+      10,
+      235,
+      0.1,
+      0.34,
+      42
+     ]
+    }
+   ],
+   "k": [
+    [
+     "jablonka2011",
+     "s. 20–29"
+    ],
+    [
+     "dorpfeld1902",
+     "s. 593"
+    ]
+   ],
+   "s": {
+    "tr": 15.7,
+    "en": 14.0
+   },
+   "c": {
+    "tr": [
+     [
+      0.2,
+      2.54,
+      "Beş yüz dolaylarında son büyük deprem."
+     ],
+     [
+      3.08,
+      4.6,
+      "Çatılar içeri çöküyor."
+     ],
+     [
+      5.24,
+      10.38,
+      "Bir süre sonra kentin adı yalnız piskopos listelerinde geçer oluyor."
+     ],
+     [
+      11.02,
+      13.12,
+      "Toprak duvarların üstünü örtüyor."
+     ],
+     [
+      13.72,
+      15.36,
+      "Üstünde koyunlar otluyor."
+     ]
+    ],
+    "en": [
+     [
+      0.16,
+      4.02,
+      "Around the year 500, the last great earthquake."
+     ],
+     [
+      4.28,
+      5.34,
+      "Roofs fall in."
+     ],
+     [
+      6.2,
+      9.86,
+      "After a while the city’s name appears only in lists of bishops."
+     ],
+     [
+      10.64,
+      12.1,
+      "Earth covers the walls."
+     ],
+     [
+      12.36,
+      13.72,
+      "Sheep graze above them."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "yarma",
+   "yil": [
+    [
+     0,
+     1869.8
+    ],
+    [
+     0.18,
+     1871.2
+    ],
+    [
+     0.62,
+     1873.6
+    ],
+    [
+     1,
+     1874
+    ]
+   ],
+   "saat": 16.2,
+   "gun": 200,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      -4,
+      4,
+      185,
+      -0.34,
+      0.5,
+      42
+     ]
+    },
+    {
+     "f": 0.6,
+     "t": "k",
+     "v": [
+      -8,
+      -6,
+      120,
+      -0.62,
+      0.56,
+      44
+     ]
+    },
+    {
+     "f": 0.62,
+     "t": "y",
+     "v": [
+      -36.86,
+      -55.5,
+      25.9,
+      -3.02,
+      0.03,
+      64
+     ],
+     "kes": true
+    },
+    {
+     "f": 1,
+     "t": "y",
+     "v": [
+      -36.2,
+      -47.0,
+      25.9,
+      -3.02,
+      0.02,
+      64
+     ]
+    }
+   ],
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 2–6"
+    ]
+   ],
+   "s": {
+    "tr": 17.46,
+    "en": 16.45
+   },
+   "c": {
+    "tr": [
+     [
+      0.22,
+      1.76,
+      "1870."
+     ],
+     [
+      1.96,
+      3.78,
+      "Heinrich Schliemann geliyor."
+     ],
+     [
+      4.56,
+      9.94,
+      "Homeros’un kenti en dipte olmalı, diyor ve tepeyi kuzeyden güneye yarıyor."
+     ],
+     [
+      10.64,
+      13.7,
+      "Karşısına çıkan duvarlar ölçülmeden sökülüyor."
+     ],
+     [
+      14.08,
+      17.2,
+      "Troya’yı ararken Troya’nın bir bölümünü yok ediyor."
+     ]
+    ],
+    "en": [
+     [
+      0.16,
+      1.28,
+      "1870."
+     ],
+     [
+      1.58,
+      3.16,
+      "Heinrich Schliemann arrives."
+     ],
+     [
+      3.42,
+      9.82,
+      "Homer’s city must lie at the very bottom, he says, and he cuts the hill open from north to south."
+     ],
+     [
+      10.08,
+      12.82,
+      "The walls in his way are torn out unmeasured."
+     ],
+     [
+      13.24,
+      16.18,
+      "Looking for Troy, he destroys part of Troy."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "kesit",
+   "yil": [
+    [
+     0,
+     1880
+    ],
+    [
+     1,
+     1880
+    ]
+   ],
+   "saat": 15.6,
+   "gun": 200,
+   "kesit": {
+    "f0": 0.04,
+    "f1": 0.52,
+    "a": 92,
+    "b": -6,
+    "aci": 0.0876,
+    "yon": 1
+   },
+   "gec": 3.4,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      1,
+      4,
+      175,
+      0.332,
+      0.3,
+      42
+     ]
+    },
+    {
+     "f": 0.45,
+     "t": "k",
+     "v": [
+      0,
+      2,
+      118,
+      0.112,
+      0.1,
+      42
+     ]
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      8,
+      2,
+      98,
+      -0.188,
+      0.09,
+      42
+     ]
+    }
+   ],
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 30–32; Levha III–VIII"
+    ]
+   ],
+   "s": {
+    "tr": 13.97,
+    "en": 13.28
+   },
+   "c": {
+    "tr": [
+     [
+      0.16,
+      2.28,
+      "Tepeyi biz de bıçak gibi keselim."
+     ],
+     [
+      2.54,
+      4.68,
+      "İşte dokuz kent, üst üste."
+     ],
+     [
+      4.94,
+      7.18,
+      "Her renk, birçok ömür demek."
+     ],
+     [
+      7.44,
+      10.1,
+      "Taralı yer, yarmanın götürdüğü toprak."
+     ],
+     [
+      10.86,
+      13.66,
+      "Orada artık soru soracağımız bir şey kalmadı."
+     ]
+    ],
+    "en": [
+     [
+      0.14,
+      2.44,
+      "Let us cut the hill too, like a knife."
+     ],
+     [
+      2.7,
+      5.14,
+      "Here are the nine cities, one above the other."
+     ],
+     [
+      5.46,
+      7.78,
+      "Each colour stands for many lifetimes."
+     ],
+     [
+      8.06,
+      10.7,
+      "The hatched part is the soil the trench took away."
+     ],
+     [
+      10.98,
+      13.06,
+      "There is nothing left there for us to ask."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "dorpfeld",
+   "yil": [
+    [
+     0,
+     1892.3
+    ],
+    [
+     0.5,
+     1894.2
+    ],
+    [
+     1,
+     1895
+    ]
+   ],
+   "saat": 9.8,
+   "gun": 190,
+   "kam": [
+    {
+     "f": 0,
+     "t": "k",
+     "v": [
+      34,
+      10,
+      165,
+      0.55,
+      0.46,
+      42
+     ]
+    },
+    {
+     "f": 0.52,
+     "t": "k",
+     "v": [
+      74,
+      20,
+      60,
+      0.95,
+      0.34,
+      48
+     ]
+    },
+    {
+     "f": 0.54,
+     "t": "y",
+     "v": [
+      91.25,
+      33.1,
+      32.5,
+      0.324,
+      0.05,
+      68
+     ],
+     "kes": true
+    },
+    {
+     "f": 1,
+     "t": "y",
+     "v": [
+      90.6,
+      29.6,
+      32.5,
+      0.36,
+      0.05,
+      66
+     ]
+    }
+   ],
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 15–22"
+    ]
+   ],
+   "s": {
+    "tr": 11.05,
+    "en": 13.1
+   },
+   "c": {
+    "tr": [
+     [
+      0.18,
+      2.1,
+      "Aradığı surlar en dipte değildi."
+     ],
+     [
+      2.44,
+      4.1,
+      "Schliemann bunları göremeden öldü."
+     ],
+     [
+      4.4,
+      10.76,
+      "Üç yıl sonra arkadaşı Dörpfeld tepenin kenarını kazdı ve Homeros çağının duvarlarını gün ışığına çıkardı."
+     ]
+    ],
+    "en": [
+     [
+      0.16,
+      2.74,
+      "The walls he was looking for were not at the bottom."
+     ],
+     [
+      3.3,
+      5.42,
+      "Schliemann died before he could see them."
+     ],
+     [
+      6.26,
+      12.94,
+      "Three years later his colleague Dörpfeld dug along the edge of the hill and brought the walls of Homer’s age into the light."
+     ]
+    ]
+   }
+  },
+  {
+   "ad": "bugun",
+   "yil": [
+    [
+     0,
+     2026
+    ],
+    [
+     1,
+     2026
+    ]
+   ],
+   "saat": 17.35,
+   "saat2": 17.75,
+   "gun": 262,
+   "ek": 2.5,
+   "kam": [
+    {
+     "f": 0,
+     "t": "y",
+     "v": [
+      90.1,
+      48.0,
+      36.85,
+      0.445,
+      -0.18,
+      68
+     ]
+    },
+    {
+     "f": 0.34,
+     "t": "y",
+     "v": [
+      88.0,
+      40.0,
+      36.4,
+      0.4,
+      -0.16,
+      66
+     ]
+    },
+    {
+     "f": 0.36,
+     "t": "k",
+     "v": [
+      40,
+      18,
+      120,
+      0.6,
+      0.3,
+      46
+     ],
+     "kes": true
+    },
+    {
+     "f": 1,
+     "t": "k",
+     "v": [
+      0,
+      10,
+      430,
+      0.95,
+      0.26,
+      44
+     ]
+    }
+   ],
+   "k": [
+    [
+     "dorpfeld1902",
+     "s. 116–121"
+    ],
+    [
+     "osm",
+     "yol"
+    ]
+   ],
+   "s": {
+    "tr": 16.99,
+    "en": 21.53
+   },
+   "c": {
+    "tr": [
+     [
+      0.18,
+      0.84,
+      "Ve bugün."
+     ],
+     [
+      1.22,
+      2.84,
+      "Bu yolda sen de yürüyebilirsin."
+     ],
+     [
+      3.16,
+      6.48,
+      "Yanından geçtiğin taşlar üç bin beş yüz yıl önce kondu."
+     ],
+     [
+      6.76,
+      7.74,
+      "Kazılar sürüyor."
+     ],
+     [
+      7.98,
+      9.96,
+      "Bugün bildiklerimiz yarın değişebilir."
+     ],
+     [
+      10.2,
+      11.24,
+      "Şimdi sıra sende."
+     ],
+     [
+      11.68,
+      14.96,
+      "Zamanı çek, bir duvara tıkla ve sor."
+     ],
+     [
+      15.3,
+      16.68,
+      "Bunu nereden biliyoruz?"
+     ]
+    ],
+    "en": [
+     [
+      0.2,
+      0.84,
+      "And today."
+     ],
+     [
+      1.66,
+      3.74,
+      "You can walk this path yourself."
+     ],
+     [
+      4.4,
+      8.84,
+      "The stones beside you were set in place three and a half thousand years ago."
+     ],
+     [
+      9.64,
+      14.34,
+      "The digging goes on, and what we know today may change tomorrow."
+     ],
+     [
+      15.14,
+      16.48,
+      "Now it is your turn."
+     ],
+     [
+      16.94,
+      19.92,
+      "Pull time along, click a wall, and ask."
+     ],
+     [
+      20.24,
+      21.28,
+      "How do we know this?"
+     ]
+    ]
+   }
+  }
+ ]
+}

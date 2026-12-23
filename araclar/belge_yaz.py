@@ -1,7 +1,7 @@
 # Veri dosyasindan iki belge uretir: belgeler/KAYNAK_BULUNAMAYANLAR.md ve belgeler/KAYNAKLAR_VE_LISANSLAR.md. Kullanim: python araclar/belge_yaz.py
 import json,os,collections
 KOK=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));oku=lambda p:json.load(open(os.path.join(KOK,p),encoding='utf-8'))
-V=oku('veri/yapilar.json')['yapilar'];K=oku('veri/kaynaklar.json');S=K['kaynaklar'];D=oku('veri/doga.json');EV=['I','II','III–V','VI','VIIa','VIIb','VIII','IX','Bugün']
+V=oku('veri/yapilar.json')['yapilar'];K=oku('veri/kaynaklar.json');S=K['kaynaklar'];D=oku('veri/doga.json');E_=oku('veri/evreler.json');EV=['I','II','III–V','VI','VIIa','VIIb','VIII','IX','Bugün']
 kis=lambda k,y:(S[k]['kisa']+(', '+y if y else '')) if k in S else (k or '—')
 def yaz(p,s):
     os.makedirs(os.path.join(KOK,'belgeler'),exist_ok=True);open(os.path.join(KOK,'belgeler',p),'w',encoding='utf-8',newline='\n').write(s);print(p,len(s))
@@ -49,6 +49,15 @@ for k,y in D['yasam'].items():
 for t,a in G.items():o.append(f"- **{', '.join(a)}**: {t}")
 o+=[f"- **Tarla sınırları**: {D['tarim']['tr']}"]+[f"- **{r['ad']['tr']}** ({r['g']}): {r['tr']}" for r in D['irmaklar']]+['']
 o+=['## 5. Kaynakta olup sahnede gösterilmeyenler','','Bunlar için kaynak var; çelişki, belirsizlik ya da sadelik yüzünden çizilmediler.','']+[f"- **{g['ad']}** (Troya {g['evre']}): {g['neden']} ({kis(g['k'],g['y'])})" for g in K['gosterilmeyen']]+['']
+o+=['## 6. Geçişlerde bizim kurduğumuz ayrıntılar','','Neyin yandığı, neyin çöktüğü ve neyin bırakıldığı kaynaktan geliyor. Nasıl olduğu ise şu noktalarda hayalidir:','',
+ '- **Yangının başladığı yer ve yönü**: Kaynaklar yanık tabakanın nerede bulunduğunu söyler, ateşin nereden geldiğini söylemez. Sahnede alev rüzgâr yönünde ilerler.',
+ '- **Evlerin yıkılma sırası**: Hangi evin önce çöktüğü bilinmiyor; sıra hayalidir.',
+ '- **Süre**: Bir yangın saatler, bir deprem dakikalar sürer; sahnede birkaç yıla yayılır. Zaman çubuğu yılla ilerlediği için başka türlü görünmezdi; tarihlerin kendisi de onlarca yıl oynayabilir.',
+ '- **Evlerin yapım sırası**: Surların sırası biliniyor (Dörpfeld 1902, s. 124–125); evlerinki hayalidir.',
+ '- **Toprağın kalıntıyı örtme hızı**: Kaynakta yok, hayalidir.','','Sonu tartışmalı olan ya da bilinmeyen evreler (sahnede yazıyla da belirtilir):','']
+for a in E_['anlar']:
+    if a['g'] in('BILINMIYOR','TARTISMALI') and a['id'].startswith('son.'):o.append(f"- **{a['bas']['tr']}** ({a['id'][4:]}): {a['tr']} ({kis(a['k'],a['y'])})")
+o.append('')
 yaz('KAYNAK_BULUNAMAYANLAR.md','\n'.join(o))
 # ---------------- kaynaklar ve lisanslar
 o=['# Kaynaklar ve lisanslar','','`python araclar/belge_yaz.py` ile `veri/kaynaklar.json` dosyasından üretilir.','','## Okunan yayınlar','','"Ne kadarı okundu" sütunu gerçekten açılıp okunan bölümü söyler.','','| Kısa ad | Künye | Ne kadarı okundu | Lisans |','|---|---|---|---|']
@@ -56,5 +65,5 @@ for k,a in S.items():
     if k=='copdem':continue
     u=f"[{a['kisa']}]({a['url']})" if a.get('url') else a['kisa'];o.append(f"| {u} | {a['tam']} | {a['erisim']} | {a.get('lisans') or '—'} |")
 B=oku('varlik/bitki/bitki.json')['kaynak'];T=oku('varlik/doku/doku.json')['kaynak']
-o+=['','Telifli yayınlardan ölçü ve bilgi alındı; metin, plan ya da fotoğraf kopyalanmadı. Dörpfeld 1902, Schliemann 1881 ve 1884 kamu malıdır.','','## Arazi verisi','','Yükseklikler **Copernicus DEM GLO-30** modelinden gelir (karolar N39–40 / E25–26, DOI [10.5270/ESA-c5d3d65](https://doi.org/10.5270/ESA-c5d3d65)). Ücretsiz kullanım ve değiştirme serbest, kaynak belirtmek zorunlu. İstenen metin:','','> '+S['copdem']['lisans'],'','Kıyı çizgileri Jablonka 2014b, Abb. 10 haritalarından bu proje için elle sayısallaştırıldı (piksel başına yaklaşık 16 m); haritanın kendisi dağıtılmaz.','','## Dokular ve modeller','',f'- Dokular: {T}. Kamu malı sayılır (CC0), kaynak belirtmek gerekmez.',f'- Ağaç ve çalılar: {B}. Modeller bu projede sadeleştirildi.','- İnsan, hayvan ve tekne modelleri bu projede üretildi (`araclar/canli_uret.py`, `src/hava.js`).','- Yapıların tümü veri dosyasından üretilir (`src/uretec/`).','','## Yazılım ve yazı tipleri','','- three.js r188 — MIT (`varlik/kutuphane/three-LISANS.txt`).','- Alegreya ve Alegreya Sans — SIL Open Font License 1.1 (`varlik/yazi/`).','- Sınamalar için puppeteer-core — Apache 2.0; yalnız geliştirme sırasında kullanılır, projeyle dağıtılmaz.','']
+o+=['','Telifli yayınlardan ölçü ve bilgi alındı; metin, plan ya da fotoğraf kopyalanmadı. Dörpfeld 1902, Schliemann 1881 ve 1884 kamu malıdır.','','## Arazi verisi','','Yükseklikler **Copernicus DEM GLO-30** modelinden gelir (karolar N39–40 / E25–26, DOI [10.5270/ESA-c5d3d65](https://doi.org/10.5270/ESA-c5d3d65)). Ücretsiz kullanım ve değiştirme serbest, kaynak belirtmek zorunlu. İstenen metin:','','> '+S['copdem']['lisans'],'','Kıyı çizgileri Jablonka 2014b, Abb. 10 haritalarından bu proje için elle sayısallaştırıldı (piksel başına yaklaşık 16 m); haritanın kendisi dağıtılmaz.','','## Dokular ve modeller','',f'- Dokular: {T}. Kamu malı sayılır (CC0), kaynak belirtmek gerekmez.',f'- Ağaç ve çalılar: {B}. Modeller bu projede sadeleştirildi.','- İnsan, hayvan ve tekne modelleri bu projede üretildi (`araclar/canli_uret.py`, `src/hava.js`).','- Yapıların tümü veri dosyasından üretilir (`src/uretec/`).','','## Anlatımlı turun sesi','','- Metin bu proje için, yukarıdaki yayınlardan yazıldı; her durağın kaynağı ve sayfası `araclar/tur_metin.py` içinde.','- Ses yapay zekâ ile üretildi: MiniMax Speech 2.8 HD, hazır sesler Turkish_CalmWoman ve English_CalmWoman (`araclar/tur_ses.py`). Dosyalar `varlik/ses/` altında.','','## Yazılım ve yazı tipleri','','- three.js r188 — MIT (`varlik/kutuphane/three-LISANS.txt`).','- Alegreya ve Alegreya Sans — SIL Open Font License 1.1 (`varlik/yazi/`).','- Sınamalar için puppeteer-core — Apache 2.0; yalnız geliştirme sırasında kullanılır, projeyle dağıtılmaz.','']
 yaz('KAYNAKLAR_VE_LISANSLAR.md','\n'.join(o))
