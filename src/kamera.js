@@ -6,7 +6,7 @@ export class Kamera{
   constructor(tuval,arazi,yapilar,D){
     this.el=tuval;this.arazi=arazi;this.y=yapilar;this.D=D;this.kam=new T.PerspectiveCamera(50,1,.12,90000);this.kam.userData.yuk=50;this.mod='kus';this.tus=new Set();
     this.k={hx:0,hy:33,hz:0,u:330,yaw:.55,pit:.62};this.kh={...this.k};      // kusbakisi: hedef, uzaklik, acilar
-    this.p=new T.Vector3(0,60,160);this.yaw=0;this.pit=-.1;this.v=new T.Vector3();this.hizK=1;this.ayak=30;this.gecis=null;this.salla=0;this.dokunus=new Map();this.tiklama=null;this.fov=50;this.fovH=50;this.basla();
+    this.p=new T.Vector3(0,60,160);this.yaw=0;this.pit=-.1;this.v=new T.Vector3();this.hizK=1;this.ayak=30;this.gecis=null;this.salla=0;this.dokunus=new Map();this.tiklama=null;this.cubuk=[0,0];this.fov=50;this.fovH=50;this.basla();
   }
   basla(){
     const e=this.el;e.style.touchAction='none';
@@ -39,7 +39,7 @@ export class Kamera{
   zemin(x,z,y){let h=this.arazi.yukseklik(x,z),s=null;const dz=this.arazi.deniz;if(h<dz-.7)h=dz-.7;for(const d of this.y.dosemeler){const P=d.P;if(Math.abs(P[0][0]-x)>40||Math.abs(P[0][1]-z)>40)continue;if(this.D.yil<d.e.zaman.yapim[1]||(d.e.zaman.son&&this.D.yil>d.e.zaman.son[1]))continue;if(d.y<h||d.y>y+.7)continue;let c=false;for(let i=0,j=P.length-1;i<P.length;j=i++)if((P[i][1]>z)!==(P[j][1]>z)&&x<(P[j][0]-P[i][0])*(z-P[i][1])/(P[j][1]-P[i][1])+P[i][0])c=!c;if(c){h=d.y;s=d;}}
     for(const o of this.yakinEngel(x,z)){const c=this.canli(o,this.D.yil);if(!c)continue;const top=c===2?o.yh:o.yk;if(top>h&&top<=y+.55){const dx=o.b[0]-o.a[0],dz2=o.b[1]-o.a[1],l=dx*dx+dz2*dz2||1,t=kis(((x-o.a[0])*dx+(z-o.a[1])*dz2)/l,0,1);if(Math.hypot(x-o.a[0]-dx*t,z-o.a[1]-dz2*t)<o.k)h=top;}}return {y:h,s};}
   guncelle(dt,yil){
-    const g=(...a)=>a.some(k=>this.tus.has(k));const il=(g('KeyW','ArrowUp')?1:0)-(g('KeyS','ArrowDown')?1:0),ya=(g('KeyD','ArrowRight')?1:0)-(g('KeyA','ArrowLeft')?1:0),yu=(g('KeyE','Space')?1:0)-(g('KeyQ')?1:0),hz=g('ShiftLeft','ShiftRight');if(il||ya||yu)this.D.dokundu?.();
+    const g=(...a)=>a.some(k=>this.tus.has(k));const il=(g('KeyW','ArrowUp')?1:0)-(g('KeyS','ArrowDown')?1:0)+this.cubuk[1],ya=(g('KeyD','ArrowRight')?1:0)-(g('KeyA','ArrowLeft')?1:0)+this.cubuk[0],yu=(g('KeyE','Space')?1:0)-(g('KeyQ')?1:0),hz=g('ShiftLeft','ShiftRight');if(il||ya||yu)this.D.dokundu?.();
     this.fov+=(this.fovH-this.fov)*(1-Math.exp(-dt*7));
     if(this.mod==='kus'){const s=this.kh.u*.55*dt*(hz?2.5:1),c=Math.cos(this.kh.yaw),n=Math.sin(this.kh.yaw);if(il||ya){this.kh.hx+=(ya*c-il*n)*s;this.kh.hz+=(-ya*n-il*c)*s;}if(yu)this.kh.yaw+=yu*dt*.9;const zy=this.arazi.yukseklik(this.kh.hx,this.kh.hz)+Math.min(4,this.kh.u*.01);this.kh.hy+=(zy-this.kh.hy)*(1-Math.exp(-dt*4));const f=1-Math.exp(-dt*9);for(const k in this.k)this.k[k]+=(this.kh[k]-this.k[k])*f;}
     else{const c=Math.cos(this.yaw),n=Math.sin(this.yaw);const hed=new T.Vector3();

@@ -7,9 +7,11 @@ export const DONME=TH;
 export const GUVEN={'KANITLI':0,'ÇIKARIM':1,'HAYALİ':2};
 export const GUVEN_AD=['KANITLI','ÇIKARIM','HAYALİ'];
 const js=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u+' '+r.status);return r.json();});
+// arazi ve model dosyalari .gz olarak gelir; tarayici acamiyorsa ya da .gz yoksa ham dosya okunur
+export async function ikili(u){if(typeof DecompressionStream!=='undefined'){try{const r=await fetch(u+'.gz');if(r.ok){const b=await r.arrayBuffer(),k=new Uint8Array(b,0,2);return k[0]===31&&k[1]===139?await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer():b;}}catch{}}const r=await fetch(u);if(!r.ok)throw new Error(u+' '+r.status);return r.arrayBuffer();}
 let F16=null;
 function f16Tablo(){if(F16)return F16;F16=new Float32Array(65536);for(let i=0;i<65536;i++){const s=i&0x8000?-1:1,e=(i>>10)&31,f=i&1023;F16[i]=e===0?s*f*Math.pow(2,-24):(e===31?(f?NaN:s*Infinity):s*(1+f/1024)*Math.pow(2,e-15));}return F16;}
-async function yari(u){const r=await fetch(u);if(!r.ok)throw new Error(u+' '+r.status);const h=new Uint16Array(await r.arrayBuffer());const t=f16Tablo(),f=new Float32Array(h.length);for(let i=0;i<h.length;i++)f[i]=t[h[i]];return {h,f};}
+async function yari(u){const h=new Uint16Array(await ikili(u));const t=f16Tablo(),f=new Float32Array(h.length);for(let i=0;i<h.length;i++)f[i]=t[h[i]];return {h,f};}
 export async function yukle(ilerle=()=>{}){
   const [yapilar,evreler,kiyi,kaynaklar,tartisma,arazi,doga,notEn]=await Promise.all([js('veri/yapilar.json'),js('veri/evreler.json'),js('veri/kiyi.json'),js('veri/kaynaklar.json'),js('veri/tartismalar.json'),js('varlik/arazi/arazi.json'),js('veri/doga.json'),js('veri/notlar_en.json')]);
   ilerle(.15);

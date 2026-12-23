@@ -3,7 +3,7 @@ import * as T from 'three';
 import {ORTAK,GOK_LUT,ISIK} from './glsl.js';
 import {Rast} from './uretec/yigin.js';
 import {Ortu,rast2} from './ortu.js';
-import {sdk,yer} from './veri.js';
+import {sdk,yer,ikili} from './veri.js';
 import {icte,pd,kose} from './uretec/yerlesim.js';
 import {yakinlik} from './canli.js';
 const TBN=`mat3 tbn(vec3 N,vec3 p,vec2 u){vec3 a=dFdx(p),b=dFdy(p);vec2 c=dFdx(u),d=dFdy(u);vec3 e=cross(b,N),f=cross(N,a);vec3 t=e*c.x+f*d.x,s=e*c.y+f*d.y;float m=inversesqrt(max(max(dot(t,t),dot(s,s)),1e-12));return mat3(t*m,s*m,N);}`;
@@ -13,14 +13,14 @@ export class Bitki{
   constructor(c){Object.assign(this,c);this.grup=new T.Group();this.ortuC=new Ortu(this.arazi,this.ort);this.kalite=this.tanim.kalite;const k=this.kalite;this.U0=[24,44,75][k];this.U1=[70,150,260][k];}
   async kur(){
     let J;try{const r=await fetch('varlik/bitki/bitki.json');if(!r.ok)throw 0;J=await r.json();}catch{console.warn('bitki yok');return;}
-    this.tur=J.turler;const oku=async u=>{const b=await(await fetch(u)).arrayBuffer(),h=new Uint32Array(b,0,2),n=h[0],m=h[1];let o=8;const P=new Float32Array(b,o,n*3);o+=n*12;const N=new Int8Array(b,o,n*4);o+=n*4;const U=new Float32Array(b,o,n*3);o+=n*12;return {P,N,U,I:new Uint32Array(b,o,m)};};
+    this.tur=J.turler;const oku=async u=>{const b=await ikili(u),h=new Uint32Array(b,0,2),n=h[0],m=h[1];let o=8;const P=new Float32Array(b,o,n*3);o+=n*12;const N=new Int8Array(b,o,n*4);o+=n*4;const U=new Float32Array(b,o,n*3);o+=n*12;return {P,N,U,I:new Uint32Array(b,o,m)};};
     await Promise.all(this.tur.map(async(t,i)=>{t.i=i;t.ag=await Promise.all([0,1].map(l=>oku(`varlik/bitki/${t.ad}_${l}.bin`)));t.boy=t.max[1];t.r=Math.max(-t.min[0],t.max[0],-t.min[2],t.max[2]);t.R=Math.max(t.r,t.boy/2)*1.05;}));
     await this.doku();this.malzeme();this.kartPisir();this.dik();for(const m of this.aglar)this.grup.add(m);
   }
   async doku(){
     const S=this.kalite>0?1024:512,L=[];for(const t of this.tur){L.push([`${t.ad}_yaprak.webp`,`${t.ad}_yaprak_n.jpg`]);L.push([`${t.ad}_govde.jpg`,`${t.ad}_govde_n.jpg`]);}const R=this.rend,o={format:T.RGBAFormat,type:T.UnsignedByteType,minFilter:T.LinearMipmapLinearFilter,magFilter:T.LinearFilter,wrapS:T.RepeatWrapping,wrapT:T.RepeatWrapping,depthBuffer:false,generateMipmaps:false,anisotropy:4};
     const A=new T.WebGLArrayRenderTarget(S,S,L.length,o),B=new T.WebGLArrayRenderTarget(S,S,L.length,o);const s=new T.Scene(),k=new T.OrthographicCamera(-1,1,1,-1,0,1),m=new T.ShaderMaterial({glslVersion:T.GLSL3,depthTest:false,depthWrite:false,uniforms:{a:{value:null}},vertexShader:'out vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:'precision highp float;in vec2 v;uniform sampler2D a;out vec4 o;void main(){o=texture(a,v);}'});const q=new T.Mesh(new T.PlaneGeometry(2,2),m);q.frustumCulled=false;s.add(q);
-    await Promise.all(L.map(async(F,i)=>{for(const [j,f] of F.entries()){const r=await fetch('varlik/bitki/'+f);const g=await createImageBitmap(await r.blob(),{premultiplyAlpha:'none',colorSpaceConversion:'none',imageOrientation:'none'});const t=new T.Texture(g);t.flipY=false;t.premultiplyAlpha=false;t.colorSpace=T.NoColorSpace;t.generateMipmaps=true;t.minFilter=T.LinearMipmapLinearFilter;t.needsUpdate=true;m.uniforms.a.value=t;const e=R.getRenderTarget();R.setRenderTarget(j?B:A,i);R.render(s,k);R.setRenderTarget(e);g.close?.();t.dispose();}}));
+    await Promise.all(L.map(async(F,i)=>{for(const [j,f] of F.entries()){const r=await fetch((this.kalite>0?'varlik/bitki/':'varlik/bitki/k/')+f);const g=await createImageBitmap(await r.blob(),{premultiplyAlpha:'none',colorSpaceConversion:'none',imageOrientation:'none'});const t=new T.Texture(g);t.flipY=false;t.premultiplyAlpha=false;t.colorSpace=T.NoColorSpace;t.generateMipmaps=true;t.minFilter=T.LinearMipmapLinearFilter;t.needsUpdate=true;m.uniforms.a.value=t;const e=R.getRenderTarget();R.setRenderTarget(j?B:A,i);R.render(s,k);R.setRenderTarget(e);g.close?.();t.dispose();}}));
     const gl=R.getContext();for(const r of[A,B]){gl.bindTexture(gl.TEXTURE_2D_ARRAY,R.properties.get(r.texture).__webglTexture);gl.generateMipmap(gl.TEXTURE_2D_ARRAY);gl.bindTexture(gl.TEXTURE_2D_ARRAY,null);}R.resetState();this.dA=A.texture;this.dB=B.texture;
   }
   malzeme(){

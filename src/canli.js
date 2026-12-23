@@ -2,7 +2,7 @@
 import * as T from 'three';
 import {ORTAK,GOK_LUT,ISIK} from './glsl.js';
 import {Rast} from './uretec/yigin.js';
-import {yer,sdk} from './veri.js';
+import {yer,sdk,ikili} from './veri.js';
 import {yumusat} from './maske.js';
 import {icte,pd} from './uretec/yerlesim.js';
 const TEN=[[.46,.29,.19],[.40,.25,.165],[.52,.34,.23],[.35,.215,.14]],SAC=[[.035,.025,.02],[.06,.04,.028],[.10,.07,.045],[.42,.40,.37]];
@@ -18,7 +18,7 @@ export class Canli{
   constructor(c){Object.assign(this,c);this.grup=new T.Group();this.k=this.tanim.kalite;}
   async kur(){
     let J;try{const r=await fetch('varlik/canli/canli.json');if(!r.ok)throw 0;J=await r.json();}catch{console.warn('canli yok');return;}
-    const oku=async u=>{const b=await(await fetch(u)).arrayBuffer(),h=new Uint32Array(b,0,2),n=h[0],m=h[1];let o=8;const P=new Float32Array(b,o,n*3);o+=n*12;const N=new Int8Array(b,o,n*4);o+=n*4;const A=new Float32Array(b,o,n*4);o+=n*16;return {P,N,A,I:new Uint32Array(b,o,m)};};
+    const oku=async u=>{const b=await ikili(u),h=new Uint32Array(b,0,2),n=h[0],m=h[1];let o=8;const P=new Float32Array(b,o,n*3);o+=n*12;const N=new Int8Array(b,o,n*4);o+=n*4;const A=new Float32Array(b,o,n*4);o+=n*16;return {P,N,A,I:new Uint32Array(b,o,m)};};
     this.tur={};const hep=[...J.insan.map(a=>({...a,ins:true})),...J.hayvan];await Promise.all(hep.map(async t=>{t.ag=await Promise.all([0,1].map(l=>oku(`varlik/canli/${t.ad}_${l}.bin`)));this.tur[t.ad]=t;}));
     const U={...this.ort};const VS=(ins,g)=>ORTAK+DON+`in vec4 aK;in vec4 iP,iQ,iR,iS;out vec3 vP;out vec3 vN;out vec3 vL;flat out vec4 vR;flat out vec4 vS;flat out vec2 vM;uniform vec4 uB; // iP xyz yon; iQ faz genlik olcek durus
       void bukI(inout vec3 p,inout vec3 n,float k,float f,float A,float d){float sol=(k==2.||k==4.||k==6.||k==8.)?1.:-1.;float s=sin(f)*sol;

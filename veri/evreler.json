@@ -1,5 +1,5 @@
 {
- "aciklama": "Evre sınırları. k/y kaynak ve sayfa. Eksi yıllar MÖ.",
+ "aciklama": "Evre sınırları. k/y kaynak ve sayfa. Eksi yıllar MÖ. taslak: son kalite çalışması bitmemiş evre.",
  "evreler": [
   {
    "id": "I",
@@ -22,7 +22,8 @@
    },
    "son_k": "dorpfeld1902",
    "son_y": "s. 48–49",
-   "son_tur": "bilinmiyor"
+   "son_tur": "bilinmiyor",
+   "taslak": true
   },
   {
    "id": "II",
@@ -45,7 +46,8 @@
    },
    "son_k": "dorpfeld1902",
    "son_y": "s. 50",
-   "son_tur": "yangin"
+   "son_tur": "yangin",
+   "taslak": true
   },
   {
    "id": "III–V",
@@ -69,7 +71,8 @@
    "son_k": "dorpfeld1902",
    "son_y": "s. 105–107",
    "son_tur": "yeniden_kurulus",
-   "az_bilgi": true
+   "az_bilgi": true,
+   "taslak": true
   },
   {
    "id": "VI",
@@ -115,7 +118,8 @@
    },
    "son_k": "thumm2014",
    "son_y": "s. 122",
-   "son_tur": "yangin"
+   "son_tur": "yangin",
+   "taslak": true
   },
   {
    "id": "VIIb",
@@ -138,7 +142,8 @@
    },
    "son_k": "rose2014k",
    "son_y": "s. 45–46",
-   "son_tur": "terk"
+   "son_tur": "terk",
+   "taslak": true
   },
   {
    "id": "VIII",
@@ -161,7 +166,8 @@
    },
    "son_k": "rose2014",
    "son_y": "s. 198",
-   "son_tur": "savas"
+   "son_tur": "savas",
+   "taslak": true
   },
   {
    "id": "IX",
@@ -184,7 +190,8 @@
    },
    "son_k": "jablonka2011",
    "son_y": "s. 22–31",
-   "son_tur": "deprem"
+   "son_tur": "deprem",
+   "taslak": true
   },
   {
    "id": "Bugün",
@@ -202,7 +209,8 @@
    "y": "s. 158–178",
    "durak": 2024,
    "son_neden": null,
-   "son_tur": null
+   "son_tur": null,
+   "taslak": true
   }
  ],
  "olaylar": [

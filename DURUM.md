@@ -1,6 +1,8 @@
 # Troya Zaman Makinesi — durum
 
-Son güncelleme: 23 Aralık 2026. Aşama: **Troya VI son kaliteye çıktı, onay bekliyor.**
+Son güncelleme: 23 Aralık 2026. Aşama: **Troya VI bitti ve beğenildi; öteki evreler son kaliteye çıkarılıyor.**
+
+Yayında: https://erenciracioglu-dotcom.github.io/troya-zaman-makinesi/ (23 Aralık 2026'dan beri, istek üzerine).
 
 Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere sunucudur, tarayıcıyı kendi açar; o pencereyi kapatırsan site de kapanır.
 
@@ -33,11 +35,10 @@ Troya VI'nın altı sabit görüntüsünde, sayfa kullanıcıdaki gibi çalış�
 
 ## Kalan
 
-1. Troya VI için onay (tek onay noktası).
-2. Diğer evreleri son kaliteye çıkarma: VIIa, VIIb, II, I, III–V, VIII, IX, bugün.
-3. Geçişler: yapım, yangın, yıkım, terk, yeniden kurulma. Şimdi yalnız kaba hâli var.
-4. 8 dakikalık anlatımlı tur ve metinleri, iki dilde.
-5. Troya I (12), II (9) ve IX (1) ölçülerinde sayfa denetimi. Troya VI'da denetlenmemiş ölçü kalmadı: 57'si metinde, 34'ü sayfada gözle, 19'u levhada ölçülerek, 22'si başka yayınlarda doğrulandı.
+1. Diğer evreleri son kaliteye çıkarma: VIIa, VIIb, II, I, III–V, VIII, IX, bugün.
+2. Geçişler: yapım, yangın, yıkım, terk, yeniden kurulma. Şimdi yalnız kaba hâli var.
+3. 8 dakikalık anlatımlı tur ve metinleri, iki dilde.
+4. Troya I (12), II (9) ve IX (1) ölçülerinde sayfa denetimi. Troya VI'da denetlenmemiş ölçü kalmadı: 57'si metinde, 34'ü sayfada gözle, 19'u levhada ölçülerek, 22'si başka yayınlarda doğrulandı.
 
 ## Bilinen hatalar
 
@@ -62,7 +63,9 @@ Troya VI'nın altı sabit görüntüsünde, sayfa kullanıcıdaki gibi çalış�
 - Hayvan türleri kemik buluntularından seçildi: sığır, koyun, keçi, domuz, at, alageyik. Eşek ve köpek için Troya VI buluntusu okunan kaynaklarda yok, kartlarında yazıyor.
 - Kanıt modunda KANITLI parçalar soluk taş rengi, ÇIKARIM kehribar cam, HAYALİ mavi çizgi. İnsan, hayvan ve ağaçlar da mavi çizgiye döner.
 - Doğu surunun taş işçiliği 1902'de basılan kazı fotoğrafına (Dörpfeld 1902, Beilage 16) bakılarak ayarlandı.
-- GitHub'a yüklenmedi; yalnız bu klasörde git ile sürümleniyor.
+- GitHub'da herkese açık (23 Aralık 2026'da istendi). Bitmemiş evrelerde "taslak" notu görünür.
+- Arazi ve model dosyaları sıkıştırılmış olarak iner; telefonda ve "Hızlı" ayarda dokular yarım boydur (`python araclar/yayin_hazirla.py`). İlk açılış telefonda yaklaşık 21 MB, bilgisayarda yaklaşık 60 MB.
+- Telefonda çözünürlük ve ayrıntı kendiliğinden düşer; yürüyüş ve uçuşta ekranda çubuk çıkar. Gerçek bir telefonda henüz ölçülmedi.
 
 ## Belgeler
 
@@ -72,4 +75,4 @@ Troya VI'nın altı sabit görüntüsünde, sayfa kullanıcıdaki gibi çalış�
 
 ## Sıradaki adım
 
-Troya VI'nın tarzı onaylanırsa VIIa ile devam: aynı surların içinde sıkışan küçük evler, yere gömülü küpler ve yangın.
+Troya VIIa: aynı surların içinde sıkışan küçük evler, yere gömülü küpler ve yangın.
