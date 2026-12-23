@@ -85,13 +85,21 @@ float cek(vec2 p){float a=cekA(p,uCekK.x); if(uCekK.z>0.) a=mix(a,cekA(p,uCekK.y
 float hBugun(vec2 p){float u=texture(uUzak,p/UZKB+.5).r; float m=max(abs(p.x),abs(p.y)); if(m<1270.){float o=texture(uOrta,p/ORTB+.5).r; u=mix(o,u,smoothstep(1150.,1265.,m));} return u;}
 vec2 kyuv(vec2 p){return vec2((p.x-KYB.x)/KYB.z+.5,(p.y+KYB.y)/KYB.z+.5);}
 float kiyiU(vec2 p){vec2 q=kyuv(p); return mix(texture(uKiyi,vec3(q,uKiyiK.x)).r,texture(uKiyi,vec3(q,uKiyiK.y)).r,uKiyiK.z);}
+// duzlenmis meydan (agora). A: merkez xz, uzun eksen xz. B: yari boy, yari en, kot, pay
+uniform vec4 uMeyA,uMeyB;
+float meydanOy(vec2 p,float h){vec2 q=p-uMeyA.xy;if(abs(q.x)+abs(q.y)>170.)return h;vec2 d=max(vec2(abs(dot(q,uMeyA.zw))-uMeyB.x,abs(dot(q,vec2(-uMeyA.w,uMeyA.z)))-uMeyB.y),0.);return mix(h,uMeyB.z,1.-smoothstep(0.,13.,length(d)));}
+// buyuk tiyatronun oyuldugu yamac: oturma cukuru ve sahne duzlugu tiyatro kaydindan hesaplanir (arazi.js, tiyatroKur)
+uniform vec4 uTiyA,uTiyB,uTiyK; // A: merkez xz, oturma yonu xz. B: ic yaricap, dis yaricap, alt kot, egim. K: pay, sahne arkasi, sahne yari boyu
+float tiyatroOy(vec2 p,float h){vec2 q=p-uTiyA.xy;float r=length(q);if(r>90.)return h;float s=dot(q,uTiyA.zw),t=dot(q,vec2(-uTiyA.w,uTiyA.z));
+  float ko=uTiyB.z+uTiyB.w*clamp(r-uTiyB.x,0.,uTiyB.y-uTiyB.x)-1.5,wc=(1.-smoothstep(uTiyB.y+.5,uTiyB.y+9.,r))*smoothstep(-15.,-7.,s);h=mix(h,ko,wc);
+  float ws=smoothstep(-uTiyK.y-7.,-uTiyK.y-1.,s)*(1.-smoothstep(-9.,-3.,s))*(1.-smoothstep(uTiyK.z+1.,uTiyK.z+8.,abs(t)));return mix(h,min(h,uTiyB.z-.15),ws);}
 // donus: x zemin kotu, y ova payi (0/1), z kiyiya uzaklik (+ deniz)
 vec3 zeminHam(vec2 p){
   float hb=hBugun(p); vec2 q=kyuv(p); float ov=texture(uOva,q).r; float ic=step(0.,q.x)*step(0.,q.y)*step(q.x,1.)*step(q.y,1.); float kn=ic>0.?ov:-500.; float d=ic>0.?kiyiU(p):(hb<=.05?200.:-4000.);
   float ds=uKiyiK.w; float kara=max(-d,0.),den=max(d,0.); float f=ds+.25*(1.-exp(-kara/40.))+uOvaK.x*kara+.35*smoothstep(40.,400.,kara) - min(den*.012,1.2)-min(den*.004,9.); 
   float ova=mix(min(f,max(hb,ds-10.)),hb,uOvaK.y); if(den>0.&&uOvaK.y<1.) ova=mix(f,hb<=.05?f:hb,uOvaK.y);
   float gom=hb-uOvaK.z*max(kn,0.); float m=max(abs(p.x),abs(p.y)); if(m<CEKB*.5-.5) gom=cek(p);
-  float h=kn>0.?max(gom,ova):gom; if(hb<=.05&&kn<=0.) h=min(h,ds-1.-min(den*.02,20.)); return vec3(h,kn>0.&&ova>=gom?1.:0.,d);
+  float h=kn>0.?max(gom,ova):gom; if(hb<=.05&&kn<=0.) h=min(h,ds-1.-min(den*.02,20.)); if(uMeyB.w>0.) h=mix(h,meydanOy(p,h),uMeyB.w); if(uTiyK.x>0.) h=mix(h,tiyatroOy(p,h),uTiyK.x); return vec3(h,kn>0.&&ova>=gom?1.:0.,d);
 }
 `;
 // Pisirilmis yer haritalari: zaman degisince bir kez hesaplanir, her pikselde tek okuma yeter

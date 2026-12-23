@@ -6,12 +6,13 @@
 
 Tarayıcıda gezilen bir Troya: aynı tepe, yaklaşık 3500 yıl. Zaman çubuğunu çektikçe surlar yükselir, şehir yanar, üstüne yenisi kurulur ve deniz geri çekilir. Herhangi bir duvara tıklayınca nereden bilindiği ve ne kadar emin olunduğu çıkar.
 
-**Şu anki durum:** Troya I'den VIIb'ye kadar bütün evreler son hâlinde. Yunan ve Roma dönemi (VIII, IX) ile bugün gezilebilir ama taslak; üzerlerinde çalışılıyor. Ayrıntı: [DURUM.md](DURUM.md).
+**Şu anki durum:** Troya I'den Yunan kentine (VIII) kadar bütün evreler son hâlinde. Roma dönemi (IX) ile bugün gezilebilir ama taslak; üzerlerinde çalışılıyor. Ayrıntı: [DURUM.md](DURUM.md).
 
 | | |
 |---|---|
 | ![Doğu suru](belgeler/gorsel/dogu-suru.jpg) | ![Güney kapısı](belgeler/gorsel/guney-kapisi.jpg) |
 | ![Aşağı şehir](belgeler/gorsel/asagi-sehir.jpg) | ![Kanıt modu](belgeler/gorsel/kanit-modu.jpg) |
+| ![Athena Tapınağı, MÖ 110](belgeler/gorsel/athena-tapinagi.jpg) | ![İlion ve agorası](belgeler/gorsel/ilion.jpg) |
 
 ## Üç güven düzeyi
 
@@ -42,7 +43,7 @@ Yapılar elle çizilmez; `veri/yapilar.json` dosyasındaki ölçülerden üretil
 
 A walk through Troy in the browser: one hill, about 3,500 years. Drag the time bar and walls rise, the city burns, a new one is built on top and the sea draws back. Click any wall to see how it is known and how certain that is.
 
-**Current state:** every phase from Troy I to VIIb is finished. Greek and Roman Troy (VIII, IX) and today can be visited but are drafts.
+**Current state:** every phase from Troy I to the Greek city (VIII) is finished. Roman Troy (IX) and today can be visited but are drafts.
 
 Every part is marked **proven** (found in excavation), **inferred** (a reasonable guess) or **imagined** (fills a gap, no evidence). Evidence mode (key K) shows them as solid, translucent and wireframe.
 

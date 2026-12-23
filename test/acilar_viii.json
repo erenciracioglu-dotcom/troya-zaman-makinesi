@@ -1,0 +1,420 @@
+[
+ {
+  "ad": "bos",
+  "ayar": {
+   "yil": -690,
+   "gun": 158,
+   "saat": 17.6,
+   "kam": {
+    "mod": "kus",
+    "hx": 39.0,
+    "hz": -13.5,
+    "u": 120,
+    "yaw": -0.52,
+    "pit": 0.42,
+    "fov": 42
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n1_solen_kus",
+  "ayar": {
+   "yil": -690,
+   "gun": 158,
+   "saat": 17.4,
+   "kam": {
+    "mod": "kus",
+    "hx": -90.8,
+    "hz": 40.1,
+    "u": 48,
+    "yaw": 0.95,
+    "pit": 0.42,
+    "fov": 46
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n2_solen",
+  "ayar": {
+   "yil": -690,
+   "gun": 158,
+   "saat": 17.0,
+   "kam": {
+    "mod": "uc",
+    "x": -95.07,
+    "y": 30.88,
+    "z": 44.49,
+    "yaw": -0.556,
+    "pit": 0.05,
+    "fov": 66
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n3_arkaik",
+  "ayar": {
+   "yil": -530,
+   "gun": 158,
+   "saat": 17.4,
+   "kam": {
+    "mod": "kus",
+    "hx": -91.6,
+    "hz": 43.2,
+    "u": 55,
+    "yaw": 0.95,
+    "pit": 0.42,
+    "fov": 46
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n4_merdiven",
+  "ayar": {
+   "yil": -530,
+   "gun": 158,
+   "saat": 12.4,
+   "kam": {
+    "mod": "kus",
+    "hx": 79.6,
+    "hz": -53.7,
+    "u": 24,
+    "yaw": 2.75,
+    "pit": 0.62,
+    "fov": 50
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n5_koy",
+  "ayar": {
+   "yil": -335,
+   "gun": 158,
+   "saat": 17.6,
+   "kam": {
+    "mod": "kus",
+    "hx": 0.9,
+    "hz": 10.0,
+    "u": 210,
+    "yaw": -0.52,
+    "pit": 0.42,
+    "fov": 42
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n6_kule",
+  "ayar": {
+   "yil": -335,
+   "gun": 158,
+   "saat": 11.4,
+   "kam": {
+    "mod": "kus",
+    "hx": 85.2,
+    "hz": -35.6,
+    "u": 34,
+    "yaw": 0.75,
+    "pit": 0.36,
+    "fov": 50
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n7_kent",
+  "ayar": {
+   "yil": -110,
+   "gun": 158,
+   "saat": 17.6,
+   "kam": {
+    "mod": "kus",
+    "hx": 42.1,
+    "hz": 136.8,
+    "u": 420,
+    "yaw": -0.45,
+    "pit": 0.36,
+    "fov": 42
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n8_alan",
+  "ayar": {
+   "yil": -110,
+   "gun": 158,
+   "saat": 17.0,
+   "kam": {
+    "mod": "kus",
+    "hx": 44.8,
+    "hz": -3.9,
+    "u": 112,
+    "yaw": -0.35,
+    "pit": 0.44,
+    "fov": 44
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n9_tapinak",
+  "ayar": {
+   "yil": -110,
+   "gun": 158,
+   "saat": 16.4,
+   "kam": {
+    "mod": "uc",
+    "x": 35.68,
+    "y": 38.15,
+    "z": 11.92,
+    "yaw": -0.099,
+    "pit": 0.1,
+    "fov": 60
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n9b_tapinak_dogu",
+  "ayar": {
+   "yil": -110,
+   "gun": 158,
+   "saat": 10.2,
+   "kam": {
+    "mod": "uc",
+    "x": 82.63,
+    "y": 38.15,
+    "z": -19.3,
+    "yaw": 1.078,
+    "pit": 0.12,
+    "fov": 58
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n10_heykel",
+  "ayar": {
+   "yil": -110,
+   "gun": 158,
+   "saat": 15.6,
+   "kam": {
+    "mod": "uc",
+    "x": 63.09,
+    "y": 38.15,
+    "z": 3.99,
+    "yaw": 0.409,
+    "pit": 0.06,
+    "fov": 46
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n11_kapi",
+  "ayar": {
+   "yil": -110,
+   "gun": 158,
+   "saat": 16.2,
+   "kam": {
+    "mod": "uc",
+    "x": 36.88,
+    "y": 35.01,
+    "z": 61.01,
+    "yaw": 0.121,
+    "pit": 0.13,
+    "fov": 60
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n12_revak",
+  "ayar": {
+   "yil": -110,
+   "gun": 158,
+   "saat": 16.4,
+   "kam": {
+    "mod": "uc",
+    "x": -0.79,
+    "y": 39.05,
+    "z": 8.1,
+    "yaw": 3.006,
+    "pit": 0.03,
+    "fov": 66
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n13_agora",
+  "ayar": {
+   "yil": -110,
+   "gun": 158,
+   "saat": 16.4,
+   "kam": {
+    "mod": "uc",
+    "x": 14.61,
+    "y": 33.8,
+    "z": 166.36,
+    "yaw": 2.675,
+    "pit": -0.03,
+    "fov": 62
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n14_sokak",
+  "ayar": {
+   "yil": -110,
+   "gun": 158,
+   "saat": 16.2,
+   "kam": {
+    "mod": "uc",
+    "x": -27.04,
+    "y": 26.65,
+    "z": 245.31,
+    "yaw": 3.047,
+    "pit": 0.04,
+    "fov": 62
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n15_tiyatro",
+  "ayar": {
+   "yil": -110,
+   "gun": 158,
+   "saat": 14.6,
+   "kam": {
+    "mod": "uc",
+    "x": 205.72,
+    "y": 12.25,
+    "z": -126.49,
+    "yaw": -2.403,
+    "pit": 0.2,
+    "fov": 74
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n16_tiyatro_kus",
+  "ayar": {
+   "yil": -110,
+   "gun": 158,
+   "saat": 16.0,
+   "kam": {
+    "mod": "kus",
+    "hx": 210.4,
+    "hz": -118.9,
+    "u": 150,
+    "yaw": 2.6,
+    "pit": 0.42,
+    "fov": 44
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n17_meclis",
+  "ayar": {
+   "yil": -110,
+   "gun": 158,
+   "saat": 14.0,
+   "kam": {
+    "mod": "uc",
+    "x": 56.5,
+    "y": 38.55,
+    "z": 48.94,
+    "yaw": -2.796,
+    "pit": -0.26,
+    "fov": 78
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n18_bati",
+  "ayar": {
+   "yil": -110,
+   "gun": 158,
+   "saat": 17.4,
+   "kam": {
+    "mod": "kus",
+    "hx": -106.1,
+    "hz": 49.5,
+    "u": 75,
+    "yaw": 0.75,
+    "pit": 0.42,
+    "fov": 46
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n19_kose",
+  "ayar": {
+   "yil": -110,
+   "gun": 158,
+   "saat": 15.5,
+   "kam": {
+    "mod": "kus",
+    "hx": 118.2,
+    "hz": -25.4,
+    "u": 95,
+    "yaw": 2.2,
+    "pit": 0.35,
+    "fov": 46
+   },
+   "kanit": false
+  },
+  "kare": 12
+ },
+ {
+  "ad": "n20_kanit",
+  "ayar": {
+   "yil": -110,
+   "gun": 158,
+   "saat": 12.0,
+   "kam": {
+    "mod": "kus",
+    "hx": 48.3,
+    "hz": 35.9,
+    "u": 190,
+    "yaw": -0.45,
+    "pit": 0.44,
+    "fov": 42
+   },
+   "kanit": true
+  },
+  "kare": 30
+ }
+]

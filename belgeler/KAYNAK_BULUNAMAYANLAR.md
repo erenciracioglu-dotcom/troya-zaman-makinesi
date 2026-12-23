@@ -100,12 +100,32 @@ Bunlar okunmadı ve hiçbir ölçü için kaynak gösterilmedi.
 
 ### Troya VIII
 
-- **İlion şehir suru, batı ve güney; İlion şehir suru, doğu ve kuzey** (üst duvar): Yüksekliği bilinmiyor. (Rose 2014, s. 197)
+- **Athena İlias Tapınağı** (heykel): İçerideki Athena heykeli bütünüyle bizim. Elinde mızrakla ayakta durduğunu varsaydık. (Rose 2014, s. 198)
+- **Athena’nın büyük sunağı (IX Z)** (gövde ve çatı): Sunağın üstünden bir şey kalmadı. Basamağı, taş masası ve kenar süsleri bizim. Kentin asıl bayramında burada sığır kurban edilirdi. (Dörpfeld 1902, s. 227–228)
+- **İlion şehir suru, kale yamacı; İlion şehir suru, kuzeydoğu; İlion şehir suru, doğu ve 2 kayıt daha** (üst duvar): Surun yüksekliği, kalınlığı ve dişleri bizim tahminimiz. (Jablonka 2014c, Abb. 51)
+- **İlion şehir suru, kale yamacı; İlion şehir suru, kuzeydoğu; İlion şehir suru, doğu ve 2 kayıt daha** (kule): Kulelerin yeri ve biçimi hayalidir. Okunan kaynaklarda bu surun kulesinden söz edilmiyor; böyle uzun bir sur kulesiz düşünülemez. (Jablonka 2014c, Abb. 51)
+- **Büyük kaide (IX K); Kaideler (IX R); Büyük kaide (IX H) ve 2 kayıt daha** (üst duvar): Kaidenin üstündeki heykel ya da yazıt hayalidir. (Dörpfeld 1902, s. 229)
+- **Yapı adası 1; Yapı adası 2; Yapı adası 3 ve 89 kayıt daha** (gövde ve çatı): Bu evlerin hepsi hayalidir. Bilinen, sokak düzeni ve bütün kent alanına yayılan Helenistik çanak çömlek; evlerin içi kazılmadı. Avlulu ev planı bizim seçimimiz. (Jablonka 2014c, s. 263, 340–341)
+- **Büyük tiyatro** (sahne): Sahnenin yalnız temeli biliniyor. İki katlı yapı ve öndeki sütunlu platform bizim tamamlamamız. (Schliemann 1884, No. 121)
+- **Batı kutsal alanı, büyük tapınak** (heykel): Heykel hayalidir. (Rose 2014, s. 200)
+- **Kuzey Yapısı** (gövde ve çatı): Yapının ne işe yaradığını okuduğumuz kaynaklardan çıkaramadık. Üst bölümü hayalidir. (Jablonka 2014c, Abb. 51)
+- **Üst Kutsal Alan’ın mermer sunağı** (gövde ve çatı): Sunağın üst bölümü hayalidir. (Jablonka 2014c, Abb. 51)
+- **Agoranın sütunlu galerisi (hayali); Agoradaki heykeller (hayali); Agora (yeri tahmin)** (temel): Kentin meydanı. Cincinnati ekibi onu köşesinde Meclis binası, yanında “Basileion” denen yapıyla anlatıyor. Biz yerini Meclis’in güneyindeki boşluğa koyduk; döşemesi ve sınırı hayalidir. (CERHAS, Troya VIII, Troy VIII)
+- **Agoranın sütunlu galerisi (hayali)** (gövde ve çatı): Bu galeri hayalidir. Yunan meydanlarında böyle galeriler olurdu; İlion’unki hakkında okuduğumuz kaynaklarda bilgi yok. (CERHAS, Troya VIII, Troy VIII)
+- **Agoranın sütunlu galerisi (hayali)** (kolon): Sütunlar hayalidir. (CERHAS, Troya VIII, Troy VIII)
+- **Pazar tezgâhları (hayali)** (günlük eşya): Tezgâhlar, testiler, arabalar hayalidir. Meydanda pazar kurulduğunu yazan bir kaynak okumadık; Yunan kentlerinde alışveriş böyle yerlerde yapılırdı. (CERHAS, Troya VIII, Troy VIII)
+- **Agoradaki heykeller (hayali)** (üst duvar): Heykeller hayalidir. (CERHAS, Troya VIII, Troy VIII)
+- **Gündelik eşya** (günlük eşya): Eşyanın yeri hayalidir. Çemberlerin çevresinde kupa, çömlek ve büyük karıştırma kapları bulundu. (Rose 2014, böl. 2, s. 50–51)
+- **Bilmediğimiz evler (maket)** (maket): Bu blok bir maket. Kale tepesinin bu yüzyıllarda nasıl göründüğü bilinmiyor: MÖ 3. yüzyılda yeni tapınak için tepe kazınıp düzlendi, ne varsa atıldı. (Rose 2014, böl. 2, s. 44)
+- **Kayıp Athena tapınağı (maket)** (maket): Bu blok bir maket. MÖ 7. yüzyılın sonunda burada bir Athena tapınağı vardı, ama yeri bulunamadı. Dörpfeld onu sonraki tapınağın güneyinde, daha yüksek bir terasta aradı; o teras Helenistik çağda kazınıp atıldı. Locris’ten gelen genç kızların hizmet ettiği tapınak buydu. (Rose 2014, böl. 2, s. 59–60; Dörpfeld 1902, s. 209)
+- **Bilmediğimiz evler (maket)** (maket): Bu blok bir maket. Köyün evleri tepenin ortasında da vardı, ama yeni tapınak için tepe düzlenirken hepsi atıldı. (Rose 2014, böl. 2, s. 44; Dörpfeld 1902, s. 207)
+- **Gündelik eşya** (günlük eşya): Eşyanın yeri ve biçimi hayalidir. (Dörpfeld 1902, s. 206–207)
+- **Yollar** (yol güzergâhı): Yolların yeri hayalidir. (Jablonka 2014c, Abb. 51)
+- **Batı kutsal alanına inen yol** (yol güzergâhı): Yolun yeri hayalidir. (Jablonka 2014c, Abb. 51)
 
 ### Troya IX
 
-- **Yapı IX M** (gövde ve çatı): Üst yapısı bilinmiyor. (Dörpfeld 1902, s. 214–217)
-- **Aşağı şehir yapı adası 1 (tahmini); Aşağı şehir yapı adası 2 (tahmini); Aşağı şehir yapı adası 3 (tahmini) ve 67 kayıt daha** (gövde ve çatı): Sokak ızgarasının erken Helenistik çağda kurulduğu kazıyla belli. Ada ölçüsü okunan kaynaklarda verilmiyor; buradaki ölçü ve evler hayalidir. (Rose 2014, s. 202)
+- **Yapı adası 1; Yapı adası 2; Yapı adası 3 ve 91 kayıt daha** (gövde ve çatı): Bu evler hayalidir. Roma kentinin sokakları ve bütün alana yayılan çanak çömleği biliniyor; evlerin pek azı kazıldı. (Jablonka 2014c, s. 263, 340–341)
 
 ## 3. Sayısı bizim olan ölçüler
 
@@ -169,16 +189,36 @@ Kaynakta sayı verilmediği için bunlar tahmindir; kartta mavi görünür.
 
 ### Troya VIII
 
-- yükseklik: 0,8 m — Apsisli sunak
-- kalınlık: 2,6 m — İlion şehir suru, batı ve güney; İlion şehir suru, doğu ve kuzey
-- duvar eğimi: 0,02 m/m — İlion şehir suru, batı ve güney; İlion şehir suru, doğu ve kuzey
-- taş altyapının yüksekliği: 1 m — İlion şehir suru, batı ve güney; İlion şehir suru, doğu ve kuzey
-- üst bölümün yüksekliği: 5,5 m — İlion şehir suru, batı ve güney; İlion şehir suru, doğu ve kuzey
-- oturma sırası sayısı: 26 adet — Büyük tiyatro (Tiyatro A)
-
-### Troya IX
-
-- yükseklik: 1,6–5 m — Athena sunağı IX Z; Yapı IX M; Aşağı şehir yapı adası 1 (tahmini) ve 69 kayıt daha
+- kapi: 1,2–2,6 m — Athena İlias Tapınağı; Taştan ilk tapınak (Yapı 312)
+- sutun h: 3,1–5,2 m — Doğu galerisinin geniş ucu (IX M); Batı kutsal alanı, büyük tapınak; Batı kutsal alanı, küçük tapınak ve 4 kayıt daha
+- cati: 1,5–3,3 m — Doğu galerisinin geniş ucu (IX M); Meclis binası (Bouleuterion); Agoranın sütunlu galerisi (hayali)
+- alinlik: 1,25–1,9 m — Kutsal alanın kapısı (IX D); Kuzey Yapısı; Taştan ilk tapınak (Yapı 312)
+- podyum: 0,42–1,12 m — Athena’nın büyük sunağı (IX Z); Üst Kutsal Alan’ın mermer sunağı
+- masa: 0,95–1,18 m — Athena’nın büyük sunağı (IX Z); Üst Kutsal Alan’ın mermer sunağı
+- kalınlık: 0,8–2,6 m — İlion şehir suru, kale yamacı; İlion şehir suru, kuzeydoğu; İlion şehir suru, doğu ve 6 kayıt daha
+- yükseklik: 0,32–9 m — İlion şehir suru, kale yamacı; İlion şehir suru, kuzeydoğu; İlion şehir suru, doğu ve 22 kayıt daha
+- siper yüksekliği: 1,3 m — İlion şehir suru, kale yamacı; İlion şehir suru, kuzeydoğu; İlion şehir suru, doğu ve 2 kayıt daha
+- korunan: 0,8 m (temel ve ilk sıralar) — İlion şehir suru, kale yamacı; İlion şehir suru, kuzeydoğu; İlion şehir suru, doğu ve 2 kayıt daha
+- oturma sırası sayısı: 52 adet — Büyük tiyatro
+- aci: 190 derece — Büyük tiyatro
+- yol: 1,9 m — Büyük tiyatro
+- merdiven: 9 adet — Büyük tiyatro
+- on sahne: 2,9 m — Büyük tiyatro
+- sahne h: 8,2 m — Büyük tiyatro
+- on sutun: 8 adet — Meclis binası (Bouleuterion)
+- basamak: 1–2 adet — Batı kutsal alanı, büyük tapınak; Batı kutsal alanı, küçük tapınak; Batı kutsal alanı, kuzeydeki tapınak ve 2 kayıt daha
+- basamak h: 0,2–0,24 m — Batı kutsal alanı, büyük tapınak; Batı kutsal alanı, küçük tapınak; Batı kutsal alanı, kuzeydeki tapınak ve 2 kayıt daha
+- on oda: 3,4 m — Kuzey Yapısı
+- duvar: 0,8 m — Agoranın sütunlu galerisi (hayali)
+- sutun cap: 0,56 m — Agoranın sütunlu galerisi (hayali)
+- aralik: 2,6 m — Agoranın sütunlu galerisi (hayali)
+- arsitrav: 0,4 m — Agoranın sütunlu galerisi (hayali)
+- friz: 0,52 m — Agoranın sütunlu galerisi (hayali)
+- triglif: 0,32 m — Agoranın sütunlu galerisi (hayali)
+- kornis: 0,2 m — Agoranın sütunlu galerisi (hayali)
+- korunan: 0,4–0,5 m — Teras Evi, yeniden kurulmuş; Sur dibindeki küçük yapı (“House 850”); Güney surunun önündeki ev ve 5 kayıt daha
+- genişlik: 7 m — Tapınağa çıkan yol
+- kot: 32,3 m (yamaç, meydan için düz varsayıldı) — Agora (yeri tahmin)
 
 ### Bugün
 
@@ -224,3 +264,8 @@ Bunlar için kaynak var; çelişki, belirsizlik ya da sadelik yüzünden çizilm
 - **F 4/5, C 8, zA 5, HJ 6/7 ve K 6’daki küçük sondajlar** (Troya III–V): Duvar parçaları bulundu ama ölçüleri ve planları elimizdeki kaynakta yok. Buralarda maket bloklar duruyor. (Blum 2012, s. 42–47)
 - **Troya IV’ün mutfak çukurları (“bothroi”)** (Troya III–V): E 6’da 0,8–1,3 m çapında çukurlar bulundu. Yeri evlerin tabanının içinde kaldığı için sahnede açılmadı. (Blum 2012, s. 102–105)
 - **Planda görünen kopuk duvar parçaları (Troya III)** (Troya III–V): Hiçbir odaya bağlanamayan yaklaşık yirmi parça. Hangi eve ait oldukları bilinmiyor. (Ünlüsoy 2010, Plan 13)
+- **Tapınağın asıl metop kabartmaları (Helios ve savaş sahneleri)** (Troya VIII): Berlin’deki kabartmalar sahnede kopyalanmadı. Yerlerine konusu belirsiz, bizim kurduğumuz figürler kondu. (Dörpfeld 1902, s. 224)
+- **Batı kutsal alanının geç Arkaik tapınağı** (Troya VIII): Var olduğu yazıyor ama okuduğumuz kaynaklarda planı yok. (Rose 2014, böl. 2, s. 69)
+- **Kentin güney ucundaki Helenistik evler (C29, w28, y28/29)** (Troya VIII): Kazıldıkları biliniyor; planlarını veren makalelere ulaşılamadı. Yerlerinde hayali evler duruyor. (Rose 2014, s. 197)
+- **Basileion (agoradaki resmî yapı)** (Troya VIII): Yalnız adı biliniyor; yeri ve planı okuduğumuz kaynaklarda yok. (CERHAS, Troya VIII, Troy VIII)
+- **Akhilleus ve öteki kahraman tümülüsleri** (Troya VIII): MÖ 3. yüzyılda yükseltilen Sivritepe sahnenin dışında, 8 km ötede kalıyor. (Rose 2014, s. 205)

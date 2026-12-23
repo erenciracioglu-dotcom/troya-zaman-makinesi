@@ -255,6 +255,31 @@
    "url": "https://doi.org/10.1017/S0066154613000021",
    "lisans": "",
    "erisim": "yalnız özet"
+  },
+  "cerhas": {
+   "kisa": "CERHAS, Troya VIII",
+   "kisa_en": "CERHAS, Troy VIII",
+   "tam": "Center for the Electronic Reconstruction of Historical and Archaeological Sites (CERHAS), University of Cincinnati: Troy. Troy VIII, video anlatısı.",
+   "tam_en": "Center for the Electronic Reconstruction of Historical and Archaeological Sites (CERHAS), University of Cincinnati: Troy. Troy VIII, video narration.",
+   "url": "http://cerhas.uc.edu/troy/troy_viii_video.html",
+   "lisans": "yalnız okundu, görsel alınmadı",
+   "erisim": "sayfanın metni"
+  },
+  "aslanrose2013": {
+   "kisa": "Aslan ve Rose 2013",
+   "kisa_en": "Aslan and Rose 2013",
+   "tam": "C. C. Aslan ve C. B. Rose, City and Citadel at Troy from the Late Bronze Age through the Roman Period (2013).",
+   "tam_en": "C. C. Aslan and C. B. Rose, City and Citadel at Troy from the Late Bronze Age through the Roman Period (2013).",
+   "lisans": "telifli",
+   "erisim": "Bölümün kendisine ulaşılamadı. Yalnız arama sonucunda görünen parça okundu (s. 23: tapınak 6 × 12 sütunlu)."
+  },
+  "jablonka2014c": {
+   "kisa": "Jablonka 2014c",
+   "tam": "P. Jablonka, Archäologischer Survey im Stadtgebiet von Troia. Studia Troica Monographien 5 (2014) 262–363.",
+   "lisans": "açık erişim (Tübingen)",
+   "erisim": "tam metin",
+   "doi": "10.15496/publikation-14968",
+   "url": "https://doi.org/10.15496/publikation-14968"
   }
  },
  "ulasilamayan": [
@@ -439,6 +464,41 @@
    "neden": "Hiçbir odaya bağlanamayan yaklaşık yirmi parça. Hangi eve ait oldukları bilinmiyor.",
    "k": "unlusoy2010",
    "y": "Plan 13"
+  },
+  {
+   "evre": "VIII",
+   "ad": "Tapınağın asıl metop kabartmaları (Helios ve savaş sahneleri)",
+   "neden": "Berlin’deki kabartmalar sahnede kopyalanmadı. Yerlerine konusu belirsiz, bizim kurduğumuz figürler kondu.",
+   "k": "dorpfeld1902",
+   "y": "s. 224"
+  },
+  {
+   "evre": "VIII",
+   "ad": "Batı kutsal alanının geç Arkaik tapınağı",
+   "neden": "Var olduğu yazıyor ama okuduğumuz kaynaklarda planı yok.",
+   "k": "rose2014k",
+   "y": "s. 69"
+  },
+  {
+   "evre": "VIII",
+   "ad": "Kentin güney ucundaki Helenistik evler (C29, w28, y28/29)",
+   "neden": "Kazıldıkları biliniyor; planlarını veren makalelere ulaşılamadı. Yerlerinde hayali evler duruyor.",
+   "k": "rose2014",
+   "y": "s. 197"
+  },
+  {
+   "evre": "VIII",
+   "ad": "Basileion (agoradaki resmî yapı)",
+   "neden": "Yalnız adı biliniyor; yeri ve planı okuduğumuz kaynaklarda yok.",
+   "k": "cerhas",
+   "y": "Troy VIII"
+  },
+  {
+   "evre": "VIII",
+   "ad": "Akhilleus ve öteki kahraman tümülüsleri",
+   "neden": "MÖ 3. yüzyılda yükseltilen Sivritepe sahnenin dışında, 8 km ötede kalıyor.",
+   "k": "rose2014",
+   "y": "s. 205"
   }
  ]
 }

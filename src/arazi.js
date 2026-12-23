@@ -1,6 +1,7 @@
 // Arazi, ova ve deniz tek agda: yukseklik kopruleri GLSL'de ve islemcide ayni formulle hesaplanir.
 import * as T from '../varlik/kutuphane/three.module.js';
 import {ORTAK,GOK_LUT,ISIK,ZEMIN,YERORTU,ZEMIN_HAM,ORTU_HAM} from './glsl.js';
+import {yer} from './veri.js';
 export const DOKU_GLSL=/* glsl */`
 #ifndef KALITE
 #define KALITE 1
@@ -25,12 +26,18 @@ export class Arazi{
     this.v=v; const A=v.arazi,H=v.ham; this.A=A;
     const yt=(d,n,k)=>{const t=k?new T.DataArrayTexture(d,n,n,k):new T.DataTexture(d,n,n);t.format=T.RedFormat;t.type=T.HalfFloatType;t.minFilter=t.magFilter=T.LinearFilter;t.wrapS=t.wrapT=T.ClampToEdgeWrapping;t.needsUpdate=true;return t;};
     this.katman=A.cekirdek.katman; this.kayma=A.cekirdek.kayma;
-    this.u={uCek:{value:yt(H.cek.h,A.cekirdek.n,this.katman.length)},uOrta:{value:yt(H.orta.h,A.orta.n)},uUzak:{value:yt(H.uzak.h,A.uzak.n)},uOva:{value:yt(H.ova.h,A.kiyi.n)},uKiyi:{value:yt(H.kiyi.h,A.kiyi.n,A.kiyi.dilim)},uCekK:{value:new T.Vector4(0,0,0,this.kayma)},uKiyiK:{value:new T.Vector4(0,1,0,0)},uOvaK:{value:new T.Vector4(v.kiyi.ova_egimi.d,0,A.egim,0)},uMaskeC:{value:null},uMaskeO:{value:null},uMaskeC2:{value:null},uMaskeO2:{value:null},uIrmak:{value:null},uEvreZ:{value:new T.Vector4(60,0,0,0)},uYC:{value:null},uYO:{value:null},uYU:{value:null},uOC:{value:null},uOO:{value:null},uOU:{value:null}};
+    this.u={uCek:{value:yt(H.cek.h,A.cekirdek.n,this.katman.length)},uOrta:{value:yt(H.orta.h,A.orta.n)},uUzak:{value:yt(H.uzak.h,A.uzak.n)},uOva:{value:yt(H.ova.h,A.kiyi.n)},uKiyi:{value:yt(H.kiyi.h,A.kiyi.n,A.kiyi.dilim)},uCekK:{value:new T.Vector4(0,0,0,this.kayma)},uKiyiK:{value:new T.Vector4(0,1,0,0)},uOvaK:{value:new T.Vector4(v.kiyi.ova_egimi.d,0,A.egim,0)},uMaskeC:{value:null},uMaskeO:{value:null},uMaskeC2:{value:null},uMaskeO2:{value:null},uIrmak:{value:null},uEvreZ:{value:new T.Vector4(60,0,0,0)},uYC:{value:null},uYO:{value:null},uYU:{value:null},uTiyA:{value:new T.Vector4()},uTiyB:{value:new T.Vector4()},uTiyK:{value:new T.Vector4()},uMeyA:{value:new T.Vector4()},uMeyB:{value:new T.Vector4()},uOC:{value:null},uOO:{value:null},uOU:{value:null}};
     this.ort=ort; this.gorus='kayan'; this.yil=-1330; this.ek=[]; this.surum=0; this.nC=320; this.nO=256; this._iz='';
     // yuzey takvimi: [yil, katman]; ayni yuzeyin durdugu araliklar duz kalir
     const k=a=>this.katman.indexOf(a); this.takvim=[[-3000,k('dogal')],[-2925,k('dogal')],...(k('Io')<0?[[-2900,k('I')]]:[[-2900,k('Io')],[-2612,k('Io')],[-2600,k('Io'),k('I'),.28],[-2557,k('Io'),k('I'),.28],[-2549,k('Io'),k('I'),.55],[-2531,k('Io'),k('I'),.55],[-2525,k('I')]]),[-2504,k('I')],...(k('IIa')<0?[[-2480,k('II')]]:[[-2490,k('IIa')],[-2459,k('IIa')],[-2451,k('IIb')],[-2404,k('IIb')],[-2395,k('II')]]),[-2352,k('II')],[-2334,k('III')],[-2202,k('III')],[-2188,k('IV')],[-1962,k('IV')],[-1948,k('V')],[-1758,k('V')],...(k('VIe')<0?[[-1560,k('VI')]]:[[-1612,k('V')],[-1566,k('VIe')],[-1528,k('VIe')],[-1478,k('VI')]]),[-1300,k('VI')],[-1275,k('VIIa')],[-1180,k('VIIa')],[-1110,k('VIIb')],[-1000,k('VIIb')],[-700,k('VIII')],[-245,k('VIII')],[-228,k('IX')],[480,k('IX')],[1200,k('1870')],[1871,k('1870')],[1900,k('bugun')],[2100,k('bugun')]];
-    this.zamanla(this.yil);
+    this.tiyatroKur(v);this.meydanKur(v);this.zamanla(this.yil);
   }
+  // buyuk tiyatronun yamaci: olculeri yapi kaydindan
+  // meydan: yamacın düzlenmiş bölümü. Yeri, boyu ve kotu 'duz' alanı olan zemin kaydından gelir
+  meydanKur(v){const e=(v.yapilar||[]).find(q=>q.tur==='zemin'&&q.duz);if(!e)return;const d=e.duz,f=d.a*Math.PI/180,c=yer(d.c[0],d.c[1]),b=yer(d.c[0]+Math.cos(f),d.c[1]+Math.sin(f));this.u.uMeyA.value.set(c[0],c[1],b[0]-c[0],b[1]-c[1]);this.u.uMeyB.value.set(d.l/2,d.w/2,e.olcu.kot.d,0);this.meyPay=d.pay;const z=e.zaman;this.meyZ=[z.yapim[0],z.yapim[1],z.son[1],z.son[1]+600];}
+  meydanOy(x,z,h){const A=this.u.uMeyA.value,B=this.u.uMeyB.value,qx=x-A.x,qz=z-A.y;if(Math.abs(qx)+Math.abs(qz)>170)return h;const st=t=>{t=Math.min(1,Math.max(0,t));return t*t*(3-2*t);},s=Math.abs(qx*A.z+qz*A.w)-B.x,t=Math.abs(-qx*A.w+qz*A.z)-B.y,d=Math.hypot(Math.max(s,0),Math.max(t,0));return h+(B.z-h)*(1-st(d/13));}
+  tiyatroKur(v){const e=(v.yapilar||[]).find(q=>q.tur==='tiyatro_b');if(!e)return;const o=k=>e.olcu[k].d,c=yer(e.merkez[0],e.merkez[1]),f=e.yon*Math.PI/180,d=yer(e.merkez[0]+Math.cos(f),e.merkez[1]+Math.sin(f)),r0=o('orkestra')+1.1,R=o('yaricap');this.u.uTiyA.value.set(c[0],c[1],d[0]-c[0],d[1]-c[1]);this.u.uTiyB.value.set(r0,R,o('alt')+.4,(o('ust')-o('alt')-.55)/(R-r0));this.u.uTiyK.value.set(0,o('sahne_ara')+o('sahne_w'),o('sahne_l')/2,0);const z=e.zaman;this.tiyZ=[z.yapim[0]-6,z.yapim[0]+4,z.son[1],z.son[1]+500];}
+  tiyatroOy(x,z,h){const A=this.u.uTiyA.value,B=this.u.uTiyB.value,K=this.u.uTiyK.value,qx=x-A.x,qz=z-A.y,r=Math.hypot(qx,qz);if(r>90)return h;const st=(a,b,t)=>{t=Math.min(1,Math.max(0,(t-a)/(b-a)));return t*t*(3-2*t);},s=qx*A.z+qz*A.w,t=-qx*A.w+qz*A.z,ko=B.z+B.w*Math.min(B.y-B.x,Math.max(0,r-B.x))-1.5,wc=(1-st(B.y+.5,B.y+9,r))*st(-15,-7,s);h+=(ko-h)*wc;const ws=st(-K.y-7,-K.y-1,s)*(1-st(-9,-3,s))*(1-st(K.z+1,K.z+8,Math.abs(t)));return h+(Math.min(h,B.z-.15)-h)*ws;}
   // yer haritalarini ekran kartinda pisirir; takim: karsilastirma icin iki ayri kopya
   pisir(rend,takim=0){
     const iz=this._iz+'|'+(this.maskeIz||'');this.tk=this.tk||[];let t=this.tk[takim];
@@ -45,7 +52,7 @@ export class Arazi{
   zamanla(y){
     this.yil=y; const c=this.yerAt(y); this.u.uCekK.value.set(c[0],c[1],c[2],this.kayma);
     const kj=this.v.kiyi,yol=kj.yollar[this.gorus].map(i=>[kj.dilimler[i].yil,i]); const d=this.bul(yol,Math.min(y,1950)); const dz=this.bul(kj.deniz_duzeyi.noktalar,y); const nk=kj.deniz_duzeyi.noktalar; let j=0;while(j<nk.length-2&&nk[j+1][0]<=y)j++; const f=Math.min(1,Math.max(0,(y-nk[j][0])/(nk[j+1][0]-nk[j][0])));
-    this.deniz=nk[j][1]+(nk[j+1][1]-nk[j][1])*f; this.u.uKiyiK.value.set(d[0],d[1],d[3],this.deniz); const b=Math.min(1,Math.max(0,(y+50)/1900)); this.u.uOvaK.value.y=b*b*(3-2*b); const iz=[c[0],c[1],c[2].toFixed(3),d[0],d[1],d[3].toFixed(2),this.deniz.toFixed(2)].join(); if(iz!==this._iz){this._iz=iz;this.surum++;}
+    this.deniz=nk[j][1]+(nk[j+1][1]-nk[j][1])*f; this.u.uKiyiK.value.set(d[0],d[1],d[3],this.deniz); const b=Math.min(1,Math.max(0,(y+50)/1900)); this.u.uOvaK.value.y=b*b*(3-2*b); if(this.tiyZ){const q=this.tiyZ,k=y<q[1]?(y-q[0])/(q[1]-q[0]):1-(y-q[2])/(q[3]-q[2]);this.u.uTiyK.value.x=Math.min(1,Math.max(0,k));}if(this.meyZ){const q=this.meyZ,k=y<q[1]?(y-q[0])/(q[1]-q[0]):1-(y-q[2])/(q[3]-q[2]);this.u.uMeyB.value.w=Math.min(1,Math.max(0,k));}const iz=[this.u.uTiyK.value.x.toFixed(2),this.u.uMeyB.value.w.toFixed(2),c[0],c[1],c[2].toFixed(3),d[0],d[1],d[3].toFixed(2),this.deniz.toFixed(2)].join(); if(iz!==this._iz){this._iz=iz;this.surum++;}
   }
   // --- islemci tarafi (GLSL ile ayni)
   _bil(f,n,u,v,of=0){const x=Math.min(n-1,Math.max(0,u*n-.5)),y=Math.min(n-1,Math.max(0,v*n-.5)),i=Math.min(n-2,x|0),j=Math.min(n-2,y|0),a=x-i,b=y-j,o=of+j*n+i;return (f[o]*(1-a)+f[o+1]*a)*(1-b)+(f[o+n]*(1-a)+f[o+n+1]*a)*b;}
@@ -55,7 +62,7 @@ export class Arazi{
     const A=this.A,U=this.u,K=A.kiyi,q=(x-K.x)/K.boy+.5,r=(z+K.y)/K.boy+.5,ic=q>=0&&r>=0&&q<=1&&r<=1,hb=this.hBugun(x,z),k=U.uKiyiK.value,n2=K.n*K.n; const kn=ic?this._bil(this.v.ham.ova.f,K.n,q,r):-500; const d=ic?this._bil(this.v.ham.kiyi.f,K.n,q,r,k.x*n2)*(1-k.z)+this._bil(this.v.ham.kiyi.f,K.n,q,r,k.y*n2)*k.z:(hb<=.05?200:-4000);
     const ds=k.w,O=U.uOvaK.value,kara=Math.max(-d,0),den=Math.max(d,0),st=t=>{t=Math.min(1,Math.max(0,t));return t*t*(3-2*t);}; const f=ds+.25*(1-Math.exp(-kara/40))+O.x*kara+.35*st((kara-40)/360)-Math.min(den*.012,1.2)-Math.min(den*.004,9);
     const mx=(a,b,t)=>a+(b-a)*t; let ova=mx(Math.min(f,Math.max(hb,ds-10)),hb,O.y); if(den>0&&O.y<1)ova=mx(f,hb<=.05?f:hb,O.y); let gom=hb-O.z*Math.max(kn,0); const m=Math.max(Math.abs(x),Math.abs(z)),C=U.uCekK.value; if(m<A.cekirdek.boy*.5-.5){gom=this.cekirdek(x,z,C.x);if(C.z>0)gom=mx(gom,this.cekirdek(x,z,C.y),C.z);}
-    let h=kn>0?Math.max(gom,ova):gom; if(hb<=.05&&kn<=0)h=Math.min(h,ds-1-Math.min(den*.02,20)); return {h,ova:kn>0&&ova>=gom,d};
+    let h=kn>0?Math.max(gom,ova):gom; if(hb<=.05&&kn<=0)h=Math.min(h,ds-1-Math.min(den*.02,20)); const mk=U.uMeyB.value.w;if(mk>0)h+=(this.meydanOy(x,z,h)-h)*mk;const tk=U.uTiyK.value.x;if(tk>0)h+=(this.tiyatroOy(x,z,h)-h)*tk; return {h,ova:kn>0&&ova>=gom,d};
   }
   yukseklik(x,z){return this.zemin(x,z).h;}
   // acik hendegin kenarina uzaklik (icinde eksi); hendek yoksa 1e9

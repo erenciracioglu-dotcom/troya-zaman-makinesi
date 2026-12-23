@@ -40,11 +40,35 @@ Her satırın sonunda kaynak kısaltması ve sayfa var. Kısaltmalar `veri/kayna
 - Arkeobotanik: laubwerfende meşe baskın (Troya VI dahil); orman bitkileri VI'da %33 → VIIa'da %10; VI'dan itibaren arpa öne çıkıyor. riehl2014 s. 741, 750, 754.
 
 ## Yunan ve Roma dönemi
-- Athena Tapınağı temeli: genişlik 16,40 m; uzunluk metinde "55,70 m" basılı (s. 220, sayfa görüntüsünden doğrulandı) ama aynı metinde 13 sütun × 2,88 m = 34,56 m (s. 221) ve Levha VII'de ~35,2 m ölçülüyor → 35,70 m, dizgi hatası.
-- Dörpfeld tapınağı çevre sütunsuz (prostylos) tamamlıyor s. 221; önde 6 sütunlu Dor cephe Levha VIII.
-- Kutsal alan ~80 × 80 m s. 217. Bouleuterion MÖ geç 2. yy; şehir suru MÖ 3. yy üçüncü çeyreği (~241–229), Lysimakhos değil; Fimbria yıkımı MÖ 85. rose2014 s. 196–198.
-- MÖ 7. yy ortasında yıkım/terk izi (KL4/5, D9, West Sanctuary). aslan2009 s. 33–34.
-- Geç Roma evleri ~MS 500 depreminde yıkılmış. jablonka2011 s. 22–31.
+**Tarih sırası (Rose 2014, böl. 2 = rose2014k; Rose 2014 = rose2014; Aslan 2009)**
+- MÖ ~1050: VIIb2 yıkımı. 10. yy'da yerel üretim halkalı amforalar; ev duvarı bulunamadı ama fırınları olan bir yerleşme olmalı. rose2014k s. 45–46.
+- MÖ geç 9. / erken 8. yy: yıkık Teras Evi yeniden kuruldu, 4,0 × 11,3 m oda + dar koridor, apsisli sunak 5,6 × 1,8 m, yuvalı kaide. rose2014k s. 50, Fig. 2.2 (koordinatlı plan). Geç 8. yy: 1,4 m uzatıldı, kaide yerine sıra taşı, sunak örtüldü. s. 50.
+- MÖ ~700: VI surunun dibinde 28 taş döşeli çember, ort. çap 2 m; üstlerinde yanık kara toprak; şölen kapları; ~3 m yüksek terasta, Teras Evi'nin ~20 m doğusunda. rose2014k s. 50–51, Fig. 2.4. D9'da ocaklı, fırınlı ev. s. 50.
+- “Yakma Yeri”: kalenin 80–90 m kuzeybatısında oval yapı 10 × 5,5 m (rose2014k s. 51); 10,5 × 5,5 m, plan koordinatlı R 9112–9122, H 10753–10760, kot 6,8–8 m (aslan2009 s. 38, Fig. 6). MÖ 7. yy ortasında bırakıldı.
+- Kuzeydoğu burcu önü: MÖ 750–700 taşlı yüzey, burcu saran eğri duvar (aslan2009 s. 34–36, Fig. 2); MÖ ~650 moloz tabakası, taşlar 10 cm–1 m (s. 37). Neden: deprem ya da saldırı, kesin değil (s. 40).
+- MÖ ~625: Erken Arkaik Kült Yapısı (Building 312), kireçtaşı; odalar 6 × 4,6 ve 6 × 5,3 m; yaklaşık 500 yıldır tümüyle taştan ilk yapı. Teras duvarları 1,5 m ötede, belki ahşap sütun taşıyordu. rose2014k s. 54, Fig. 2.5 (koordinatlı plan). Sunak A (apsisli, J biçimli) ve B (dikdörtgen), 4 m aralı, arada duvar. s. 54–56.
+- Athena'nın Arkaik tapınağı: yeri bilinmiyor; kuyu Bh ve inen basamak kalan tek parça, basamak “olasılıkla Arkaik”. s. 59–60, Fig. 2.9.
+- MÖ 5. yy: çok az buluntu. MÖ 4. yy'a kadar küçük yerleşme. jablonka2014c s. 333.
+- Dörpfeld'in VIII. tabakası: kaba taşlı çevre duvarı (V.–IV. yy tahmini), üç yuvarlak kule (h, K 4, U), doğuda içten ekle toplam 6 m kalın, S kapısı kapalı; 40'tan çok basamaklı merdiven, üst basamak 31,07 m, taban 32,20 m; ince duvarlı evler A 5–C 7 ve J 4–J 6. dorpfeld1902 s. 201–210, Levha VI. Strabon: Demetrios zamanında evlerin kiremit çatısı bile yoktu (s. 207).
+- Homeros surunun kuzey ve batısı MÖ 6. yy'da sökülüp Sigeion'a taşındı (Strabon'a dayanarak). dorpfeld1902 s. 206.
+- MÖ ~240–229 (Antiokhos Hieraks): şehir suru; tapınak alanının duvarı surla bağlı, aynı tarihte. rose2014 s. 197–198. Önceki Lysimakhos tarihi yanlış.
+- Tepenin ortası tapınak yapılırken MÖ 3. yy'da düzlendi (rose2014k s. 44); Dörpfeld bunu Romalılara verir (s. 206, 211).
+- Yapı IX M Helenistik kutsal alana ait: jablonkapernicka2009 s. 11; aslan2009 s. 37. Dörpfeld taşçı işaretlerine bakıp ilk imparatorlar çağına vermişti (s. 215). Revaklardan biri Claudius zamanında yapıldı, belki batıdaki (s. 227).
+- Cincinnati Üniversitesi'nin (CERHAS) Troya VIII anlatısı: tapınak alanı üç yandan revaklı, girişte propylaion, hepsi Dor düzeninde; tapınakla sunak arasında kuyu başlığı; batı kutsal alanında açık alana bakan iki tapınak, alçak teras duvarı, yüksek duvarlı iki sunaklı alan; agoranın köşesinde bouleuterion; surda çok kapı; Panathenaia alayı. ~MÖ 200.
+- Bouleuterion MÖ geç 2. yy (rose2014 s. 196). Batı kutsal alanında üç Arkaik, üç Helenistik tapınak ve Kuzey Yapısı; MÖ 85 yıkım tabakası (s. 198–199).
+- Sokak ızgarası erken Helenistik (rose2014 s. 202). Izgara ve sur hattı: jablonka2014c Abb. 51 (s. 341). Ada ekseni ~110 × 50 m ölçüldü.
+- MÖ 85 Fimbria (rose2014 s. 198; dorpfeld1902 s. 210).
+
+**Ölçüler**
+- Tapınak: temel 16,40 m × “55,70” (dizgi hatası, 35,70); sütun aralığı 2,88; triglif aralığı 1,44 (s. 220–221). Fig. 88'den ölçüldü: başlık levhası 1,30 × 0,18; arşitrav 0,75; friz 0,85; triglif 0,58; metop 0,86; korniş 0,25, 0,47 taşkın. Fig. 85: üç basamak, her biri ~0,33. Levha VIII: stilobat 15,5 m, sütun 6,2 m, alınlık 2,1 m, toplam ~11 m; zemin IX ~36,1–36,5.
+- Tapınağın planı tartışmalı: Dörpfeld yanlarda sütun olmadığını düşünür (s. 221); Aslan – Rose 2013 (s. 23, yalnız arama sonucundaki parça okundu) çepeçevre sütunlu, 6 × 12 der; proje planı da (aslan2009 Fig. 1) böyle çizer.
+- Doğu revağı (Levha VIII): zemin 37,4; sütun ~5,0 m; iç açıklık 5,9; arka duvar ~1,0; saçak 1,5; mahya ~7,9 m. Batı revağı: iki mermer basamak, sütun aralığı 2,30, alt çap 0,59 (s. 214). IX M: 17 m uzun, içte yuvarlak temelli sütun sırası (s. 215, Fig. 82).
+- Propylon: 4 sütunlu Dor ön yüz, arkada iki sütun, üç kapı (s. 212–213, Fig. 79–80); başlık çapı 0,56; arşitrav 0,40; friz 0,58.
+- Yuvarlak kuyu evi: alt basamak çapı 1,76 m, altı köşeli dikme, beş korkuluk + kafes, bir kapı; dikme ~1,25 m (Fig. 91–92, s. 228–229). Kuyuya ait olduğu kesin değil.
+- Bouleuterion: 29,6 × 25,7 m, duvar 1,6 m, 3 sıra bölmesi, iki kapı, podyum, renkli mermer döşeme (Fig. 93–97, s. 230–233).
+- Tiyatro A: ground plan No. 121 (schliemann1884 s. 211): oturma çukurunun yarıçapı ~55 m, üst kot +32,3, alt +15,2, sahne önü +10,5; sahne binası 48 × 11,5 m; 6000'den çok kişi; oturma basamakları sert kireçtaşı, mermer kaplama Roma. Yeri ve yönü jablonka2014c Abb. 51: merkez R 9520, H 10802, sahne kuzeybatıda.
+- Tiyatro C: orkestra ~10 m, çevresinde 1,30 m duvar, kireç harçlı, Roma (s. 234).
+- Roma kenti: sur ~3300 m, 60 hektardan büyük (s. 235). Geç Roma evleri 4.–6. yy: su borusu, gider, terrazzo, mozaik (jablonkapernicka2009 s. 12–16).
 
 ## Kıyı
 - 318 sondaj; koy en geniş 7000–6000 GÖ; Troya I–II'de deniz tepenin kuzey eteğinde; IV–VI'da dar kuru şerit; VI'dan beri Troya önünde 6–7 m tortul. kayan2014 s. 694, 714, 717.

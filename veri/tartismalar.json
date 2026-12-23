@@ -675,6 +675,200 @@
    }
   },
   {
+   "id": "viii_650",
+   "soru": {
+    "tr": "MÖ 650 dolaylarında ne oldu?",
+    "en": "What happened around 650 BC?"
+   },
+   "evre": [
+    "VIII"
+   ],
+   "gorusler": [
+    {
+     "id": "deprem",
+     "ad": {
+      "tr": "Deprem",
+      "en": "An earthquake"
+     },
+     "tr": "Rose, yıkımın alanın her yerinde aynı olduğuna ve bölgenin deprem geçmişine bakıp depremi daha olası görüyor.",
+     "en": "Rose points to the likeness of the destruction all over the site and to the region’s history of earthquakes, and thinks an earthquake more likely.",
+     "k": [
+      [
+       "rose2014k",
+       "s. 54"
+      ]
+     ]
+    },
+    {
+     "id": "saldiri",
+     "ad": {
+      "tr": "Saldırı da olabilir",
+      "en": "It may have been an attack"
+     },
+     "tr": "Aslan, o yıllarda Kimmerler’in Anadolu’yu sarstığını hatırlatıyor. Eldeki izlerin belirli bir nedeni göstermediğini yazıyor.",
+     "en": "Aslan recalls that the Kimmerians were shaking Anatolia in those years. She writes that the evidence does not point to a specific cause.",
+     "k": [
+      [
+       "aslan2009",
+       "s. 39–40"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Sahnede surun önüne taşlar iniyor, yapılar çöküyor; yangın ya da savaşçı yok.",
+    "en": "In the scene stones come down before the wall and buildings fall; there is no fire and no fighting."
+   }
+  },
+  {
+   "id": "viii_tapinak",
+   "soru": {
+    "tr": "Athena tapınağının yanlarında sütun var mıydı?",
+    "en": "Did the temple of Athena have columns along its sides?"
+   },
+   "evre": [
+    "VIII",
+    "IX"
+   ],
+   "gorusler": [
+    {
+     "id": "yok",
+     "ad": {
+      "tr": "Yalnız önde ve arkada",
+      "en": "Only at front and back"
+     },
+     "tr": "Dörpfeld kısa kenarların temelini daha geniş buldu ve merdivenin yalnız önde olduğunu gördü. Yanlarda düz duvar olduğunu düşündü.",
+     "en": "Dörpfeld found the foundation wider along the short sides and the stair only at the front. He thought the long sides were plain walls.",
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 221–222; Fig. 87"
+      ]
+     ]
+    },
+    {
+     "id": "var",
+     "ad": {
+      "tr": "Dört yanında",
+      "en": "On all four sides"
+     },
+     "tr": "Yeni araştırma tapınağı 6 × 12 sütunla çevrili görüyor; Troya kazılarının planı da öyle çiziyor.",
+     "en": "Newer research sees the temple ringed by 6 × 12 columns, and the plan of the Troy excavations draws it so.",
+     "k": [
+      [
+       "aslanrose2013",
+       "s. 23"
+      ],
+      [
+       "aslan2009",
+       "Fig. 1"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Sahnede dört yanı sütunlu.",
+    "en": "In the scene it has columns on all four sides."
+   }
+  },
+  {
+   "id": "viii_revak",
+   "soru": {
+    "tr": "Kutsal alanın galerilerini kim yaptırdı?",
+    "en": "Who built the colonnades of the precinct?"
+   },
+   "evre": [
+    "VIII",
+    "IX"
+   ],
+   "gorusler": [
+    {
+     "id": "roma",
+     "ad": {
+      "tr": "Augustus ve sonrası",
+      "en": "Augustus and his successors"
+     },
+     "tr": "Dörpfeld ustaların bloklara kazıdığı harflere ve kapının süslemesine bakıp galerileri ilk imparatorlar çağına verdi.",
+     "en": "Dörpfeld judged by the letters the masons cut into the blocks and by the ornament of the gateway, and dated the colonnades to the first emperors.",
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 211–217"
+      ]
+     ]
+    },
+    {
+     "id": "helen",
+     "ad": {
+      "tr": "MÖ 230 dolaylarında",
+      "en": "Around 230 BC"
+     },
+     "tr": "Kutsal alan duvarının temeli şehir suruna bağlı ve dolgusunda aynı yılların kapları var. Yeni kazılar bütün düzeni MÖ 3. yüzyıla veriyor.",
+     "en": "The foundation of the precinct wall is bonded with the city wall, and its fill holds pottery of the same years. The newer digs give the whole layout to the 3rd century BC.",
+     "k": [
+      [
+       "rose2014",
+       "s. 197–198"
+      ],
+      [
+       "jablonkapernicka2009",
+       "s. 11"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Sahnede MÖ 230 dolaylarında kuruluyor. Roma onarımı sonraki evrede.",
+    "en": "In the scene they go up around 230 BC. The Roman repairs come in the next phase."
+   }
+  },
+  {
+   "id": "viii_sur",
+   "soru": {
+    "tr": "Kentin surunu kim yaptırdı?",
+    "en": "Who built the city wall?"
+   },
+   "evre": [
+    "VIII"
+   ],
+   "gorusler": [
+    {
+     "id": "lysimakhos",
+     "ad": {
+      "tr": "Lysimakhos, MÖ 300",
+      "en": "Lysimachus, 300 BC"
+     },
+     "tr": "Strabon’un bir cümlesine dayanan eski görüş. Dörpfeld bile 40 stadionluk bir surun bu kente sığmadığını hesaplayıp karşı çıkmıştı.",
+     "en": "The older view, resting on a sentence in Strabo. Even Dörpfeld objected, reckoning that a wall of 40 stades would not fit this city.",
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 207–208"
+      ]
+     ]
+    },
+    {
+     "id": "hieraks",
+     "ad": {
+      "tr": "Antiokhos Hieraks, MÖ 241–229",
+      "en": "Antiochus Hierax, 241–229 BC"
+     },
+     "tr": "1996–97’de açılan temel çukurlarındaki kaplar MÖ 3. yüzyılın üçüncü çeyreğinden. Strabon’un sözü başka bir kentin, Alexandreia Troas’ın suruyla ilgili olmalı.",
+     "en": "The pottery from the foundation trenches opened in 1996–97 is of the third quarter of the 3rd century BC. Strabo’s words must refer to the wall of another city, Alexandria Troas.",
+     "k": [
+      [
+       "rose2014",
+       "s. 197–198"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Sahnede sur MÖ 241–229 arasında yükseliyor.",
+    "en": "In the scene the wall goes up between 241 and 229 BC."
+   }
+  },
+  {
    "id": "homeros",
    "soru": {
     "tr": "Homeros'un Troya'sı hangisi?",

@@ -106,6 +106,8 @@ def yuzey(ad):
         # kapi yollarini yumusat
         for e in YJ:
             if e['tur']=='kapi' and e['evre']==dz: w=sm(-3.0,0.5,poli(e['yol'])); z=z*(1-w)+nd.gaussian_filter(z,3.4)*w
+    for q in ZJ['yuzeyler'][ad].get('dolgu',[]):
+        w=sm(-.1,.9,poli(q['alan'],1.8)); ax_,ay_=sdk2yer(q['a'][0],q['a'][1]); bx_,by_=sdk2yer(q['b'][0],q['b'][1]); t_=np.clip(((X-ax_)*(bx_-ax_)+(Y-ay_)*(by_-ay_))/((bx_-ax_)**2+(by_-ay_)**2),0,1); z=z*(1-w)+(q['a'][2]+(q['b'][2]-q['a'][2])*t_)*w   # duvarla cevrili dolmus alan: basamak duvarin kalinligi icinde kalir
     for e in YJ:                                         # kot verilen sokaklar: ekseni boyunca kesin, yanlarda araziye karisir
         if e['tur']=='yol' and e['evre']==ad:
             for q in e['yollar']:

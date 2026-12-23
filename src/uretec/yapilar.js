@@ -7,6 +7,10 @@ import {Avlu} from './avlu.js';
 import {Iki} from './ii.js';
 import {Bir} from './bir.js';
 import {Maket} from './maket.js';
+import {Yunan} from './yunan.js';
+import {Kent} from './kent.js';
+import {Tiyatro} from './tiyatro.js';
+import {Erken} from './erken.js';
 import {MAH_K,evKayit} from './yerlesim.js';
 const V=p=>yer(p[0],p[1]), uz=(a,b)=>Math.hypot(b[0]-a[0],b[1]-a[1]), kar=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t], top=(a,b,k=1)=>[a[0]+b[0]*k,a[1]+b[1]*k];
 const yon=(a,b)=>{const l=uz(a,b)||1;return [(b[0]-a[0])/l,(b[1]-a[1])/l];}, sag=d=>[-d[1],d[0]];           // dunya xz'de saga normal
@@ -325,4 +329,4 @@ export class Uretec{
   magara(e){const Y=this.Y,a=V(e.ag),b=V(e.yon),d=yon(b,a),n=sag(d),id=this.pid(e,'tas'),c=top(a,d,.0),y=this.z(...a)-.8,w=1.4,h=2.2;Y.parca(id).merkez(c[0],y,c[1],.3,1);for(const s of[-1,1])this.duvarParca(top(c,n,s*(w/2+.9)),top(top(c,n,s*(w/2+.9)),d,3.2),1.6,y-.4,y+h+.5,null,id,null,{blok:{h:[.25,.4],l:[.4,.9]}});Y.parca(id).merkez(c[0],y+h,c[1],.5,1);Y.kutu(c[0],c[1],n[0],n[1],w+3,1.2,y+h,y+h+.7,D.KAYA,{});Y.dort([c[0]-n[0]*w*1.0,y-.2,c[1]-n[1]*w*1.0],[c[0]+n[0]*w*1.0,y-.2,c[1]+n[1]*w*1.0],[c[0]+n[0]*w*1.0,y+h,c[1]+n[1]*w*1.0],[c[0]-n[0]*w*1.0,y+h,c[1]-n[1]*w*1.0],D.KOMUR,{ton:-1,ao0:.15,ao1:.15});}
   cati_modern(e){const Y=this.Y,P=saga(e.cati.map(V)),h=ol(e,'yukseklik',5),y=e.taban,id=this.pid(e,'govde');Y.parca(id);const c=P.reduce((a,p)=>[a[0]+p[0]/4,a[1]+p[1]/4],[0,0]);for(const p of P){Y.merkez(p[0],y,p[1],.3,1);Y.kutuk([p[0],y-1,p[1]],[p[0],y+h,p[1]],.11,8,D.MERMER,{ton:-.4});}const n=12;for(let i=0;i<n;i++)for(let j=0;j<n;j++){const f=(s,t)=>{const a=kar(P[0],P[1],s),b=kar(P[3],P[2],s),q=kar(a,b,t);return [q[0],y+h+2.2*Math.sin(s*Math.PI)*.5+1.1*Math.sin(t*Math.PI),q[1]];};Y.merkez(c[0],y+h,c[1],.8,1);Y.dort(f(i/n,j/n),f((i+1)/n,j/n),f((i+1)/n,(j+1)/n),f(i/n,(j+1)/n),D.SIVA,{ton:1,olc:.3});Y.dort(f(i/n,(j+1)/n),f((i+1)/n,(j+1)/n),f((i+1)/n,j/n),f(i/n,j/n),D.SIVA,{ton:1,olc:.3,ao0:.6,ao1:.6});}}
 }
-Object.assign(Uretec.prototype,Esya,Avlu,Iki,Bir,Maket,{saat:saga,esyali(e){return e._u===undefined||e._u<150||new Rast(e.id+'?').r()<.38;}});
+Object.assign(Uretec.prototype,Esya,Avlu,Iki,Bir,Maket,Yunan,Kent,Tiyatro,Erken,{saat:saga,esyali(e){return e._u===undefined||e._u<150||new Rast(e.id+'?').r()<.38;}});

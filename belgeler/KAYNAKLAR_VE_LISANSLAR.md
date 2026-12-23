@@ -38,6 +38,9 @@
 | [Rutter, ders 7](https://sites.dartmouth.edu/aegean-prehistory/?p=624) | J. B. Rutter, Aegean Prehistoric Archaeology, Lesson 7. Dartmouth College (çevrimiçi ders). | Troya I bölümü okundu. Sayfa numarası olmadığı için atıflar bölüm başlığıyla verildi. Blegen’in 1950 cildini özetler; o cilde kendimiz ulaşamadık. | — |
 | [Şahoğlu 2020](https://acikders.ankara.edu.tr/mod/resource/view.php?id=144645) | V. Şahoğlu, PRT 203 ders notları, 10. ders: Troia I. Ankara Üniversitesi Açık Ders Malzemeleri, 2020. | Troia I a–d bölümleri okundu. Blegen ile Korfmann kazılarını özetler; asıl yayınlar ayrıca okunmadı. | — |
 | [Ivanova 2013](https://doi.org/10.1017/S0066154613000021) | M. Ivanova, Domestic architecture in the Early Bronze Age of western Anatolia: the row-houses of Troy I. Anatolian Studies 63 (2013) 17–33. | yalnız özet | — |
+| [CERHAS, Troya VIII](http://cerhas.uc.edu/troy/troy_viii_video.html) | Center for the Electronic Reconstruction of Historical and Archaeological Sites (CERHAS), University of Cincinnati: Troy. Troy VIII, video anlatısı. | sayfanın metni | yalnız okundu, görsel alınmadı |
+| Aslan ve Rose 2013 | C. C. Aslan ve C. B. Rose, City and Citadel at Troy from the Late Bronze Age through the Roman Period (2013). | Bölümün kendisine ulaşılamadı. Yalnız arama sonucunda görünen parça okundu (s. 23: tapınak 6 × 12 sütunlu). | telifli |
+| [Jablonka 2014c](https://doi.org/10.15496/publikation-14968) | P. Jablonka, Archäologischer Survey im Stadtgebiet von Troia. Studia Troica Monographien 5 (2014) 262–363. | tam metin | açık erişim (Tübingen) |
 
 Telifli yayınlardan ölçü ve bilgi alındı; metin, plan ya da fotoğraf kopyalanmadı. Dörpfeld 1902, Schliemann 1881 ve 1884 kamu malıdır.
 
