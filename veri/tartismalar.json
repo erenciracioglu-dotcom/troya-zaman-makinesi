@@ -110,6 +110,117 @@
    ]
   },
   {
+   "id": "viia_orta",
+   "soru": {
+    "tr": "VIIa’da tepenin ortasında ne vardı?",
+    "en": "What stood in the middle of the hill in VIIa?"
+   },
+   "evre": [
+    "VIIa"
+   ],
+   "gorusler": [
+    {
+     "id": "bos",
+     "ad": {
+      "tr": "Belki hiçbir şey",
+      "en": "Perhaps nothing"
+     },
+     "tr": "Dörpfeld evleri kale çevresinde bir halka, onun içinde seyrek bir ikinci halka olarak buldu. Ortada, kalıntı kalabilecek yerlerde bile ev izine rastlamadı.",
+     "en": "Dörpfeld found the houses in a ring around the citadel, with a thinner second ring inside it. In the middle he met no trace of houses, even in places where some could have survived.",
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 192"
+      ]
+     ]
+    },
+    {
+     "id": "buyuk",
+     "ad": {
+      "tr": "Yöneticilerin evleri",
+      "en": "The houses of the leaders"
+     },
+     "tr": "Blegen, kralın ve ileri gelenlerin evlerinin üst terasta durduğunu, tepenin üstü sonradan tıraşlanırken iz bırakmadan yok olduğunu düşünür.",
+     "en": "Blegen thinks the houses of the king and the leading families stood on the upper terrace and vanished without trace when the top of the hill was later shaved off.",
+     "k": [
+      [
+       "mylonas1964",
+       "s. 354"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Sahnede ikinci görüş gösteriliyor. Ortadaki evler hayalidir; kanıt modunda yalnız çizgi olarak kalırlar.",
+    "en": "The scene shows the second view. The houses in the middle are imaginary; in evidence mode only their outlines remain."
+   }
+  },
+  {
+   "id": "viia_sonu",
+   "soru": {
+    "tr": "Troya VIIa’yı kim yaktı?",
+    "en": "Who burnt Troy VIIa?"
+   },
+   "evre": [
+    "VIIa"
+   ],
+   "gorusler": [
+    {
+     "id": "savas",
+     "ad": {
+      "tr": "Kuşatan bir ordu",
+      "en": "A besieging army"
+     },
+     "tr": "Mylonas, Blegen’in kazısına dayanarak, sıkışık evleri ve gömülü küpleri yaklaşan bir düşmana karşı alınmış önlem sayar; yangını da Akhaların işi olarak görür.",
+     "en": "Drawing on Blegen’s excavation, Mylonas reads the cramped houses and sunken jars as preparations against an approaching enemy, and the fire as the work of the Achaeans.",
+     "k": [
+      [
+       "mylonas1964",
+       "s. 353, 355–358"
+      ]
+     ]
+    },
+    {
+     "id": "gocmen",
+     "ad": {
+      "tr": "Kuzeybatıdan gelen topluluklar",
+      "en": "Incomers from the north-west"
+     },
+     "tr": "Schachermeyr yıkımı Avrupa’dan gelen bir akına bağlar. Mylonas buna karşı çıkar: gelenler yerleşseydi izleri kalırdı.",
+     "en": "Schachermeyr puts the destruction down to an incursion from Europe. Mylonas objects that such people, had they settled, would have left traces.",
+     "k": [
+      [
+       "mylonas1964",
+       "s. 353, 356–357"
+      ]
+     ]
+    },
+    {
+     "id": "bilinmiyor",
+     "ad": {
+      "tr": "Bilinmiyor",
+      "en": "Not known"
+     },
+     "tr": "Dörpfeld, sakinlerin evlerini neden bıraktığını bilmediğimizi yazar. Son dönemin buluntuları da saldıranın adını vermez.",
+     "en": "Dörpfeld writes that we do not know why the inhabitants left their houses. The later finds do not name an attacker either.",
+     "k": [
+      [
+       "dorpfeld1902",
+       "s. 193"
+      ],
+      [
+       "thumm2014",
+       "s. 122"
+      ]
+     ]
+    }
+   ],
+   "sahne": {
+    "tr": "Sahnede kale MÖ 1180 dolayında yanar; saldıran kimse gösterilmez.",
+    "en": "In the scene the citadel burns around 1180 BC; no attacker is shown."
+   }
+  },
+  {
    "id": "homeros",
    "soru": {
     "tr": "Homeros'un Troya'sı hangisi?",

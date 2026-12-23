@@ -6,7 +6,7 @@ Bu liste `veri/` klasöründeki kayıtlardan üretilir (`python araclar/belge_ya
 
 Bunlar okunmadı ve hiçbir ölçü için kaynak gösterilmedi.
 
-- **C. W. Blegen vd., Troy I–IV (Princeton 1950–1958)** — archive.org kopyası yalnız ödünç; HathiTrust ve Heidelberg sayfaları robot doğrulaması istiyor. Blegen'in bulguları ancak Blum 2012, Jablonka 2014a, Thumm-Doğrayan 2014 ve Jablonka – Pernicka 2009 planı üzerinden kullanıldı.
+- **C. W. Blegen vd., Troy I–IV (Princeton 1950–1958)** — archive.org kopyası yalnız ödünç; HathiTrust ve Heidelberg sayfaları robot doğrulaması istiyor. Blegen'in bulguları ancak Blum 2012, Jablonka 2014a, Thumm-Doğrayan 2014, Jablonka – Pernicka 2009 planı ve Mylonas 1964 (alıntılar ve VIIa planının kopyası) üzerinden kullanıldı.
 - **Dörpfeld 1902, Levha III (1:500 ana plan)** — Taranan nüshada levha yok.
 - **C. B. Rose, The Temple of Athena at Ilion, Studia Troica 13 (2003) 27–88** — Açık kopya bulunamadı; tapınak Dörpfeld 1902'den kuruldu.
 - **J. C. Kraft vd., Harbor Areas at Ancient Troy, Geology 31 (2003) 163–166; J. C. Kraft vd., Geomorphic Reconstructions in the Environs of Ancient Troy, Science 209 (1980) 776–782** — Yalnız özet okunabildi; kıyı çizgileri Jablonka 2014b Abb. 10'daki yeniden çizimden alındı.
@@ -45,6 +45,14 @@ Bunlar okunmadı ve hiçbir ölçü için kaynak gösterilmedi.
 - **Aşağı şehrin yolları** (yol güzergâhı): Yolların çoğu hayalidir. Yalnız uçları bilinir: kalenin kapıları ve hendekteki 5,2 metrelik geçit. (Kayan vd. 2021, s. 4)
 - **Kalenin eteğindeki evler** (gövde ve çatı): Tek tek evlerin yeri ve biçimi hayalidir. Sayı küçük şehir görüşünden: Bonn’daki son canlandırma en çok 150 ev, yaklaşık 1.000 kişi gösteriyordu. (Kolb 2004, s. 604–605)
 - **Hendeğe uzanan mahalleler** (gövde ve çatı): Tek tek evlerin yeri ve biçimi hayalidir. Yoğunluk büyük şehir görüşünden: 25–35 hektar, 5.000–6.000 kişi. Alanın yüzde beşinden azı kazıldı. Küçük şehir görüşünü seçersen bu evler kalkar. (Jablonka – Rose 2004, s. 620)
+
+### Troya VIIa
+
+- **Ev VII α; Ev VII β; Açık salon VII ζ ve 6 kayıt daha** (ahşap direk): Ortadaki direk hayalidir; kazıda kaidesi görülmedi. (Dörpfeld 1902, s. 187)
+- **VII β’nın küpleri; VII γ’nın küpleri; VII δ’nın küpleri ve 14 kayıt daha** (küp kapakları): Ağızları örten yassı taşlar hayalidir; VI M’de taşla örtülü bulunan küpe benzetildi. (Dörpfeld 1902, s. 130, 319)
+- **Tepedeki ev (hayali)** (gövde ve çatı): Tepenin ortasını Romalılar düzledi. Dörpfeld burada ev olduğuna dair iz bulamadı ve boş olabileceğini yazdı. Blegen ise büyük evlerin tam burada durduğunu, sonradan silindiğini düşündü. Bu ev hayalidir. (Dörpfeld 1902, s. 192; Mylonas 1964, s. 354)
+- **Tepeye çıkan sokaklar** (yol güzergâhı): Tepenin ortasına giden yollardan iz yok; güzergâhlar hayalidir. (Dörpfeld 1902, s. 192)
+- **Sokakta ve evlerde günlük eşya** (günlük eşya): Evlerden küpler ve küçük eşya çıktı; tezgâhları, fırınları ve yığınları buradaki yerlerine biz koyduk. (Dörpfeld 1902, s. 186–190)
 
 ### Troya VIIb
 
@@ -86,7 +94,10 @@ Kaynakta sayı verilmediği için bunlar tahmindir; kartta mavi görünür.
 
 ### Troya VIIa
 
-- yükseklik: 2,5–3,6 m — Ev VII α; Ev VII β; Ev VII γ ve 12 kayıt daha
+- taş bölümün yüksekliği: 0,7–2 m — Doğu suru, onarılan üst duvar; Doğu suru, kapının kuzeyi, onarılan üst duvar; Güneydoğu suru, onarılan üst duvar ve 7 kayıt daha
+- üst duvar kalınlığı: 1,5 m — Kapının önündeki yeni duvar; Kapının önündeki duvarın devamı
+- yükseklik: 2,4–3,69 m — Yeni doğu kapısı VII S; Ev VII α; Ev VII β ve 53 kayıt daha
+- döşeme plakasının boyu: 0,7 m — Güney kapısı geçidinin döşemesi, içerisi
 
 ### Troya VIIb
 
@@ -124,3 +135,13 @@ Tek tek hepsi hayalidir. Aşağıda, türü için de kanıt bulunamayanlar var; 
 - **Karamenderes (Skamandros)** (ÇIKARIM): Irmağın o günkü yatağı bilinmiyor. Çizgi, yükseklik modelinde izlenen yatağı koyun ucuna bağlar.
 - **Dümrek (Simoeis)** (ÇIKARIM): Dümrek çayının Tunç Çağı yatağı bilinmiyor; vadinin ortasından koya bağlandı.
 - **Eski yatak** (HAYALİ): Ovanın doğu kenarında bugün de izi görülen eski bir yatak. Bu dönemde akıp akmadığı bilinmiyor.
+
+## 5. Kaynakta olup sahnede gösterilmeyenler
+
+Bunlar için kaynak var; çelişki, belirsizlik ya da sadelik yüzünden çizilmediler.
+
+- **VII τ duvarları** (Troya VIIa): Dörpfeld bu parçaların VIIa’ya ait olduğundan kendisi de kuşkulu. Batıdaki sokağın ortasında kalıyorlar. (Dörpfeld 1902, s. 190)
+- **Doğudaki açık salonların içindeki ara duvarlar** (Troya VIIa): Blegen’in planında var, Dörpfeld ise iz görmediğini açıkça yazar. Sahne Dörpfeld’i izliyor. (Mylonas 1964, Fig. 2; Dörpfeld 1902, s. 187)
+- **Doğu kapısı yolundaki ve h kulesinin dibindeki küçük odalar** (Troya VIIa): Blegen’in VIIa planında çizili. Dörpfeld bunları VIIb’ye verir; sahnede de orada gösterilecek. (Dörpfeld 1902, s. 195–197; Mylonas 1964, Fig. 2)
+- **Üst üste iki ya da üç taban** (Troya VIIa): Üç evde bulundu; sahnede tek taban var. (Mylonas 1964, s. 356)
+- **Güney kapısının altındaki su kanalı** (Troya VI): Ölçüsü kayıtta duruyor, yolun altında kaldığı için çizilmedi. (Dörpfeld 1902, s. 132)

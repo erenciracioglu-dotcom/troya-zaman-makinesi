@@ -104,6 +104,10 @@ def yuzey(ad):
         # kapi yollarini yumusat
         for e in YJ:
             if e['tur']=='kapi' and e['evre']==dz: w=sm(-3.0,0.5,poli(e['yol'])); z=z*(1-w)+nd.gaussian_filter(z,3.4)*w
+    for e in YJ:                                         # kot verilen sokaklar: ekseni boyunca kesin, yanlarda araziye karisir
+        if e['tur']=='yol' and e['evre']==ad:
+            for q in e['yollar']:
+                if q.get('z'): z=yolla(z,{'w':q['w'],'n':[[*a,b] for a,b in zip(q['n'],q['z'])]})
     if ad in SURLU: z=dibe_kadar(z,ad)
     for e in YJ:
         if e.get('profil') and e['evre']==ad: z=yolla(z,e['profil'])

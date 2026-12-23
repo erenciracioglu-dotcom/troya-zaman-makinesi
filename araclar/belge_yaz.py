@@ -7,8 +7,8 @@ def yaz(p,s):
     os.makedirs(os.path.join(KOK,'belgeler'),exist_ok=True);open(os.path.join(KOK,'belgeler',p),'w',encoding='utf-8',newline='\n').write(s);print(p,len(s))
 def adlar(L,n=6):
     L=list(dict.fromkeys(L));return '; '.join(L[:n])+(f' ve {len(L)-n} kayıt daha' if len(L)>n else '')
-PA={'siper':'siper','kanat':'kapı kanatları','govde':'gövde ve çatı','kapak':'küp kapakları','yol':'yol güzergâhı','tas':'taş duvar','esya':'günlük eşya','kemer':'kemer','sutun':'sütunlar','ust':'üst duvar'}
-OL={'yukseklik':'yükseklik','siper':'siper yüksekliği','plaka':'döşeme plakasının boyu','sev':'duvar eğimi','sayi':'ev sayısı','kalinlik':'kalınlık','genislik':'genişlik','uzunluk':'uzunluk','derinlik':'derinlik','kerpic_yukseklik':'kerpiç yüksekliği','l':'ev boyu','w':'ev eni','alt_yukseklik':'taş altyapının yüksekliği','ust_yukseklik':'üst bölümün yüksekliği','sira':'oturma sırası sayısı'}
+PA={'siper':'siper','kanat':'kapı kanatları','govde':'gövde ve çatı','kapak':'küp kapakları','yol':'yol güzergâhı','tas':'taş duvar','esya':'günlük eşya','kemer':'kemer','sutun':'sütunlar','ust':'üst duvar','direk':'ahşap direk'}
+OL={'yukseklik':'yükseklik','tas':'taş bölümün yüksekliği','ust_kalinlik':'üst duvar kalınlığı','siper':'siper yüksekliği','plaka':'döşeme plakasının boyu','sev':'duvar eğimi','sayi':'ev sayısı','kalinlik':'kalınlık','genislik':'genişlik','uzunluk':'uzunluk','derinlik':'derinlik','kerpic_yukseklik':'kerpiç yüksekliği','l':'ev boyu','w':'ev eni','alt_yukseklik':'taş altyapının yüksekliği','ust_yukseklik':'üst bölümün yüksekliği','sira':'oturma sırası sayısı'}
 # ---------------- kaynak bulunamayanlar
 o=['# Kaynak bulunamayan yerler','','Bu liste `veri/` klasöründeki kayıtlardan üretilir (`python araclar/belge_yaz.py`). Sahnedeki HAYALİ parçaların tümü buradadır. Parantez içindeki kaynak, boşluğu dolduran değil boşluğu anlatan yayındır.','','## 1. Ulaşılamayan yayınlar','','Bunlar okunmadı ve hiçbir ölçü için kaynak gösterilmedi.','']
 for u in K['ulasilamayan']:o.append(f"- **{u['ad']}** — {u['neden']}")
@@ -42,6 +42,7 @@ for k,y in D['yasam'].items():
     if y['tur_g']=='HAYALİ':G.setdefault(y['tr'],[]).append(y['ad']['tr'])
 for t,a in G.items():o.append(f"- **{', '.join(a)}**: {t}")
 o+=[f"- **Tarla sınırları**: {D['tarim']['tr']}"]+[f"- **{r['ad']['tr']}** ({r['g']}): {r['tr']}" for r in D['irmaklar']]+['']
+o+=['## 5. Kaynakta olup sahnede gösterilmeyenler','','Bunlar için kaynak var; çelişki, belirsizlik ya da sadelik yüzünden çizilmediler.','']+[f"- **{g['ad']}** (Troya {g['evre']}): {g['neden']} ({kis(g['k'],g['y'])})" for g in K['gosterilmeyen']]+['']
 yaz('KAYNAK_BULUNAMAYANLAR.md','\n'.join(o))
 # ---------------- kaynaklar ve lisanslar
 o=['# Kaynaklar ve lisanslar','','`python araclar/belge_yaz.py` ile `veri/kaynaklar.json` dosyasından üretilir.','','## Okunan yayınlar','','"Ne kadarı okundu" sütunu gerçekten açılıp okunan bölümü söyler.','','| Kısa ad | Künye | Ne kadarı okundu | Lisans |','|---|---|---|---|']

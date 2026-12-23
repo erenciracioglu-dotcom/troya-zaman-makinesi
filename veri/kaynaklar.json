@@ -220,7 +220,7 @@
  "ulasilamayan": [
   {
    "ad": "C. W. Blegen vd., Troy I–IV (Princeton 1950–1958)",
-   "neden": "archive.org kopyası yalnız ödünç; HathiTrust ve Heidelberg sayfaları robot doğrulaması istiyor. Blegen'in bulguları ancak Blum 2012, Jablonka 2014a, Thumm-Doğrayan 2014 ve Jablonka – Pernicka 2009 planı üzerinden kullanıldı."
+   "neden": "archive.org kopyası yalnız ödünç; HathiTrust ve Heidelberg sayfaları robot doğrulaması istiyor. Blegen'in bulguları ancak Blum 2012, Jablonka 2014a, Thumm-Doğrayan 2014, Jablonka – Pernicka 2009 planı ve Mylonas 1964 (alıntılar ve VIIa planının kopyası) üzerinden kullanıldı."
   },
   {
    "ad": "Dörpfeld 1902, Levha III (1:500 ana plan)",
@@ -257,6 +257,43 @@
   {
    "ad": "Errata: Late Bronze Age Troy: A Response to Frank Kolb, American Journal of Archaeology (2005), DOI 10.1086/ajs40024544",
    "neden": "Jablonka – Rose 2004 için yayımlanmış düzeltme notu. Kaydı görüldü, metni görülemedi; o makaleden alınan ölçülerden birini değiştirebilir."
+  }
+ ],
+ "gosterilmeyen": [
+  {
+   "evre": "VIIa",
+   "ad": "VII τ duvarları",
+   "neden": "Dörpfeld bu parçaların VIIa’ya ait olduğundan kendisi de kuşkulu. Batıdaki sokağın ortasında kalıyorlar.",
+   "k": "dorpfeld1902",
+   "y": "s. 190"
+  },
+  {
+   "evre": "VIIa",
+   "ad": "Doğudaki açık salonların içindeki ara duvarlar",
+   "neden": "Blegen’in planında var, Dörpfeld ise iz görmediğini açıkça yazar. Sahne Dörpfeld’i izliyor.",
+   "k": "mylonas1964",
+   "y": "Fig. 2; Dörpfeld 1902, s. 187"
+  },
+  {
+   "evre": "VIIa",
+   "ad": "Doğu kapısı yolundaki ve h kulesinin dibindeki küçük odalar",
+   "neden": "Blegen’in VIIa planında çizili. Dörpfeld bunları VIIb’ye verir; sahnede de orada gösterilecek.",
+   "k": "dorpfeld1902",
+   "y": "s. 195–197; Mylonas 1964, Fig. 2"
+  },
+  {
+   "evre": "VIIa",
+   "ad": "Üst üste iki ya da üç taban",
+   "neden": "Üç evde bulundu; sahnede tek taban var.",
+   "k": "mylonas1964",
+   "y": "s. 356"
+  },
+  {
+   "evre": "VI",
+   "ad": "Güney kapısının altındaki su kanalı",
+   "neden": "Ölçüsü kayıtta duruyor, yolun altında kaldığı için çizilmedi.",
+   "k": "dorpfeld1902",
+   "y": "s. 132"
   }
  ]
 }

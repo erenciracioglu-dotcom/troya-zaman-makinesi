@@ -1,6 +1,6 @@
 # Troya Zaman Makinesi — durum
 
-Son güncelleme: 23 Aralık 2026. Aşama: **Troya VI bitti ve beğenildi; öteki evreler son kaliteye çıkarılıyor.**
+Son güncelleme: 23 Aralık 2026. Aşama: **Troya VI ve VIIa son kalitede; öteki evreler sırayla çıkarılıyor.**
 
 Yayında: https://erenciracioglu-dotcom.github.io/troya-zaman-makinesi/ (23 Aralık 2026'dan beri, istek üzerine).
 
@@ -8,15 +8,16 @@ Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere s
 
 ## Biten
 
-1. **Araştırma ve veri.** 23 yayın, ören yeri panosu ve 2025 kazı haberleri okundu; ulaşılamayan 10 yayın ayrı listede. `veri/yapilar.json` içinde 315 kayıt var: evre, tarih aralığı, konum, ölçü, malzeme, kaynak, sayfa, güven düzeyi.
+1. **Araştırma ve veri.** 23 yayın, ören yeri panosu ve 2025 kazı haberleri okundu; ulaşılamayan 10 yayın ayrı listede. `veri/yapilar.json` içinde 487 kayıt var: evre, tarih aralığı, konum, ölçü, malzeme, kaynak, sayfa, güven düzeyi.
 2. **Arazi.** Copernicus GLO-30 yükseklikleri, kazıcıların kotlarından geçirilen tepe yüzeyi, her dönem için ayrı kıyı ve ova. Kayan ve Kraft kıyıları arasında geçilebiliyor.
 3. **Bütün evreler gri kutu düzeyinde.** Troya I, II, III–V, VI, VIIa, VIIb, VIII, IX ve bugün. Zaman çubuğu hepsini geziyor.
 4. **Troya VI son kalitede.** Sur, üç kule, üç kapı, teraslar, evler, aşağı şehir, hendek ve palisat; ışık, hava, deniz, tarlalar, ağaçlar, insanlar, hayvanlar, tekneler, duman. Günün saati ve mevsim değişiyor.
-5. **Arayüz.** Kuşbakışı, serbest uçuş, yürüyüş; kanıt modu; kesit; iki dönemi yan yana gösterme; tartışmalar; Türkçe ve İngilizce. Duvar, insan, hayvan, ağaç, tekne, ırmak, tarla: neye tıklasan kaynağı ve güven düzeyi çıkıyor.
-6. **Testler.**
-   - `node test/olcu.mjs`: sahnedeki ölçüleri veri dosyasıyla karşılaştırır. 315 kayıt, 1195 ölçüm, hepsi tutuyor; havada duran duvar yok.
+5. **Troya VIIa son kalitede.** Depremde ya da savaşta yıkılan üst sur kabaca onarılıyor, doğu kapısı iki metre yukarıda yeniden kuruluyor, batı kapısı örülüyor. Surun içine ortak duvarlı sıra evler yaslanıyor: Dörpfeld'in α–υ evleri tek tek planından, güneydekiler Blegen'in planından. 60 küp yerinde, kuyu meydanı döşeli. Kuzey sırası ve ikinci halka tahmin, tepenin ortası hayal; iki görüş tartışma penceresinde.
+6. **Arayüz.** Kuşbakışı, serbest uçuş, yürüyüş; kanıt modu; kesit; iki dönemi yan yana gösterme; tartışmalar; Türkçe ve İngilizce. Duvar, insan, hayvan, ağaç, tekne, ırmak, tarla: neye tıklasan kaynağı ve güven düzeyi çıkıyor.
+7. **Testler.**
+   - `node test/olcu.mjs`: sahnedeki ölçüleri veri dosyasıyla karşılaştırır. 487 kayıt, 1894 ölçüm, hepsi tutuyor; havada duran duvar yok.
    - `node test/tikla.mjs`: 27 canlı ve zemin türünü ekranda tıklar, kartını denetler. Yapı parçalarının kaynağını da sayar.
-   - `node test/kapi.mjs`: 965 evin kapısına yürüyüp içeri girmeyi dener; 950'si geçiliyor.
+   - `node test/kapi.mjs`: her evin kapısına yürüyüp içeri girmeyi dener. VI'da 965'in 950'si, VIIa'da 124'ün 122'si geçiliyor.
    - `node test/denetim.mjs`: bakış yönü, ters çevirme, zıplama ve fare kilidini gerçek sayfada dener.
    - `node test/hiz.mjs`: kare hızını ölçer. Sonuçlar `test/sonuc/hiz.json`.
    - `node test/oynat.mjs`: zamanı baştan sona oynatır, takılan kareleri yazar.
@@ -31,13 +32,15 @@ Troya VI'nın altı sabit görüntüsünde, sayfa kullanıcıdaki gibi çalış�
 | Intel tümleşik grafik | orta, 1920×1080 | 53–60 | Görüntü çözünürlüğü kendiliğinden %50–65'e iniyor |
 | RTX 5080 (dizüstü) | yüksek, 2560×1600 | 60 | Sınır kaldırılınca 91–198 |
 
+Troya VIIa: Intel tümleşik grafikte 47–58, RTX 5080'de 1920×1080'de sınırsız 134–425 kare (`node test/hiz.mjs --yil=-1220`).
+
 - "Orta güçte dizüstü" yerine bu bilgisayarın Intel tümleşik grafiği kullanıldı; başka bir makinede denenmedi.
 - RTX'te sınırsız ölçüm son düzeltmelerden önce, 02:44'te alındı. 04:56'daki tekrarında arka planda çalışan başka bir Python işi ekran kartını %98 dolduruyordu; o koşulda 58–118 çıktı.
 - Zaman oynatma (`node test/oynat.mjs`, RTX 5080): MÖ 2920'den MS 1942'ye kadar iki parça hâlinde izlendi, hata vermeden 120 kareyle aktı. 50 ms'yi aşan 9 kare var; çoğu MÖ 570 dolayında, en uzunu 185 ms.
 
 ## Kalan
 
-1. Diğer evreleri son kaliteye çıkarma: VIIa, VIIb, II, I, III–V, VIII, IX, bugün.
+1. Diğer evreleri son kaliteye çıkarma: VIIb, II, I, III–V, VIII, IX, bugün.
 2. Geçişler: yapım, yangın, yıkım, terk, yeniden kurulma. Şimdi yalnız kaba hâli var.
 3. 8 dakikalık anlatımlı tur ve metinleri, iki dilde.
 4. Troya I (12), II (9) ve IX (1) ölçülerinde sayfa denetimi. Troya VI'da denetlenmemiş ölçü kalmadı: 57'si metinde, 34'ü sayfada gözle, 19'u levhada ölçülerek, 22'si başka yayınlarda doğrulandı.
@@ -56,6 +59,12 @@ Troya VI'nın altı sabit görüntüsünde, sayfa kullanıcıdaki gibi çalış�
 
 ## Alınan kararlar
 
+- **Karşılaştırmada göz hizası** her dönemin kendi zeminine göre ayarlanıyor; nokta bir evin içine düşüyorsa etiket bunu yazıyor.
+- **Gün batımından sonra** sahne artık gerçekten kararıyor; evlerin yaklaşık yarısında pencereden ocak ışığı görünüyor (pencereler zaten hayali kayıtlı).
+- **Troya VI doğu surunun yüksekliği düzeltildi (23 Aralık 2026).** Bir levha kotu yanlış okunmuştu (34,03 değil 34,93). Taş altyapı 34 m'de değil 33,2 m'de bitiyor; kuzeyde 31,9 m. Surun ardındaki basamak artık metindeki gibi yaklaşık 1–1,5 m yüksek (Dörpfeld 1902, s. 118, 130, Levha VIII).
+- Troya VIIa'da Dörpfeld ile Blegen'in planları çelişince doğuda Dörpfeld, güneyde Blegen izlendi; farklar `belgeler/KAYNAK_BULUNAMAYANLAR.md` 5. bölümde.
+- VIIa duvarları VI'dakinden bilerek kaba: sıraya dizilmemiş moloz taş, arada VI'dan sökülmüş iri bloklar (Dörpfeld s. 190–191; Mylonas 1964, s. 355).
+- VI'nın sonunda surun yalnız üst duvarı düşüyor, taş altyapı ayakta kalıyor (Dörpfeld s. 182, 185).
 - Yürüyüşte bakış fareyi izler: sağa sürükleyince sağa, yukarı sürükleyince yukarı bakılır. İki yön de "Işık ve ayarlar" penceresinden ters çevrilebilir (23 Aralık 2026, istek üzerine).
 - Eşiği yüksek kapıların önünde taş basamak var; basamaklar hayalidir.
 - Yeri bilinmeyen kapılar, dışarıdaki zemine en yakın kenara konur.
