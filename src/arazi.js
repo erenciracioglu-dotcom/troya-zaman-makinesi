@@ -105,7 +105,7 @@ export class Arazi{
         if(z.x<ds){vec4 c=su(P,ds-z.x,1.,vec3(.30,.26,.17),max(z.z,0.));o=vec4(sis(c.rgb,P),c.a);return;}
         float hd=1e9;if(uHendekN>0&&vU<1600.){vec2 hu=(p-uHenB.xy)/uHenB.zw;if(hu.x>0.&&hu.y>0.&&hu.x<1.&&hu.y<1.&&texture(uHenD,hu).r<.13)hd=hendekD(p);}if(hd<0.)discard;
         /* kapali yapinin icinde, dosemeden yuksek toprak yok (iczemin.js) */if(vU<uIcK.w&&(uKanit.x<.5||kanitIci(P)<.5)){if(P.y>texture(uIcZ,(p-uIcK.xy)*uIcK.z+.5).r+29.985)discard;}
-        vec3 N=normalize(vN),N0=N;float eg=1.-N.y;
+        vec3 N=normalize(vN);if(uYil>1871.1&&vU<110.&&max(abs(p.x),abs(p.y))<190.){/* kazi yuzleri: egim koseden degil, yukseklik haritasindan piksel piksel okunur; yoksa duvar dibinde ucgen ucgen renk kalir */float e=.45,ya=smoothstep(110.,70.,vU);vec3 M=normalize(vec3(zeminH(p-vec2(e,0.))-zeminH(p+vec2(e,0.)),2.*e,zeminH(p-vec2(0.,e))-zeminH(p+vec2(0.,e))));N=normalize(mix(N,M,ya));}vec3 N0=N;float eg=1.-N.y;
 #if KALITE>1
         float yak=smoothstep(420.,70.,vU);
 #else

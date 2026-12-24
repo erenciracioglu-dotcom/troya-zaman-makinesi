@@ -575,6 +575,41 @@
    "y": "Plan 13"
   },
   {
+   "evre": "Bugün",
+   "ad": "Girişteki tahta at",
+   "neden": "1975’te yapılmış çağdaş bir sanat yapıtı (İzzet Senemoğlu). Telifli olduğu için modellemedik; yerinde boş alan ve panosu var.",
+   "k": "osm",
+   "y": "“Troya Atı” panosu"
+  },
+  {
+   "evre": "Bugün",
+   "ad": "VI. evrenin kuzeybatı suru ile VI A ve VI B evleri",
+   "neden": "1890’larda açıldılar. Haritada ve bakabildiğimiz fotoğraflarda görünmüyorlar; bugünkü durumları okuduğumuz kaynaklarda yazmıyor.",
+   "k": "dorpfeld1902",
+   "y": "Levha V"
+  },
+  {
+   "evre": "Bugün",
+   "ad": "Büyük tiyatronun ve kent surunun bugün açıkta duran taşları",
+   "neden": "Kazıldıkları yazıyor, ama bugün ne kadarının göründüğünü gösteren bir plan ya da fotoğraf bulamadık. Tiyatronun yeri sahnede ağaçlı bir çukur.",
+   "k": "rose2014",
+   "y": "s. 195"
+  },
+  {
+   "evre": "Bugün",
+   "ad": "Ören yerini çeviren tel çit",
+   "neden": "2007’de konduğu yazıyor; çizgisi haritada yok.",
+   "k": "jablonkapernicka2009",
+   "y": "s. 4–5"
+  },
+  {
+   "evre": "Bugün",
+   "ad": "Küp bahçesi: girişteki büyük saklama küpleri ve su boruları",
+   "neden": "Fotoğraflarda görünüyor, haritada yeri işaretli değil.",
+   "k": "commons",
+   "y": "“Troy pithos garden 7671.jpg”"
+  },
+  {
    "evre": "VIII",
    "ad": "Tapınağın asıl metop kabartmaları (Helios ve savaş sahneleri)",
    "neden": "Berlin’deki kabartmalar sahnede kopyalanmadı. Yerlerine konusu belirsiz, bizim kurduğumuz figürler kondu.",
@@ -650,41 +685,6 @@
    "neden": "İlion’un piskoposları 9. yüzyıla kadar anılıyor, ama kazıda bu dönemden yalnız mezarlar çıktı.",
    "k": "dorpfeld1902",
    "y": "s. 593"
-  },
-  {
-   "evre": "Bugün",
-   "ad": "Girişteki tahta at",
-   "neden": "1975’te yapılmış çağdaş bir sanat yapıtı (İzzet Senemoğlu). Telifli olduğu için modellemedik; yerinde boş alan ve panosu var.",
-   "k": "osm",
-   "y": "“Troya Atı” panosu"
-  },
-  {
-   "evre": "Bugün",
-   "ad": "VI. evrenin kuzeybatı suru ile VI A ve VI B evleri",
-   "neden": "1890’larda açıldılar. Haritada ve bakabildiğimiz fotoğraflarda görünmüyorlar; bugünkü durumları okuduğumuz kaynaklarda yazmıyor.",
-   "k": "dorpfeld1902",
-   "y": "Levha V"
-  },
-  {
-   "evre": "Bugün",
-   "ad": "Büyük tiyatronun ve kent surunun bugün açıkta duran taşları",
-   "neden": "Kazıldıkları yazıyor, ama bugün ne kadarının göründüğünü gösteren bir plan ya da fotoğraf bulamadık. Tiyatronun yeri sahnede ağaçlı bir çukur.",
-   "k": "rose2014",
-   "y": "s. 195"
-  },
-  {
-   "evre": "Bugün",
-   "ad": "Ören yerini çeviren tel çit",
-   "neden": "2007’de konduğu yazıyor; çizgisi haritada yok.",
-   "k": "jablonkapernicka2009",
-   "y": "s. 4–5"
-  },
-  {
-   "evre": "Bugün",
-   "ad": "Küp bahçesi: girişteki büyük saklama küpleri ve su boruları",
-   "neden": "Fotoğraflarda görünüyor, haritada yeri işaretli değil.",
-   "k": "commons",
-   "y": "“Troy pithos garden 7671.jpg”"
   }
  ]
 }

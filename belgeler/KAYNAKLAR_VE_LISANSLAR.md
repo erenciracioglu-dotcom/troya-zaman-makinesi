@@ -69,7 +69,7 @@ Kıyı çizgileri Jablonka 2014b, Abb. 10 haritalarından bu proje için elle sa
 
 - Dokular: Poly Haven (CC0): rock_2, rock_05, clay_plaster, plaster_stone_wall_01, rustic_stone_wall_02, rough_wood, dirt_floor, reed_roof_03, dry_ground_rocks, gravel_ground_01, withered_grass, leafy_grass, worn_rock_natural_01, excavated_soil_wall, brown_mud_dry, burned_ground_01, clay_floor_001. Kerpic ve doseme bu projede uretildi.. Kamu malı sayılır (CC0), kaynak belirtmek gerekmez.
 - Ağaç ve çalılar: Poly Haven (CC0): island_tree_01, island_tree_02, tree_small_02, searsia_lucida, searsia_burchellii, othonna_cerarioides. Modeller bu projede sadeleştirildi.
-- İnsan, hayvan ve tekne modelleri bu projede üretildi (`araclar/canli_uret.py`, `src/uretec/gemi.js`, `src/hava.js`).
+- İnsan, hayvan ve tekne modelleri bu projede üretildi (`araclar/insan_uret.py`, `araclar/canli_uret.py`, `src/uretec/gemi.js`, `src/hava.js`).
 - Yapıların tümü veri dosyasından üretilir (`src/uretec/`).
 
 ## Anlatımlı turun sesi

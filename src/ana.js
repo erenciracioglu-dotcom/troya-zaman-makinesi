@@ -41,7 +41,7 @@ async function basla(){
   await ilerle(.72,'yuk_doku');const boy=[512,1024,1024][D.kalite],an=[2,4,8][D.kalite];try{await dokuYukle(rend,doku,512,p=>ilerle(.72+.2*p),an);}catch(e){console.warn('doku yok',e.message);}
   // sahne yarim boy dokularla acilir; tam boy kume arkadan gelir (telefonda ve veri tasarrufunda gelmez)
   let bu=null;const buyut=()=>bu??=(async()=>{if(boy<=512||(!DUR&&navigator.connection?.saveData))return;try{await dokuYukle(rend,doku,boy,()=>{},an,!DUR);zorla=Math.max(zorla,1);await hayat.bitki.dokuBuyut(!DUR);zorla=Math.max(zorla,1);}catch(e){console.warn('tam boy doku',e.message);}})();
-  await hayat.kur();hayat.degisti=()=>{zorla=Math.max(zorla,2);};
+  await hayat.kur();hayat.degisti=()=>{zorla=Math.max(zorla,2);};hayat.canli.kot=(x,z,y,yil)=>kam.dosemeKot(x,z,y,yil);hayat.canli.degisti=()=>{zorla=Math.max(zorla,2);};
   sahne.updateMatrixWorld(true);let liste=[];const listele=()=>{liste=[];sahne.traverse(m=>{if(m.userData.golge)liste.push(m);if(m.userData.katman!==undefined)m.layers.mask=m.userData.katman;else if(m.userData.golge&&m.userData.tur!=='yapi')m.layers.enable(1),m.layers.enable(2);});};listele();yapilar.degisti=()=>{listele();zorla=Math.max(zorla,1);};
   const ui=new Arayuz($('#ara'),D,v,arazi,{
     tur:()=>tur.basla(),anlar,evre:y=>v.evreler.find(e=>y>=e.bas&&y<e.son)||(y>=1870?v.evreler[v.evreler.length-1]:null),kesit,dil:a=>sakla({dil:a}),yil:(y,cek,dur)=>{D.oynuyor=false;D.karsi=D.karsi;if(dur)yilGit(y);else{gecisY=null;D.yil=y;}},oynat:()=>{D.oynuyor=!D.oynuyor;gecisY=null;if(D.oynuyor&&D.yil>2022)D.yil=-2990;},sec:()=>{yapilar.U.uSecili.value=-1;},

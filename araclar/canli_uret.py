@@ -1,5 +1,6 @@
-# Insan, hayvan ve kus modelleri: isaretli uzaklik alanindan yuruyen kup ile uretilir (hayali figurler, bu projede yapildi).
-# Kullanim: python canli_uret.py <proje_kok> <node_modules>
+# Hayvan modelleri: isaretli uzaklik alanindan yuruyen kup ile uretilir (hayali figurler, bu projede yapildi). Insanlar: insan_uret.py.
+# Dosyanin ust yarisindaki insan govdesi heykeller icin durur (heykel_uret.py kullanir).
+# Kullanim: python canli_uret.py <proje_kok> <node_modules> [ad,ad]
 import sys,os,subprocess,tempfile,json
 import numpy as np
 from skimage.measure import marching_cubes
@@ -112,17 +113,32 @@ def amele(ad,ek=()):
     s=S((-.46,-.02,-.46),(.46,1.84,.42),.0115);govde(s,'e',1);pantolon(s,1.0,.055);tisort(s,'e',True);s.koni([.955,1.06],[.180,.176],[.134,.130],2,.004,0);sac(s,'e');s.el((0,1.548,.082),(.046,.013,.022),3,.006,1);fes(s)
     for e in ek:e(s)
     return s.bitir(ad,(2600,640),insan_kemik(1))
-YENI={'gezgin':lambda:gezgin('gezgin','e',(kasket,sirtcanta)),'gezgin2':lambda:gezgin('gezgin2','e',(),False),'gezginK':lambda:gezgin('gezginK','k',(hasirsapka,)),'gezginE':lambda:gezgin('gezginE','k',(),False,True),'amele':lambda:amele('amele'),'ameleY':lambda:amele('ameleY',(kufe,))}
 YALNIZ=set(sys.argv[3].split(',')) if len(sys.argv)>3 else None
-B=[]
-if YALNIZ is not None:B_yeni=[f() for a,f in YENI.items() if a in YALNIZ]
-if YALNIZ is None:B+=[f() for f in YENI.values()]+[erkek('erkek'),erkek('genc',.60,False),erkek('ihtiyar',.22),kadin('kadin'),kadin('ortulu',True),kadin('testili',False,kup_basta),isci('isci'),isci('yuklu',cuval),erkek('muhafiz',.58,True,muhafiz)]
+import insan_uret as IU
+from scipy.ndimage import map_coordinates,distance_transform_edt
+class SH(S): # hayvan: uc ayrinti duzeyi, koseye islenmis golge; dosya bicimi insanlarla ayni
+    def bitir(s,ad,hedef,kemikci):
+        D=None
+        for d,m,k,kb,gor in s.L:
+            if D is None:D=d.copy()
+            elif k>0:h=np.clip(.5+.5*(D-d)/k,0,1);D=D+(d-D)*h-k*h*(1-h)
+            else:D=np.minimum(D,d)
+        v,f,_,_=marching_cubes(D,0,spacing=(s.h,)*3);ix=v/s.h;v=(v+s.mn).astype(np.float32);i0=np.clip(np.round(ix).astype(int),0,np.array(D.shape)-1);e=np.stack([d[i0[:,0],i0[:,1],i0[:,2]]+(0 if k>0 else -.004) for d,_,k,_,_ in s.L],1).argmin(1);mat=np.array([l[1] for l in s.L],np.float32)[e];kmk=np.array([l[3] for l in s.L])[e]
+        n=np.stack([map_coordinates(D,(ix+np.eye(3)[a]).T,order=1,mode='nearest')-map_coordinates(D,(ix-np.eye(3)[a]).T,order=1,mode='nearest') for a in range(3)],1);n/=np.linalg.norm(n,axis=1,keepdims=True)+1e-9
+        if (np.cross(v[f[:,1]]-v[f[:,0]],v[f[:,2]]-v[f[:,0]])*n[f[:,0]]).sum()<0:f=f[:,::-1]
+        b=max(1,int(round(.012/s.h)));h=s.h*b;pay=14;U=distance_transform_edt(~np.pad(D[::b,::b,::b]<0,pay))*h;o=np.zeros(len(v),np.float32);B=float(v[:,1].max())
+        for r,w in((.03*B,.30),(.07*B,.30),(.12*B,.25),(.2*B,.15)):o+=w*np.clip(1-map_coordinates(U,((v+n*r-s.mn)/h+pay).T,order=1,mode='nearest')/r,0,1)
+        ao=np.clip(1-1.15*o,.12,1);ka,kb,w=kemikci(v,kmk);out=[]
+        for L,hd in enumerate((8000,)+tuple(hedef)):
+            J=IU.sad(ix*np.float32(.0034),v,n,f,hd,np.minimum(mat,5),0);u,iv=np.unique(J,return_inverse=True);iv=iv.reshape(-1,3);q=np.zeros((len(u),5),np.float32);q[:,2]=ao[u];IU.yz(f'{C}/{ad}_{L}.bin',v[u],n[u],np.stack([mat[u],ka[u],kb[u],w[u]*255],1),q,iv);out.append(len(iv))
+        print(ad,D.shape,len(f),'->',out,'boy',v.max(0).round(2),flush=True);return {'ad':ad,'ucgen':out,'boy':float(v[:,1].max())}
+def yunlu(W):return .72*np.abs(2*IU.gur(W,(44,44,44),1)-1)**.6+.28*np.abs(2*IU.gur(W,(105,105,105),2)-1)**.6 # yuvarlak tutamlar, aralarinda ince yarik
 # dort ayaklilar; kemik 0 govde, 1 bas-boyun, 2..5 bacaklar (sol on, sag on, sol arka, sag arka), +4 alt bacak: 6..9
 # malzeme: 1 post, 2 semer bezi, 3 yele/kuyruk, 4 boynuz/toynak, 5 yuk, 6 goz, 7 acik renk (burun, karin)
 def dort(ad,o,ek=None,h=.013,yun=0,hedef=(3000,560)):
     # o: L govde boyu, H sirt yuksekligi, g gogus yaricapi (x,y), enseY/enseZ boyun ucu (kafa tepesi), burun (y,z), boy boyun yaricapi (dip,uc), kafa (r0,r1), bac (ust,diz,alt), arka: ard ayak bilek kaymasi
     L,H=o['L'],o['H'];gx,gy=o['g'];zo,za=L*.40,-L*.42;yb=H-gy*1.02;P=V(0,*o['ense']);Q=V(0,*o['burun']);bt,bd,ba=o['bac'];kt=o.get('ton',1.)
-    s=S((-gx*1.35-.16,-.02,za-gx*1.3-.14),(gx*1.35+.16,max(P[1]+o.get('ust',.10),H+.12)+.02,Q[2]+.12),h);k=gx*.26
+    h*=.62;s=SH((-gx*1.35-.16,-.02,za-gx*1.3-.14),(gx*1.35+.16,max(P[1]+o.get('ust',.10),H+.12)+.02,Q[2]+.12),h);k=gx*.26
     # govde: gogus, karin, sagri, omuz, but
     s.el((0,yb+.01,zo-.06*L),(gx*.94,gy*1.02,L*.23),1,k,0).el((0,yb-gy*.10,-.02*L),(gx*1.03,gy*.98,L*.34),1,k,0).el((0,yb+gy*.10,za+.13*L),(gx*.95,gy*.88,L*.21),1,k,0).el((0,yb+gy*.62,zo-.10*L),(gx*.42,gy*.44,L*.15),1,k,0)
     s.el((0,yb-gy*.72,-.04*L),(gx*.62,gy*.34,L*.26),7 if o.get('acik') else 1,k*.6,0)
@@ -147,7 +163,7 @@ def dort(ad,o,ek=None,h=.013,yun=0,hedef=(3000,560)):
     if ek:ek(s,o,P,Q,K,yb,zo,za)
     if yun:
         for j,(d,m,kk,kb,gg) in enumerate(s.L):
-            if m==1 and kb in(0,) :W=s.P;s.L[j]=(d-yun*(np.sin(W[...,0]*61+np.sin(W[...,1]*31)*2)*np.sin(W[...,1]*57+1)*np.sin(W[...,2]*59+2)+.4),m,kk,kb,gg)
+            if m==1 and kb in(0,) :W=s.P;s.L[j]=(d-yun*1.25*yunlu(W),m,kk,kb,gg)
     b0=D;diz=(kn+hk)/2
     def kf(v,kq):
         a=kq.astype(np.float32).copy();b=a.copy();w=np.zeros(len(v),np.float32);m=kq==1;b[m]=0;q=(v[m]-D)@(N/np.linalg.norm(N));w[m]=1-ss(-.04,o['boy'][0]*1.5,q);m=(kq>=2)&(kq<6);b[m]=0;w[m]=1-ss(yb-gy*.10,yb-gy*.95,v[m,1]);m=kq>=6;b[m]=a[m]-4;w[m]=1-ss(diz+.05*H,diz-.05*H,v[m,1]);return a,b,w
@@ -198,6 +214,4 @@ H=[dort('koyun',dict(L=.80,H=.70,g=(.228,.226),ense=(.800,.480),burun=(.655,.650
  dort('domuz',dict(L=.98,H=.72,g=(.180,.215),ense=(.635,.545),burun=(.425,.835),boy=(.180,.135),kafa=(.108,.052),bac=(.068,.036,.0240),ust=.20),domuz,.0105),
  dort('geyik',dict(L=1.10,H=.86,g=(.160,.185),ense=(1.130,.700),burun=(1.000,.905),boy=(.115,.060),kafa=(.064,.034),bac=(.060,.032,.0195),acik=1,ust=.12),geyik,.0105),
  dort('boynuzlu',dict(L=1.16,H=.92,g=(.170,.195),ense=(1.215,.735),burun=(1.080,.950),boy=(.128,.068),kafa=(.069,.037),bac=(.063,.034,.0205),acik=1,ust=.66),boynuzlu,.0110)]
-if YALNIZ is not None:
-    J=json.load(open(f'{C}/canli.json'));I={h['ad']:h for h in J['insan']};I.update({h['ad']:h for h in B_yeni});B=list(I.values());E={h['ad']:h for h in J['hayvan']};E.update({h['ad']:h for h in H if h});H=[E[a] for a in dict.fromkeys([h['ad'] for h in J['hayvan']]+[h['ad'] for h in H if h])]
-json.dump({'aciklama':'Bu projede uretildi; hayali figurler.','insan':B,'hayvan':H},open(f'{C}/canli.json','w'),indent=1)
+J=json.load(open(f'{C}/canli.json'));E={h['ad']:h for h in J['hayvan']};E.update({h['ad']:h for h in H if h});J['hayvan']=list(E.values());json.dump(J,open(f'{C}/canli.json','w'),indent=1)

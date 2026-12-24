@@ -24,14 +24,16 @@ Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere s
 14. **Anlatımlı tur.** 28 durak, Türkçe 8 dakika 35 saniye, İngilizce 8 dakika 18 saniye. Ses, altyazı, zaman, ışık ve kamera birlikte akıyor; kanıt modu ve kesit turda kendiliğinden açılıyor. Boşluk durdurur, sahneyi sürükleyince kamera serbest kalır, sürdürünce tur kaldığı yerden devam eder. Metin `araclar/tur_metin.py` içinde, her durağın kaynağı ve sayfasıyla. Duraklar ve kamera `araclar/tur.py`, seslendirme `araclar/tur_ses.py`.
 15. **İlk açılış küçüldü.** Bilgisayarda 64 MB yerine yaklaşık 14 MB iniyor ve sahne açılıyor; tam boy dokular (yaklaşık 29 MB) kullanıcı bakınırken arkadan geliyor. Telefonda yalnız ilk 14 MB iner. Yükseklik verisi kayıpsız sıkıştırıldı: açılınca bit bit aynı.
 16. **Her çağın kendi gemisi.** Troya I–III'te kürekli uzun kayık. Troya VI–VIIb'de yirmi kürekli kadırga: boyu ve kürekçi sayısı kaynaktan, gerisi hayali. Yunan çağında Kıbrıs'ın Girne açığında bulunan batığa, Roma çağında Fransa kıyısındaki Laurons 2 batığına göre birer yük gemisi. Ölçüler veri dosyasında; ölçü değişince gemi de değişiyor.
-17. **Arayüz.** Kuşbakışı, serbest uçuş, yürüyüş; kanıt modu; kesit; iki dönemi yan yana gösterme; tartışmalar; Türkçe ve İngilizce. Duvar, insan, hayvan, ağaç, tekne, ırmak, tarla: neye tıklasan kaynağı ve güven düzeyi çıkıyor.
-18. **Testler.**
+17. **İnsanlar ve hayvanlar yakından da inandırıcı.** Yüz, göz, saç, sakal, el, sandalet ve kumaş kıvrımı var; yanına yaklaşınca başını çevirip bakıyor, göz kırpıyorlar. On dört kılık, gün içinde konuşan, yük taşıyan, ekin biçen, kazan ve nöbet tutan insanlar. Yunan ve Roma kentinde bir bölümü omzuna manto almış. Koyun, keçi, sığır, eşek, at, köpek, domuz ve geyik de aynı yöntemle yenilendi. Modeller `araclar/insan_uret.py` ile `araclar/canli_uret.py` dosyalarından üretiliyor; hepsi hayali ve kartlarında öyle yazıyor. Yakın plan modeli ancak birine yaklaşınca iniyor.
+18. **Arayüz.** Kuşbakışı, serbest uçuş, yürüyüş; kanıt modu; kesit; iki dönemi yan yana gösterme; tartışmalar; Türkçe ve İngilizce. Duvar, insan, hayvan, ağaç, tekne, ırmak, tarla: neye tıklasan kaynağı ve güven düzeyi çıkıyor.
+19. **Testler.**
    - `node test/olcu.mjs`: sahnedeki ölçüleri veri dosyasıyla karşılaştırır. 1365 kayıt, dört gemi, 4806 ölçüm, hepsi tutuyor; havada duran duvar ya da temel yok. Kartta adı olmayan ölçü kalmadı mı, ona da bakar.
    - `node test/tikla.mjs`: 33 canlı ve zemin türünü, dört çağın teknelerini, bugünkü ören yerinde de 47 parça türünü ekranda tıklar, kartını denetler; 84'ü de geçiyor. Yapı parçalarının kaynağını da sayar.
    - `node test/kapi.mjs`: her evin kapısına yürüyüp içeri girmeyi dener. I'de 107'nin hepsi, II'de 199'un hepsi, III–V'te 56'nın 55'i, VI'da 965'in 960'ı, VIIa'da 124'ün 122'si, VIIb'de 138'in hepsi, VIII'de 8'in hepsi geçiliyor.
    - `node test/yuru.mjs`: büyük yapılara yürür. Kutsal alan kapısı, tapınağın hücresi, galeriler, Meclis binası, kent kapısı ve tiyatronun en üst sırası dahil 10 yolun, Roma çağında Odeion, hamam ve Hektor'un tapınağındaki 4 yolun, bugünkü ziyaretçi yolunun 8 bölümünün hepsi açık.
    - `node test/erisim.mjs`: Yunan ve Roma çağının büyük yapılarında yürünerek varılabilen her yeri tarar. 30 yapının bütün döşemelerine varılıyor; hiçbirinde temelin içine girilemiyor.
    - `node test/gomulu.mjs`: toprak bir döşemenin üstüne çıkıyor mu, ev toprağa gömülmüş mü, her evrede bakar.
+   - `node test/insan.mjs`: on bir ayrı yılda ayakta duran herkese ve yürüyenlerin yollarına bakar; duvara gömülü ya da döşemenin altında kalan var mı.
    - `node test/cevre.mjs`: her evrenin tarla, yol ve ağaç üretimini tarayıcısız çalıştırır.
    - `node test/denetim.mjs`: bakış yönü, ters çevirme, zıplama ve fare kilidini gerçek sayfada dener.
    - `node test/hiz.mjs`: kare hızını ölçer. Sonuçlar `test/sonuc/hiz.json`.
@@ -62,16 +64,17 @@ Bugünkü ören yeri: Intel'de 15–41, aynı anda ölçülen Troya IX 13–60 (
 - "Orta güçte dizüstü" yerine bu bilgisayarın Intel tümleşik grafiği kullanıldı; başka bir makinede denenmedi.
 - RTX'te sınırsız ölçüm son düzeltmelerden önce, 02:44'te alındı. 04:56'daki tekrarında arka planda çalışan başka bir Python işi ekran kartını %98 dolduruyordu; o koşulda 58–118 çıktı.
 
-**Hareket hâlinde (24 Aralık 2026).** Zaman akarken ve tur oynarken, 1920×1080'de, gerçekten çizilen kareler sayıldı. Ölçüm boyunca bilgisayarda başka bir iş ekran kartını %70–100 dolduruyordu; boş bilgisayarda sonuç daha iyi olmalı.
+**Hareket hâlinde (24 Aralık 2026, son sürüm).** Zaman akarken ve tur oynarken, 1920×1080'de, gerçekten çizilen kareler sayıldı.
 
 | Ne ölçüldü | RTX 5080, yüksek ayar | Intel tümleşik, orta ayar |
 |---|---|---|
-| Anlatımlı turun tamamı | 63–104 kare; 26 kare 50 ms'yi aştı, en uzunu 137 ms | 27–62 kare; 248 kare 50 ms'yi aştı, en uzunu 118 ms |
-| Zamanı baştan sona oynatma (371 s) | ortalama 75 kare; 65 kare 50 ms'yi aştı, en uzunu 197 ms | ortalama 39 kare; 547 kare 50 ms'yi aştı, en uzunu 129 ms |
-| Troya VI, altı sabit görüntü | – | 36–62 kare (aynı anda ölçülen önceki sürüm 19–41) |
+| Anlatımlı turun tamamı (518 s) | 58–103 kare; 40 kare 50 ms'yi aştı, en uzunu 165 ms | 16–55 kare (başka iş çalışırken) |
+| Zamanı baştan sona oynatma (370 s) | ortalama 87 kare; 3 kare 50 ms'yi aştı, en uzunu 60 ms | MÖ 700'e kadar 32–75, ortalama 50 kare; sonrası 16–27 (başka iş çalışırken) |
+| Troya VI, altı sabit görüntü | – | 47–73 kare |
 
-- Tümleşik grafikte en ağır yerler Troya VI ve VIIa'nın bütün kaleyi gösteren geniş görüntüleri: 22–30 kare.
-- Ses kayması bütün duraklarda 0,11 saniyenin altında.
+- Intel ölçümünün ikinci yarısında ve turda bilgisayardaki başka bir iş ekran kartlarını dolduruyordu; o sayılar gerçekte olduğundan düşük. Aynı sürüm boş bilgisayarda Troya VI'da 47–73 kare verdi.
+- Tümleşik grafikte en ağır yerler Troya VI ve VIIa'nın bütün kaleyi gösteren geniş görüntüleri: boşken 32–39 kare.
+- Ses kayması büyük kartta en çok 0,06, tümleşik kartta 0,30 saniye.
 
 ## Kalan
 
@@ -90,7 +93,7 @@ Bugünkü ören yeri: Intel'de 15–41, aynı anda ölçülen Troya IX 13–60 (
 - Bugünkü kalıntıların yüksekliği fotoğraflara bakılarak verildi, yerinde ölçülmedi. Panoların üstündeki yazılar yalnız benzetme.
 - Kuzeydoğu kulesi VI g'nin kuzeybatı yüzü gerçekte daha dik; sahnede iki yüz aynı eğimde.
 - Kuyu Bb'nin yalnız üst 4 metresi görünüyor (kayıtta yaklaşık 10 m).
-- Yürüyenler 1959 yol noktasının 27'sinde bir avlu duvarına ya da kapıya değiyor.
+- Yürüyenler yollarının çok küçük bir bölümünde bir avlu duvarına ya da kapıya değiyor: Troya VI'da binde 2, en kötü yerde (1894 kazısı) yüzde 2.
 - Güney kapısı yolunun eğimi: Dörpfeld'in metni "yaklaşık 1:6" diyor, çizimindeki kotlar 1:8'e yakın. Sahne kotları izliyor.
 
 ## Alınan kararlar
@@ -158,8 +161,11 @@ Bugünkü ören yeri: Intel'de 15–41, aynı anda ölçülen Troya IX 13–60 (
 - **Çözünürlük yalnız ekran kartı yetişmeyince düşer.** Dizüstü kartlar yük azken yavaşladığı için süreleri uzun ölçülüyordu; güçlü kartta görüntü boşuna bulanıklaşıyordu. Artık kare kaçıyorsa ve süren iş karttaysa düşüyor.
 - **Yıkımların türü tek tek denetlendi.** 111 kayıtta tür evreden yanlış devralınmıştı; örneğin sökülen bir yapı yanıyordu. Her biri kaynağa göre düzeltildi (`araclar/anlar.py`).
 - **Tur bir hikâye anlatır ama kesinlik satmaz.** Bilinmeyen yerde "bilmiyoruz" der. Troya Savaşı durağında "Belki" der ve sebebini söyler.
+- **Kazı yüzlerinin rengi** artık köşelerden değil, yükseklik haritasından piksel piksel hesaplanıyor; 1873, 1894 ve bugünkü çukurların dibindeki sivri üçgenler büyük ölçüde kayboldu.
 - **Zaman durunca her şey oturur.** Zaman akarken taşlar uçarak yerine konur ya da düşer. Durunca yarım saniyede yerine oturur ya da yere varır; donmuş bir patlama görüntüsü kalmaz (`uAkis`, `src/yapi.js`).
 - **Yapım ve yıkım sırası kottan hesaplanıyor.** Her parçanın sırası, durduğu yüksekliktir; iç sıva, dış taş ve duvar sırtı birlikte yükselir (`sirala`, `src/uretec/yigin.js`).
+- **İnsanlar bastıkları yere basar.** Yükseltilmiş galeri ve meydanlarda dizlerine kadar taşa gömülü duruyorlardı; artık yürüyen ziyaretçiyle aynı zemini kullanıyorlar. Yunan kentinde bazı konuşanlar evlerin duvarının içinde kalıyordu; yapı adaları artık onlar yerleştirilmeden önce hesaba katılıyor. Yolu bir evin içinden geçenler evin çevresinden dolaşıyor.
+- **Manto** Yunan ve Roma kentinde yaklaşık beş kişiden ikisinde. Kılık hayalidir; okuduğumuz kaynaklarda Troya'dan bir giysi buluntusu yok.
 - **Yürüyüş açık bir noktadan başlar.** Kuşbakışından yürüyüşe geçince yakında önü açık, karşısında yapı olan bir yer aranır; eskiden bazı evrelerde duvarın dibinde başlıyordu.
 - **Güney kapısı yolundaki su kanalı** toprağın altında; sahnede yalnız kapak taşları görünüyor. Kanalın ölçüsü Dörpfeld'den (s. 132), taşların düz bir sıra oluşturması bizim seçimimiz.
 - **Turda sahne sese uyar.** Ses geç gelirse sahne yavaşlar ama geriye akmaz; sekme gizlenince tur durur, dönünce sürer.

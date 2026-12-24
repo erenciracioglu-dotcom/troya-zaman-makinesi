@@ -57,6 +57,8 @@ export class Kamera{
   zemin(x,z,y,yil=this.D.yil){let h=this.arazi.yukseklik(x,z),s=null,kes=1e9;const dz=this.arazi.deniz;if(h<dz-.7)h=dz-.7;const L=this.dosIcinde(x,z,yil);for(const d of L)if(d.y<h&&d.y<kes&&kapaliMi(d)&&yil<kapaliSon(d.e.zaman))kes=d.y;
     /* kapali yapinin icinde dosemeden yuksek toprak yoktur (iczemin.js) */if(kes<1e9)h=kes-.01;for(const d of L)if(d.y>=h&&d.y<=y+.7){h=d.y;s=d;}
     for(const o of this.yakinEngel(x,z)){const c=this.canli(o,yil);if(!c)continue;const top=c===2?o.yh:o.yk;if(top>h&&top<=y+.55&&kutuUz(o,x,z)<.05)h=top;}return {y:h,s};}
+  // sahnedeki insanlar icin: yalniz dosemelere bakar. Duvar dizinine girmez; o dizin her yeni evrede bastan kurulur ve kareyi geciktirir
+  dosemeKot(x,z,y,yil){let h=this.arazi.yukseklik(x,z),kes=1e9;const L=this.dosIcinde(x,z,yil);for(const d of L)if(d.y<h&&d.y<kes&&kapaliMi(d)&&yil<kapaliSon(d.e.zaman))kes=d.y;if(kes<1e9)h=kes-.01;for(const d of L)if(d.y>=h&&d.y<=y+.7)h=d.y;return h;}
   // bu noktadaki toprak, kapali bir dosemenin ustunde kaldigi icin cizilmiyor mu?
   kesik(x,z,yil=this.D.yil){const h=this.arazi.yukseklik(x,z);return this.dosIcinde(x,z,yil).some(d=>d.y<h&&yil<kapaliSon(d.e.zaman)&&kapaliMi(d));}
   guncelle(dt,yil){

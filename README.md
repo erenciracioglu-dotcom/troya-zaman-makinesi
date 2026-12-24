@@ -6,14 +6,18 @@
 
 Tarayıcıda gezilen bir Troya: aynı tepe, yaklaşık 3500 yıl. Zaman çubuğunu çektikçe surlar yükselir, şehir yanar, üstüne yenisi kurulur ve deniz geri çekilir. Herhangi bir duvara tıklayınca nereden bilindiği ve ne kadar emin olunduğu çıkar.
 
-**Neler var:** Troya I'den bugünkü ören yerine kadar bütün evreler, aralarındaki yapım, yangın, deprem ve terk; 1870'te el değmemiş tepe, 1873'te Schliemann'ın yarması, 1894'te Dörpfeld'in kazısı. Zaman akarken her olayın kısa bir yazısı ve kaynağı çıkar. **Anlatımlı tur** düğmesi, seslendirilmiş 8 dakikalık bir hikâyeyle bütün tepeyi gezdirir (Türkçe ve İngilizce).
+**Neler var:** Troya I'den bugünkü ören yerine kadar bütün evreler, aralarındaki yapım, yangın, deprem ve terk; 1870'te el değmemiş tepe, 1873'te Schliemann'ın yarması, 1894'te Dörpfeld'in kazısı. Duvarlar taş taş örülür, düşen taş moloz olur. Sokaklarda insanlar konuşur, yük taşır, nöbet tutar; yanından geçtiğin dönüp bakar. Zaman akarken her olayın kısa bir yazısı ve kaynağı çıkar. **Anlatımlı tur** düğmesi, seslendirilmiş 8 dakikalık bir hikâyeyle bütün tepeyi gezdirir (Türkçe ve İngilizce).
 
 **Tuşlar:** 1 kuşbakışı, 2 uçuş, 3 yürüyüş, K kanıt modu, X kesit, C iki dönemi yan yana, O oynat, T tur, Shift+← ve Shift+→ olaydan olaya. Ayrıntı: [DURUM.md](DURUM.md).
 
 | | |
 |---|---|
 | ![Doğu suru](belgeler/gorsel/dogu-suru.jpg) | ![Güney kapısı](belgeler/gorsel/guney-kapisi.jpg) |
+| ![Troya VIIa'da bir sokak](belgeler/gorsel/sokak-viia.jpg) | ![Troya VI'nın batı kapısında nöbetçi](belgeler/gorsel/nobetci.jpg) |
+| ![Troya VI'nın aşağı şehrinde akşamüstü](belgeler/gorsel/sokak-vi.jpg) | ![Roma çağında agora](belgeler/gorsel/agora-roma.jpg) |
 | ![Troya VIIa yanıyor, MÖ 1180 dolayları](belgeler/gorsel/yangin.jpg) | ![Anlatımlı turdan bir an](belgeler/gorsel/tur.jpg) |
+| ![Troya VI'nın surları örülürken, MÖ 1470 dolayları](belgeler/gorsel/surlar-orulurken.jpg) | ![Troya VIIb'nin yeni evleri yükseliyor](belgeler/gorsel/yeni-evler.jpg) |
+| ![Son deprem, MS 500 dolayları](belgeler/gorsel/son-deprem.jpg) | ![Yirmi kürekli kadırga](belgeler/gorsel/kadirga.jpg) |
 | ![Aşağı şehir](belgeler/gorsel/asagi-sehir.jpg) | ![Kanıt modu](belgeler/gorsel/kanit-modu.jpg) |
 | ![Athena Tapınağı, MÖ 110](belgeler/gorsel/athena-tapinagi.jpg) | ![İlion ve agorası](belgeler/gorsel/ilion.jpg) |
 | ![Yakılmış tapınakta ayakta kalan Athena, MÖ 48](belgeler/gorsel/yikinti.jpg) | ![Odeion ve kutsal alan, MS 150](belgeler/gorsel/roma.jpg) |
@@ -50,7 +54,7 @@ Yapılar elle çizilmez; `veri/yapilar.json` dosyasındaki ölçülerden üretil
 
 A walk through Troy in the browser: one hill, about 3,500 years. Drag the time bar and walls rise, the city burns, a new one is built on top and the sea draws back. Click any wall to see how it is known and how certain that is.
 
-**What is in it:** every phase from Troy I to the site as it is today, and the building, burning, shaking and abandonment in between; the untouched hill in 1870, Schliemann's trench in 1873, Dörpfeld's dig in 1894. As time runs, each event gets a short caption with its source. The **Guided tour** button tells the whole story in 8 narrated minutes, in English or Turkish.
+**What is in it:** every phase from Troy I to the site as it is today, and the building, burning, shaking and abandonment in between; the untouched hill in 1870, Schliemann's trench in 1873, Dörpfeld's dig in 1894. People talk, carry loads and stand guard in the streets, and turn to look as you pass. As time runs, each event gets a short caption with its source. The **Guided tour** button tells the whole story in 8 narrated minutes, in English or Turkish.
 
 **Keys:** 1 bird's-eye view, 2 fly, 3 walk, K evidence mode, X cross-section, C two periods side by side, O play, T tour, Shift+← and Shift+→ jump from event to event.
 

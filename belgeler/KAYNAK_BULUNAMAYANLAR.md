@@ -330,6 +330,11 @@ Bunlar için kaynak var; çelişki, belirsizlik ya da sadelik yüzünden çizilm
 - **F 4/5, C 8, zA 5, HJ 6/7 ve K 6’daki küçük sondajlar** (Troya III–V): Duvar parçaları bulundu ama ölçüleri ve planları elimizdeki kaynakta yok. Buralarda maket bloklar duruyor. (Blum 2012, s. 42–47)
 - **Troya IV’ün mutfak çukurları (“bothroi”)** (Troya III–V): E 6’da 0,8–1,3 m çapında çukurlar bulundu. Yeri evlerin tabanının içinde kaldığı için sahnede açılmadı. (Blum 2012, s. 102–105)
 - **Planda görünen kopuk duvar parçaları (Troya III)** (Troya III–V): Hiçbir odaya bağlanamayan yaklaşık yirmi parça. Hangi eve ait oldukları bilinmiyor. (Ünlüsoy 2010, Plan 13)
+- **Girişteki tahta at** (Troya Bugün): 1975’te yapılmış çağdaş bir sanat yapıtı (İzzet Senemoğlu). Telifli olduğu için modellemedik; yerinde boş alan ve panosu var. (OpenStreetMap, “Troya Atı” panosu)
+- **VI. evrenin kuzeybatı suru ile VI A ve VI B evleri** (Troya Bugün): 1890’larda açıldılar. Haritada ve bakabildiğimiz fotoğraflarda görünmüyorlar; bugünkü durumları okuduğumuz kaynaklarda yazmıyor. (Dörpfeld 1902, Levha V)
+- **Büyük tiyatronun ve kent surunun bugün açıkta duran taşları** (Troya Bugün): Kazıldıkları yazıyor, ama bugün ne kadarının göründüğünü gösteren bir plan ya da fotoğraf bulamadık. Tiyatronun yeri sahnede ağaçlı bir çukur. (Rose 2014, s. 195)
+- **Ören yerini çeviren tel çit** (Troya Bugün): 2007’de konduğu yazıyor; çizgisi haritada yok. (Jablonka – Pernicka 2009, s. 4–5)
+- **Küp bahçesi: girişteki büyük saklama küpleri ve su boruları** (Troya Bugün): Fotoğraflarda görünüyor, haritada yeri işaretli değil. (Ören yeri fotoğrafları, “Troy pithos garden 7671.jpg”)
 - **Tapınağın asıl metop kabartmaları (Helios ve savaş sahneleri)** (Troya VIII): Berlin’deki kabartmalar sahnede kopyalanmadı. Yerlerine konusu belirsiz, bizim kurduğumuz figürler kondu. (Dörpfeld 1902, s. 224)
 - **Batı kutsal alanının geç Arkaik tapınağı** (Troya VIII): Var olduğu yazıyor ama okuduğumuz kaynaklarda planı yok. (Rose 2014, böl. 2, s. 69)
 - **Kentin güney ucundaki Helenistik evler (C29, w28, y28/29)** (Troya VIII): Kazıldıkları biliniyor; planlarını veren makalelere ulaşılamadı. Yerlerinde hayali evler duruyor. (Rose 2014, s. 197)
@@ -341,11 +346,6 @@ Bunlar için kaynak var; çelişki, belirsizlik ya da sadelik yüzünden çizilm
 - **Kentin 14 km ötesindeki su kemeri** (Troya IX): Sahnenin dışında kalıyor. Kentin içindeki su boruları da toprağın altında olduğu için görünmüyor. (Dörpfeld 1902, s. 637)
 - **Batı terasının güneyindeki küçük odalı yapı** (Troya IX): Levha VII’de çizili, metinde anlatılmıyor. (Dörpfeld 1902, Levha VII)
 - **MS 500’den sonraki piskoposluk kenti** (Troya IX): İlion’un piskoposları 9. yüzyıla kadar anılıyor, ama kazıda bu dönemden yalnız mezarlar çıktı. (Dörpfeld 1902, s. 593)
-- **Girişteki tahta at** (Troya Bugün): 1975’te yapılmış çağdaş bir sanat yapıtı (İzzet Senemoğlu). Telifli olduğu için modellemedik; yerinde boş alan ve panosu var. (OpenStreetMap, “Troya Atı” panosu)
-- **VI. evrenin kuzeybatı suru ile VI A ve VI B evleri** (Troya Bugün): 1890’larda açıldılar. Haritada ve bakabildiğimiz fotoğraflarda görünmüyorlar; bugünkü durumları okuduğumuz kaynaklarda yazmıyor. (Dörpfeld 1902, Levha V)
-- **Büyük tiyatronun ve kent surunun bugün açıkta duran taşları** (Troya Bugün): Kazıldıkları yazıyor, ama bugün ne kadarının göründüğünü gösteren bir plan ya da fotoğraf bulamadık. Tiyatronun yeri sahnede ağaçlı bir çukur. (Rose 2014, s. 195)
-- **Ören yerini çeviren tel çit** (Troya Bugün): 2007’de konduğu yazıyor; çizgisi haritada yok. (Jablonka – Pernicka 2009, s. 4–5)
-- **Küp bahçesi: girişteki büyük saklama küpleri ve su boruları** (Troya Bugün): Fotoğraflarda görünüyor, haritada yeri işaretli değil. (Ören yeri fotoğrafları, “Troy pithos garden 7671.jpg”)
 
 ## 6. Geçişlerde bizim kurduğumuz ayrıntılar
 
