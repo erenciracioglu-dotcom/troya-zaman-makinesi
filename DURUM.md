@@ -1,6 +1,6 @@
 # Troya Zaman Makinesi — durum
 
-Son güncelleme: 24 Aralık 2026. Aşama: **istenen bütün aşamalar bitti: evreler, geçişler, anlatımlı tur ve ilk açılışın küçültülmesi.** Bundan sonrası düzeltme ve ek istekler; son eklenen, içi gezilebilen Troya Müzesi.
+Son güncelleme: 24 Aralık 2026. Aşama: **istenen bütün aşamalar bitti: evreler, geçişler, anlatımlı tur ve ilk açılışın küçültülmesi.** Bundan sonrası düzeltme ve ek istekler; son eklenen, Troya Müzesi'nin içi ve girişindeki katman panosu.
 
 Yayında: https://erenciracioglu-dotcom.github.io/troya-zaman-makinesi/ (23 Aralık 2026'dan beri, istek üzerine).
 
@@ -8,7 +8,7 @@ Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere s
 
 ## Biten
 
-1. **Araştırma ve veri.** 52 kaynak kaydı var: yayınlar, ören yeri panoları, 2025 kazı haberleri, harita, müzenin planları. Ulaşılamayan 10 yayın ayrı listede. `veri/yapilar.json` içinde 1379 kayıt var: evre, tarih aralığı, konum, ölçü, malzeme, kaynak, sayfa, güven düzeyi.
+1. **Araştırma ve veri.** 53 kaynak kaydı var: yayınlar, ören yeri panoları, 2025 kazı haberleri, harita, müzenin planları. Ulaşılamayan 10 yayın ayrı listede. `veri/yapilar.json` içinde 1380 kayıt var: evre, tarih aralığı, konum, ölçü, malzeme, kaynak, sayfa, güven düzeyi.
 2. **Arazi.** Copernicus GLO-30 yükseklikleri, kazıcıların kotlarından geçirilen tepe yüzeyi, her dönem için ayrı kıyı ve ova. Kayan ve Kraft kıyıları arasında geçilebiliyor.
 3. **Bütün evreler gri kutu düzeyinde.** Troya I, II, III–V, VI, VIIa, VIIb, VIII, IX ve bugün. Zaman çubuğu hepsini geziyor.
 4. **Troya VI son kalitede.** Sur, üç kule, üç kapı, teraslar, evler, aşağı şehir, hendek ve palisat; ışık, hava, deniz, tarlalar, ağaçlar, insanlar, hayvanlar, tekneler, duman. Günün saati ve mevsim değişiyor.
@@ -27,9 +27,10 @@ Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere s
 17. **İnsanlar ve hayvanlar yakından da inandırıcı.** Yüz, göz, saç, sakal, el, sandalet ve kumaş kıvrımı var; yanına yaklaşınca başını çevirip bakıyor, göz kırpıyorlar. On dört kılık, gün içinde konuşan, yük taşıyan, ekin biçen, kazan ve nöbet tutan insanlar. Yunan ve Roma kentinde bir bölümü omzuna manto almış. Koyun, keçi, sığır, eşek, at, köpek, domuz ve geyik de aynı yöntemle yenilendi. Modeller `araclar/insan_uret.py` ile `araclar/canli_uret.py` dosyalarından üretiliyor; hepsi hayali ve kartlarında öyle yazıyor. Yakın plan modeli ancak birine yaklaşınca iniyor. Yürüyüş adım adım hesaplanıyor (`src/adim.js`): basan ayak yerde sabit kalıyor, havadaki ayak öne geçiyor, diz o sırada bükülüyor; uzun etek bacağı izliyor.
 18. **Arayüz.** Kuşbakışı, serbest uçuş, yürüyüş; kanıt modu; kesit; iki dönemi yan yana gösterme; tartışmalar; Türkçe ve İngilizce. Duvar, insan, hayvan, ağaç, tekne, ırmak, tarla: neye tıklasan kaynağı ve güven düzeyi çıkıyor.
 19. **Troya Müzesi ve yerleşkesi (24 Aralık 2026, istek üzerine).** Müze artık boş bir kutu değil, içi geziliyor. Meydandan rampayla alt kata iniliyor, küpün içindeki rampalarla üç sergi katına ve terasa çıkılıyor, öbür uçtaki rampayla bahçeye dönülüyor. Dört katta 54 vitrin ve kaide, lahitler, heykel başları ve ahşap kasalı çanak çömlek alanı var. Dışarıda 44 bahçe parseli, taş yollar, saçaklı meydan, çelenkli lahitler, otopark ve yol kenarındaki yazı duruyor. Köyün evleri badanalandı, bahçelerine ağaç geldi. Bugün'e gelince solda "Ören yeri", "Troya Müzesi" ve "Müzeyi gez" düğmeleri çıkıyor; kuşbakışında müzenin üstünde adı yazıyor, ona tıklayınca oraya gidiliyor.
-20. **Testler.**
-   - `node test/olcu.mjs`: sahnedeki ölçüleri veri dosyasıyla karşılaştırır. 1379 kayıt, dört gemi, 4831 ölçüm, hepsi tutuyor; havada duran duvar ya da temel yok. Kartta adı olmayan ölçü kalmadı mı, ona da bakar.
-   - `node test/tikla.mjs`: 33 canlı ve zemin türünü, dört çağın teknelerini, bugünkü ören yeriyle müzenin 111 parça türünü ekranda tıklar, kartını denetler; 148'i de geçiyor. Yapı parçalarının kaynağını da sayar.
+20. **Müzenin girişindeki katman panosu (24 Aralık 2026, istek üzerine).** Rampanın ayağında, güney duvarında, höyüğü batıdan doğuya kesen renkli levhalar duruyor: Troya I'den IX'a dokuz katman, yanında evre tarihleriyle bir zaman sütunu. Çizim elle yapılmadı; sahnenin katman yüzeylerinden hesaplanıyor (`src/uretec/muze_katman.js`), tarihler de evre kaydından geliyor, yani veri düzelince pano da düzeliyor. Aynı köşe müzenin resmî 360 derece turuna bakılarak düzeltildi: parke kapıya kadar uzuyor, geçidin yanları ve tavanı ahşap, saçak 1 metrelik koyu bir kiriş, nişleri dolaşan şeritler panonun renklerinde ve Troya I'den IX'a sırayla.
+21. **Testler.**
+   - `node test/olcu.mjs`: sahnedeki ölçüleri veri dosyasıyla karşılaştırır. 1380 kayıt, dört gemi, 4835 ölçüm, hepsi tutuyor; havada duran duvar ya da temel yok. Kartta adı olmayan ölçü kalmadı mı, ona da bakar.
+   - `node test/tikla.mjs`: 33 canlı ve zemin türünü, dört çağın teknelerini, bugünkü ören yeriyle müzenin 114 parça türünü ekranda tıklar, kartını denetler; 151'i de geçiyor. Yapı parçalarının kaynağını da sayar.
    - `node test/kapi.mjs`: her evin kapısına yürüyüp içeri girmeyi dener. I'de 107'nin hepsi, II'de 199'un hepsi, III–V'te 56'nın 55'i, VI'da 965'in 960'ı, VIIa'da 124'ün 122'si, VIIb'de 138'in hepsi, VIII'de 8'in hepsi geçiliyor.
    - `node test/yuru.mjs`: büyük yapılara yürür. Kutsal alan kapısı, tapınağın hücresi, galeriler, Meclis binası, kent kapısı ve tiyatronun en üst sırası dahil 10 yolun, Roma çağında Odeion, hamam ve Hektor'un tapınağındaki 4 yolun, bugünkü ziyaretçi yolunun 8 bölümünün hepsi açık.
    - `node test/erisim.mjs`: Yunan ve Roma çağının büyük yapılarında yürünerek varılabilen her yeri tarar. 30 yapının bütün döşemelerine varılıyor; hiçbirinde temelin içine girilemiyor.
@@ -65,7 +66,7 @@ Troya IX: Intel'de 51–60 kare (`--yil=150`). RTX 5080'de sınırsız 54–101 
 
 Bugünkü ören yeri: Intel'de 15–41, aynı anda ölçülen Troya IX 13–60 (`--yil=2026` ve `--yil=150`). Bu ölçüm sırasında bilgisayarda başka işler çalışıyor, ekran kartı %76 dolu görünüyordu; bu yüzden iki sayı da yukarıdaki sakin ölçümlerden düşük. Sahnenin ağırlığı Troya IX'dan az: 1,6 milyon üçgene karşı 2,6 milyon.
 
-Troya Müzesi'nin çevresi ve içi: Intel'de 36–56, RTX 5080'de yüksek ayarda sınırsız 83–112 kare (`node test/hiz.mjs --muze`).
+Troya Müzesi'nin çevresi ve içi: Intel'de 36–56, RTX 5080'de yüksek ayarda sınırsız 83–112 kare (`node test/hiz.mjs --muze`). Pano eklendikten sonra eski ve yeni sürüm art arda ölçüldü, fark çıkmadı.
 
 Açılış: bu bilgisayarda, yerel sunucudan yaklaşık 8 saniye (müze eklenmeden önce de 8–9 saniyeydi).
 
@@ -113,6 +114,7 @@ Açılış: bu bilgisayarda, yerel sunucudan yaklaşık 8 saniye (müze eklenmed
 - **Kazıların sınırları** Dörpfeld'in planından ve metninden okundu; kenar çizgileri ve derinlikler yaklaşık.
 - **Koruma çatısının yılı** kaynaklarda farklı: pano ve Jablonka 2002–2003, Aslan 2001 diyor. Sahnede 2003; not kartında yazıyor.
 - **Müzenin ölçüleri** mimarların DETAIL dergisinde çıkan kat planlarından, kesitinden ve kotlarından okundu. Küp 32 × 32 m, toprağın üstünde yaklaşık 16 m; alt kat topraktan 4,5 m aşağıda. Rampaların boyu haritadan. Üçüncü katın planı yayımlanmamış, orası fotoğraflara göre.
+- **Girişteki pano müzedekinin kopyası değil.** Gerçek pano bir tasarım eseri. Yerini ve boyunu bakanlığın sanal turundan ölçtük (yaklaşık 3,8 × 4,5 m), çizimi kendimiz yaptık: bizimki höyüğün bütününü gösteriyor ve kendi verimizden hesaplanıyor. Düşey ölçek yataydan 10 kat büyük; gerçek oranla katmanlar birer çizgi kalırdı.
 - **Müzedeki eserler kopya değil.** Vitrinlerin yeri plandan, içindekiler temsili; heykel, lahit ve başların biçimi bizim. Müzenin amblemi, afişleri ve çağdaş yapıtlar telifli oldukları için yok.
 - **Bahçe bugünkü hâliyle.** Hava fotoğrafında çalılar yeni dikilmişti; Eylül 2026 tarihli fotoğrafta büyüyüp birbirine değmişler, sahne bunu izliyor. Gümüş yapraklı çalının düğme çiçekleri haziranda sarı, eylülde kahverengi; türünü bilmiyoruz, takvimi tahmin.
 - **Müzenin çevresindeki toprak** yükseklik verisini izliyor; plandaki kotlardan en çok 1 m ayrılıyor.

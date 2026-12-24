@@ -1,8 +1,8 @@
 {
  "tarih": "2026-12-24",
- "kayit": 1365,
- "olcum": 4806,
- "gecen": 4806,
+ "kayit": 1380,
+ "olcum": 4835,
+ "gecen": 4835,
  "eksik": [],
  "tur": {
   "I · sur": {
@@ -570,10 +570,50 @@
    "gecen": 2,
    "en_buyuk_fark": 0
   },
-  "Bugün · muze": {
+  "Bugün · muze_kup": {
+   "olcum": 9,
+   "gecen": 9,
+   "en_buyuk_fark": 0.901
+  },
+  "Bugün · muze_ic": {
+   "olcum": 3,
+   "gecen": 3,
+   "en_buyuk_fark": 0.08
+  },
+  "Bugün · muze_alt": {
    "olcum": 2,
    "gecen": 2,
-   "en_buyuk_fark": 0
+   "en_buyuk_fark": 0.08
+  },
+  "Bugün · muze_cati": {
+   "olcum": 2,
+   "gecen": 2,
+   "en_buyuk_fark": 0.04
+  },
+  "Bugün · muze_rampa": {
+   "olcum": 3,
+   "gecen": 3,
+   "en_buyuk_fark": 0.311
+  },
+  "Bugün · muze_katman": {
+   "olcum": 4,
+   "gecen": 4,
+   "en_buyuk_fark": 0.031
+  },
+  "Bugün · muze_cikis": {
+   "olcum": 2,
+   "gecen": 2,
+   "en_buyuk_fark": 0.1
+  },
+  "Bugün · muze_avlu": {
+   "olcum": 1,
+   "gecen": 1,
+   "en_buyuk_fark": 0.012
+  },
+  "Bugün · muze_meydan": {
+   "olcum": 5,
+   "gecen": 5,
+   "en_buyuk_fark": 0.509
   },
   "yasam · tekne": {
    "olcum": 20,
@@ -711,7 +751,8 @@
   "VIIb.kuyu.Bb: derinlik 10 m kayitta; sahnede yalniz ust 4 m gosterilir",
   "III.ev.w9: butun odalari ustu acik avlu, tavan olculmedi",
   "VIII.tiyatro.A: isinla sayilan basamak kotu 13 (kayitta 52 sira, yatay yol ve seki dahil degil)",
-  "B.k.VI.kuyu.Bb: derinlik 10 m kayitta; sahnede yalniz ust 4 m gosterilir"
+  "B.k.VI.kuyu.Bb: derinlik 10 m kayitta; sahnede yalniz ust 4 m gosterilir",
+  "B.muze.bahce: çizilen parseller 21220 m² (yayındaki toplam açık alan 37250 m²)"
  ],
  "kotu": [],
  "hepsi": [
@@ -58560,8 +58601,8 @@
    "evre": "Bugün",
    "tur": "koy",
    "olcu": "yukseklik:haritadaki yerinde duran yapı sayısı",
-   "beklenen": 423,
-   "olculen": 423,
+   "beklenen": 422,
+   "olculen": 422,
    "fark": 0,
    "tol": 0,
    "ok": true,
@@ -58570,26 +58611,380 @@
   {
    "id": "B.muze",
    "evre": "Bugün",
-   "tur": "muze",
+   "tur": "muze_kup",
    "olcu": "kenar",
    "beklenen": 32,
    "olculen": 32,
    "fark": 0,
-   "tol": 0.15,
+   "tol": 0.05,
    "ok": true,
    "guven": "KANITLI"
   },
   {
    "id": "B.muze",
    "evre": "Bugün",
-   "tur": "muze",
+   "tur": "muze_kup",
    "olcu": "yukseklik",
    "beklenen": 16,
-   "olculen": 16,
+   "olculen": 16.901,
+   "fark": 0.901,
+   "tol": 1,
+   "ok": true,
+   "guven": "ÇIKARIM",
+   "not": "dört yandaki toprağın ortalamasından"
+  },
+  {
+   "id": "B.muze",
+   "evre": "Bugün",
+   "tur": "muze_kup",
+   "olcu": "serit",
+   "beklenen": 23,
+   "olculen": 23,
    "fark": 0,
-   "tol": 0.3,
+   "tol": 0,
+   "ok": true,
+   "guven": "KANITLI"
+  },
+  {
+   "id": "B.muze",
+   "evre": "Bugün",
+   "tur": "muze_kup",
+   "olcu": "alt_kot",
+   "beklenen": -4.5,
+   "olculen": -4.5,
+   "fark": 0,
+   "tol": 0.02,
+   "ok": true,
+   "guven": "KANITLI"
+  },
+  {
+   "id": "B.muze",
+   "evre": "Bugün",
+   "tur": "muze_kup",
+   "olcu": "kaplama_alt",
+   "beklenen": 2.4,
+   "olculen": 2.4,
+   "fark": 0,
+   "tol": 0.02,
+   "ok": true,
+   "guven": "KANITLI"
+  },
+  {
+   "id": "B.muze",
+   "evre": "Bugün",
+   "tur": "muze_kup",
+   "olcu": "kat1",
+   "beklenen": 5.78,
+   "olculen": 5.78,
+   "fark": 0,
+   "tol": 0.03,
    "ok": true,
    "guven": "ÇIKARIM"
+  },
+  {
+   "id": "B.muze",
+   "evre": "Bugün",
+   "tur": "muze_kup",
+   "olcu": "kat2",
+   "beklenen": 11.63,
+   "olculen": 11.63,
+   "fark": 0,
+   "tol": 0.03,
+   "ok": true,
+   "guven": "ÇIKARIM"
+  },
+  {
+   "id": "B.muze",
+   "evre": "Bugün",
+   "tur": "muze_kup",
+   "olcu": "kat3",
+   "beklenen": 17.5,
+   "olculen": 17.5,
+   "fark": 0,
+   "tol": 0.03,
+   "ok": true,
+   "guven": "ÇIKARIM"
+  },
+  {
+   "id": "B.muze",
+   "evre": "Bugün",
+   "tur": "muze_kup",
+   "olcu": "teras_kot",
+   "beklenen": 21.9,
+   "olculen": 21.9,
+   "fark": 0,
+   "tol": 0.03,
+   "ok": true,
+   "guven": "ÇIKARIM"
+  },
+  {
+   "id": "B.muze.ic",
+   "evre": "Bugün",
+   "tur": "muze_ic",
+   "olcu": "koridor",
+   "beklenen": 2,
+   "olculen": 1.92,
+   "fark": -0.08,
+   "tol": 0.12,
+   "ok": true,
+   "guven": "ÇIKARIM"
+  },
+  {
+   "id": "B.muze.ic",
+   "evre": "Bugün",
+   "tur": "muze_ic",
+   "olcu": "egim",
+   "beklenen": 7.2,
+   "olculen": 7.276,
+   "fark": 0.076,
+   "tol": 0.15,
+   "ok": true,
+   "guven": "ÇIKARIM"
+  },
+  {
+   "id": "B.muze.ic",
+   "evre": "Bugün",
+   "tur": "muze_ic",
+   "olcu": "salon",
+   "beklenen": 26.8,
+   "olculen": 26.8,
+   "fark": 0,
+   "tol": 0.05,
+   "ok": true,
+   "guven": "KANITLI"
+  },
+  {
+   "id": "B.muze.alt",
+   "evre": "Bugün",
+   "tur": "muze_alt",
+   "olcu": "kot",
+   "beklenen": -4.5,
+   "olculen": -4.5,
+   "fark": 0,
+   "tol": 0.02,
+   "ok": true,
+   "guven": "KANITLI"
+  },
+  {
+   "id": "B.muze.alt",
+   "evre": "Bugün",
+   "tur": "muze_alt",
+   "olcu": "tavan_yuk",
+   "beklenen": 3.4,
+   "olculen": 3.32,
+   "fark": -0.08,
+   "tol": 0.12,
+   "ok": true,
+   "guven": "ÇIKARIM",
+   "not": "ızgaranın altı"
+  },
+  {
+   "id": "B.muze.cati",
+   "evre": "Bugün",
+   "tur": "muze_cati",
+   "olcu": "aralik",
+   "beklenen": 2.78,
+   "olculen": 2.775,
+   "fark": -0.005,
+   "tol": 0.05,
+   "ok": true,
+   "guven": "ÇIKARIM"
+  },
+  {
+   "id": "B.muze.cati",
+   "evre": "Bugün",
+   "tur": "muze_cati",
+   "olcu": "kot",
+   "beklenen": 6.35,
+   "olculen": 6.31,
+   "fark": -0.04,
+   "tol": 0.06,
+   "ok": true,
+   "guven": "ÇIKARIM",
+   "not": "kirişin üstü"
+  },
+  {
+   "id": "B.muze.giris",
+   "evre": "Bugün",
+   "tur": "muze_rampa",
+   "olcu": "boy",
+   "beklenen": 64.9,
+   "olculen": 64.75,
+   "fark": -0.15,
+   "tol": 0.5,
+   "ok": true,
+   "guven": "KANITLI"
+  },
+  {
+   "id": "B.muze.giris",
+   "evre": "Bugün",
+   "tur": "muze_rampa",
+   "olcu": "inis",
+   "beklenen": 4.5,
+   "olculen": 4.189,
+   "fark": -0.311,
+   "tol": 0.45,
+   "ok": true,
+   "guven": "KANITLI",
+   "not": "meydanın kotu arazi verisinden"
+  },
+  {
+   "id": "B.muze.giris",
+   "evre": "Bugün",
+   "tur": "muze_rampa",
+   "olcu": "genislik",
+   "beklenen": 10.2,
+   "olculen": 10.2,
+   "fark": 0,
+   "tol": 0.05,
+   "ok": true,
+   "guven": "KANITLI"
+  },
+  {
+   "id": "B.muze.katman",
+   "evre": "Bugün",
+   "tur": "muze_katman",
+   "olcu": "en",
+   "beklenen": 3.7,
+   "olculen": 3.7,
+   "fark": 0,
+   "tol": 0.02,
+   "ok": true,
+   "guven": "ÇIKARIM"
+  },
+  {
+   "id": "B.muze.katman",
+   "evre": "Bugün",
+   "tur": "muze_katman",
+   "olcu": "yukseklik",
+   "beklenen": 4.2,
+   "olculen": 4.185,
+   "fark": -0.015,
+   "tol": 0.03,
+   "ok": true,
+   "guven": "ÇIKARIM"
+  },
+  {
+   "id": "B.muze.katman",
+   "evre": "Bugün",
+   "tur": "muze_katman",
+   "olcu": "abarti",
+   "beklenen": 10,
+   "olculen": 10.003,
+   "fark": 0.003,
+   "tol": 0.6,
+   "ok": true,
+   "guven": "HAYALİ",
+   "not": "üst çizginin katman yüzeyine göre eğiminden"
+  },
+  {
+   "id": "B.muze.katman",
+   "evre": "Bugün",
+   "tur": "muze_katman",
+   "olcu": "abarti:üst çizginin yüzeyden sapması (m)",
+   "beklenen": 0,
+   "olculen": 0.031,
+   "fark": 0.031,
+   "tol": 0.35,
+   "ok": true,
+   "guven": "HAYALİ"
+  },
+  {
+   "id": "B.muze.cikis",
+   "evre": "Bugün",
+   "tur": "muze_cikis",
+   "olcu": "boy",
+   "beklenen": 85,
+   "olculen": 85.1,
+   "fark": 0.1,
+   "tol": 0.6,
+   "ok": true,
+   "guven": "KANITLI"
+  },
+  {
+   "id": "B.muze.cikis",
+   "evre": "Bugün",
+   "tur": "muze_cikis",
+   "olcu": "genislik",
+   "beklenen": 6.4,
+   "olculen": 6.4,
+   "fark": 0,
+   "tol": 0.05,
+   "ok": true,
+   "guven": "KANITLI"
+  },
+  {
+   "id": "B.muze.avlu",
+   "evre": "Bugün",
+   "tur": "muze_avlu",
+   "olcu": "kot",
+   "beklenen": -4.5,
+   "olculen": -4.488,
+   "fark": 0.012,
+   "tol": 0.2,
+   "ok": true,
+   "guven": "KANITLI"
+  },
+  {
+   "id": "B.muze.meydan",
+   "evre": "Bugün",
+   "tur": "muze_meydan",
+   "olcu": "sacak_en",
+   "beklenen": 3.9,
+   "olculen": 3.9,
+   "fark": 0,
+   "tol": 0.05,
+   "ok": true,
+   "guven": "KANITLI"
+  },
+  {
+   "id": "B.muze.meydan",
+   "evre": "Bugün",
+   "tur": "muze_meydan",
+   "olcu": "sacak_h",
+   "beklenen": 3.5,
+   "olculen": 4.009,
+   "fark": 0.509,
+   "tol": 0.6,
+   "ok": true,
+   "guven": "ÇIKARIM",
+   "not": "zemin kuzeye doğru yükselir"
+  },
+  {
+   "id": "B.muze.meydan",
+   "evre": "Bugün",
+   "tur": "muze_meydan",
+   "olcu": "sacak_boy",
+   "beklenen": 107.7,
+   "olculen": 107.75,
+   "fark": 0.05,
+   "tol": 0.2,
+   "ok": true,
+   "guven": "KANITLI"
+  },
+  {
+   "id": "B.muze.meydan",
+   "evre": "Bugün",
+   "tur": "muze_meydan",
+   "olcu": "gise_en",
+   "beklenen": 11.6,
+   "olculen": 11.6,
+   "fark": 0,
+   "tol": 0.35,
+   "ok": true,
+   "guven": "KANITLI"
+  },
+  {
+   "id": "B.muze.meydan",
+   "evre": "Bugün",
+   "tur": "muze_meydan",
+   "olcu": "gise_boy",
+   "beklenen": 16.7,
+   "olculen": 16.6,
+   "fark": -0.1,
+   "tol": 0.35,
+   "ok": true,
+   "guven": "KANITLI"
   },
   {
    "id": "tekne.tunc",

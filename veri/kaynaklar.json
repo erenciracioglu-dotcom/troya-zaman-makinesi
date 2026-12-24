@@ -431,6 +431,15 @@
    "url": "https://commons.wikimedia.org/wiki/Category:Troy_Museum",
    "lisans": "yalnız bakıldı; hiçbir fotoğraf kopyalanmadı",
    "erisim": "biçim, renk ve yerleşim için"
+  },
+  "muzesanal": {
+   "kisa": "Müzenin sanal turu",
+   "kisa_en": "Virtual tour of the museum",
+   "tam": "Kültür ve Turizm Bakanlığı, Troya Müzesi’nin 360 derece sanal turu (giriş rampası, 24 Aralık 2026 günü bakıldı).",
+   "tam_en": "Ministry of Culture and Tourism, 360-degree virtual tour of the Troy Museum (entrance ramp, looked at on 24 December 2026).",
+   "url": "https://sanalmuze.gov.tr/muzeler/canakkale-troya-muzesi/",
+   "lisans": "telifli; yalnız yer ve boy için bakıldı, görüntü ve çizim kopyalanmadı",
+   "erisim": "giriş rampasının iki görüntüsü"
   }
  },
  "ulasilamayan": [

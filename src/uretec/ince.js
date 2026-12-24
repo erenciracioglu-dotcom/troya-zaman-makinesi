@@ -6,7 +6,7 @@ export function merkezBul(e){let P=null;if(e.hat)P=e.hat.n;else if(e.dis)P=e.dis
 const anahtar=e=>{const c=merkezBul(e),m=e._grup!==undefined,h=m?110:80;if(e.yigin)return e.evre+'|'+e.yigin;/* müze: içi, dışı, bahçesi ve camı ayrı ağlardır */return (e.dilim||e.evre)+'|'+Math.round(c[0]/h)+'|'+Math.round(c[1]/h)+(m?'|m'+e._grup:'');};
 export function uretici({kalite,yerlesim,arazi,pid,sanal,ek={}}){
   const bul=new Map(yerlesim.L.map(e=>[e.id,e])),bicimler=Object.fromEntries(yerlesim.E.filter(e=>e.bicim).map(e=>[e.id,e.bicim]));
-  const y=new Map(),U=new Uretec({kalite,yig:e=>{const k=anahtar(e);let q=y.get(k);if(!q)y.set(k,q={evre:e.evre,grup:e._grup||'',Y:new Yigin()});return q.Y;},mahalleYer:e=>yerlesim.bul(e),bosMu:(p,m)=>{const e=U.e;return yerlesim.bos(p,m,yerlesim.takim(e._sahip?.takim||e.takim||e.evre));},pid,sanal,zemin:(x,z)=>arazi.yukseklik(x,z),zeminAg:(x,z)=>arazi.agY(x,z),muzeYer:arazi.muze,kayitBul:id=>bul.get(id),bicimler,osm:arazi.v.osm,kayit:null,engel:null,hendekEkle:()=>{},...ek});
+  const y=new Map(),U=new Uretec({kalite,yig:e=>{const k=anahtar(e);let q=y.get(k);if(!q)y.set(k,q={evre:e.evre,grup:e._grup||'',Y:new Yigin()});return q.Y;},mahalleYer:e=>yerlesim.bul(e),bosMu:(p,m)=>{const e=U.e;return yerlesim.bos(p,m,yerlesim.takim(e._sahip?.takim||e.takim||e.evre));},pid,sanal,zemin:(x,z)=>arazi.yukseklik(x,z),zeminAg:(x,z)=>arazi.agY(x,z),muzeYer:arazi.muze,/* kazı koordinatındaki noktada katman yüzeylerinin kotu: doğal zemin, I ... IX */kesitY:(R,H)=>{const q=yer(R,H),o=[];for(let k=0;k<11;k++)o.push(arazi.cekirdek(q[0],q[1],k));return o;},kayitBul:id=>bul.get(id),bicimler,osm:arazi.v.osm,kayit:null,engel:null,hendekEkle:()=>{},...ek});
   return {U,y};
 }
 const F16=globalThis.Float16Array||Float32Array;

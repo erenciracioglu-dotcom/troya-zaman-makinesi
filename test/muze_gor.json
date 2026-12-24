@@ -128,6 +128,46 @@
 "js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(17.4,16.6,-2.7,-12,20.0,-2.6,72);"
 },
 {
+"ad": "mu34",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(35.5,21.5,-2.8,29.4,15,-2.7,66);"
+},
+{
+"ad": "mu35",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(28.7,21.4,-2.55,28.7,15,-2.1,58);"
+},
+{
+"ad": "mu36",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(47,20.4,-1.7,30.5,15.6,-2.4,46);"
+},
+{
+"ad": "mu37",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(28.3,17.5,-2.8,28.3,15,-2.45,72);"
+},
+{
+"ad": "mu38",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(30.6,16.0,-2.7,28.0,15.0,-2.6,66);"
+},
+{
+"ad": "mu39",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:17.5});MZ(35.5,21.5,-2.8,29.4,15,-2.7,66);"
+},
+{
+"ad": "mu40",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5,kanit:true});MZ(35.5,21.5,-2.8,29.4,15,-2.7,66);"
+},
+{
+"ad": "mu41",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:21.4,kanit:false});MZ(35.5,21.5,-2.8,29.4,15,-2.7,66);"
+},
+{
+"ad": "mu42",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:15.5,kanit:false});MZ(31.6,22.6,-2.7,28.6,15,-2.2,56);"
+},
+{
+"ad": "mu43",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5,kanit:false});MZ(31.4,20.6,-2.7,28.4,15,-2.3,60)"
+},
+{
 "ad": "mu20",
 "js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(104.6,50.2,1.6,110.2,55.8,1.1,52);"
 }

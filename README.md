@@ -6,7 +6,7 @@
 
 Tarayıcıda gezilen bir Troya: aynı tepe, yaklaşık 3500 yıl. Zaman çubuğunu çektikçe surlar yükselir, şehir yanar, üstüne yenisi kurulur ve deniz geri çekilir. Herhangi bir duvara tıklayınca nereden bilindiği ve ne kadar emin olunduğu çıkar.
 
-**Neler var:** Troya I'den bugünkü ören yerine kadar bütün evreler, aralarındaki yapım, yangın, deprem ve terk; 1870'te el değmemiş tepe, 1873'te Schliemann'ın yarması, 1894'te Dörpfeld'in kazısı. Bugün'e gelince Troya Müzesi de geziliyor: rampadan alt kata iniliyor, üç sergi katı ve teras dolaşılıyor. Duvarlar taş taş örülür, düşen taş moloz olur. Sokaklarda insanlar konuşur, yük taşır, nöbet tutar; yanından geçtiğin dönüp bakar. Zaman akarken her olayın kısa bir yazısı ve kaynağı çıkar. **Anlatımlı tur** düğmesi, seslendirilmiş 8 dakikalık bir hikâyeyle bütün tepeyi gezdirir (Türkçe ve İngilizce).
+**Neler var:** Troya I'den bugünkü ören yerine kadar bütün evreler, aralarındaki yapım, yangın, deprem ve terk; 1870'te el değmemiş tepe, 1873'te Schliemann'ın yarması, 1894'te Dörpfeld'in kazısı. Bugün'e gelince Troya Müzesi de geziliyor: rampadan alt kata iniliyor, girişte höyüğün dokuz katmanını gösteren pano duruyor, üç sergi katı ve teras dolaşılıyor. Duvarlar taş taş örülür, düşen taş moloz olur. Sokaklarda insanlar konuşur, yük taşır, nöbet tutar; yanından geçtiğin dönüp bakar. Zaman akarken her olayın kısa bir yazısı ve kaynağı çıkar. **Anlatımlı tur** düğmesi, seslendirilmiş 8 dakikalık bir hikâyeyle bütün tepeyi gezdirir (Türkçe ve İngilizce).
 
 **Tuşlar:** 1 kuşbakışı, 2 uçuş, 3 yürüyüş, K kanıt modu, X kesit, C iki dönemi yan yana, O oynat, T tur, Shift+← ve Shift+→ olaydan olaya. Ayrıntı: [DURUM.md](DURUM.md).
 
@@ -23,6 +23,7 @@ Tarayıcıda gezilen bir Troya: aynı tepe, yaklaşık 3500 yıl. Zaman çubuğu
 | ![Yakılmış tapınakta ayakta kalan Athena, MÖ 48](belgeler/gorsel/yikinti.jpg) | ![Odeion ve kutsal alan, MS 150](belgeler/gorsel/roma.jpg) |
 | ![Schliemann’ın yarması, 1873](belgeler/gorsel/yarma-1873.jpg) | ![Bugünkü ören yeri](belgeler/gorsel/bugun.jpg) |
 | ![Troya Müzesi, yazın](belgeler/gorsel/muze.jpg) | ![Troya Müzesi’nin ikinci katı](belgeler/gorsel/muze-ic.jpg) |
+| ![Müzenin girişi, akşamüstü](belgeler/gorsel/muze-giris.jpg) | ![Girişteki katman panosu](belgeler/gorsel/muze-katman.jpg) |
 
 ## Üç güven düzeyi
 
@@ -43,7 +44,7 @@ Yapılar elle çizilmez; `veri/yapilar.json` dosyasındaki ölçülerden üretil
 - Okunan yayınlar ve lisanslar: [belgeler/KAYNAKLAR_VE_LISANSLAR.md](belgeler/KAYNAKLAR_VE_LISANSLAR.md)
 - Kaynağı bulunamayanlar: [belgeler/KAYNAK_BULUNAMAYANLAR.md](belgeler/KAYNAK_BULUNAMAYANLAR.md)
 - Arazi: Copernicus DEM GLO-30, bu proje için değiştirildi. *produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved*
-- Troya Müzesi: ölçüler ve kat planı mimarların DETAIL dergisinde yayımlanan çizimlerinden okundu, hiçbir çizim ya da fotoğraf kopyalanmadı. Vitrinlerin içindekiler temsilidir.
+- Troya Müzesi: ölçüler ve kat planı mimarların DETAIL dergisinde yayımlanan çizimlerinden okundu, hiçbir çizim ya da fotoğraf kopyalanmadı. Vitrinlerin içindekiler temsilidir. Girişteki katman panosu müzedekinin kopyası değildir: yeri ve boyu Kültür ve Turizm Bakanlığı'nın sanal turundan ölçüldü, çizimi bu projenin kendi katman verisinden hesaplanır.
 - Bugünkü ören yerinin yolları, panoları, ağaçları, duvar çizgileri ve köy: © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları. Bu veriden türetilen `veri/osm_bugun.json` da aynı lisansla, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) ile paylaşılıyor.
 - Turun sesi yapay zekâ ile üretildi (MiniMax Speech 2.8 HD).
 - Dokular ve bitkiler: Poly Haven (CC0). three.js (MIT). Alegreya ve Alegreya Sans (SIL OFL 1.1).

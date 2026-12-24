@@ -59,6 +59,7 @@
 | [Müze broşürü](https://kvmgm.ktb.gov.tr/Eklenti/92557) | Kültür ve Turizm Bakanlığı, Troya Müzesi broşürü (hangi eserin hangi katta olduğu, tarihleri). | broşür metni | yalnız bilgi alındı |
 | [Turkish Archaeological News](https://turkisharchaeonews.net/node/876) | Turkish Archaeological News, Troy Museum sayfası (katların içeriği). | sayfa metni | yalnız bilgi alındı |
 | [Müze fotoğrafları](https://commons.wikimedia.org/wiki/Category:Troy_Museum) | Wikimedia Commons, Troya Müzesi fotoğrafları (27 fotoğrafa bakıldı). | biçim, renk ve yerleşim için | yalnız bakıldı; hiçbir fotoğraf kopyalanmadı |
+| [Müzenin sanal turu](https://sanalmuze.gov.tr/muzeler/canakkale-troya-muzesi/) | Kültür ve Turizm Bakanlığı, Troya Müzesi’nin 360 derece sanal turu (giriş rampası, 24 Aralık 2026 günü bakıldı). | giriş rampasının iki görüntüsü | telifli; yalnız yer ve boy için bakıldı, görüntü ve çizim kopyalanmadı |
 
 Telifli yayınlardan ölçü ve bilgi alındı; metin, plan ya da fotoğraf kopyalanmadı. Dörpfeld 1902, Schliemann 1881 ve 1884 kamu malıdır.
 

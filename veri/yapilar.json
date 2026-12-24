@@ -170244,7 +170244,7 @@ null,
 21.45,
 -21.2,
 21.45,
-15,
+14.9,
 0.25,
 -1.1,
 2.4,
@@ -170254,7 +170254,7 @@ null,
 31.2,
 -21.5,
 31.2,
-15,
+14.9,
 0.2,
 -4.5,
 -1.1,
@@ -170262,9 +170262,9 @@ null,
 ],
 [
 21.7,
-15.2,
+14.72,
 31.2,
-15.2,
+14.72,
 0.2,
 -4.5,
 -1.1,
@@ -170456,7 +170456,7 @@ null,
 21.4,
 22.9,
 10.6,
-15
+14.9
 ],
 [
 21.4,
@@ -170697,17 +170697,17 @@ null,
 },
 "serit": {
 "g": "ÇIKARIM",
-"tr": "Nişleri birbirine bağlayan renkli şeritler. Fotoğrafta görünüyorlar; renklerin sırası bizim.",
-"en": "Coloured bands that link the niches. They can be seen in a photograph; the order of the colours is ours.",
-"k": "muzedetail",
-"y": "fotoğraflar"
+"tr": "Panodan çıkıp nişleri birbirine bağlayan renkli şeritler. Her renk bir katman: rampadan inen kişi Troya IX’dan I’e doğru zamanda geri gider. En alttaki siyah, sarı ve turuncu müzenin sanal turunda görünüyor; yukarıdakilerin sırası tahmin.",
+"en": "Coloured bands that start at the display and link the niches. Each colour is a layer: walking down the ramp takes you back in time, from Troy IX to Troy I. The black, yellow and orange at the bottom can be seen in the museum’s virtual tour; the order of the ones above is a guess.",
+"k": "muzesanal",
+"y": "giriş rampası"
 },
 "kapi": {
 "g": "ÇIKARIM",
-"tr": "Giriş: koyu bir saçak, cam kapılar ve turnikeler. Yeri plandan, ayrıntısı fotoğraflardan.",
-"en": "The entrance: a dark canopy, glass doors and turnstiles. Its place comes from the plan, the details from photographs.",
-"k": "muzedetail",
-"y": "bodrum planı, fotoğraflar"
+"tr": "Giriş: koyu bir saçak, yanları ve tavanı ahşap kaplı bir geçit, cam kapılar ve turnikeler. Yeri plandan, ayrıntıları müzenin sanal turundan ve fotoğraflardan.",
+"en": "The entrance: a dark canopy, a passage lined with timber on its sides and ceiling, glass doors and turnstiles. Its place comes from the plan, the details from the museum’s virtual tour and photographs.",
+"k": "muzesanal",
+"y": "giriş rampası; DETAIL’deki bodrum planı"
 }
 },
 "c": [
@@ -170723,6 +170723,10 @@ null,
 ],
 "sacak": 26.0,
 "kapi_u": 22.0,
+"parke_u": 25.4,
+"tavan_h": -1.1,
+"derz_u": 31.15,
+"pano_u": 30.87,
 "nis": [
 [
 34.5,
@@ -170827,6 +170831,135 @@ null,
 ]
 ],
 "malzeme": "beton, taş"
+},
+{
+"id": "B.muze.katman",
+"ad": {
+"tr": "Troya’nın katmanları",
+"en": "The layers of Troy"
+},
+"tur": "muze_katman",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2013,
+2018
+],
+"n": "Yapım 2013’te başladı, 2015–2017 arasında durdu; müze 10 Ekim 2018’de açıldı."
+},
+"olcu": {
+"en": {
+"d": 3.7,
+"b": "m",
+"k": "muzesanal",
+"y": "rampanın ayağı",
+"g": "ÇIKARIM",
+"n": "gerçek panonun eni görüntüden 3,8 m kadar okunuyor"
+},
+"yukseklik": {
+"d": 4.2,
+"b": "m",
+"k": "muzesanal",
+"y": "rampanın ayağı",
+"g": "ÇIKARIM",
+"n": "gerçek panonun boyu görüntüden 4,5 m kadar okunuyor"
+},
+"abarti": {
+"d": 10,
+"b": "kat",
+"k": "muzesanal",
+"y": "rampanın ayağı",
+"g": "HAYALİ",
+"n": "gerçek oranla çizilse katmanlar ince birer çizgi kalırdı"
+}
+},
+"parca": {
+"levha": {
+"g": "ÇIKARIM",
+"tr": "Höyüğü batıdan doğuya kesen renkli metal levhalar. Gerçek müzede de bu duvarda katmanları anlatan renkli bir pano var; yerini ve boyunu müzenin 360 derece turundan ölçtük. Çizim müzeninki değil: bu sahnenin katman yüzeylerinden hesaplandı. Katmanın çok inceldiği yerler çizilmedi.",
+"en": "Coloured metal plates that cut the mound from west to east. The real museum also has a coloured display of the layers on this wall; we measured its place and size from the museum’s 360-degree tour. The drawing is not the museum’s: it is computed from the layer surfaces of this scene. Where a layer gets very thin it is left out.",
+"k": "muzesanal",
+"y": "rampanın ayağı"
+},
+"karot": {
+"g": "HAYALİ",
+"tr": "Katmanların sırası ve tarihleri, topraktan çıkarılmış bir karot örneği gibi üst üste. Tarihler bu sitedeki evre tarihlerinin aynısı; III ile IV’ün ve IV ile V’in sınırı yaklaşık, kaynakta aralık olarak veriliyor (Blum 2014, s. 789). Gerçek panonun kenarında da rumuzlu küçük levhalar var; tarihli sütun bizim ekimiz.",
+"en": "The order and dates of the layers, stacked like a core drilled from the ground. The dates are the phase dates used on this site; the limits between III and IV and between IV and V are approximate, given as ranges in the source (Blum 2014, p. 789). The real display also has small plates with numerals along its edge; the dated column is our addition.",
+"k": "muzesanal",
+"y": "rampanın ayağı"
+},
+"harf": {
+"g": "HAYALİ",
+"tr": "Başlık ve yön yazıları. Sözleri ve harfleri bizim.",
+"en": "The title and the directions. The wording and the lettering are ours.",
+"k": "muzesanal",
+"y": "rampanın ayağı"
+}
+},
+"c": [
+10222.29,
+10372.69
+],
+"yigin": "muze-dis",
+"duzlem": {
+"u": 30.95,
+"v": 15.0,
+"h": -4.5
+},
+"kesit": {
+"hat": [
+[
+9205,
+10747
+],
+[
+9421,
+10709
+]
+],
+"x0": 0.08,
+"y0": 0.5,
+"kot0": 18.0,
+"n": 90,
+"bosluk": 0.015,
+"ince": 0.016,
+"kisa": 6
+},
+"karot": {
+"x0": 3.96,
+"en": 0.33,
+"boy": 0.125,
+"yazi": 0.058,
+"tarih": [
+"MÖ 2920 BC",
+"2500",
+"2350",
+"2200",
+"1960",
+"1750",
+"1300",
+"1180",
+"950",
+"85",
+"MS 500 AD"
+]
+},
+"baslik": {
+"tr": "TROYA’NIN KATMANLARI",
+"en": "LAYERS OF TROY",
+"bati": "BATI – WEST",
+"dogu": "DOĞU – EAST",
+"kaya": "ANA KAYA",
+"kaya_en": "BEDROCK",
+"kaya_yer": [
+0.62,
+1.12
+],
+"y": 4.51,
+"boy": 0.19,
+"boy2": 0.11
+},
+"malzeme": "boyalı çelik"
 },
 {
 "id": "B.muze.cikis",

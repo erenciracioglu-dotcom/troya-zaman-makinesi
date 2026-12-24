@@ -161,6 +161,8 @@ Bunlar okunmadı ve hiçbir ölçü için kaynak gösterilmedi.
 
 - **Müzenin alt katı** (eşyalar): Oturma yerleri, dükkân rafları, kafe masaları ve danışma masası. Yerleri planla uyumlu, biçimleri hayali. (DETAIL 2019, bodrum planı)
 - **Müzenin giriş rampası** (sergilenen parça): Nişteki parça. Gerçekte burada mezar taşları ve heykeller sergileniyor; hangisinin nerede durduğunu bulamadık, biçimi bizim. (Parlak – Şeker, s. 8)
+- **Troya’nın katmanları** (zaman sütunu): Katmanların sırası ve tarihleri, topraktan çıkarılmış bir karot örneği gibi üst üste. Tarihler bu sitedeki evre tarihlerinin aynısı; III ile IV’ün ve IV ile V’in sınırı yaklaşık, kaynakta aralık olarak veriliyor (Blum 2014, s. 789). Gerçek panonun kenarında da rumuzlu küçük levhalar var; tarihli sütun bizim ekimiz. (Müzenin sanal turu, rampanın ayağı)
+- **Troya’nın katmanları** (başlık ve yazılar): Başlık ve yön yazıları. Sözleri ve harfleri bizim. (Müzenin sanal turu, rampanın ayağı)
 - **Müzenin bahçesi** (saklama küpleri): Hava fotoğrafında burada iki sıra yuvarlak nesne görünüyor. Biz onları büyük saklama küpü olarak gösterdik; ne olduklarını doğrulayamadık. (DETAIL 2019, hava fotoğrafı)
 - **Müzenin otoparkı** (park etmiş araçlar): Park etmiş araçlar ve lambalar hayali. (DETAIL 2019, hava fotoğrafı)
 
@@ -294,6 +296,7 @@ Kaynakta sayı verilmediği için bunlar tahmindir; kartta mavi görünür.
 - üst kenarın kırık payı: 0,35–0,8 m — Güneydoğu suru, VI T kapısı ile h kulesi arası (bugün); Doğu suru, VI S kapısının kuzeyi (bugün); Güney suru, VI U kapısı ile VI T kapısı arası (bugün) ve 11 kayıt daha
 - yükseklik: 3,6 m (yalnız taban ölçüleri haritadan; yükseklik tahmin) — Giriş yapıları
 - yükseklik: 5,4 m (yalnız taban ölçüleri haritadan) — Tevfikiye köyü
+- düşey abartı: 10 kat (gerçek oranla çizilse katmanlar ince birer çizgi kalırdı) — Troya’nın katmanları
 
 ## 4. Canlılar, bitkiler, tarlalar
 
