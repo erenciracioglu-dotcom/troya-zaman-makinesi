@@ -1,6 +1,6 @@
 # Troya Zaman Makinesi — durum
 
-Son güncelleme: 24 Aralık 2026. Aşama: **istenen bütün aşamalar bitti: evreler, geçişler, anlatımlı tur ve ilk açılışın küçültülmesi.** Bundan sonrası düzeltme ve ek istekler; son eklenen, Troya Müzesi'nin içi ve girişindeki katman panosu.
+Son güncelleme: 24 Aralık 2026. Aşama: **istenen bütün aşamalar bitti: evreler, geçişler, anlatımlı tur ve ilk açılışın küçültülmesi.** Bundan sonrası düzeltme ve ek istekler; son eklenenler, Troya Müzesi'nin içi, girişindeki katman panosu ve bir tanıtım videosu.
 
 Yayında: https://erenciracioglu-dotcom.github.io/troya-zaman-makinesi/ (23 Aralık 2026'dan beri, istek üzerine).
 
@@ -28,7 +28,8 @@ Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere s
 18. **Arayüz.** Kuşbakışı, serbest uçuş, yürüyüş; kanıt modu; kesit; iki dönemi yan yana gösterme; tartışmalar; Türkçe ve İngilizce. Duvar, insan, hayvan, ağaç, tekne, ırmak, tarla: neye tıklasan kaynağı ve güven düzeyi çıkıyor.
 19. **Troya Müzesi ve yerleşkesi (24 Aralık 2026, istek üzerine).** Müze artık boş bir kutu değil, içi geziliyor. Meydandan rampayla alt kata iniliyor, küpün içindeki rampalarla üç sergi katına ve terasa çıkılıyor, öbür uçtaki rampayla bahçeye dönülüyor. Dört katta 54 vitrin ve kaide, lahitler, heykel başları ve ahşap kasalı çanak çömlek alanı var. Dışarıda 44 bahçe parseli, taş yollar, saçaklı meydan, çelenkli lahitler, otopark ve yol kenarındaki yazı duruyor. Köyün evleri badanalandı, bahçelerine ağaç geldi. Bugün'e gelince solda "Ören yeri", "Troya Müzesi" ve "Müzeyi gez" düğmeleri çıkıyor; kuşbakışında müzenin üstünde adı yazıyor, ona tıklayınca oraya gidiliyor.
 20. **Müzenin girişindeki katman panosu (24 Aralık 2026, istek üzerine).** Rampanın ayağında, güney duvarında, höyüğü batıdan doğuya kesen renkli levhalar duruyor: Troya I'den IX'a dokuz katman, yanında evre tarihleriyle bir zaman sütunu. Çizim elle yapılmadı; sahnenin katman yüzeylerinden hesaplanıyor (`src/uretec/muze_katman.js`), tarihler de evre kaydından geliyor, yani veri düzelince pano da düzeliyor. Aynı köşe müzenin resmî 360 derece turuna bakılarak düzeltildi: parke kapıya kadar uzuyor, geçidin yanları ve tavanı ahşap, saçak 1 metrelik koyu bir kiriş, nişleri dolaşan şeritler panonun renklerinde ve Troya I'den IX'a sırayla.
-21. **Testler.**
+21. **Tanıtım videosu (24 Aralık 2026, istek üzerine).** 1 dakika 46 saniye, 1080p, Türkçe ve İngilizce. Görüntülerin hepsi sitenin içinden kare kare çekildi. Müzik bu video için yazıldı, açık lisanslı bir ses bankasıyla çalındı (MuseScore General, MIT); anlatım yapay zekâ sesi. Troya VI yıkılırken ekranda "Deprem mi, savaş mı? Tartışma sürüyor." yazıyor. Videolar ve yapım dosyaları bilgisayarda `tanitim/` klasöründe; büyük oldukları için depoda yok.
+22. **Testler.**
    - `node test/olcu.mjs`: sahnedeki ölçüleri veri dosyasıyla karşılaştırır. 1380 kayıt, dört gemi, 4835 ölçüm, hepsi tutuyor; havada duran duvar ya da temel yok. Kartta adı olmayan ölçü kalmadı mı, ona da bakar.
    - `node test/tikla.mjs`: 33 canlı ve zemin türünü, dört çağın teknelerini, bugünkü ören yeriyle müzenin 114 parça türünü ekranda tıklar, kartını denetler; 151'i de geçiyor. Yapı parçalarının kaynağını da sayar.
    - `node test/kapi.mjs`: her evin kapısına yürüyüp içeri girmeyi dener. I'de 107'nin hepsi, II'de 199'un hepsi, III–V'te 56'nın 55'i, VI'da 965'in 960'ı, VIIa'da 124'ün 122'si, VIIb'de 138'in hepsi, VIII'de 8'in hepsi geçiliyor.
