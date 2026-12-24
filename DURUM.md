@@ -8,7 +8,7 @@ Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere s
 
 ## Biten
 
-1. **Araştırma ve veri.** 24 yayın, ören yeri panosu ve 2025 kazı haberleri okundu; ulaşılamayan 10 yayın ayrı listede. `veri/yapilar.json` içinde 1365 kayıt var: evre, tarih aralığı, konum, ölçü, malzeme, kaynak, sayfa, güven düzeyi.
+1. **Araştırma ve veri.** 47 kaynak kaydı var: yayınlar, ören yeri panoları, 2025 kazı haberleri, harita. Ulaşılamayan 10 yayın ayrı listede. `veri/yapilar.json` içinde 1365 kayıt var: evre, tarih aralığı, konum, ölçü, malzeme, kaynak, sayfa, güven düzeyi.
 2. **Arazi.** Copernicus GLO-30 yükseklikleri, kazıcıların kotlarından geçirilen tepe yüzeyi, her dönem için ayrı kıyı ve ova. Kayan ve Kraft kıyıları arasında geçilebiliyor.
 3. **Bütün evreler gri kutu düzeyinde.** Troya I, II, III–V, VI, VIIa, VIIb, VIII, IX ve bugün. Zaman çubuğu hepsini geziyor.
 4. **Troya VI son kalitede.** Sur, üç kule, üç kapı, teraslar, evler, aşağı şehir, hendek ve palisat; ışık, hava, deniz, tarlalar, ağaçlar, insanlar, hayvanlar, tekneler, duman. Günün saati ve mevsim değişiyor.
@@ -20,13 +20,14 @@ Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere s
 10. **Troya VIII son kalitede.** 860 yıl dört ayrı görünümle gösteriliyor. MÖ 690: eski surun dibinde 28 taş çember, üstlerinde yanan ateşler, yeniden kurulan Teras Evi. MÖ 530: beş yüzyıldan sonra tümüyle taştan yapılan ilk bina, iki sunak ve kuyuya inen gizli merdiven. MÖ 335: Alexandros'un gördüğü köy, eski surun üstünde yamalı duvar ve yuvarlak kuleler. MÖ 110: 72 hektarlık surlu kent. Athena Tapınağı Dörpfeld'in blok ölçülerinden kuruldu; çevresinde sütunlu galeriler, kapı yapısı, büyük sunak ve adak heykelleri, dışarıda Meclis binası, tiyatro ve batı kutsal alanı var. Sokak düzeni ve surun hattı yayımlanmış plandan; 94 yapı adasının içindeki evler hayali.
 11. **Troya IX son kalitede.** Roma'nın "ata toprağı" üç ayrı görünümle gösteriliyor. MÖ 48: Fimbria'nın yaktığı kent. Tapınağın kırık sütunları arasında Athena heykeli ayakta (Livius'un anlattığı söylenti), sokakların çoğu yıkıntı, birkaç mahallede yeniden oturuluyor. MS 150: onarılmış kutsal alan, saçağında Augustus'un adı yazılı tapınak, çatılı küçük tiyatro (Odeion), mozaik döşemeli hamam, Hektor'un tapınağı. MS 355: imparator Julianus'un geldiği yıl; sunaklarda ateş hâlâ yanıyor, dev Akhilleus heykeli dikili, güneyde sütunlu avlulu büyük evler var. Yıkıntılar ayrı bir model değil: aynı yapının kaydından kırılarak üretiliyor.
 12. **Bugünkü ören yeri son kalitede.** Dört ayrı yılla gösteriliyor. 1870: koyunların otladığı el değmemiş tepe. 1873: Schliemann'ın kuzeyden güneye açtığı yarma, "Priamos'un evi" ve hazinenin çıktığı yer; kazı yüzünde katmanlar kendi toprak rengiyle görünüyor. 1894: Dörpfeld'in açtığı doğu suru ve evler. 2026: ahşap gezi yolu, 23 bilgi panosu, Troya II surunun üstündeki koruma çatısı, onarılmış kerpiç, odeion ve ahşap sahnesi, köy ve müze. Kalıntılar ayrı modeller değil: her biri asıl kaydının planından ve ölçülerinden kırık hâliyle üretiliyor. Ziyaretçi yolu baştan sona yürünebiliyor.
-13. **Geçişler.** Zaman oynarken yapılar ev ev kuruluyor ve ev ev yıkılıyor. Yangında alev bir uçtan ötekine ilerliyor, duman rüzgârla sürükleniyor, kerpiç kızarıp kararıyor; depremde duvarlar sırayla çöküp toz kaldırıyor; terkte toprak kalıntıyı örtüyor. Hangi yıkımın yangınla, hangisinin sarsıntıyla gösterileceği kaynaktan geliyor. 40 olayın her biri için kısa bir yazı çıkıyor: ne olduğu, ne kadar emin olunduğu, kaynağı ve sayfası. Oynatma olaylarda yavaşlıyor, boş yüzyılları hızlı geçiyor; baştan sona yaklaşık 6 dakika. Shift+← ve Shift+→ olaydan olaya atlar, yazılar ayarlardan kapatılabilir.
+13. **Geçişler.** Zaman oynarken yapılar ev ev kuruluyor ve ev ev yıkılıyor. Yangında alev bir uçtan ötekine ilerliyor, duman rüzgârla sürükleniyor, kerpiç kızarıp kararıyor; depremde duvarlar sırayla çöküp toz kaldırıyor; terkte toprak kalıntıyı örtüyor. Duvarlar taş taş, alttan yukarı örülüyor, çatı en son geliyor. Düşen taşlar, sütun parçaları ve heykeller yere varıp moloz olarak yatıyor, sonra toprağa gömülüyor. Zamanı nerede durdurursan durdur, havada parça kalmıyor. Hangi yıkımın yangınla, hangisinin sarsıntıyla gösterileceği kaynaktan geliyor. 40 olayın her biri için kısa bir yazı çıkıyor: ne olduğu, ne kadar emin olunduğu, kaynağı ve sayfası. Oynatma olaylarda yavaşlıyor, boş yüzyılları hızlı geçiyor; baştan sona yaklaşık 6 dakika. Shift+← ve Shift+→ olaydan olaya atlar, yazılar ayarlardan kapatılabilir.
 14. **Anlatımlı tur.** 28 durak, Türkçe 8 dakika 35 saniye, İngilizce 8 dakika 18 saniye. Ses, altyazı, zaman, ışık ve kamera birlikte akıyor; kanıt modu ve kesit turda kendiliğinden açılıyor. Boşluk durdurur, sahneyi sürükleyince kamera serbest kalır, sürdürünce tur kaldığı yerden devam eder. Metin `araclar/tur_metin.py` içinde, her durağın kaynağı ve sayfasıyla. Duraklar ve kamera `araclar/tur.py`, seslendirme `araclar/tur_ses.py`.
 15. **İlk açılış küçüldü.** Bilgisayarda 64 MB yerine yaklaşık 14 MB iniyor ve sahne açılıyor; tam boy dokular (yaklaşık 29 MB) kullanıcı bakınırken arkadan geliyor. Telefonda yalnız ilk 14 MB iner. Yükseklik verisi kayıpsız sıkıştırıldı: açılınca bit bit aynı.
-16. **Arayüz.** Kuşbakışı, serbest uçuş, yürüyüş; kanıt modu; kesit; iki dönemi yan yana gösterme; tartışmalar; Türkçe ve İngilizce. Duvar, insan, hayvan, ağaç, tekne, ırmak, tarla: neye tıklasan kaynağı ve güven düzeyi çıkıyor.
-17. **Testler.**
-   - `node test/olcu.mjs`: sahnedeki ölçüleri veri dosyasıyla karşılaştırır. 1365 kayıt, 4785 ölçüm, hepsi tutuyor; havada duran duvar ya da temel yok. Kartta adı olmayan ölçü kalmadı mı, ona da bakar.
-   - `node test/tikla.mjs`: 33 canlı ve zemin türünü, bugünkü ören yerinde de 47 parça türünü ekranda tıklar, kartını denetler; 80'i de geçiyor. Yapı parçalarının kaynağını da sayar.
+16. **Her çağın kendi gemisi.** Troya I–III'te kürekli uzun kayık. Troya VI–VIIb'de yirmi kürekli kadırga: boyu ve kürekçi sayısı kaynaktan, gerisi hayali. Yunan çağında Kıbrıs'ın Girne açığında bulunan batığa, Roma çağında Fransa kıyısındaki Laurons 2 batığına göre birer yük gemisi. Ölçüler veri dosyasında; ölçü değişince gemi de değişiyor.
+17. **Arayüz.** Kuşbakışı, serbest uçuş, yürüyüş; kanıt modu; kesit; iki dönemi yan yana gösterme; tartışmalar; Türkçe ve İngilizce. Duvar, insan, hayvan, ağaç, tekne, ırmak, tarla: neye tıklasan kaynağı ve güven düzeyi çıkıyor.
+18. **Testler.**
+   - `node test/olcu.mjs`: sahnedeki ölçüleri veri dosyasıyla karşılaştırır. 1365 kayıt, dört gemi, 4806 ölçüm, hepsi tutuyor; havada duran duvar ya da temel yok. Kartta adı olmayan ölçü kalmadı mı, ona da bakar.
+   - `node test/tikla.mjs`: 33 canlı ve zemin türünü, dört çağın teknelerini, bugünkü ören yerinde de 47 parça türünü ekranda tıklar, kartını denetler; 84'ü de geçiyor. Yapı parçalarının kaynağını da sayar.
    - `node test/kapi.mjs`: her evin kapısına yürüyüp içeri girmeyi dener. I'de 107'nin hepsi, II'de 199'un hepsi, III–V'te 56'nın 55'i, VI'da 965'in 960'ı, VIIa'da 124'ün 122'si, VIIb'de 138'in hepsi, VIII'de 8'in hepsi geçiliyor.
    - `node test/yuru.mjs`: büyük yapılara yürür. Kutsal alan kapısı, tapınağın hücresi, galeriler, Meclis binası, kent kapısı ve tiyatronun en üst sırası dahil 10 yolun, Roma çağında Odeion, hamam ve Hektor'un tapınağındaki 4 yolun, bugünkü ziyaretçi yolunun 8 bölümünün hepsi açık.
    - `node test/erisim.mjs`: Yunan ve Roma çağının büyük yapılarında yürünerek varılabilen her yeri tarar. 30 yapının bütün döşemelerine varılıyor; hiçbirinde temelin içine girilemiyor.
@@ -34,7 +35,8 @@ Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere s
    - `node test/cevre.mjs`: her evrenin tarla, yol ve ağaç üretimini tarayıcısız çalıştırır.
    - `node test/denetim.mjs`: bakış yönü, ters çevirme, zıplama ve fare kilidini gerçek sayfada dener.
    - `node test/hiz.mjs`: kare hızını ölçer. Sonuçlar `test/sonuc/hiz.json`.
-   - `node test/oynat.mjs`: zamanı baştan sona oynatır, takılan kareleri yazar.
+   - `node test/oynat.mjs`: zamanı baştan sona oynatır, takılan kareleri yazar. `node test/takilma.mjs --yil=-1300`: takılan her karede en çok süreyi hangi işin aldığını yazar.
+   - `node test/donuk.mjs`: altı geçişi ortasında durdurur; havada parça kalıp kalmadığına bakar, iki görüntü bırakır.
    - `node test/tur.mjs`: turu gerçek hızında oynatır; her durakta kare hızını, ses kaymasını ve altyazıyı yazar. `--dene` ile düğme ve tuşları sınar, 20 denemenin 20'si geçiyor.
    - `python araclar/atif_denetle.py`: KANITLI ölçüleri kaynağın sayfa metninde arar (Dörpfeld, Ünlüsoy). Metinde bulunamayanlar sayfası açılıp gözle denetlendi; gerekçeleri `araclar/atif_gozle.json` içinde.
 
@@ -82,12 +84,10 @@ Bugünkü ören yeri: Intel'de 15–41, aynı anda ölçülen Troya IX 13–60 (
 ## Bilinen hatalar
 
 - Bugünkü kesitte, kazılmadan bırakılan dar toprak sütunlarının kenarı dişli görünüyor.
-- Troya VIII ve IX'un gemileri için kaynak okunmadı; denizde hâlâ Tunç Çağı teknesi var, kartında yazıyor.
 - Yunan ve Roma kentinin sıradan evlerinin kapısı kapalı; içlerine girilmiyor. Geç Roma'nın büyük evlerine giriliyor.
 - Kuzeydoğu burcunun içi Yunan çağında 32,20 m'ye kadar doluydu (Dörpfeld s. 204). Burcun ayakta kalan taş duvarı 28–29 m'de bittiği için sahnede dolgu duvara doğru eğimli iniyor.
 - Bugünkü ören yerinde çalıların ve koruların yeri tahmin; yalnız 114 ağaç haritada tek tek işaretli.
 - Bugünkü kalıntıların yüksekliği fotoğraflara bakılarak verildi, yerinde ölçülmedi. Panoların üstündeki yazılar yalnız benzetme.
-- Güney kapısı VI T'nin su kanalı veride var, sahnede çizilmiyor.
 - Kuzeydoğu kulesi VI g'nin kuzeybatı yüzü gerçekte daha dik; sahnede iki yüz aynı eğimde.
 - Kuyu Bb'nin yalnız üst 4 metresi görünüyor (kayıtta yaklaşık 10 m).
 - Yürüyenler 1959 yol noktasının 27'sinde bir avlu duvarına ya da kapıya değiyor.
@@ -158,6 +158,11 @@ Bugünkü ören yeri: Intel'de 15–41, aynı anda ölçülen Troya IX 13–60 (
 - **Çözünürlük yalnız ekran kartı yetişmeyince düşer.** Dizüstü kartlar yük azken yavaşladığı için süreleri uzun ölçülüyordu; güçlü kartta görüntü boşuna bulanıklaşıyordu. Artık kare kaçıyorsa ve süren iş karttaysa düşüyor.
 - **Yıkımların türü tek tek denetlendi.** 111 kayıtta tür evreden yanlış devralınmıştı; örneğin sökülen bir yapı yanıyordu. Her biri kaynağa göre düzeltildi (`araclar/anlar.py`).
 - **Tur bir hikâye anlatır ama kesinlik satmaz.** Bilinmeyen yerde "bilmiyoruz" der. Troya Savaşı durağında "Belki" der ve sebebini söyler.
+- **Zaman durunca her şey oturur.** Zaman akarken taşlar uçarak yerine konur ya da düşer. Durunca yarım saniyede yerine oturur ya da yere varır; donmuş bir patlama görüntüsü kalmaz (`uAkis`, `src/yapi.js`).
+- **Yapım ve yıkım sırası kottan hesaplanıyor.** Her parçanın sırası, durduğu yüksekliktir; iç sıva, dış taş ve duvar sırtı birlikte yükselir (`sirala`, `src/uretec/yigin.js`).
+- **Yürüyüş açık bir noktadan başlar.** Kuşbakışından yürüyüşe geçince yakında önü açık, karşısında yapı olan bir yer aranır; eskiden bazı evrelerde duvarın dibinde başlıyordu.
+- **Güney kapısı yolundaki su kanalı** toprağın altında; sahnede yalnız kapak taşları görünüyor. Kanalın ölçüsü Dörpfeld'den (s. 132), taşların düz bir sıra oluşturması bizim seçimimiz.
+- **Turda sahne sese uyar.** Ses geç gelirse sahne yavaşlar ama geriye akmaz; sekme gizlenince tur durur, dönünce sürer.
 - **Turun sesi yapay zekâ ile üretildi** (MiniMax Speech 2.8 HD, senin MiniMax planından). İnsan sesi değildir; yardım penceresinde yazıyor.
 - Telefonda çözünürlük ve ayrıntı kendiliğinden düşer; yürüyüş ve uçuşta ekranda çubuk çıkar. Gerçek bir telefonda henüz ölçülmedi.
 

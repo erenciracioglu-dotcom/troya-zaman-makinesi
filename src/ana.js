@@ -37,7 +37,7 @@ async function basla(){
   arazi.u.uIrmak.value=irmakDoku(v.doga,arazi.A.kiyi);const cevre=yapilar.cevre,maskeler=new Maskeler(arazi,cevre,[2,3,4][D.kalite]);yapilar.isciKur({irmak:arazi.u.uIrmak.value.userData,gur:ort.uGur.value.userData});
   let zorla=2;const hayat=new Hayat({v,ort,arazi,yapilar,cevre,maskeler,tanim,D,rend,sahne});hayat.iste(cevre.evre(D.yil));
   await ilerle(.62);const zem=arazi.kur({...doku,GO:tanim.GO,kalite:D.kalite});sahne.add(zem,arazi.ufuk());hendekKur(arazi,yapilar);
-  const kesit=new Kesit(arazi,ort,tanim);sahne.add(kesit.mesh,kesit.yer);sahne.add(gok.kubbe(ort));const anlar=new Anlar(v),olay=new Olay({v,ort,yapilar,arazi,tanim,sn:y=>anlar.hiz(y)});sahne.add(olay.grup);const son=new Son(rend,D.kalite);const kam=new Kamera(tuval,arazi,yapilar,D);
+  const kesit=new Kesit(arazi,ort,tanim);sahne.add(kesit.mesh,kesit.yer);sahne.add(gok.kubbe(ort));const anlar=new Anlar(v),olay=new Olay({v,ort,yapilar,arazi,tanim,sn:y=>anlar.hiz(y)});sahne.add(olay.grup);const son=new Son(rend,D.kalite);const kam=new Kamera(tuval,arazi,yapilar,D);kam.gunes=ort.uGunes.value;
   await ilerle(.72,'yuk_doku');const boy=[512,1024,1024][D.kalite],an=[2,4,8][D.kalite];try{await dokuYukle(rend,doku,512,p=>ilerle(.72+.2*p),an);}catch(e){console.warn('doku yok',e.message);}
   // sahne yarim boy dokularla acilir; tam boy kume arkadan gelir (telefonda ve veri tasarrufunda gelmez)
   let bu=null;const buyut=()=>bu??=(async()=>{if(boy<=512||(!DUR&&navigator.connection?.saveData))return;try{await dokuYukle(rend,doku,boy,()=>{},an,!DUR);zorla=Math.max(zorla,1);await hayat.bitki.dokuBuyut(!DUR);zorla=Math.max(zorla,1);}catch(e){console.warn('tam boy doku',e.message);}})();
@@ -89,7 +89,9 @@ async function basla(){
     rend.autoClear=true;R.viewport.set(0,0,w,h);R.scissorTest=false;cizS.copy(gok.gunes).multiplyScalar(1e4).add(goz).project(K);const on=K.getWorldDirection(hzR).dot(gok.gunes);const hz=D.karsi?0:kis((on-.35)*1.8,0,1)*kis(1.15-gok.gunes.y*1.7,0,1)*(gok.gunes.y>-.02?1:0)*.10;hzR.copy(gok.gunesR).multiplyScalar(poz*.055);son.uygula(K,null,{poz,hz,gx:cizS.x*.5+.5,gy:cizS.y*.5+.5,hzR,zaman:saniye,keskin:.10+.12*(1-olcek),ao:D.karsi?0.0:.95});if(zorla>0)zorla--;
   }
   const gorunur=m=>{let a=m;while(a){if(!a.visible)return false;a=a.parent;}return true;};
+  let akY=D.yil,akT=0;
   function ilerlet(dt){saniye+=dt;if(D.tur)tur.guncelle(dt);if(gecisY){gecisY.t+=dt/gecisY.s;const q=Math.min(1,gecisY.t),e=q*q*(3-2*q);D.yil=gecisY.a+(gecisY.b-gecisY.a)*e;if(q>=1){D.yil=gecisY.b;gecisY=null;}}else if(D.oynuyor){for(let k=0;k<4;k++)D.yil+=dt/4*anlar.hiz(D.yil);if(D.yil>=2026){D.yil=2026;D.oynuyor=false;}}
+    {const hy=Math.abs(D.yil-akY)>1e-6,U=yapilar.U.uAkis;akY=D.yil;akT=hy?.22:akT-dt;if(DUR)U.value=D.akis||0;else if(akT>0)U.value=Math.min(1,U.value+dt*8);else if(U.value>0){U.value=Math.max(0,U.value-dt*2.2);zorla=Math.max(zorla,1);}} // zaman durunca yarim kalan her sey yarim saniyede oturur
     if(dalga){dalga.t+=dt;const s=Math.max(120,kam.kam.userData.yuk*2.6);if(dalga.a){dalga.r+=dt*(s*.55+dalga.r*1.4);if(dalga.r>3000)dalga={a:1,r:1e6,t:0,bit:1};}else{dalga.r-=dt*(s*.7+dalga.r*1.5);if(dalga.r<0){ort.uKanit.value.x=0;dalga=null;}}if(dalga){ort.uKanit.value.y=dalga.r;if(dalga.bit)dalga=null;}zorla=Math.max(zorla,1);}
     kam.guncelle(dt,D.yil);if(kam.tiklama){const c=kam.tiklama;kam.tiklama=null;secKart(c.x,c.y);}if(kam.cift){const c=kam.cift;kam.cift=null;if(kam.mod==='kus'){const z=arazi.isin(kam.kam.position,isin(c.x,c.y));if(z){kam.kh.hx=z.x;kam.kh.hz=z.z;kam.kh.u=Math.max(14,kam.kh.u*.45);}}}}
   // --- karsilastirma ve kesit etiketleri

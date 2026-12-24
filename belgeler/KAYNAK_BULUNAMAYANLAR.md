@@ -300,6 +300,7 @@ Tek tek hepsi hayalidir. Aşağıda, türü için de kanıt bulunamayanlar var; 
 - **Köpek**: Okunan kaynaklarda Troya VI için köpek kemiği anılmıyor. Blum, çöpe atılmış kemiklerin tipik işareti olarak köpek dişi izlerini sayar.
 - **Kuş**: Kuşlar bütünüyle hayalidir. Bunun için bir kaynak aranmadı.
 - **Ziyaretçi, Ziyaretçi, Ziyaretçi, Ziyaretçi**: Bu ziyaretçi hayalidir. Gezdiği yol değil: çizgisi haritadan alındı.
+- **Balıkçı kayığı**: Kıyıya çekilmiş bu küçük kayık bütünüyle hayalidir. Yunan ve Roma çağının küçük tekneleri için bir kaynak okumadık.
 - **Tarla sınırları**: Tarlaların yeri ve sınırı hayalidir. Ürünler değil: Troya VI’dan başlayarak arpa öne çıkıyor, nohut ilk kez bu evrede görülüyor. Nemli yer otları, ırmağa yakın düzlüklerin de ekildiğini gösteriyor.
 - **Karamenderes (Skamandros)** (ÇIKARIM): Irmağın o günkü yatağı bilinmiyor. Çizgi, yükseklik modelinde izlenen yatağı koyun ucuna bağlar.
 - **Dümrek (Simoeis)** (ÇIKARIM): Dümrek çayının Tunç Çağı yatağı bilinmiyor; vadinin ortasından koya bağlandı.
@@ -352,8 +353,9 @@ Neyin yandığı, neyin çöktüğü ve neyin bırakıldığı kaynaktan geliyor
 
 - **Yangının başladığı yer ve yönü**: Kaynaklar yanık tabakanın nerede bulunduğunu söyler, ateşin nereden geldiğini söylemez. Sahnede alev rüzgâr yönünde ilerler.
 - **Evlerin yıkılma sırası**: Hangi evin önce çöktüğü bilinmiyor; sıra hayalidir.
+- **Moloz**: Düşen taşların, sütun parçalarının ve heykellerin nereye düştüğü, nasıl yattığı ve ne zaman toprağa gömüldüğü hayalidir.
 - **Süre**: Bir yangın saatler, bir deprem dakikalar sürer; sahnede birkaç yıla yayılır. Zaman çubuğu yılla ilerlediği için başka türlü görünmezdi; tarihlerin kendisi de onlarca yıl oynayabilir.
-- **Evlerin yapım sırası**: Surların sırası biliniyor (Dörpfeld 1902, s. 124–125); evlerinki hayalidir.
+- **Evlerin yapım sırası**: Surların sırası biliniyor (Dörpfeld 1902, s. 124–125); evlerinki hayalidir. Yarım kalmış duvarların o yıl hangi yükseklikte olduğu da öyle.
 - **Toprağın kalıntıyı örtme hızı**: Kaynakta yok, hayalidir.
 
 Sonu tartışmalı olan ya da bilinmeyen evreler (sahnede yazıyla da belirtilir):

@@ -10,7 +10,7 @@ const TOZ=[.34,.62,1,0];
 // yapinin tamami degil, yalniz yikilan turler yayar
 const SUS=new Set(['hendek','mezarlik','doseme','yol','kuyu','tarla']);
 // yapi.js icindeki yikSira ile ayni
-const yikSira=(x,z,no,rs,s)=>.60*(.44*((no*.618034)%1)+.40*(.5+.5*Math.sin(x*.21+no*1.7)*Math.sin(z*.19+no*2.3))+.16*rs)+.04*(1-s);
+const yikSira=(x,z,no,rs,s)=>.264*((no*.618034)%1)+.204*(.5+.5*Math.sin(x*.21+no*1.7)*Math.sin(z*.19+no*2.3))+.03*rs+.142*(1-s);
 export class Olay{
   constructor(c){Object.assign(this,c);this.grup=new T.Group();this.L=this.kumele();this.kur();/* ilk yanginda takilmasin: malzemeler acilistan sonra arka planda derlenir (ana.js) */this.on=new T.Group();for(const [m,A] of[[this.mAlev,{iA:4,iB:4,iC:4}],[this.mDuman,{iA:4,iB:4,iC:2}],[this.mToz,{iA:4,iB:4}]]){const g=new T.InstancedBufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute([0,0,0,0,0,0,0,0,0],3));for(const k in A)g.setAttribute(k,new T.InstancedBufferAttribute(new Float32Array(A[k]),A[k]));g.instanceCount=0;const o=new T.Mesh(g,m);o.frustumCulled=false;this.on.add(o);}}
   // birbirine yakin yillarda ayni turden biten yapilar tek olaydir

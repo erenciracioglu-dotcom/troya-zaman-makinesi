@@ -50,6 +50,10 @@
 | [Çatının bilgi panosu](https://commons.wikimedia.org/wiki/File:Troy_citadel_wall_7719.jpg) | Troya ören yeri, Troya II suru ve koruma çatısı panosu (fotoğraf: Wikimedia Commons, “Troy citadel wall 7719.jpg”). | pano metni | yalnız metni okundu, fotoğraf kullanılmadı |
 | [Aslan 2010](https://dergipark.org.tr/tr/download/article-file/1356622) | R. Aslan, Troia’da Koruma Uygulamaları ve Ören Yerinin Sunumu. TÜBA-KED 8 (2010) 175–182. | gezi yolu, panolar ve çatıyla ilgili bölümler (s. 177–179) | açık erişim (DergiPark) |
 | [Troya Müzesi üstüne yazılar](https://en.wikipedia.org/wiki/Troy_Museum) | Troya Müzesi: Wikipedia, ArchDaily ve Dezeen sayfaları (küp 32 × 32 m, paslı çelik kaplama, dört kat; açılış 10 Ekim 2018). | arama sonuçları ve sayfa özetleri | yalnız bilgi alındı; görsel alınmadı |
+| [Rudan ve ark. 2024](https://doi.org/10.3390/heritage7120310) | S. Rudan, I. Radić Rossi, G. Jerat, A. Zamarin, Š. Sviličić, A. Lucchini, The Effect of Changing the Beam of an Ancient Ship’s Hull on Its Capacity, Stability, and Performance. Heritage 7 (2024) 6712–6728. | Girne (Kyrenia) gemisinin ölçüleri okundu: giriş, bölüm 2 ve Tablo 1–2 | açık erişim (CC BY); görsel alınmadı |
+| [Whitewright 2008](https://eprints.soton.ac.uk/466594/) | R. J. Whitewright, Maritime Technological Change in the Ancient Mediterranean: The Invention of the Lateen Sail. Doktora tezi, University of Southampton. | 2. bölümden s. 65–104 arası: direk yuvaları, kare yelken ve donanımı | telifli; görsel alınmadı |
+| [Trier Üniversitesi, Bissula](https://maritime-verbindungen.uni-trier.de/en/?p=995) | Universität Trier, Maritime Verbindungen: Reconstructions. Laurons 2 batığına göre yapılan Bissula gemisinin sayfası. | sayfanın metni | telifli; görsel alınmadı |
+| [Davey 2016](https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Navires/Documents/Davey2016-SpritsailArtemon.pdf) | C. J. Davey, Large merchant ships in Roman times: the Spritsail legacy, Part II. Buried History 52 (2016) 35–44. | batık listesi (Tablo 1, s. 37) ve ön yelken bölümü (s. 40–41) | telifli; görsel alınmadı |
 
 Telifli yayınlardan ölçü ve bilgi alındı; metin, plan ya da fotoğraf kopyalanmadı. Dörpfeld 1902, Schliemann 1881 ve 1884 kamu malıdır.
 
@@ -65,7 +69,7 @@ Kıyı çizgileri Jablonka 2014b, Abb. 10 haritalarından bu proje için elle sa
 
 - Dokular: Poly Haven (CC0): rock_2, rock_05, clay_plaster, plaster_stone_wall_01, rustic_stone_wall_02, rough_wood, dirt_floor, reed_roof_03, dry_ground_rocks, gravel_ground_01, withered_grass, leafy_grass, worn_rock_natural_01, excavated_soil_wall, brown_mud_dry, burned_ground_01, clay_floor_001. Kerpic ve doseme bu projede uretildi.. Kamu malı sayılır (CC0), kaynak belirtmek gerekmez.
 - Ağaç ve çalılar: Poly Haven (CC0): island_tree_01, island_tree_02, tree_small_02, searsia_lucida, searsia_burchellii, othonna_cerarioides. Modeller bu projede sadeleştirildi.
-- İnsan, hayvan ve tekne modelleri bu projede üretildi (`araclar/canli_uret.py`, `src/hava.js`).
+- İnsan, hayvan ve tekne modelleri bu projede üretildi (`araclar/canli_uret.py`, `src/uretec/gemi.js`, `src/hava.js`).
 - Yapıların tümü veri dosyasından üretilir (`src/uretec/`).
 
 ## Anlatımlı turun sesi

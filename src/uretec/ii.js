@@ -34,12 +34,12 @@ export const Iki={
       this.kerpicYuz(K[i],K[i+1],y0,y1,y0+uh,y1+uh,pU,sd,ton,.5+ks);this.hatilUclari(K[i],K[i+1],y0,y1,pU,[1.05,2.35],.6+ks);
       // ic yuz: zeminden baslayan alcak tas sira, ustu siva
       const ga=Math.min(this.z(...I[i])-.45,y0),gb=Math.min(this.z(...I[i+1])-.45,y1),h=yamuk(I[i+1],I[i],I[i+1],I[i],gb,ga,gb+.85,ga+.85);this.tasYuz(h,pA,this.tasBicim(e,false,1.1),{sira:()=>.2,ton:-.1,gom:.45});this.kerpicYuz(I[i+1],I[i],gb+.85,ga+.85,y1+uh,y0+uh,pU,sd,ton-.05,.5+ks,{ao0:.72,ao1:.9});
-      Y.parca(pU).merkez(A[0],y0+uh,A[1],.75+ks,1);Y.dort(q3(K[i],y0+uh),q3(K[i+1],y1+uh),q3(I[i+1],y1+uh),q3(I[i],y0+uh),D.DAM,{olc:.4,ton:.05,ao0:.8,ao1:.8});
+      Y.parca(pU).merkez(A[0],y0+uh,A[1],.75+ks,1);const nk=Y.n;Y.dort(q3(K[i],y0+uh),q3(K[i+1],y1+uh),q3(I[i+1],y1+uh),q3(I[i],y0+uh),D.DAM,{olc:.4,ton:.05,ao0:.8,ao1:.8});Y.ust?.push([nk,Y.n]);
       this.galeri(e,K[i],K[i+1],I[i],I[i+1],y0+uh,y1+uh,gh,pG,sd,ton,.72+ks);
       Y.parca(pU);Y.cizgi(q3(K[i],y0),q3(K[i+1],y1));Y.cizgi(q3(K[i],y0+uh),q3(K[i+1],y1+uh));Y.cizgi(q3(K[i],y0),q3(K[i],y0+uh));if(!kn){Y.parca(pA);Y.cizgi(q3(F[i],z0[i]),q3(F[i+1],z0[i+1]));}}
     for(const [k,s] of[[0,-1],[n-1,1]]){if(e.ucsuz?.includes(k?1:0))continue;const g=s>0?yamuk(P[k],I[k],F[k],I[k],z0[k],z0[k],z1[k],z1[k]):yamuk(I[k],P[k],I[k],F[k],z0[k],z0[k],z1[k],z1[k]);this.tasYuz(g,pA,bl,{sira:()=>.5});const y=z1[k];if(s>0)this.kerpicYuz(K[k],I[k],y,y,y+uh+1.0,y+uh+1.0,pU,sd,ton,.8);else this.kerpicYuz(I[k],K[k],y,y,y+uh+1.0,y+uh+1.0,pU,sd,ton,.8);}
     for(const q of e.paye||[]){const a=V(q.a),b=V(q.b),m=kar(a,b,.5),y=Math.min(z1[0],this.z(...b)+.7);this.duvarParca(a,b,q.k,Math.min(this.z(...a),this.z(...b))-.5,y,z1[0]+uh,pA,pU,{blok:this.tasBicim(e,true),tasUst:y,ustDoku:sd,ustTon:ton});}
-    this.kayit?.(e,{tur:'sur',P,F,I,IU:I,z0,z1,uh});},
+    this.surSira(P,z0,z1.map(h=>h+uh));this.kayit?.(e,{tur:'sur',P,F,I,IU:I,z0,z1,uh});},
   // ---- surun disina tasan burc: dik {c,l (cikma),w,a (disari yon)}
   burc(e){const Y=this.Y,r=this.r,q=e.dik,c=V(q.c),u=this.donYon(q.a*Math.PI/180),d=[u[1],-u[0]],W=q.w/2,L=q.l,au=ol(e,'alt_yukseklik',1),uh=ol(e,'ust_yukseklik',3.6),gh=ol(e,'galeri',0),sev=ol(e,'sev',0),bc=this.bicim(e),kn=e.parca.alt.g==='KANITLI',bl=this.tasBicim(e,kn,1.1),pA=this.pid(e,'alt'),pU=this.pid(e,'ust'),pG=e.parca.galeri?this.pid(e,'galeri'):pU,z0=e.taban-.6,z1=e.taban+au,sd=bc?r.sec(this.katmanlar(bc.sur||bc.siva)):D.KERPIC,ton=r.a(.60,.85),ark=q.arka??.7;
     const P=[[-ark-L/2,-W],[L/2,-W],[L/2,W],[-ark-L/2,W]].map(([a,b])=>[c[0]+u[0]*a+d[0]*b,c[1]+u[1]*a+d[1]*b]),F=q.yan?ofsetPay([...P],[sev*(z1-z0)*q.yan[0],sev*(z1-z0),sev*(z1-z0)*q.yan[1],0]):yolOfset(P,sev*(z1-z0)),K=yolOfset(P,-.06),K3=yolOfset(P,-.48),y2=z1+uh,ph=1.02;

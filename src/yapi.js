@@ -14,29 +14,42 @@ const SON={bilinmiyor:0,yangin:1,yeniden_kurulus:0,deprem_tartismali:2,terk:0,sa
 const zmn=p=>p.q?.zaman?{...p.e.zaman,...p.q.zaman}:p.e.zaman, ayk=(p,z)=>p.q?.ayakta??p.e.ayakta??z.son[1];
 const EN=128; // parca tablosu: satir basina parca
 export const CANLI=/* glsl */`
-uniform sampler2D uParca;
+#if defined(MOLOZ_DUZ)
+#define YERH(q) k.w
+#elif defined(MOLOZ_TAM)
+#define YERH(q) zeminH(q)
+#else
+#define YERH(q) (max(abs((q).x),abs((q).y))<191.?textureLod(uYC,(q)/384.+.5,0.).r+20.:k.w) // tek okuma: her kosede calisir, ucuz olmali
+#endif
+uniform sampler2D uParca;uniform float uAkis; // 1: zaman akiyor, 0: duruyor. Durunca havadaki parca yerine oturur, dusmekte olan yere varir; donuk goruntude havada tas kalmaz
 in vec4 aDoku,aMer,aBil;
 #define PNO (int(aBil.x+.5)+2048*int(aBil.z*.5+.01))   // parca no; aBil.z ayrica hareket turunu tasir
 mat3 donme(vec3 k,float a){float c=cos(a),s=sin(a),t=1.-c;return mat3(t*k.x*k.x+c,t*k.x*k.y+s*k.z,t*k.x*k.z-s*k.y,t*k.x*k.y-s*k.z,t*k.y*k.y+c,t*k.y*k.z+s*k.x,t*k.x*k.z+s*k.y,t*k.y*k.z-s*k.x,t*k.z*k.z+c);}
 // z: yapim bas/son, yikim bas/son; k: guven, kazi yili, bugun, taban kotu; e: yapi, evre, yikim turu, kalintinin zemine gomuldugu yil
 void parcaOku(int id,out vec4 z,out vec4 k,out vec4 e){ivec2 t=ivec2((id%${EN})*3,id/${EN});z=texelFetch(uParca,t,0);k=texelFetch(uParca,t+ivec2(1,0),0);e=texelFetch(uParca,t+ivec2(2,0),0);}
 // yikilma sirasi 0..,64: once bir ev, sonra oteki; uzun duvar bolum bolum, hepsi ustten baslayarak (olay.js ayni islevi kullanir)
-float yikSira(vec2 p,float no,float rs,float s){return .60*(.44*fract(no*.618034)+.40*(.5+.5*sin(p.x*.21+no*1.7)*sin(p.y*.19+no*2.3))+.16*rs)+.04*(1.-s);}
+float yikSira(vec2 p,float no,float rs,float s){return .264*fract(no*.618034)+.204*(.5+.5*sin(p.x*.21+no*1.7)*sin(p.y*.19+no*2.3))+.03*rs+.142*(1.-s);}
+float canDy; // orulen yuzun o an ne kadar alcakta kesildigi (doku kaymasin diye)
 float canlandir(inout vec3 P,inout vec3 N,out vec4 k,out vec4 e,out float yanik){
   vec4 z;int id=PNO;float tip=mod(aBil.z,2.);parcaOku(id,z,k,e);float s=aMer.w,r=aBil.w;yanik=0.;
-  float yb=mix(z.x,z.y,s*.88);float g=clamp((uYil-yb)/max(.02,(z.y-z.x)*.12),0.,1.);if(g<=0.)return 0.;
+  bool du=tip>1.25;float g=1.;canDy=0.; // du: orulen duvar yuzu. s kosenin kotundan, r = sira basina metre
+  if(du){float q=(uYil-z.x)/max(.02,(z.y-z.x)*.88);if(q<=0.)return 0.;canDy=max(0.,s+.012-q)*r*step(q,.8);}
+  else{float yb=mix(z.x,z.y,s*.88);g=clamp((uYil-yb)/max(.02,(z.y-z.x)*.12),0.,1.);if(g<=0.)return 0.;}
   if(k.y>0.&&uYil>k.y&&k.z<.5)return 0.;
-  float f=0.;if(e.z>2.5){float q=clamp((uYil-z.z)/max(.02,z.w-z.z),0.,1.);if(q>=1.)return 0.;P.y=max(P.y,aMer.y+q*1.7);}else if(k.x>.5){float y2=mix(z.z,z.w,yikSira(aMer.xz,e.x,fract(r*7.31+s*.35),s));f=clamp((uYil-y2)/max(.02,(z.w-z.z)*.36),0.,1.);if(f>=1.)return 0.;}
+  float f=0.,mol=0.;if(e.z>2.5){float q=clamp((uYil-z.z)/max(.02,z.w-z.z),0.,1.);if(q>=1.)return 0.;P.y=max(P.y,aMer.y+q*1.7);}else if(k.x>.5){if(du){float q=(uYil-z.z)/max(.02,z.w-z.z),sn=1.-(q-yikSira(aMer.xz,e.x,.5,1.))/.142;if(q>0.&&sn<1.){if(sn<=0.)return 0.;canDy=max(canDy,(s-sn)*r);}}else{float q=(uYil-z.z)/max(.02,z.w-z.z);f=clamp((q-yikSira(aMer.xz,e.x,fract(r*7.31+s*.35),s))/min(.30,1.3/max(.02,z.w-z.z)),0.,1.);if(f>0.)f=mix(1.,f,uAkis);if(q>=1.||(f>=1.&&tip>.5))return 0.;mol=smoothstep(.72,1.,q);}}
+  P.y-=canDy;
   if(e.z>.5&&e.z<1.5)yanik=smoothstep(z.z-.5,z.z+1.,uYil);else if(e.z>1.6&&e.z<1.9)yanik=.66;
   e.y=e.z>.5&&e.z<1.5?smoothstep(z.z,z.z+(z.w-z.z)*.45,uYil)*(1.-smoothstep(z.w-.2,z.w+max(1.6,(z.w-z.z)*.7),uYil)):0.; // kor: yanan parcanin icten isimasi
-  if(g<1.){float q=1.-g;q*=q;if(tip<.5){P=mix(aMer.xyz,P,.35+.65*g);P.y+=q*1.1;}else P.y=mix(min(k.w,P.y),P.y,1.-q);}
-  if(f>0.){float d=f*f;if(tip<.5){vec3 ek=normalize(vec3(sin(r*91.),.3*cos(r*57.),cos(r*133.)));mat3 R=donme(ek,d*(1.5+3.*r));vec3 yan=vec3(sin(r*211.),0.,cos(r*177.))*d*(.6+1.8*r);P=R*(P-aMer.xyz)+aMer.xyz+yan;P.y-=max(0.,aMer.y-k.w-.15)*d;N=R*N;}else{P.y=mix(P.y,min(P.y,k.w-.4),d);}}
+  if(g<1.){float q=1.-g;q*=q*uAkis;if(tip<.5){P=mix(aMer.xyz,P,mix(1.,.35+.65*g,uAkis));P.y+=q*1.1;}else P.y=mix(min(k.w,P.y),P.y,1.-q);}
+  if(f>0.){float d=f*f;if(tip<.5){vec3 ek=normalize(vec3(sin(r*91.),.3*cos(r*57.),cos(r*133.)));float ac=1.5+3.*r,yk=.06;
+    if(tip>.2){ek=vec3(sin(r*91.),0.,cos(r*91.));ac=1.4+.3*sin(r*57.);yk=.34;}/* sutun tamburu yana devrilir */else if(tip>.1){ek=normalize(vec3(.20*sin(r*91.),1.,.20*cos(r*133.)));ac=r*2.8-1.4;yk=.02;}/* uzun blok savrulur ama yatik kalir */
+    mat3 R=donme(ek,d*ac);vec3 yan=vec3(sin(r*211.),0.,cos(r*177.))*d*(.6+1.8*r);P=R*(P-aMer.xyz)+aMer.xyz+yan;/* yere varan tas moloz olarak yatar, donemin sonuna dogru topraga gomulur */P.y-=max(0.,aMer.y-YERH(aMer.xz+yan.xz)-yk)*d+mol*(yk>.3?1.3:.9);N=R*N;}else{P.y=mix(P.y,min(P.y,k.w-.4),d);}}
   return 1.;
 }`;
-const VS=ek=>ORTAK+CANLI+/* glsl */`
+const VS=ek=>ORTAK+ZEMIN+CANLI+/* glsl */`
 out vec3 vP;centroid out vec3 vN;out vec4 vD;centroid out vec2 vA;flat out vec4 vK;flat out vec4 vE;flat out int vId;
 void main(){vec3 P=position,N=normal.xyz;vec4 k,e;float y;float c=canlandir(P,N,k,e,y);if(c<.5){gl_Position=vec4(2.,2.,2.,1.);return;}
-  vP=P;vN=N;vD=aDoku;vA=vec2(aBil.y,y);vK=k;vE=e;vId=PNO;gl_Position=projectionMatrix*viewMatrix*vec4(P,1.);${ek||''}}`;
+  vP=P;vN=N;vD=aDoku;vD.y-=canDy*.42;vA=vec2(aBil.y,y);vK=k;vE=e;vId=PNO;gl_Position=projectionMatrix*viewMatrix*vec4(P,1.);${ek||''}}`;
 const GIR=/* glsl */`in vec3 vP;centroid in vec3 vN;in vec4 vD;centroid in vec2 vA;flat in vec4 vK;flat in vec4 vE;flat in int vId;`;
 // evresi biten kalinti: sonraki donemlerde yalniz zeminin altinda kalir (ustu sokulmus ya da ortulmustur); kazilinca yine gorunur
 // cizilen arazi agi basamaklarda zemin haritasindan alcak kalabilir: gomulu tas o agin ustune cikmamali
@@ -206,7 +219,7 @@ export class Yapilar{
   tabloEk(bas){const n=this.parcalar.length;if(n>this.tb.image.height*EN){const e=this.tb;this.tablo();e.dispose();this.U.uParca.value=this.tb;return;}const y=this.arazi.yil;for(let i=bas;i<n;i++)this.tb.image.data.set(this.satir(this.parcalar[i]),(Math.floor(i/EN)*EN*3+(i%EN)*3)*4);this.arazi.zamanla(y);this.tb.needsUpdate=true;}
   malzeme(){
     const ton=[[1.10,1.06,.98],[1.08,1.05,1.0],[1.05,1.0,.92],[1.05,1.0,.92],[1,1,1],[1.0,.97,.90],[.85,.76,.66],[.93,.905,.85],[1,1,1],[1,1,1],[1,1,1],[1,1,1],[1,1,1],[1.1,1.08,1.0],[1,1,1],[1,1,1],[1.5,1.48,1.42],[1,1,1],[1.0,.92,.8],[.4,.38,.36],[1,1,1],[1,1,1],[1,1,1],[1,1,1],[.56,.53,.47],[.82,.49,.345],[.62,.20,.13],[.17,.22,.34],[1.0,.90,.70],[.80,.54,.18],[.70,.48,.20],[1.60,1.86,2.26],[1.02,.82,.68],[.73,.72,.70],[1.0,.86,.71],[1.10,1.085,1.04],[1.12,1.08,.98],[.98,.88,.78],[.235,.205,.205],[.38,.255,.215],[1.42,1.26,.86],[1,1,1],[1.16,1.13,1.03],[1.50,1.48,1.42],[1.04,.60,.41],[1.42,1.41,1.37],[.24,.36,.66],[.74,.20,.13],[1.00,.60,.42],[1.10,1.06,.97],[1.24,1.21,1.11],[.30,.215,.125],[1.02,1.0,.95],[1,1,1],[1,1,1],[1,1,1],[1,1,1],[1.05,1.02,.97],[.34,.345,.36],[1,1,1],[1,1,1],[1,1,1],[1.03,.69,.56],[1.55,1.53,1.47]].map(a=>new T.Vector3(...a));
-    const U={...this.ort,...this.arazi.u,...this.tanim.doku,uParca:{value:this.tb},uGri:{value:0},uSecili:{value:-1},uTon:{value:ton},uEkran:{value:new T.Vector4(1920,1080,1,0)}};this.U=U;const M=(vs,fs,o={})=>new T.ShaderMaterial({glslVersion:T.GLSL3,uniforms:U,vertexShader:vs,fragmentShader:fs,defines:{GOLGE_ORNEK:this.tanim.GO||8,KALITE:this.tanim.kalite??1},side:T.DoubleSide,...o});
+    const U={...this.ort,...this.arazi.u,...this.tanim.doku,uParca:{value:this.tb},uAkis:{value:0},uGri:{value:0},uSecili:{value:-1},uTon:{value:ton},uEkran:{value:new T.Vector4(1920,1080,1,0)}};this.U=U;const M=(vs,fs,o={})=>new T.ShaderMaterial({glslVersion:T.GLSL3,uniforms:U,vertexShader:vs,fragmentShader:fs,defines:{GOLGE_ORNEK:this.tanim.GO||8,KALITE:this.tanim.kalite??1},side:T.DoubleSide,...o});
     this.mDolu=M(VS(),FS_DOLU);this.mCam=M(VS(),FS_CAM,{transparent:true,depthWrite:false,depthFunc:T.LessEqualDepth});this.mCamD=M(VS(),FS_CAM.replace('o=vec4(c,a);','o=vec4(0.);'),{transparent:true,colorWrite:false,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1});this.mSec=M(VS(),FS_SEC);
     this.mGolge=M(VS('if(uKanit.x>.5&&k.x>.5&&kanitIci(P)>.5)gl_Position=vec4(2.,2.,2.,1.);'),ORTAK+GIR+GOMULU+'out vec4 o;void main(){if(kesildi(vP)||gomulu(vP)||int(vD.z+.5)==55||int(vD.z+.5)==56)discard;o=vec4(1.);}');
     this.mTel=M(VS_CIZ,FS_CIZ,{transparent:true,depthWrite:false});

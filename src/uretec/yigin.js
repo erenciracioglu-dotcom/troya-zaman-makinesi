@@ -32,6 +32,12 @@ export class Yigin{
   ekCizgi(a,b){this.ez.push([a,b,this.pid,this.my]);} // esya: yalniz ince gecis uretir, kaba gecisin cizgilerine eklenir
   cokCizgi(P,y0,y1){for(let i=0;i<P.length;i++){const a=P[i],b=P[(i+1)%P.length];this.cizgi([a[0],y1,a[1]],[b[0],y1,b[1]]);this.cizgi([a[0],y0,a[1]],[b[0],y0,b[1]]);this.cizgi([a[0],y0,a[1]],[a[0],y1,a[1]]);}}
   geo(){const g=new T.BufferGeometry(),n=this.n;g.setAttribute('position',new T.BufferAttribute(this.p.slice(0,n*3),3));g.setAttribute('normal',new T.BufferAttribute(this.no.slice(0,n*4),4,true));const F=globalThis.Float16Array||Float32Array,h=a=>new T.BufferAttribute(new F(a.subarray(0,n*4)),4);g.setAttribute('aDoku',new T.BufferAttribute(this.d.slice(0,n*4),4));g.setAttribute('aMer',h(this.m));g.setAttribute('aBil',h(this.b));g.setIndex(new T.BufferAttribute(this.ix.slice(0,this.in),1));g.computeBoundingSphere();g.boundingSphere.radius+=4;return g;}
+  // Yapim sirasi. n0'dan sonraki koseler tek bir kayda aittir: her parca, durdugu kota gore siraya girer; duvar yuzleri (dusey, tip 1) orulen tasla birlikte yukselir.
+  // f(x,y,z) -> [sira 0..1, sira basina metre] ya da null (o parca kendi sirasinda kalir). sinir: bundan gec gelenler (cati, kapi, esya) oldugu gibi kalir.
+  // tip 1.5: sira her kosenin kendi kotundan, rn = sira basina metre; yapi.js o anki orgu kotundan yukarisini cizmez
+  sirala(n0,f,sinir){const M=this.m,B=this.b,P=this.p,N=this.no,K=this.ust||[];let ki=0,lx=NaN,ly=0,lz=0,l=null;for(let i=n0;i<this.n;i++){const b=i*4,a=i*3;while(ki<K.length&&i>=K[ki][1])ki++;const kap=ki<K.length&&i>=K[ki][0];if(!kap&&M[b+3]>=sinir)continue;
+      if(B[b+2]<.5){if(M[b]!==lx||M[b+1]!==ly||M[b+2]!==lz){lx=M[b];ly=M[b+1];lz=M[b+2];l=f(lx,ly,lz);}if(l)M[b+3]=Math.max(0,l[0]);continue;}
+      const q=f(P[a],P[a+1],P[a+2]);if(!q)continue;M[b+3]=Math.max(0,q[0]);if(kap||Math.abs(N[b+1])<89){B[b+2]=1.5;B[b+3]=q[1];}}}
   // kalin cizgi: her parca icin bir dortgen (ornekli)
   cizgiGeo(){const n=this.cz.length;if(!n)return null;const A=new Float32Array(n*3),B=new Float32Array(n*3),C=new Float32Array(n*2);this.cz.forEach(([a,c,i,y],j)=>{A.set(a,j*3);B.set(c,j*3);C.set([i,y],j*2);});const g=new T.InstancedBufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute([0,-1,0,1,-1,0,1,1,0,0,1,0],3));g.setIndex([0,1,2,0,2,3]);g.setAttribute('aA',new T.InstancedBufferAttribute(A,3));g.setAttribute('aB',new T.InstancedBufferAttribute(B,3));g.setAttribute('aC',new T.InstancedBufferAttribute(C,2));g.instanceCount=n;g.boundingSphere=new T.Sphere(new T.Vector3(),1e5);return g;}
 }

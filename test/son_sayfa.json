@@ -1,0 +1,123 @@
+[
+ {
+  "ad": "s_sur",
+  "ayar": {
+   "yil": -1472,
+   "gun": 158,
+   "saat": 16.8,
+   "kam": {
+    "mod": "kus",
+    "hx": 66,
+    "hz": -6,
+    "u": 66,
+    "yaw": 1.75,
+    "pit": 0.24,
+    "fov": 46
+   },
+   "kanit": false
+  }
+ },
+ {
+  "ad": "s_yapim",
+  "ayar": {
+   "yil": -1108.5,
+   "gun": 158,
+   "saat": 16.8,
+   "kam": {
+    "mod": "kus",
+    "hx": 24,
+    "hz": 34,
+    "u": 44,
+    "yaw": 0.55,
+    "pit": 0.38,
+    "fov": 46
+   },
+   "kanit": false
+  }
+ },
+ {
+  "ad": "s_tapinak",
+  "ayar": {
+   "yil": 498.1,
+   "gun": 158,
+   "saat": 16.8,
+   "kam": {
+    "mod": "kus",
+    "hx": 44,
+    "hz": -26,
+    "u": 40,
+    "yaw": 1.0,
+    "pit": 0.26,
+    "fov": 48
+   },
+   "kanit": false
+  }
+ },
+ {
+  "ad": "s_kadirga",
+  "ayar": {
+   "yil": -1340,
+   "gun": 158,
+   "saat": 17.4,
+   "kam": {
+    "mod": "uc",
+    "x": -600,
+    "y": 40,
+    "z": -2300,
+    "yaw": 0.6,
+    "pit": -0.05,
+    "fov": 50
+   },
+   "kanit": false
+  },
+  "sonra": "const H=TROYA.hayat.hava,t=H.tk[0],P=t.P.array,n=t.m.geometry.instanceCount;const k=0*4,x=P[k],z=P[k+2],h=P[k+3];console.error('N '+n+' '+[x,P[k+1],z,h].map(q=>q.toFixed(1)));const a=h+0.95;const cx=x+Math.cos(a)*19,cz=z-Math.sin(a)*19,dy=TROYA.arazi.deniz+5.2;const yw=Math.atan2(cx-x,cz-z);const pit=Math.atan2(TROYA.arazi.deniz+4.2-dy,19);TROYA.kam.kur({mod:'uc',x:cx,y:dy,z:cz,yaw:yw,pit:pit,fov:46},true);TROYA.ilerlet(1e-4);TROYA.kareCiz(3);"
+ },
+ {
+  "ad": "s_yunan",
+  "ayar": {
+   "yil": -110,
+   "gun": 158,
+   "saat": 17.2,
+   "kam": {
+    "mod": "uc",
+    "x": -600,
+    "y": 40,
+    "z": -2300,
+    "yaw": 0.6,
+    "pit": -0.05,
+    "fov": 50
+   },
+   "kanit": false
+  },
+  "sonra": "const H=TROYA.hayat.hava,t=H.tk[4],P=t.P.array,n=t.m.geometry.instanceCount;const k=0*4,x=P[k],z=P[k+2],h=P[k+3];console.error('N '+n+' '+[x,P[k+1],z,h].map(q=>q.toFixed(1)));const a=h+0.85;const cx=x+Math.cos(a)*17,cz=z-Math.sin(a)*17,dy=TROYA.arazi.deniz+5.6;const yw=Math.atan2(cx-x,cz-z);const pit=Math.atan2(TROYA.arazi.deniz+4.2-dy,17);TROYA.kam.kur({mod:'uc',x:cx,y:dy,z:cz,yaw:yw,pit:pit,fov:50},true);TROYA.ilerlet(1e-4);TROYA.kareCiz(3);"
+ },
+ {
+  "ad": "s_roma",
+  "ayar": {
+   "yil": 150,
+   "gun": 158,
+   "saat": 17.4,
+   "kam": {
+    "mod": "uc",
+    "x": -600,
+    "y": 40,
+    "z": -2300,
+    "yaw": 0.6,
+    "pit": -0.05,
+    "fov": 50
+   },
+   "kanit": false
+  },
+  "sonra": "const H=TROYA.hayat.hava,t=H.tk[5],P=t.P.array,n=t.m.geometry.instanceCount;const k=0*4,x=P[k],z=P[k+2],h=P[k+3];console.error('N '+n+' '+[x,P[k+1],z,h].map(q=>q.toFixed(1)));const a=h+0.8;const cx=x+Math.cos(a)*21,cz=z-Math.sin(a)*21,dy=TROYA.arazi.deniz+6.2;const yw=Math.atan2(cx-x,cz-z);const pit=Math.atan2(TROYA.arazi.deniz+4.2-dy,21);TROYA.kam.kur({mod:'uc',x:cx,y:dy,z:cz,yaw:yw,pit:pit,fov:50},true);TROYA.ilerlet(1e-4);TROYA.kareCiz(3);"
+ },
+ {
+  "ad": "s_savas",
+  "js": "document.body.classList.remove('gizli');await TROYA.tur.sina(14,0.45);",
+  "sonra": "await TROYA.tur.sina(14,0.45);TROYA.kareCiz(8);TROYA.ui.guncelle();await new Promise(r=>setTimeout(r,700));TROYA.kareCiz(1);"
+ },
+ {
+  "ad": "s_kesit",
+  "js": "document.body.classList.remove('gizli');await TROYA.tur.sina(25,0.72);",
+  "sonra": "await TROYA.tur.sina(25,0.72);TROYA.kareCiz(8);TROYA.ui.guncelle();await new Promise(r=>setTimeout(r,700));TROYA.kareCiz(1);"
+ }
+]
