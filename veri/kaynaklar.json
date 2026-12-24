@@ -356,6 +356,39 @@
    "url": "https://en.wikipedia.org/wiki/Troy_Museum",
    "lisans": "yalnız bilgi alındı; görsel alınmadı",
    "erisim": "arama sonuçları ve sayfa özetleri"
+  },
+  "rudan2024": {
+   "kisa": "Rudan ve ark. 2024",
+   "kisa_en": "Rudan et al. 2024",
+   "tam": "S. Rudan, I. Radić Rossi, G. Jerat, A. Zamarin, Š. Sviličić, A. Lucchini, The Effect of Changing the Beam of an Ancient Ship’s Hull on Its Capacity, Stability, and Performance. Heritage 7 (2024) 6712–6728.",
+   "lisans": "açık erişim (CC BY); görsel alınmadı",
+   "erisim": "Girne (Kyrenia) gemisinin ölçüleri okundu: giriş, bölüm 2 ve Tablo 1–2",
+   "doi": "10.3390/heritage7120310",
+   "url": "https://doi.org/10.3390/heritage7120310"
+  },
+  "whitewright2008": {
+   "kisa": "Whitewright 2008",
+   "tam": "R. J. Whitewright, Maritime Technological Change in the Ancient Mediterranean: The Invention of the Lateen Sail. Doktora tezi, University of Southampton.",
+   "tam_en": "R. J. Whitewright, Maritime Technological Change in the Ancient Mediterranean: The Invention of the Lateen Sail. PhD thesis, University of Southampton.",
+   "lisans": "telifli; görsel alınmadı",
+   "erisim": "2. bölümden s. 65–104 arası: direk yuvaları, kare yelken ve donanımı",
+   "url": "https://eprints.soton.ac.uk/466594/"
+  },
+  "trierbissula": {
+   "kisa": "Trier Üniversitesi, Bissula",
+   "kisa_en": "Trier University, Bissula",
+   "tam": "Universität Trier, Maritime Verbindungen: Reconstructions. Laurons 2 batığına göre yapılan Bissula gemisinin sayfası.",
+   "tam_en": "Universität Trier, Maritime Verbindungen: Reconstructions. Page on the ship Bissula, built after the wreck Laurons 2.",
+   "lisans": "telifli; görsel alınmadı",
+   "erisim": "sayfanın metni",
+   "url": "https://maritime-verbindungen.uni-trier.de/en/?p=995"
+  },
+  "davey2016": {
+   "kisa": "Davey 2016",
+   "tam": "C. J. Davey, Large merchant ships in Roman times: the Spritsail legacy, Part II. Buried History 52 (2016) 35–44.",
+   "lisans": "telifli; görsel alınmadı",
+   "erisim": "batık listesi (Tablo 1, s. 37) ve ön yelken bölümü (s. 40–41)",
+   "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Navires/Documents/Davey2016-SpritsailArtemon.pdf"
   }
  },
  "ulasilamayan": [

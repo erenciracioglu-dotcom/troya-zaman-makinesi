@@ -288,6 +288,9 @@ kz=B['VI.sur.kuzey']
 if len(kz['hat']['n'])==10:
     kz['hat']['n'].insert(0,[9383.6,10745.9]);kz['taban'].insert(0,18.9);kz['tepe'].insert(0,31.0)
 # ---------------------------------------------------------------- yaz
+# guney kapisi yolunun ortasindaki su kanali: olcusu kaynaktan, ustundeki duz tas sirasi bizim secimimiz
+for e in Y:
+    if e['id']=='VI.doseme.T':e['parca']['kanal']={'g':'KANITLI','k':'dorpfeld1902','y':'s. 132','tr':'Yolun ortasında, döşemenin altından örme bir su kanalı geçiyor: 0,30–0,40 m geniş, 0,50 m derin. Kanal toprağın altında olduğu için yalnız kapak taşları görünüyor. Bunların düz bir sıra oluşturması bizim seçimimiz; Dörpfeld üstünün nasıl kapandığını yazmıyor.','en':'A built drain runs under the paving along the middle of the road, 0.30–0.40 m wide and 0.50 m deep. It lies below ground, so only its cover stones can be seen. Laying them in one straight row is our choice; Dörpfeld does not say how it was covered.'}
 YENI={e['id'] for e in E};L=[e for e in Y if e['evre']!='VIIa'];ix=max(i for i,e in enumerate(L) if e['evre']=='VI')+1;V['yapilar']=L[:ix]+E+L[ix:]
 assert len(YENI)==len(E),'yinelenen id'
 json.dump(V,open(P,'w',encoding='utf-8'),ensure_ascii=False,indent=1)

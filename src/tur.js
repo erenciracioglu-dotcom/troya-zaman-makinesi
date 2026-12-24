@@ -13,16 +13,19 @@ export class Tur{
   get L(){return this.V.duraklar;}
   sure(i){return ON+(this.L[i].s[dil?'en':'tr']||18)+ART+(this.L[i].ek||0);}
   toplam(){let s=0;for(let i=0;i<this.L.length;i++)s+=this.sure(i);return s;}
-  async basla(i=0){await this.yukle();const D=this.D;if(!this.acik){this.eski={saat:D.saat,gun:D.gun,asagi:D.asagi};this.acik=true;}D.tur=true;D.oynuyor=false;D.karsi=null;if(D.kesit)this.kesitKur(false);if(D.kanit)this.kanitAc(false);document.body.classList.add('turda');this.ui.kapatKart();this.ui.pen.hidden=true;this.ui.cek.hidden=true;this.boyutla();this.panel();this.git(i);}
+  async basla(i=0){this.sesHazirla();await this.yukle();const D=this.D;if(!this.acik){this.eski={saat:D.saat,gun:D.gun,asagi:D.asagi};this.acik=true;}D.tur=true;D.oynuyor=false;D.karsi=null;if(D.kesit)this.kesitKur(false);if(D.kanit)this.kanitAc(false);document.body.classList.add('turda');this.ui.kapatKart();this.ui.pen.hidden=true;this.ui.cek.hidden=true;this.boyutla();this.panel();this.git(i);}
   bitir(son){if(!this.acik)return;const D=this.D;this.acik=false;D.tur=false;this.sus();this.kam.sur=null;document.body.classList.remove('turda','turdurdu');this.el?.remove();this.el=null;if(D.kesit)this.kesitKur(false);if(D.kanit)this.kanitAc(false);this.asagiKur(this.eski.asagi);D.yil=Math.round(D.yil);this.i=-1;this.kam.modGec('uc');if(!son)this.kam.modGec('kus');this.ui.guncelle(true);this.ui.ip();}
   // duraga gec: kamera bulundugu yerden oraya akar
   git(i){i=kis(i,0,this.L.length-1);const K=this.kam.kam;this.b0={p:K.position.clone(),q:K.quaternion.clone(),fov:K.fov,yil:this.D.yil,saat:this.D.saat,gun:this.D.gun};this.i=i;this.t=0;this.kesim=-1;this.karart=0;const d=this.L[i];this.poz(d,0,d.yil[0][1],this.P,this.Q);const u=this.b0.p.distanceTo(this.P);this.bs=d.gec??kis(1.7+u/150,1.9,4.6);this.kemer=Math.min(46,u*.10);this.durdu=false;document.body.classList.remove('turdurdu');this.serbest=false;this.sesKur(i);this.panelGuncelle();}
-  // --- ses
-  sus(){for(const a of[this.a,this.a2])if(a){a.pause();}this.a=null;}
+  // --- ses. Iki oynatici donusumlu kullanilir ve ikisi de turu baslatan tiklamada bir kez calistirilir: iPhone sonradan acilan yeni oynaticiya ses cikartmaz
+  sesHazirla(){if(this.E||typeof Audio==='undefined'||this.test)return;const n=400,b=new ArrayBuffer(44+n),v=new DataView(b),y=(o,t)=>{for(let k=0;k<t.length;k++)v.setUint8(o+k,t.charCodeAt(k));};y(0,'RIFF');v.setUint32(4,36+n,true);y(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,8000,true);v.setUint32(28,8000,true);v.setUint16(32,1,true);v.setUint16(34,8,true);y(36,'data');v.setUint32(40,n,true);new Uint8Array(b,44).fill(128);
+    const u=URL.createObjectURL(new Blob([b],{type:'audio/wav'}));this.E=[0,1].map(()=>{const a=new Audio(u);a.play().then(()=>{if(!a.dataset.y)a.pause();}).catch(()=>{});return a;});}
+  sus(){for(const a of this.E||[])a.pause();this.a=null;}
   yol(i){return `varlik/ses/${dil?'en':'tr'}/${this.L[i].ad}.mp3`;}
-  sesKur(i){if(this.a)this.a.pause();this.a=null;this.sesBas=false;if(typeof Audio==='undefined'||this.test)return;const y=this.yol(i);this.a=this.a2&&this.a2.dataset.y===y?this.a2:Object.assign(new Audio(y),{preload:'auto'});this.a.dataset.y=y;this.a.currentTime=0;this.a.muted=!this.sesli;this.a2=null;if(i+1<this.L.length){const z=this.yol(i+1);this.a2=Object.assign(new Audio(z),{preload:'auto'});this.a2.dataset.y=z;}}
+  yukleSes(a,y){if(a.dataset.y===y)return a;a.pause();a.dataset.y=y;a.preload='auto';a.src=y;a.load();return a;}
+  sesKur(i){this.sesBas=false;if(!this.E){this.a=null;return;}const y=this.yol(i),k=Math.max(0,this.E.findIndex(a=>a.dataset.y===y));this.a?.pause();const a=this.a=this.yukleSes(this.E[k],y);if(a.readyState>0)a.currentTime=0;a.muted=!this.sesli;if(i+1<this.L.length)this.yukleSes(this.E[1-k],this.yol(i+1));}
   sesVer(){this.sesBas=true;const a=this.a;if(!a)return;a.play().catch(()=>{if(this.a===a)this.a=null;});}
-  sesAc(a){this.sesli=a;if(this.a)this.a.muted=!a;this.panelGuncelle();}
+  sesAc(a){this.sesli=a;for(const e of this.E||[])e.muted=!a;this.panelGuncelle();}
   // --- durdur / surdur. Kullanici sahneyi tutarsa kamera serbest kalir, surdurunce tura geri doner
   dur(serbest){if(!this.acik)return;if(!this.durdu){this.durdu=true;this.a?.pause();document.body.classList.add('turdurdu');this.panelGuncelle();}if(serbest&&!this.serbest){this.serbest=true;this.kam.sur=null;this.kam.modGec('uc',null);this.kam.gecis=null;}}
   devam(){if(!this.acik||!this.durdu)return;this.durdu=false;document.body.classList.remove('turdurdu');this.ui.kapatKart();const K=this.kam.kam;if(this.serbest){this.serbest=false;this.geri={p:K.position.clone(),q:K.quaternion.clone(),fov:K.fov,yil:this.D.yil,t:0};}if(this.a&&this.sesBas)this.a.play().catch(()=>{});this.panelGuncelle();}
@@ -37,7 +40,7 @@ export class Tur{
   guncelle(dt){const D=this.D,d=this.L[this.i];if(this.durdu)return;const S=this.sure(this.i);
     if(this.a&&this.t>=ON&&!this.sesBas)this.sesVer();
     if(this.a&&this.sesBas&&this.a.readyState<2&&this.t>ON+.15&&(this.bekle=(this.bekle||0)+dt)<5){dt=0;}else this.bekle=0;
-    this.t+=dt;if(this.a&&this.sesBas&&!this.a.paused&&!this.a.ended){const h=ON+this.a.currentTime-this.t;this.t+=kis(h,-.5,.5)*.12;}
+    this.t+=dt;if(this.a&&this.sesBas&&!this.a.paused&&!this.a.ended){const h=ON+this.a.currentTime-this.t;this.t+=h>.9?h/* cok yavas makine: sahne sese yetissin */:Math.max(-dt*.7/* ses geciktiyse sahne yavaslar ama geriye akmaz */,kis(h,-.5,.5)*(1-Math.exp(-dt*7)));}
     if(this.t>=S){if(this.i>=this.L.length-1)return this.bitir(true);return this.git(this.i+1);}
     this.kur(this.t/S,dt);this.panelGuncelle();}
   kur(f,dt=0){const D=this.D,d=this.L[this.i],B=this.b0,kg=B&&d.kesgir?.5:0,/* kesgir: kamera duvarlarin icinden gecmesin diye kararip acilarak girilir */e=!B?1:kg?(this.t<kg?0:1):yum2(this.t/this.bs);let y=this.yilAt(d,f);
