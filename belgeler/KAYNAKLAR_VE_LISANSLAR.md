@@ -2,6 +2,10 @@
 
 `python araclar/belge_yaz.py` ile `veri/kaynaklar.json` dosyasından üretilir.
 
+## Bu projenin lisansı
+
+© 2026 Eren Çıracıoğlu, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.tr). Bu projeyi ücretsiz kullanabilir, paylaşabilir ve değiştirebilirsin. Adımı an, para kazanmak için kullanma, değiştirdiğini aynı lisansla paylaş. Siteyi anlatan video, haber ve dersler serbesttir, reklam geliri olsa da. Harita verisi, yükseklik verisi, dokular, yazı tipleri ve three.js kendi lisanslarında kalır. Tam metin: [LICENSE](../LICENSE).
+
 ## Okunan yayınlar
 
 "Ne kadarı okundu" sütunu gerçekten açılıp okunan bölümü söyler.

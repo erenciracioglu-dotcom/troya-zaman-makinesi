@@ -39,6 +39,10 @@ Windows'ta `Troya Zaman Makinesi.bat` dosyasına çift tıkla (Node.js ister). B
 
 Yapılar elle çizilmez; `veri/yapilar.json` dosyasındaki ölçülerden üretilir. `node test/olcu.mjs` sahnedeki ölçüleri bu dosyayla karşılaştırır.
 
+## Lisans
+
+© 2026 Eren Çıracıoğlu, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.tr). Bu projeyi ücretsiz kullanabilir, paylaşabilir ve değiştirebilirsin. Adımı an, para kazanmak için kullanma, değiştirdiğini aynı lisansla paylaş. Siteyi anlatan video, haber ve dersler serbesttir, reklam geliri olsa da. Harita verisi, yükseklik verisi, dokular, yazı tipleri ve three.js kendi lisanslarında kalır. Tam metin: [LICENSE](LICENSE).
+
 ## Kaynaklar ve lisanslar
 
 - Okunan yayınlar ve lisanslar: [belgeler/KAYNAKLAR_VE_LISANSLAR.md](belgeler/KAYNAKLAR_VE_LISANSLAR.md)
@@ -64,3 +68,5 @@ A walk through Troy in the browser: one hill, about 3,500 years. Drag the time b
 Every part is marked **proven** (found in excavation), **inferred** (a reasonable guess) or **imagined** (fills a gap, no evidence). Evidence mode (key K) shows them as solid, translucent and wireframe.
 
 To run it locally: `node araclar/sunucu.mjs --ac`. The tour's voice is synthetic (MiniMax Speech 2.8 HD). Sources and licences: [belgeler/KAYNAKLAR_VE_LISANSLAR.md](belgeler/KAYNAKLAR_VE_LISANSLAR.md) (in Turkish) and the Help panel of the site. Map data for today's site © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors; the filtered copy in `veri/osm_bugun.json` is shared under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+
+**Licence:** © 2026 Eren Çıracıoğlu, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en). You may use, share and change this project for free. Credit me, don't use it to make money, and share what you change under the same licence. Videos, news pieces and lessons about the site are welcome, even if they earn advertising money. The map data, elevation data, textures, fonts and three.js stay under their own licences. Full text: [LICENSE](LICENSE).

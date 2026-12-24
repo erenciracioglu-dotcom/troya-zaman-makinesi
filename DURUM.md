@@ -110,6 +110,7 @@ Açılış: bu bilgisayarda, yerel sunucudan yaklaşık 8 saniye (müze eklenmed
 
 ## Alınan kararlar
 
+- **Lisans CC BY-NC-SA 4.0 (24 Aralık 2026, senin kararın).** Proje ücretsiz kullanılsın ama kimse satmasın diye seçildi. Siteyi anlatan video, haber ve derslere ayrıca izin var, reklam geliri olsa da. Harita verisi (ODbL), yükseklik verisi, dokular (CC0), yazı tipleri (OFL) ve three.js (MIT) kendi lisanslarında kalır.
 - **Bugünkü ören yerinin haritası OpenStreetMap'ten** (ODbL 1.0): yollar, panolar, ağaçlar, duvar çizgileri, köy. Kalıntıların kendisi haritadan değil, asıl kayıtların planından geliyor. Batı surunda haritadaki ahşap yol duvarın içinden geçiyordu; artık köprü gibi üstünden aşıyor (`kopru`, B.yol kaydı), yüksekliği tahmin. Haritadaki yol doğu kapısında duvarın içinden geçiyordu; plandaki 2 metrelik geçidin ortasına çekildi (en çok 1,8 m). Harita orada tahta yol diyor, 2014 fotoğraflarında çakıl var; çakıl alındı.
 - **Girişteki tahta at yok.** 1975'te yapılmış, telifli bir sanat yapıtı. Yerinde boş alan var, listede yazıyor.
 - **Kazıların sınırları** Dörpfeld'in planından ve metninden okundu; kenar çizgileri ve derinlikler yaklaşık.
