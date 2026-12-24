@@ -46,9 +46,9 @@ o+=['## 4. Canlılar, bitkiler, tarlalar','','Tek tek hepsi hayalidir. Aşağıd
 G=collections.OrderedDict()
 for k,y in D['yasam'].items():
     if y['tur_g']=='HAYALİ':G.setdefault(y['tr'],[]).append(y['ad']['tr'])
-for t,a in G.items():o.append(f"- **{', '.join(a)}**: {t}")
+for t,a in G.items():o.append(f"- **{', '.join(dict.fromkeys(a))}**: {t}")
 o+=[f"- **Tarla sınırları**: {D['tarim']['tr']}"]+[f"- **{r['ad']['tr']}** ({r['g']}): {r['tr']}" for r in D['irmaklar']]+['']
-o+=['## 5. Kaynakta olup sahnede gösterilmeyenler','','Bunlar için kaynak var; çelişki, belirsizlik ya da sadelik yüzünden çizilmediler.','']+[f"- **{g['ad']}** (Troya {g['evre']}): {g['neden']} ({kis(g['k'],g['y'])})" for g in K['gosterilmeyen']]+['']
+o+=['## 5. Kaynakta olup sahnede gösterilmeyenler','','Bunlar için kaynak var; çelişki, belirsizlik ya da sadelik yüzünden çizilmediler.','']+[f"- **{g['ad']}** ({'Troya '+g['evre'] if g['evre']!='Bugün' else 'Bugün'}): {g['neden']} ({kis(g['k'],g['y'])})" for g in K['gosterilmeyen']]+['']
 o+=['## 6. Geçişlerde bizim kurduğumuz ayrıntılar','','Neyin yandığı, neyin çöktüğü ve neyin bırakıldığı kaynaktan geliyor. Nasıl olduğu ise şu noktalarda hayalidir:','',
  '- **Yangının başladığı yer ve yönü**: Kaynaklar yanık tabakanın nerede bulunduğunu söyler, ateşin nereden geldiğini söylemez. Sahnede alev rüzgâr yönünde ilerler.',
  '- **Evlerin yıkılma sırası**: Hangi evin önce çöktüğü bilinmiyor; sıra hayalidir.',

@@ -1720,8 +1720,8 @@
        "ağaç işaretleri"
       ]
      ],
-     "tr": "Bu ağaç bir tahmin. Tepedeki ağaçların bir bölümü haritada tek tek işaretli, kalanı fotoğraflara bakılarak kondu; türü ve boyu yaklaşık. Tepede en çok meşe ve incir var.",
-     "en": "This tree is a guess. Some of the trees on the hill are marked one by one on the map, the rest were placed after photographs; kind and height are approximate. Oaks and figs are the commonest trees here."
+     "tr": "Bu ağaç bir tahmin. Tepedeki ağaçların bir bölümü haritada tek tek işaretli, kalanı fotoğraflara bakılarak kondu; türü ve boyu yaklaşık. Köydeki ve müzenin çevresindeki ağaçları hava fotoğrafına bakarak serptik. Tepede en çok meşe ve incir var.",
+     "en": "This tree is a guess. Some of the trees on the hill are marked one by one on the map, the rest were placed after photographs; kind and height are approximate. The trees of the village and around the museum were scattered by eye from the aerial photograph. Oaks and figs are the commonest trees on the hill."
     }
    }
   },
@@ -1782,8 +1782,8 @@
        "ağaç işaretleri"
       ]
      ],
-     "tr": "Bu ağaç bir tahmin. Tepedeki ağaçların bir bölümü haritada tek tek işaretli, kalanı fotoğraflara bakılarak kondu; türü ve boyu yaklaşık. Tepede en çok meşe ve incir var.",
-     "en": "This tree is a guess. Some of the trees on the hill are marked one by one on the map, the rest were placed after photographs; kind and height are approximate. Oaks and figs are the commonest trees here."
+     "tr": "Bu ağaç bir tahmin. Tepedeki ağaçların bir bölümü haritada tek tek işaretli, kalanı fotoğraflara bakılarak kondu; türü ve boyu yaklaşık. Köydeki ve müzenin çevresindeki ağaçları hava fotoğrafına bakarak serptik. Tepede en çok meşe ve incir var.",
+     "en": "This tree is a guess. Some of the trees on the hill are marked one by one on the map, the rest were placed after photographs; kind and height are approximate. The trees of the village and around the museum were scattered by eye from the aerial photograph. Oaks and figs are the commonest trees on the hill."
     }
    }
   },
@@ -1844,8 +1844,8 @@
        "ağaç işaretleri"
       ]
      ],
-     "tr": "Bu ağaç bir tahmin. Tepedeki ağaçların bir bölümü haritada tek tek işaretli, kalanı fotoğraflara bakılarak kondu; türü ve boyu yaklaşık. Tepede en çok meşe ve incir var.",
-     "en": "This tree is a guess. Some of the trees on the hill are marked one by one on the map, the rest were placed after photographs; kind and height are approximate. Oaks and figs are the commonest trees here."
+     "tr": "Bu ağaç bir tahmin. Tepedeki ağaçların bir bölümü haritada tek tek işaretli, kalanı fotoğraflara bakılarak kondu; türü ve boyu yaklaşık. Köydeki ve müzenin çevresindeki ağaçları hava fotoğrafına bakarak serptik. Tepede en çok meşe ve incir var.",
+     "en": "This tree is a guess. Some of the trees on the hill are marked one by one on the map, the rest were placed after photographs; kind and height are approximate. The trees of the village and around the museum were scattered by eye from the aerial photograph. Oaks and figs are the commonest trees on the hill."
     }
    }
   },
@@ -1906,8 +1906,8 @@
    "g": "HAYALİ",
    "tur_g": "HAYALİ",
    "k": [],
-   "tr": "Bu ziyaretçi hayalidir. Gezdiği yol değil: çizgisi haritadan alındı.",
-   "en": "This visitor is imagined. The path is not: its line comes from the map.",
+   "tr": "Bu ziyaretçi hayalidir. Ören yerindeki yolların çizgisi haritadan alındı; müzenin içindeki yürüyüşler bizim tahminimiz.",
+   "en": "This visitor is imagined. The paths on the site follow the map; the walks inside the museum are our guess.",
    "ad": {
     "tr": "Ziyaretçi",
     "en": "Visitor"
@@ -1917,8 +1917,8 @@
    "g": "HAYALİ",
    "tur_g": "HAYALİ",
    "k": [],
-   "tr": "Bu ziyaretçi hayalidir. Gezdiği yol değil: çizgisi haritadan alındı.",
-   "en": "This visitor is imagined. The path is not: its line comes from the map.",
+   "tr": "Bu ziyaretçi hayalidir. Ören yerindeki yolların çizgisi haritadan alındı; müzenin içindeki yürüyüşler bizim tahminimiz.",
+   "en": "This visitor is imagined. The paths on the site follow the map; the walks inside the museum are our guess.",
    "ad": {
     "tr": "Ziyaretçi",
     "en": "Visitor"
@@ -1928,8 +1928,8 @@
    "g": "HAYALİ",
    "tur_g": "HAYALİ",
    "k": [],
-   "tr": "Bu ziyaretçi hayalidir. Gezdiği yol değil: çizgisi haritadan alındı.",
-   "en": "This visitor is imagined. The path is not: its line comes from the map.",
+   "tr": "Bu ziyaretçi hayalidir. Ören yerindeki yolların çizgisi haritadan alındı; müzenin içindeki yürüyüşler bizim tahminimiz.",
+   "en": "This visitor is imagined. The paths on the site follow the map; the walks inside the museum are our guess.",
    "ad": {
     "tr": "Ziyaretçi",
     "en": "Visitor"
@@ -1939,8 +1939,8 @@
    "g": "HAYALİ",
    "tur_g": "HAYALİ",
    "k": [],
-   "tr": "Bu ziyaretçi hayalidir. Gezdiği yol değil: çizgisi haritadan alındı.",
-   "en": "This visitor is imagined. The path is not: its line comes from the map.",
+   "tr": "Bu ziyaretçi hayalidir. Ören yerindeki yolların çizgisi haritadan alındı; müzenin içindeki yürüyüşler bizim tahminimiz.",
+   "en": "This visitor is imagined. The paths on the site follow the map; the walks inside the museum are our guess.",
    "ad": {
     "tr": "Ziyaretçi",
     "en": "Visitor"

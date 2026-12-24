@@ -169596,13 +169596,14 @@ null,
 "tr": "Troya Müzesi",
 "en": "The Troy Museum"
 },
-"tur": "muze",
+"tur": "muze_kup",
 "evre": "Bugün",
 "zaman": {
 "yapim": [
 2013,
 2018
-]
+],
+"n": "Yapım 2013’te başladı, 2015–2017 arasında durdu; müze 10 Ekim 2018’de açıldı."
 },
 "olcu": {
 "kenar": {
@@ -169615,26 +169616,4274 @@ null,
 "yukseklik": {
 "d": 16,
 "b": "m",
-"k": "muzekayit",
-"y": "ArchDaily, Dezeen",
+"k": "muzedetail",
+"y": "kesit 1-1",
 "g": "ÇIKARIM",
-"n": "dört katlı olduğu biliniyor; metre olarak yükseklik bulunamadı"
+"n": "kesitte küpün üstü alt kat döşemesinden 22,9 m yukarıda, toprağın üstünde 16 m kadar kalıyor"
+},
+"serit": {
+"d": 23,
+"b": "adet",
+"k": "muzedetail",
+"y": "doğu cephesi fotoğrafı",
+"g": "KANITLI"
+},
+"kaplama_alt": {
+"d": 2.4,
+"b": "m",
+"k": "muzekayit",
+"y": "arkitektuel.com; DETAIL kesiti",
+"g": "KANITLI",
+"n": "yazıda 2,5 m, çizimde 2,3 m"
+},
+"alt_kot": {
+"d": -4.5,
+"b": "m",
+"k": "muzedetail",
+"y": "bodrum ve çevre planındaki kot",
+"g": "KANITLI"
+},
+"kat1": {
+"d": 5.78,
+"b": "m",
+"k": "muzedetail",
+"y": "kesit 1-1",
+"g": "ÇIKARIM"
+},
+"kat2": {
+"d": 11.63,
+"b": "m",
+"k": "muzedetail",
+"y": "kesit 1-1",
+"g": "ÇIKARIM"
+},
+"kat3": {
+"d": 17.5,
+"b": "m",
+"k": "muzedetail",
+"y": "kesit 1-1",
+"g": "ÇIKARIM"
+},
+"teras_kot": {
+"d": 21.9,
+"b": "m",
+"k": "muzedetail",
+"y": "kesit 1-1",
+"g": "ÇIKARIM"
 }
 },
 "parca": {
 "kup": {
 "g": "KANITLI",
-"tr": "Paslı çelikle kaplı küp biçimli müze, ören yerinin 800 metre doğusunda. 2018’de açıldı.",
-"en": "A cube clad in rusted steel, 800 metres east of the site. It opened in 2018.",
-"k": "muzekayit",
-"y": "ArchDaily, Dezeen"
+"tr": "Paslı çelikle kaplı küp. Her cephe 23 dikey şeride bölünmüş, aralarından ince cam yarıklar geçiyor. Mimarlar onu topraktan çıkmış bir buluntuya benzetiyor.",
+"en": "A cube clad in rusted steel. Each façade is divided into 23 vertical strips with narrow glass slits between them. Its architects liken it to an object dug out of the ground.",
+"k": "muzedetail",
+"y": "fotoğraflar; kat planları"
+},
+"pencere": {
+"g": "ÇIKARIM",
+"tr": "Pencereler içerideki rampayla birlikte basamak basamak yükselir. Doğu cephesindekiler fotoğraftan, kuzeydekiler kesitten okundu; batı ve güney cephelerindekilerin yeri tahmin.",
+"en": "The windows climb step by step with the ramp inside. Those on the east façade were read from photographs and those on the north from the section; their places on the west and south façades are a guess.",
+"k": "muzedetail",
+"y": "kesit 1-1, fotoğraflar"
+},
+"teras": {
+"g": "KANITLI",
+"tr": "Çatı terası. Rampa buraya kadar çıkar; ören yeri, Karamenderes ovası ve deniz görünür.",
+"en": "The roof terrace. The ramp climbs all the way up here; the site, the plain of the Scamander and the sea are in view.",
+"k": "muzetan",
+"y": "“roof terrace”"
 }
 },
 "c": [
 10190.4,
-10366.3
+10366.33
 ],
-"malzeme": "celik"
+"yigin": "muze-dis",
+"cerceve": {
+"c": [
+10190.4,
+10366.325
+],
+"a": -16.7727
+},
+"sifir": 29.0,
+"kat": [
+-4.5,
+1.28,
+7.13,
+13.0,
+17.4
+],
+"ust": 18.4,
+"cukur": [
+[
+-18.8,
+21.2,
+-21.2,
+25.2,
+"yapı"
+],
+[
+21.2,
+96.9,
+15.0,
+25.2,
+"giriş rampası"
+],
+[
+-111.1,
+-18.8,
+-21.4,
+-15.0,
+"çıkış rampası"
+],
+[
+-49.4,
+-18.8,
+32.7,
+40.5,
+"avlu"
+],
+[
+-69.9,
+-64.7,
+14.8,
+55.0,
+"servis rampası"
+],
+[
+-18.5,
+24,
+40.5,
+42.3,
+"kuzey ışıklığı"
+],
+[
+-27.2,
+-25.3,
+-3.3,
+25.3,
+"batı ışıklığı"
+],
+[
+29.1,
+31,
+-20.6,
+11.9,
+"doğu ışıklığı"
+],
+[
+-7,
+21.2,
+-32,
+-29.7,
+"güney ışıklığı"
+]
+],
+"pencere": [
+[
+"D",
+7,
+9,
+3,
+"f"
+],
+[
+"D",
+13,
+21,
+2,
+"f"
+],
+[
+"D",
+5,
+9,
+1,
+"f"
+],
+[
+"K",
+6,
+6,
+3,
+"k"
+],
+[
+"K",
+2,
+4,
+2,
+"k"
+],
+[
+"K",
+13,
+20,
+2,
+"k"
+],
+[
+"K",
+6,
+12,
+1,
+"k"
+],
+[
+"K",
+17,
+19,
+1,
+"k"
+],
+[
+"B",
+8,
+10,
+1,
+"t"
+],
+[
+"B",
+13,
+17,
+1,
+"t"
+],
+[
+"B",
+4,
+6,
+2,
+"t"
+],
+[
+"B",
+10,
+14,
+2,
+"t"
+],
+[
+"B",
+17,
+17,
+3,
+"t"
+],
+[
+"G",
+3,
+8,
+1,
+"t"
+],
+[
+"G",
+15,
+20,
+2,
+"t"
+],
+[
+"G",
+9,
+11,
+2,
+"t"
+]
+],
+"cati_oda": [
+[
+0.9,
+4.9,
+-12.8,
+-8.9,
+2.7
+],
+[
+5.5,
+10.4,
+-12.8,
+-8.9,
+2.5
+]
+],
+"malzeme": "paslı çelik, cam, beton"
+},
+{
+"id": "B.muze.ic",
+"ad": {
+"tr": "Müzenin katları ve rampaları",
+"en": "The museum’s floors and ramps"
+},
+"tur": "muze_ic",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2013,
+2018
+],
+"n": "Yapım 2013’te başladı, 2015–2017 arasında durdu; müze 10 Ekim 2018’de açıldı."
+},
+"olcu": {
+"salon": {
+"d": 26.8,
+"b": "m",
+"k": "muzedetail",
+"y": "kat planları",
+"g": "KANITLI"
+},
+"koridor": {
+"d": 2,
+"b": "m",
+"k": "muzedetail",
+"y": "kat planları",
+"g": "ÇIKARIM"
+},
+"egim": {
+"d": 7.2,
+"b": "%",
+"k": "muzedetail",
+"y": "kesit 1-1",
+"g": "ÇIKARIM"
+}
+},
+"parca": {
+"rampa": {
+"g": "KANITLI",
+"tr": "Dört kat merdivensiz gezilir. Rampa küpün kuzey, batı ve güney kenarını dolanıp doğudaki düz koridorda bir üst kata varır. Eğimi kesitten yüzde 7 kadar okunuyor.",
+"en": "All four floors can be visited without stairs. The ramp follows the north, west and south sides of the cube and reaches the next floor at the level corridor on the east. In the section its slope reads as about 7 per cent.",
+"k": "muzedetail",
+"y": "kat planları, kesit 1-1"
+},
+"doseme": {
+"g": "KANITLI",
+"tr": "Sergi katları 28 × 28 metre. Kolonların, çekirdeğin ve boşlukların yeri plandan ölçüldü.",
+"en": "The exhibition floors measure 28 by 28 metres. The places of the columns, the core and the openings were measured from the plans.",
+"k": "muzedetail",
+"y": "kat planları"
+},
+"cekirdek": {
+"g": "KANITLI",
+"tr": "Asansörlerin ve merdivenlerin bulunduğu beton çekirdek, güney kenarda.",
+"en": "The concrete core with the lifts and stairs, on the south side.",
+"k": "muzedetail",
+"y": "kat planları"
+},
+"duvar": {
+"g": "ÇIKARIM",
+"tr": "Tahta kalıp izli beton duvarlar ve ahşap kaburgalar. Biçimleri fotoğraflardan; aralıkları tahmin.",
+"en": "Board-marked concrete walls and timber ribs. Their look comes from photographs; the spacing is a guess.",
+"k": "muzedetail",
+"y": "fotoğraflar"
+},
+"tavan": {
+"g": "ÇIKARIM",
+"tr": "Beton kirişlerin arasında beyaz paneller, koyu yarıklar ve spot lambalar. Sayıları tahmin.",
+"en": "White panels, dark slots and spotlights between concrete beams. Their number is a guess.",
+"k": "muzedetail",
+"y": "fotoğraflar"
+}
+},
+"c": [
+10190.4,
+10366.33
+],
+"yigin": "muze-ic1",
+"kolon": [
+-4.4,
+4.3
+],
+"bosluk": [
+0.2,
+12.8,
+-7.7,
+9.2
+],
+"malzeme": "beton, ahşap"
+},
+{
+"id": "B.muze.alt",
+"ad": {
+"tr": "Müzenin alt katı",
+"en": "The museum’s lower level"
+},
+"tur": "muze_alt",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2013,
+2018
+],
+"n": "Yapım 2013’te başladı, 2015–2017 arasında durdu; müze 10 Ekim 2018’de açıldı."
+},
+"olcu": {
+"kot": {
+"d": -4.5,
+"b": "m",
+"k": "muzedetail",
+"y": "bodrum planı",
+"g": "KANITLI"
+},
+"tavan_yuk": {
+"d": 3.4,
+"b": "m",
+"k": "muzedetail",
+"y": "fotoğraflar",
+"g": "ÇIKARIM",
+"n": "kolonların yanındaki insan boyundan"
+}
+},
+"parca": {
+"taban": {
+"g": "KANITLI",
+"tr": "Kübün altında ve çevresinde, topraktan 4,5 metre aşağıdaki kat: giriş, geçici sergi, etkinlik salonu, dükkân, kafe ve laboratuvarlar. Bahçenin altına doğru yayılır.",
+"en": "The level 4.5 metres below ground, under and around the cube: entrance, temporary exhibition, event hall, shop, café and laboratories. It spreads beneath the garden.",
+"k": "muzedetail",
+"y": "bodrum planı"
+},
+"duvar": {
+"g": "KANITLI",
+"tr": "Duvarların, ayakların ve kapıların yeri bodrum planından ölçüldü. Yüksekliği fotoğraflara göre.",
+"en": "The places of the walls, piers and doors were measured from the basement plan. Their height follows photographs.",
+"k": "muzedetail",
+"y": "bodrum planı, fotoğraflar"
+},
+"tavan": {
+"g": "ÇIKARIM",
+"tr": "Dükkânın, kafenin ve sergi salonunun üstünde ızgara biçimli ahşap tavan var. Göz aralığı tahmin.",
+"en": "A timber grid ceiling hangs above the shop, the café and the exhibition hall. The size of its cells is a guess.",
+"k": "muzedetail",
+"y": "fotoğraflar"
+},
+"lab": {
+"g": "ÇIKARIM",
+"tr": "Kazıdan gelen parçaların onarıldığı laboratuvarlar cam cephenin ardında: gezenler çalışanları görebiliyor. İçlerindeki masa ve raflar hayali.",
+"en": "The laboratories where finds are repaired stand behind a glass front, so visitors can watch the work. The tables and shelves inside are imagined.",
+"k": "muzekayit",
+"y": "arkitektuel.com, Dezeen"
+},
+"mobilya": {
+"g": "HAYALİ",
+"tr": "Oturma yerleri, dükkân rafları, kafe masaları ve danışma masası. Yerleri planla uyumlu, biçimleri hayali.",
+"en": "Seats, shop shelves, café tables and the information desk. Their places follow the plan, their shapes are imagined.",
+"k": "muzedetail",
+"y": "bodrum planı"
+}
+},
+"c": [
+10190.98,
+10368.24
+],
+"yigin": "muze-ic0",
+"duvar": [
+[
+-18.8,
+25.45,
+-13.9,
+25.45,
+0.25,
+-4.5,
+2.6,
+"T"
+],
+[
+-11.7,
+25.45,
+-4.6,
+25.45,
+0.25,
+-4.5,
+2.6,
+"T"
+],
+[
+4.6,
+25.45,
+7.2,
+25.45,
+0.25,
+-4.5,
+2.6,
+"T"
+],
+[
+10.2,
+25.45,
+21.2,
+25.45,
+0.25,
+-4.5,
+2.6,
+"T"
+],
+[
+-13.9,
+25.45,
+-11.7,
+25.45,
+0.25,
+-1.9,
+2.6,
+"B"
+],
+[
+7.2,
+25.45,
+10.2,
+25.45,
+0.25,
+-1.9,
+2.6,
+"B"
+],
+[
+-4.6,
+25.45,
+4.6,
+25.45,
+0.25,
+-1.1,
+2.6,
+"B"
+],
+[
+-18.8,
+-21.45,
+8.2,
+-21.45,
+0.25,
+-4.5,
+2.4,
+"T"
+],
+[
+8.2,
+-21.45,
+15.2,
+-21.45,
+0.25,
+-1.1,
+2.4,
+"B"
+],
+[
+15.2,
+-21.45,
+16.4,
+-21.45,
+0.25,
+-4.5,
+2.4,
+"T"
+],
+[
+16.4,
+-21.45,
+19.2,
+-21.45,
+0.25,
+-1.9,
+2.4,
+"B"
+],
+[
+19.2,
+-21.45,
+21.2,
+-21.45,
+0.25,
+-4.5,
+2.4,
+"T"
+],
+[
+-19.05,
+-15,
+-19.05,
+-9,
+0.25,
+-4.5,
+3.2,
+"T"
+],
+[
+-19.05,
+-9,
+-19.05,
+25.2,
+0.25,
+-1.1,
+3.4,
+"B"
+],
+[
+-19.05,
+-21.2,
+-19.05,
+-15,
+0.25,
+-1.0,
+3.2,
+"B"
+],
+[
+21.45,
+-21.2,
+21.45,
+15,
+0.25,
+-1.1,
+2.4,
+"B"
+],
+[
+31.2,
+-21.5,
+31.2,
+15,
+0.2,
+-4.5,
+-1.1,
+"T"
+],
+[
+21.7,
+15.2,
+31.2,
+15.2,
+0.2,
+-4.5,
+-1.1,
+"T"
+],
+[
+22.5,
+-21.6,
+31.2,
+-21.6,
+0.15,
+-4.5,
+-1.1,
+"A"
+],
+[
+22.8,
+-4.6,
+31,
+-4.6,
+0.1,
+-4.5,
+-1.1,
+"A"
+],
+[
+-10.6,
+25.7,
+-10.6,
+42.3,
+0.15,
+-4.5,
+-1.1,
+"W"
+],
+[
+10.75,
+25.7,
+10.75,
+42.3,
+0.15,
+-4.5,
+-1.1,
+"W"
+],
+[
+-10.4,
+42.45,
+10.6,
+42.45,
+0.2,
+-4.5,
+2.8,
+"T"
+],
+[
+-19.4,
+25.7,
+-19.4,
+40.4,
+0.15,
+-4.5,
+-1.1,
+"W"
+],
+[
+-19.4,
+40.55,
+-10.6,
+40.55,
+0.15,
+-4.5,
+-1.1,
+"A"
+],
+[
+4.2,
+-21.7,
+4.2,
+-32,
+0.15,
+-4.5,
+-1.1,
+"W"
+],
+[
+27.8,
+-21.7,
+27.8,
+-32,
+0.15,
+-4.5,
+-1.1,
+"W"
+],
+[
+4.2,
+-32.15,
+27.8,
+-32.15,
+0.2,
+-4.5,
+2,
+"T"
+],
+[
+-28.2,
+-9,
+-28.2,
+25.2,
+0.15,
+-4.5,
+-1.1,
+"W"
+],
+[
+-28.2,
+-9.1,
+-19.2,
+-9.1,
+0.15,
+-4.5,
+-1.1,
+"W"
+],
+[
+-28.2,
+25.3,
+-19.2,
+25.3,
+0.15,
+-4.5,
+-1.1,
+"W"
+]
+],
+"tavan_h": -1.1,
+"oda": [
+[
+"dukkan",
+22,
+31,
+-21.5,
+15
+],
+[
+"sergi",
+-10.4,
+10.6,
+25.7,
+40.5
+],
+[
+"etkinlik",
+-19.25,
+-10.75,
+25.7,
+40.4
+],
+[
+"atolye",
+4.35,
+27.65,
+-29.7,
+-21.7
+],
+[
+"lab",
+-28,
+-19.3,
+-9,
+25.2
+]
+],
+"ayak": [
+[
+21.4,
+22.9,
+3.85,
+4.55
+],
+[
+21.4,
+22.9,
+-4.95,
+-4.25
+],
+[
+21.4,
+22.9,
+10.6,
+15
+],
+[
+21.4,
+22.9,
+-13.8,
+-10.2
+],
+[
+21.4,
+22.9,
+-21.2,
+-19.6
+]
+],
+"kup_ayak": [
+[
+12.4,
+13.4,
+-4.75,
+-4.05
+],
+[
+12.4,
+13.4,
+3.95,
+4.65
+],
+[
+12.4,
+13.4,
+12.4,
+13.4
+],
+[
+-13.4,
+-12.4,
+12.4,
+13.4
+],
+[
+-4.75,
+-4.05,
+12.5,
+13.4
+],
+[
+3.95,
+4.65,
+12.5,
+13.4
+],
+[
+-13.4,
+-12.5,
+-4.75,
+-4.05
+],
+[
+-13.4,
+-12.5,
+3.95,
+4.65
+]
+],
+"malzeme": "beton, ahşap, cam"
+},
+{
+"id": "B.muze.cati",
+"ad": {
+"tr": "Cam çatı",
+"en": "The glass roof"
+},
+"tur": "muze_cati",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2013,
+2018
+],
+"n": "Yapım 2013’te başladı, 2015–2017 arasında durdu; müze 10 Ekim 2018’de açıldı."
+},
+"olcu": {
+"kot": {
+"d": 6.35,
+"b": "m",
+"k": "muzedetail",
+"y": "kesit 1-1",
+"g": "ÇIKARIM",
+"n": "alt kat döşemesinden"
+},
+"aralik": {
+"d": 2.78,
+"b": "m",
+"k": "muzedetail",
+"y": "fotoğraflar",
+"g": "ÇIKARIM",
+"n": "her kiriş iki şeritte bir"
+}
+},
+"parca": {
+"kiris": {
+"g": "KANITLI",
+"tr": "Küp ile çukurun duvarları arasını örten cam çatı. Paslı levhalar camın altına kadar sarkar; aşağıdan bakınca küp havada asılı gibi durur.",
+"en": "The glass roof that covers the gap between the cube and the walls of its pit. The rusted panels hang down below the glass; from underneath, the cube seems to float.",
+"k": "muzedetail",
+"y": "kesit 1-1, hava fotoğrafı"
+},
+"isiklik": {
+"g": "ÇIKARIM",
+"tr": "Bahçenin içindeki uzun ışıklıklar. Aşağıdaki salonların duvarına gün ışığı düşürür. Yerleri hava fotoğrafından.",
+"en": "Long rooflights in the garden. They let daylight fall on the walls of the halls below. Their places come from the aerial photograph.",
+"k": "muzedetail",
+"y": "hava fotoğrafı"
+}
+},
+"c": [
+10191.93,
+10367.95
+],
+"yigin": "muze-dis",
+"cam_h": 1.85,
+"malzeme": "çelik, cam"
+},
+{
+"id": "B.muze.cam",
+"ad": {
+"tr": "Müzenin camları",
+"en": "The museum’s glass"
+},
+"tur": "muze_cam",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2013,
+2018
+],
+"n": "Yapım 2013’te başladı, 2015–2017 arasında durdu; müze 10 Ekim 2018’de açıldı."
+},
+"olcu": {},
+"parca": {
+"cam": {
+"g": "ÇIKARIM",
+"tr": "Cam çatı, cephe yarıkları, kapılar ve korkuluklar.",
+"en": "The glass roof, the slits of the façade, the doors and the railings.",
+"k": "muzedetail",
+"y": "fotoğraflar"
+}
+},
+"c": [
+10190.4,
+10366.33
+],
+"yigin": "muze-cam",
+"malzeme": "cam"
+},
+{
+"id": "B.muze.giris",
+"ad": {
+"tr": "Müzenin giriş rampası",
+"en": "The museum’s entrance ramp"
+},
+"tur": "muze_rampa",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2013,
+2018
+],
+"n": "Yapım 2013’te başladı, 2015–2017 arasında durdu; müze 10 Ekim 2018’de açıldı."
+},
+"olcu": {
+"boy": {
+"d": 64.9,
+"b": "m",
+"k": "muzedetail",
+"y": "kesit 1-1, OSM",
+"g": "KANITLI",
+"n": "eğimli bölüm; yazılarda rampa 100 m diye geçiyor"
+},
+"genislik": {
+"d": 10.2,
+"b": "m",
+"k": "osm",
+"y": "çizgi",
+"g": "KANITLI",
+"n": "yazılarda 10 ve 12 m"
+},
+"inis": {
+"d": 4.5,
+"b": "m",
+"k": "muzedetail",
+"y": "çevre planı kotları",
+"g": "KANITLI"
+}
+},
+"parca": {
+"rampa": {
+"g": "KANITLI",
+"tr": "Toprağın altındaki girişe inen taş döşeli rampa. Yaklaştıkça ova gözden kaybolur, yalnız gökyüzü ve küp kalır.",
+"en": "The paved ramp that leads down to the entrance below ground. As you go down, the landscape drops out of sight until only the sky and the cube are left.",
+"k": "muzekayit",
+"y": "ArchDaily; OSM çizgisi"
+},
+"duvar": {
+"g": "KANITLI",
+"tr": "Rampanın iki yanındaki beton duvarlar. Yüzlerinde kalıp tahtalarının izi duruyor.",
+"en": "The concrete walls on both sides of the ramp. The marks of the formwork boards are still on their faces.",
+"k": "muzedetail",
+"y": "fotoğraflar"
+},
+"nis": {
+"g": "KANITLI",
+"tr": "Güney duvarındaki nişler. İçlerinde mezar taşları, heykeller ve Troya’nın katmanlarını anlatan görüntüler var.",
+"en": "The niches in the south wall. They hold gravestones, statues and pictures that explain the layers of Troy.",
+"k": "muzeparlak",
+"y": "s. 8; bodrum planı"
+},
+"buluntu": {
+"g": "HAYALİ",
+"tr": "Nişteki parça. Gerçekte burada mezar taşları ve heykeller sergileniyor; hangisinin nerede durduğunu bulamadık, biçimi bizim.",
+"en": "The piece in the niche. Gravestones and statues really are shown here; we could not find which stands where, and the shape is ours.",
+"k": "muzeparlak",
+"y": "s. 8"
+},
+"tasbasamak": {
+"g": "ÇIKARIM",
+"tr": "Rampanın kuzey kenarında iri taşlardan geniş basamaklar iner, yanlarında üstü açık bir su kanalı var. Basamak boyu hava fotoğrafından, yüksekliği rampanın eğiminden.",
+"en": "Broad steps of large slabs run down the north side of the ramp, with an open water channel beside them. The length of the steps comes from the aerial photograph, their height from the slope of the ramp.",
+"k": "muzedetail",
+"y": "fotoğraflar, hava fotoğrafı"
+},
+"tasdizi": {
+"g": "ÇIKARIM",
+"tr": "Basamakların kenarına dizilmiş eski taşlar. Fotoğraflarda birkaçı görünüyor; sayıları ve biçimleri tahmin.",
+"en": "Old stones set along the edge of the steps. A few can be seen in photographs; their number and shapes are a guess.",
+"k": "muzedetail",
+"y": "fotoğraflar"
+},
+"serit": {
+"g": "ÇIKARIM",
+"tr": "Nişleri birbirine bağlayan renkli şeritler. Fotoğrafta görünüyorlar; renklerin sırası bizim.",
+"en": "Coloured bands that link the niches. They can be seen in a photograph; the order of the colours is ours.",
+"k": "muzedetail",
+"y": "fotoğraflar"
+},
+"kapi": {
+"g": "ÇIKARIM",
+"tr": "Giriş: koyu bir saçak, cam kapılar ve turnikeler. Yeri plandan, ayrıntısı fotoğraflardan.",
+"en": "The entrance: a dark canopy, glass doors and turnstiles. Its place comes from the plan, the details from photographs.",
+"k": "muzedetail",
+"y": "bodrum planı, fotoğraflar"
+}
+},
+"c": [
+10255.53,
+10367.58
+],
+"yigin": "muze-dis",
+"bas": 96.9,
+"ayak": 32.0,
+"v": [
+15.0,
+25.2
+],
+"sacak": 26.0,
+"kapi_u": 22.0,
+"nis": [
+[
+34.5,
+37.4,
+0.9,
+2.6,
+"heykel"
+],
+[
+39.6,
+43.2,
+0.55,
+2.5,
+"pano"
+],
+[
+47.7,
+50.2,
+0.5,
+2.9,
+"heykel"
+],
+[
+54.6,
+56.7,
+0.8,
+2.4,
+"stel"
+],
+[
+57.5,
+59.5,
+0.5,
+2.3,
+"stel"
+],
+[
+62.3,
+64.0,
+0.7,
+2.0,
+"kap"
+],
+[
+66.8,
+69.0,
+0.5,
+1.7,
+"stel"
+],
+[
+72.4,
+76.6,
+0.45,
+1.35,
+"pano"
+]
+],
+"basamak": 2.66,
+"tas_dizi": [
+[
+93.6,
+24.15,
+1.45,
+0.46
+],
+[
+88.3,
+24.2,
+0.5,
+0.55
+],
+[
+80.4,
+24.2,
+0.95,
+0.42
+],
+[
+71.2,
+24.25,
+0.55,
+0.7
+],
+[
+60.2,
+24.2,
+1.1,
+0.4
+],
+[
+52.4,
+24.25,
+0.6,
+0.6
+],
+[
+44.6,
+24.2,
+0.9,
+0.45
+]
+],
+"malzeme": "beton, taş"
+},
+{
+"id": "B.muze.cikis",
+"ad": {
+"tr": "Müzenin çıkış rampası",
+"en": "The museum’s exit ramp"
+},
+"tur": "muze_cikis",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2013,
+2018
+],
+"n": "Yapım 2013’te başladı, 2015–2017 arasında durdu; müze 10 Ekim 2018’de açıldı."
+},
+"olcu": {
+"boy": {
+"d": 85,
+"b": "m",
+"k": "osm",
+"y": "çizgi",
+"g": "KANITLI"
+},
+"genislik": {
+"d": 6.4,
+"b": "m",
+"k": "osm",
+"y": "çizgi",
+"g": "KANITLI"
+}
+},
+"parca": {
+"rampa": {
+"g": "KANITLI",
+"tr": "Batıya, ören yerine doğru yükselen çıkış rampası. Uzunluğu haritadan, alt ucunun yeri bodrum planından.",
+"en": "The exit ramp, climbing west towards the site. Its length comes from the map, its lower end from the basement plan.",
+"k": "osm",
+"y": "çizgi; DETAIL bodrum planı"
+},
+"duvar": {
+"g": "ÇIKARIM",
+"tr": "Rampanın beton duvarları.",
+"en": "The ramp’s concrete walls.",
+"k": "muzedetail",
+"y": "fotoğraflar"
+}
+},
+"c": [
+10120.1,
+10368.71
+],
+"yigin": "muze-dis",
+"bas": -111.1,
+"ayak": -26.0,
+"v": [
+-21.4,
+-15.0
+],
+"malzeme": "beton"
+},
+{
+"id": "B.muze.avlu",
+"ad": {
+"tr": "Çukur avlu ve servis rampası",
+"en": "Sunken courtyard and service ramp"
+},
+"tur": "muze_avlu",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2013,
+2018
+],
+"n": "Yapım 2013’te başladı, 2015–2017 arasında durdu; müze 10 Ekim 2018’de açıldı."
+},
+"olcu": {
+"kot": {
+"d": -4.5,
+"b": "m",
+"k": "muzedetail",
+"y": "bodrum planı",
+"g": "KANITLI"
+}
+},
+"parca": {
+"avlu": {
+"g": "KANITLI",
+"tr": "Çalışma odalarına ışık veren çukur avlu. Yeri ve boyu haritadan, tabanı plandan.",
+"en": "The sunken courtyard that gives light to the offices. Its place and size come from the map, its floor from the plan.",
+"k": "osm",
+"y": "çizgi; DETAIL bodrum planı"
+},
+"servis": {
+"g": "KANITLI",
+"tr": "Depolara inen servis yolu. Ziyaretçiye kapalı.",
+"en": "The service drive down to the stores. Closed to visitors.",
+"k": "osm",
+"y": "çizgi; DETAIL bodrum planı"
+}
+},
+"c": [
+10156.75,
+10414.07
+],
+"yigin": "muze-dis",
+"malzeme": "beton"
+},
+{
+"id": "B.muze.bahce",
+"ad": {
+"tr": "Müzenin bahçesi",
+"en": "The museum’s garden"
+},
+"tur": "muze_bahce",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2013,
+2018
+],
+"n": "Yapım 2013’te başladı, 2015–2017 arasında durdu; müze 10 Ekim 2018’de açıldı."
+},
+"olcu": {
+"alan": {
+"d": 37250,
+"b": "m²",
+"k": "muzeparlak",
+"y": "s. 7",
+"g": "KANITLI",
+"n": "yayındaki açık alan; buradaki parseller onun müze çevresindeki bölümü"
+}
+},
+"parca": {
+"parsel": {
+"g": "ÇIKARIM",
+"tr": "Müzenin büyük bölümü toprağın altında, bahçe de onun çatısını örtüyor. Parselleri taş yollar ayırır; her birinde başka bir bitki var. Sınırları hava fotoğrafından. O fotoğrafta bitkiler yeni dikilmişti; Eylül 2026 tarihli bir fotoğrafta ise çalılar büyüyüp birbirine değmiş, biz de böyle çizdik. Türlerini bilmiyoruz.",
+"en": "Most of the museum lies below ground, and the garden covers its roof. Stone paths divide it into plots, each with a different plant. The outlines come from the aerial photograph, where the plants had only just been put in. A photograph from September 2026 shows the bushes grown until they touch, so we drew them that way. We do not know the species.",
+"k": "muzedetail",
+"y": "hava fotoğrafı"
+},
+"yol": {
+"g": "ÇIKARIM",
+"tr": "Parsellerin arasındaki taş yollar. Çizgileri hava fotoğrafından.",
+"en": "The stone paths between the plots. Their lines come from the aerial photograph.",
+"k": "muzedetail",
+"y": "hava fotoğrafı"
+},
+"duvar": {
+"g": "ÇIKARIM",
+"tr": "Köy yolunun kenarındaki alçak istinat duvarı. Çizgisi haritadan ve hava fotoğrafından, yüksekliği tahmin.",
+"en": "The low retaining wall beside the village road. Its line comes from the map and the aerial photograph, its height is a guess.",
+"k": "osm",
+"y": "çim alanı çizgisi"
+},
+"telcit": {
+"g": "ÇIKARIM",
+"tr": "Rampaların ve ışıklıkların çevresindeki tel korkuluklar.",
+"en": "The mesh railings around the ramps and rooflights.",
+"k": "muzedetail",
+"y": "fotoğraflar"
+},
+"baca": {
+"g": "ÇIKARIM",
+"tr": "Bahçeye çıkan metal kutular. Alt kattaki odaların üstündeler; havalandırma olmalı. Yerleri hava fotoğrafından, yükseklikleri gölgelerinden.",
+"en": "Metal boxes that rise out of the garden. They stand above the rooms of the lower level and are probably ventilation. Their places come from the aerial photograph, their height from their shadows.",
+"k": "muzedetail",
+"y": "hava fotoğrafı"
+},
+"saklama": {
+"g": "HAYALİ",
+"tr": "Hava fotoğrafında burada iki sıra yuvarlak nesne görünüyor. Biz onları büyük saklama küpü olarak gösterdik; ne olduklarını doğrulayamadık.",
+"en": "The aerial photograph shows two rows of round objects here. We drew them as large storage jars; we could not confirm what they are.",
+"k": "muzedetail",
+"y": "hava fotoğrafı"
+}
+},
+"c": [
+10177.02,
+10391.25
+],
+"yigin": "muze-bahce",
+"baca": [
+[
+-57.8,
+10.4,
+1.5,
+1.5
+],
+[
+-63.9,
+5.3,
+0.9,
+0.9
+],
+[
+-59.4,
+4.25,
+2.9,
+1.5
+],
+[
+-64,
+-1.9,
+1.9,
+1.1
+],
+[
+-59.6,
+-1.9,
+3.0,
+1.3
+],
+[
+-37.5,
+-7,
+1.5,
+1.5
+],
+[
+-21.4,
+5.3,
+1.4,
+1.5
+],
+[
+-23.4,
+8.4,
+0.9,
+1.9
+],
+[
+-23.4,
+1.6,
+0.9,
+1.1
+],
+[
+-71.9,
+-13.2,
+1.6,
+1.2
+],
+[
+-68.0,
+-24.5,
+1.5,
+1.5
+],
+[
+-66.6,
+-29.4,
+1.8,
+1.6
+],
+[
+-56.4,
+-23.6,
+1.2,
+2.6
+],
+[
+-54.8,
+-23.6,
+1.2,
+2.6
+],
+[
+-56.4,
+-29.2,
+1.3,
+2.4
+],
+[
+-53.6,
+-29.3,
+1.2,
+2.2
+],
+[
+-46.2,
+-25.6,
+0.9,
+0.9
+],
+[
+-23.6,
+-29,
+1.4,
+1.7
+],
+[
+-11.1,
+-25.9,
+1.4,
+1.5
+],
+[
+-13,
+-28.4,
+1.4,
+1.4
+],
+[
+-4.5,
+-26.5,
+1.3,
+1.6
+]
+],
+"parsel": [
+[
+-156,
+-140.2,
+15.2,
+null,
+6
+],
+[
+-138.8,
+-95,
+15.4,
+null,
+6
+],
+[
+-83.6,
+-70.6,
+17,
+null,
+2
+],
+[
+-93.4,
+-83.6,
+26,
+null,
+2
+],
+[
+-155,
+-139,
+-14.6,
+11.8,
+0
+],
+[
+-137.4,
+-115.4,
+-14.8,
+12,
+3
+],
+[
+-113.2,
+-70.7,
+-14.6,
+12.8,
+0
+],
+[
+-136,
+-124.4,
+-36,
+-21.8,
+7
+],
+[
+-117.8,
+-83,
+-39.4,
+-21.8,
+6
+],
+[
+-82,
+-70.9,
+-30.6,
+-21.8,
+0
+],
+[
+-82,
+-70.9,
+-39.4,
+-32,
+6
+],
+[
+-117.8,
+-71,
+-57.6,
+-41,
+1
+],
+[
+-69.6,
+-19.6,
+-56.5,
+-32.2,
+6
+],
+[
+-69,
+-26.9,
+-30.6,
+-21.8,
+0
+],
+[
+-69,
+-27.6,
+-14.4,
+-3.8,
+0
+],
+[
+-69,
+-27.6,
+-2.8,
+14.2,
+0
+],
+[
+-63.6,
+-50.8,
+16.2,
+40.2,
+5
+],
+[
+-49.6,
+-28,
+15.8,
+32.2,
+0
+],
+[
+-24.8,
+-19.6,
+-14.6,
+31.8,
+5
+],
+[
+-26.4,
+-14.9,
+-30.6,
+-21.8,
+3
+],
+[
+-13.8,
+21,
+-29.4,
+-21.8,
+0
+],
+[
+-14.2,
+21,
+-44.5,
+-32.4,
+4
+],
+[
+-13.8,
+-7.4,
+-32,
+-29.4,
+0
+],
+[
+-64.4,
+-51,
+42.4,
+null,
+0
+],
+[
+-49.4,
+-21.6,
+43.8,
+null,
+0
+],
+[
+-20,
+4.4,
+44.2,
+null,
+6
+],
+[
+5.8,
+29.8,
+44.2,
+null,
+6
+],
+[
+31.4,
+74.8,
+70.6,
+null,
+0
+],
+[
+31.4,
+74.8,
+45,
+67.4,
+1
+],
+[
+76.4,
+98.9,
+59,
+null,
+0
+],
+[
+76.4,
+98.9,
+44.8,
+57.2,
+6
+],
+[
+-18.6,
+30,
+26,
+40.2,
+3
+],
+[
+24.4,
+30,
+40.2,
+42.2,
+3
+],
+[
+34.6,
+59,
+26,
+41.2,
+5
+],
+[
+60.2,
+98.0,
+26,
+41.2,
+2
+],
+[
+21.6,
+28.8,
+12.6,
+14.4,
+0
+],
+[
+31.6,
+59.4,
+12.8,
+14.4,
+0
+],
+[
+60.6,
+79.8,
+1.2,
+14.4,
+0
+],
+[
+80.8,
+95.8,
+1.2,
+14.4,
+5
+],
+[
+21.8,
+28.6,
+-20.6,
+11.6,
+2
+],
+[
+31.6,
+59.4,
+-21.8,
+11.6,
+4
+],
+[
+60.8,
+95.8,
+-23.2,
+-0.2,
+3
+],
+[
+31.6,
+59.4,
+-35.4,
+-23.2,
+3
+],
+[
+60.8,
+92,
+-30.6,
+-24.4,
+1
+]
+],
+"kuzey": [
+[
+-157,
+41.2
+],
+[
+-97,
+50.6
+],
+[
+-66,
+55.9
+],
+[
+-46,
+60.4
+],
+[
+-33.4,
+66.9
+],
+[
+0,
+77.4
+],
+[
+30,
+86.2
+],
+[
+62,
+96.0
+],
+[
+99.5,
+106.6
+]
+],
+"tas_yol": [
+[
+-157,
+-70,
+12.6,
+14.6
+],
+[
+-140.2,
+-138.8,
+14.6,
+null
+],
+[
+-95,
+-93.4,
+14.6,
+null
+],
+[
+-139,
+-137.4,
+-14.8,
+12.6
+],
+[
+-115.4,
+-113.2,
+-14.8,
+12.6
+],
+[
+-70.7,
+-69,
+-31,
+14.6
+],
+[
+-156,
+-111.1,
+-21.2,
+-15.2
+],
+[
+-121.4,
+-117.8,
+-58,
+-21.4
+],
+[
+-117.8,
+-71,
+-41,
+-39.4
+],
+[
+-83,
+-82,
+-31.6,
+-21.4
+],
+[
+-82,
+-14.9,
+-32.2,
+-30.6
+],
+[
+-71,
+-69.6,
+-57,
+-32.2
+],
+[
+-69,
+-27.6,
+-3.8,
+-2.8
+],
+[
+-69,
+-19.4,
+14.2,
+15.4
+],
+[
+-50.8,
+-49.6,
+15.4,
+32.4
+],
+[
+-14.9,
+-13.8,
+-45,
+-21.8
+],
+[
+-64.4,
+98.4,
+42.4,
+43.8
+],
+[
+-51,
+-49.4,
+43.8,
+null
+],
+[
+-21.6,
+-20,
+43.8,
+null
+],
+[
+4.4,
+5.8,
+43.8,
+null
+],
+[
+29.8,
+31.4,
+43.8,
+null
+],
+[
+31.4,
+74.8,
+67.4,
+70.6
+],
+[
+74.8,
+76.4,
+43.8,
+null
+],
+[
+76.4,
+98,
+57.2,
+59
+],
+[
+30.0,
+31.4,
+26,
+42.4
+],
+[
+59,
+60.2,
+26,
+42.4
+],
+[
+59.4,
+60.8,
+-23.2,
+14.6
+],
+[
+60.8,
+95.8,
+-0.2,
+1.2
+],
+[
+31.2,
+95.8,
+-24.4,
+-23.2
+],
+[
+29,
+31.4,
+11.9,
+14.4
+],
+[
+79.8,
+80.8,
+1.2,
+14.4
+],
+[
+21.2,
+21.8,
+-21.6,
+14.6
+],
+[
+30.0,
+31.4,
+-36,
+-23.2
+],
+[
+95.8,
+98.4,
+-41,
+-14.7
+]
+],
+"doseli": [
+[
+-93.4,
+-83.6,
+15.4,
+26
+],
+[
+-96.5,
+-85.5,
+-64.5,
+-53
+],
+[
+-133,
+-124.4,
+-45,
+-37
+],
+[
+31.4,
+34.6,
+26,
+41.2
+]
+],
+"kup_sira": [
+[
+-122.9,
+-23,
+-35.6,
+1.45
+],
+[
+-121.9,
+-23,
+-35.6,
+1.45
+]
+],
+"cit": [
+[
+[
+22,
+11.9
+],
+[
+60,
+11.9
+]
+],
+[
+[
+22,
+28.6
+],
+[
+58,
+28.6
+]
+],
+[
+[
+-28,
+-11
+],
+[
+-100,
+-11
+]
+],
+[
+[
+-28,
+-25.2
+],
+[
+-83,
+-25.2
+]
+]
+],
+"kapsam": [
+[
+-157,
+-58
+],
+[
+-19.6,
+-57
+],
+[
+-14,
+-45
+],
+[
+21,
+-36.5
+],
+[
+60,
+-36.5
+],
+[
+98.4,
+-41
+],
+[
+112,
+-31
+],
+[
+112,
+-14.8
+],
+[
+113.6,
+-14.8
+],
+[
+113.6,
+111
+],
+[
+99.5,
+106.6
+],
+[
+62,
+96
+],
+[
+30,
+86.2
+],
+[
+0,
+77.4
+],
+[
+-33.4,
+66.9
+],
+[
+-46,
+60.4
+],
+[
+-66,
+55.9
+],
+[
+-97,
+50.6
+],
+[
+-157,
+41.2
+]
+],
+"malzeme": "toprak, bitki, taş"
+},
+{
+"id": "B.muze.meydan",
+"ad": {
+"tr": "Müze meydanı",
+"en": "The museum’s forecourt"
+},
+"tur": "muze_meydan",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2013,
+2018
+],
+"n": "Yapım 2013’te başladı, 2015–2017 arasında durdu; müze 10 Ekim 2018’de açıldı."
+},
+"olcu": {
+"sacak_boy": {
+"d": 107.7,
+"b": "m",
+"k": "osm",
+"y": "çizgi",
+"g": "KANITLI"
+},
+"sacak_en": {
+"d": 3.9,
+"b": "m",
+"k": "osm",
+"y": "çizgi",
+"g": "KANITLI"
+},
+"sacak_h": {
+"d": 3.5,
+"b": "m",
+"k": "muzedetail",
+"y": "fotoğraflar",
+"g": "ÇIKARIM"
+},
+"gise_boy": {
+"d": 16.7,
+"b": "m",
+"k": "osm",
+"y": "çizgi",
+"g": "KANITLI"
+},
+"gise_en": {
+"d": 11.6,
+"b": "m",
+"k": "osm",
+"y": "çizgi",
+"g": "KANITLI"
+}
+},
+"parca": {
+"doseme": {
+"g": "KANITLI",
+"tr": "Rampanın önündeki taş döşeli meydan. Sınırı haritadan, iri ve düzensiz taşları fotoğraflardan.",
+"en": "The paved forecourt in front of the ramp. Its outline comes from the map, its large irregular slabs from photographs.",
+"k": "osm",
+"y": "alan çizgisi"
+},
+"sacak": {
+"g": "KANITLI",
+"tr": "Otoparkla meydanı ayıran 108 metrelik uzun saçak: üstü metal, altı ahşap. Kesitte burası “pazar alanı” diye geçer.",
+"en": "The 108-metre canopy between the car park and the forecourt, metal above and timber below. The section labels this strip “market area”.",
+"k": "osm",
+"y": "çatı çizgisi; DETAIL kesiti"
+},
+"sacakdirek": {
+"g": "ÇIKARIM",
+"tr": "Saçağı taşıyan ince direkler. Fotoğraftan; aralarındaki açıklık tahmin.",
+"en": "The slim posts that carry the canopy. From a photograph; the distance between them is a guess.",
+"k": "muzefoto",
+"y": "meydan fotoğrafı"
+},
+"lahit": {
+"g": "ÇIKARIM",
+"tr": "Saçağın altına dizilmiş çelenk kabartmalı mermer lahitler. Fotoğrafta yedi tanesi görünüyor. Kabartmaları ve yerleri bizim, kopya değiller.",
+"en": "Marble sarcophagi with carved garlands, lined up under the canopy. Seven can be seen in the photograph. Their reliefs and exact places are ours; they are not copies.",
+"k": "muzefoto",
+"y": "meydan fotoğrafı"
+},
+"karsilama": {
+"g": "ÇIKARIM",
+"tr": "Rampanın yanında, üstünde müzeyi tanıtan yazılar olan taraklı taş duvar. Yeri ve boyu fotoğraftan; yazıları okunur biçimde çizmedik.",
+"en": "A tooled stone wall beside the ramp, with panels that introduce the museum. Its place and size come from a photograph; we did not draw the texts legibly.",
+"k": "muzedetail",
+"y": "fotoğraflar"
+},
+"gise": {
+"g": "KANITLI",
+"tr": "Gişe yapısı. Yeri ve tabanı haritadan, cephesi tahmin.",
+"en": "The ticket building. Its place and plan come from the map, its façade is a guess.",
+"k": "osm",
+"y": "yapı çizgisi"
+},
+"eskitas": {
+"g": "ÇIKARIM",
+"tr": "Meydanın kenarına dizilmiş eski taşlar: sütun kaidesi, sunaklar ve bloklar. Yerleri hava fotoğrafından, biçimleri tahmin.",
+"en": "Ancient stones set along the edge of the forecourt: a column base, altars and blocks. Their places come from the aerial photograph, their shapes are a guess.",
+"k": "muzedetail",
+"y": "hava fotoğrafı, fotoğraflar"
+},
+"yazi": {
+"g": "ÇIKARIM",
+"tr": "Yol kenarındaki taş duvarın üstünde “TROYA MÜZESİ” yazan metal harfler. Yeri tahmin: hava fotoğrafında bu duvarın üstünde harfe benzeyen gölgeler var. Müzenin amblemini çizmedik.",
+"en": "Metal letters reading “TROYA MÜZESİ” on a stone wall beside the road. Their place is a guess: the aerial photograph shows letter-like shadows on this wall. We left out the museum’s emblem.",
+"k": "muzefoto",
+"y": "“Troya Müzesi” yazısı; hava fotoğrafı"
+}
+},
+"c": [
+10304.88,
+10378.82
+],
+"yigin": "muze-meydan",
+"alan": null,
+"doseme": [
+[
+96.9,
+99.4,
+-14.7,
+25.2
+],
+[
+99.4,
+102,
+-14.7,
+1.9
+],
+[
+99.4,
+112,
+-23.8,
+-14.7
+],
+[
+99.1,
+111.4,
+1.9,
+112
+]
+],
+"direkler": [
+110.95,
+111.27,
+5.75,
+7.7,
+14
+],
+"lahitler": [
+[
+110.05,
+48.1
+],
+[
+110.05,
+55.8
+],
+[
+110.05,
+63.5
+],
+[
+110.05,
+71.2
+],
+[
+110.05,
+78.9
+],
+[
+110.05,
+86.6
+],
+[
+110.05,
+94.3
+],
+[
+110.05,
+102.0
+]
+],
+"karsila": [
+98.55,
+27.6,
+3.2,
+1.2
+],
+"sacak": [
+109.7,
+113.6,
+1.9,
+109.6
+],
+"gise": [
+102,
+113.6,
+-14.7,
+1.9
+],
+"taslar": [
+[
+97.6,
+90,
+"blok"
+],
+[
+97.6,
+85.4,
+"sunak"
+],
+[
+97.6,
+80.5,
+"blok"
+],
+[
+97.6,
+75.5,
+"sunak"
+],
+[
+97.6,
+71,
+"sutun"
+],
+[
+97.6,
+66,
+"blok"
+],
+[
+97.6,
+61.4,
+"sunak"
+],
+[
+97.6,
+55,
+"baslik"
+],
+[
+97.6,
+50,
+"blok"
+],
+[
+97.6,
+45.8,
+"sutun"
+],
+[
+97.6,
+37.4,
+"sunak"
+],
+[
+95.1,
+12,
+"kaide"
+],
+[
+95.1,
+6.8,
+"blok"
+],
+[
+95.1,
+-2.6,
+"sunak"
+],
+[
+95.1,
+-8,
+"blok"
+],
+[
+95.1,
+-14,
+"sutun"
+],
+[
+95.1,
+-19.6,
+"blok"
+]
+],
+"yazi": [
+128.6,
+114.6,
+14.6,
+15.4
+],
+"bayrak": [
+[
+126.2,
+112.7
+],
+[
+128.6,
+113.3
+],
+[
+131.0,
+113.9
+]
+],
+"kazik": [
+[
+100.6,
+108.4
+],
+[
+102.4,
+108.9
+],
+[
+104.2,
+109.4
+],
+[
+106,
+109.9
+],
+[
+107.8,
+110.4
+]
+],
+"malzeme": "taş, beton, çelik, ahşap"
+},
+{
+"id": "B.muze.otopark",
+"ad": {
+"tr": "Müzenin otoparkı",
+"en": "The museum’s car park"
+},
+"tur": "muze_otopark",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2013,
+2018
+],
+"n": "Yapım 2013’te başladı, 2015–2017 arasında durdu; müze 10 Ekim 2018’de açıldı."
+},
+"olcu": {},
+"parca": {
+"asfalt": {
+"g": "KANITLI",
+"tr": "Otoparkın ve giriş yolunun sınırı haritadan, açık renkli yüzeyi ve park sıraları hava fotoğrafından.",
+"en": "The outline of the car park and its drive comes from the map, the pale surface and the rows of bays from the aerial photograph.",
+"k": "osm",
+"y": "alan çizgisi; hava fotoğrafı"
+},
+"yesilcit": {
+"g": "ÇIKARIM",
+"tr": "Park yerlerini ikişer üçer ayıran çitler ve aralarındaki genç ağaçlar. Sıraları hava fotoğrafından; türlerini bilmiyoruz.",
+"en": "The hedges that divide the bays into twos and threes, with young trees between them. Their rows come from the aerial photograph; we do not know the species.",
+"k": "muzedetail",
+"y": "hava fotoğrafı"
+},
+"arac": {
+"g": "HAYALİ",
+"tr": "Park etmiş araçlar ve lambalar hayali.",
+"en": "The parked vehicles and the lamp posts are imagined.",
+"k": "muzedetail",
+"y": "hava fotoğrafı"
+},
+"teknik": {
+"g": "ÇIKARIM",
+"tr": "Soğutma birimlerinin ve jeneratörlerin durduğu teknik avlu. Yeri hava fotoğrafından, biçimi tahmin.",
+"en": "The service yard with the cooling units and generators. Its place comes from the aerial photograph, its shape is a guess.",
+"k": "muzedetail",
+"y": "hava fotoğrafı"
+}
+},
+"c": [
+10348.45,
+10370.91
+],
+"yigin": "muze-otopark",
+"seritU": [
+111.35,
+113.75,
+1.9,
+104
+],
+"alan2": [
+[
+182.2,
+60.7
+],
+[
+178.6,
+100.1
+],
+[
+171.4,
+104
+],
+[
+113.7,
+103.9
+],
+[
+113.6,
+-14.8
+],
+[
+133.9,
+-14.7
+]
+],
+"giris": [
+[
+113.7,
+103.9
+],
+[
+122.4,
+103.9
+],
+[
+121.0,
+128.5
+],
+[
+112.6,
+126
+]
+],
+"sira": [
+[
+119.19999999999999,
+169.7,
+90.6,
+101.2
+],
+[
+117.39999999999999,
+169.65,
+63.4,
+76.2
+],
+[
+117.3,
+171.3,
+56.9,
+61.4
+],
+[
+117.3,
+165.98,
+40.8,
+50.4
+],
+[
+117.3,
+155.34,
+24.3,
+34.7
+],
+[
+117.3,
+144.7,
+7.2,
+18.0
+]
+],
+"citler": [
+[
+125.74,
+126.46,
+90.6,
+101.2
+],
+[
+132.94,
+133.66,
+90.6,
+101.2
+],
+[
+140.14,
+140.86,
+90.6,
+101.2
+],
+[
+147.34,
+148.06,
+90.6,
+101.2
+],
+[
+154.54,
+155.26,
+90.6,
+101.2
+],
+[
+161.74,
+162.46,
+90.6,
+101.2
+],
+[
+168.94,
+169.66,
+90.6,
+101.2
+],
+[
+117.44,
+118.16,
+63.4,
+76.2
+],
+[
+124.79,
+125.51,
+63.4,
+76.2
+],
+[
+132.14,
+132.86,
+63.4,
+76.2
+],
+[
+139.49,
+140.21,
+63.4,
+76.2
+],
+[
+146.84,
+147.56,
+63.4,
+76.2
+],
+[
+154.19,
+154.91,
+63.4,
+76.2
+],
+[
+161.54,
+162.26,
+63.4,
+76.2
+],
+[
+168.89,
+169.61,
+63.4,
+76.2
+],
+[
+117.34,
+118.06,
+56.9,
+61.4
+],
+[
+122.66,
+123.38,
+56.9,
+61.4
+],
+[
+127.98,
+128.7,
+56.9,
+61.4
+],
+[
+133.3,
+134.02,
+56.9,
+61.4
+],
+[
+138.62,
+139.34,
+56.9,
+61.4
+],
+[
+143.94,
+144.66,
+56.9,
+61.4
+],
+[
+149.26,
+149.98,
+56.9,
+61.4
+],
+[
+154.58,
+155.3,
+56.9,
+61.4
+],
+[
+159.9,
+160.62,
+56.9,
+61.4
+],
+[
+165.22,
+165.94,
+56.9,
+61.4
+],
+[
+170.54,
+171.26,
+56.9,
+61.4
+],
+[
+117.34,
+118.06,
+40.8,
+50.4
+],
+[
+122.66,
+123.38,
+40.8,
+50.4
+],
+[
+127.98,
+128.7,
+40.8,
+50.4
+],
+[
+133.3,
+134.02,
+40.8,
+50.4
+],
+[
+138.62,
+139.34,
+40.8,
+50.4
+],
+[
+143.94,
+144.66,
+40.8,
+50.4
+],
+[
+149.26,
+149.98,
+40.8,
+50.4
+],
+[
+154.58,
+155.3,
+40.8,
+50.4
+],
+[
+159.9,
+160.62,
+40.8,
+50.4
+],
+[
+165.22,
+165.94,
+40.8,
+50.4
+],
+[
+117.34,
+118.06,
+24.3,
+34.7
+],
+[
+122.66,
+123.38,
+24.3,
+34.7
+],
+[
+127.98,
+128.7,
+24.3,
+34.7
+],
+[
+133.3,
+134.02,
+24.3,
+34.7
+],
+[
+138.62,
+139.34,
+24.3,
+34.7
+],
+[
+143.94,
+144.66,
+24.3,
+34.7
+],
+[
+149.26,
+149.98,
+24.3,
+34.7
+],
+[
+154.58,
+155.3,
+24.3,
+34.7
+],
+[
+117.34,
+118.06,
+7.2,
+18.0
+],
+[
+122.66,
+123.38,
+7.2,
+18.0
+],
+[
+127.98,
+128.7,
+7.2,
+18.0
+],
+[
+133.3,
+134.02,
+7.2,
+18.0
+],
+[
+138.62,
+139.34,
+7.2,
+18.0
+],
+[
+143.94,
+144.66,
+7.2,
+18.0
+],
+[
+117.4,
+169.65,
+61.9,
+62.8
+]
+],
+"araclar": [
+[
+120.68,
+98.37,
+1,
+"oto",
+1
+],
+[
+132.1,
+98.83,
+-1,
+"oto",
+0
+],
+[
+139.3,
+98.67,
+1,
+"oto",
+1
+],
+[
+146.5,
+98.78,
+-1,
+"oto",
+1
+],
+[
+148.9,
+98.36,
+1,
+"oto",
+5
+],
+[
+156.1,
+98.78,
+1,
+"oto",
+3
+],
+[
+165.7,
+98.59,
+-1,
+"oto",
+5
+],
+[
+129.67,
+59.12,
+1,
+"oto",
+6
+],
+[
+164.25,
+59.3,
+-1,
+"oto",
+5
+],
+[
+169.57,
+59.28,
+-1,
+"minibus",
+1
+],
+[
+121.69,
+48.17,
+-1,
+"oto",
+3
+],
+[
+119.03,
+43.33,
+1,
+"oto",
+0
+],
+[
+121.69,
+43.32,
+1,
+"oto",
+3
+],
+[
+127.01,
+48.29,
+1,
+"oto",
+5
+],
+[
+129.67,
+48.34,
+1,
+"oto",
+4
+],
+[
+132.33,
+43.13,
+-1,
+"minibus",
+1
+],
+[
+137.65,
+48.32,
+-1,
+"oto",
+2
+],
+[
+140.31,
+48.1,
+-1,
+"oto",
+1
+],
+[
+142.97,
+48.19,
+-1,
+"oto",
+1
+],
+[
+140.31,
+43.03,
+1,
+"oto",
+1
+],
+[
+145.63,
+48.16,
+-1,
+"oto",
+2
+],
+[
+148.29,
+43.35,
+-1,
+"oto",
+2
+],
+[
+150.95,
+43.38,
+-1,
+"oto",
+0
+],
+[
+158.93,
+48.26,
+-1,
+"oto",
+6
+],
+[
+161.59,
+48.02,
+1,
+"oto",
+2
+],
+[
+164.25,
+43.44,
+1,
+"oto",
+6
+],
+[
+119.03,
+32.55,
+1,
+"oto",
+3
+],
+[
+121.69,
+32.38,
+-1,
+"oto",
+2
+],
+[
+119.03,
+26.6,
+1,
+"oto",
+1
+],
+[
+124.35,
+32.15,
+1,
+"minibus",
+5
+],
+[
+127.01,
+32.38,
+1,
+"oto",
+5
+],
+[
+124.35,
+26.98,
+1,
+"oto",
+1
+],
+[
+127.01,
+26.77,
+1,
+"oto",
+0
+],
+[
+129.67,
+32.22,
+1,
+"oto",
+6
+],
+[
+145.63,
+26.66,
+-1,
+"oto",
+2
+],
+[
+150.95,
+32.11,
+-1,
+"oto",
+2
+],
+[
+153.61,
+26.93,
+1,
+"minibus",
+5
+],
+[
+121.69,
+15.74,
+-1,
+"oto",
+1
+],
+[
+121.69,
+9.78,
+1,
+"oto",
+0
+],
+[
+127.01,
+9.98,
+-1,
+"oto",
+2
+],
+[
+132.33,
+9.84,
+-1,
+"oto",
+6
+],
+[
+137.65,
+15.29,
+-1,
+"oto",
+0
+],
+[
+140.31,
+15.26,
+-1,
+"oto",
+0
+],
+[
+142.97,
+10.08,
+1,
+"oto",
+0
+],
+[
+129.0,
+69.8,
+1,
+"minibus",
+0
+],
+[
+143.4,
+69.9,
+-1,
+"otobus",
+0
+],
+[
+150.7,
+69.8,
+-1,
+"otobus",
+1
+],
+[
+165.4,
+69.8,
+1,
+"otobus",
+6
+]
+],
+"lambalar": [
+[
+116.2,
+86
+],
+[
+142,
+85
+],
+[
+168,
+84
+],
+[
+116.2,
+53.8
+],
+[
+142,
+53.6
+],
+[
+116.2,
+21
+],
+[
+138,
+20.8
+]
+],
+"teknik": [
+115.2,
+137.0,
+-14.0,
+-1.4
+],
+"duvarcik": [
+[
+120.4,
+104.2,
+170.6,
+104.4
+]
+],
+"malzeme": "beton, çit"
+},
+{
+"id": "B.muze.sergi0",
+"ad": {
+"tr": "Zemin kat: Troas ve kentleri",
+"en": "Ground floor: the Troad and its cities"
+},
+"tur": "muze_sergi",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2013,
+2018
+],
+"n": "Yapım 2013’te başladı, 2015–2017 arasında durdu; müze 10 Ekim 2018’de açıldı."
+},
+"olcu": {},
+"parca": {
+"vitrin": {
+"g": "ÇIKARIM",
+"tr": "Vitrinin yeri ve boyu yayımlanan kat planından ölçüldü. İçindekiler temsili: o vitrinde tam olarak ne durduğunu bilmiyoruz.",
+"en": "The place and size of this showcase were measured from the published floor plan. What is inside is only representative: we do not know exactly what stands in it.",
+"k": "muzedetail",
+"y": "sergi planları"
+},
+"altikulac": {
+"g": "ÇIKARIM",
+"tr": "Altıkulaç lahdi, MÖ 5. yüzyıl. Müzenin bu katında olduğu yazıyor; vitrini planda. Buradaki biçim bizim, kopya değil.",
+"en": "The Altıkulaç sarcophagus, 5th century BCE. It is recorded on this floor and its case is on the plan. The shape here is ours, not a copy.",
+"k": "muzebrosur",
+"y": "zemin kat"
+},
+"dedetepe": {
+"g": "ÇIKARIM",
+"tr": "Dedetepe tümülüsündeki mezar odası bu katta canlandırılmış. Planda oda biçimli bir vitrin var; ikisini biz eşleştirdik.",
+"en": "The burial chamber of the Dedetepe tumulus is recreated on this floor. The plan shows a room-like case; matching the two is our guess.",
+"k": "muzetan",
+"y": "zemin kat"
+},
+"altin": {
+"g": "ÇIKARIM",
+"tr": "“Troya altınları” bu katta sergileniyor. Aralarında 2012’de geri gelen 24 parça da var. Buradaki takılar temsili.",
+"en": "The “Troy gold” is shown on this floor, including 24 pieces that came back in 2012. The jewellery here is only representative.",
+"k": "muzetan",
+"y": "zemin kat"
+},
+"muzisyen": {
+"g": "ÇIKARIM",
+"tr": "Assos’ta bulunan pişmiş toprak müzisyenler, MÖ 4. yüzyıl. Bu katta sergileniyorlar; hangi vitrinde olduklarını bilmiyoruz.",
+"en": "Terracotta musicians found at Assos, 4th century BCE. They are shown on this floor; we do not know in which case.",
+"k": "muzebrosur",
+"y": "zemin kat"
+},
+"heykel": {
+"g": "ÇIKARIM",
+"tr": "Kübün güney duvarında, cam döşemenin üstünde heykeller asılı. Fotoğrafta üç tanesi görünüyor; biçimleri bizim.",
+"en": "Statues are mounted on the south wall of the cube, above the glass floor. A photograph shows three of them; the shapes are ours.",
+"k": "muzefoto",
+"y": "alt kat fotoğrafları"
+},
+"nis_stel": {
+"g": "ÇIKARIM",
+"tr": "Etkinlik salonunun yanındaki nişte mezar stelleri ve küçük lahitler. Fotoğraftan; kabartmaları bizim.",
+"en": "Grave stelae and small sarcophagi in the niche beside the event hall. From a photograph; the reliefs are ours.",
+"k": "muzedetail",
+"y": "fotoğraflar"
+},
+"nis_baslik": {
+"g": "ÇIKARIM",
+"tr": "Geçici serginin yanındaki nişte İyon sütun başlıkları. Fotoğrafta dokuz tane sayılıyor.",
+"en": "Ionic column capitals in the niche beside the temporary exhibition. Nine can be counted in the photograph.",
+"k": "muzefoto",
+"y": "alt kat fotoğrafları"
+},
+"cam_doseme": {
+"g": "ÇIKARIM",
+"tr": "Kübün altında, cam döşemenin altına çanak çömlek parçaları serilmiş. Fotoğraflardan.",
+"en": "Potsherds are spread beneath a glass floor at the foot of the cube. From photographs.",
+"k": "muzedetail",
+"y": "fotoğraflar"
+},
+"gemi": {
+"g": "ÇIKARIM",
+"tr": "Alt katta ahşap bir gemi modeli sergileniyor. Buradaki gemi bizim üreticimizden çıktı; müzedekinin kopyası değil, yeri tahmin.",
+"en": "A wooden ship model is on show on the lower level. This one was made by our own ship generator; it is not a copy, and its place is a guess.",
+"k": "muzefoto",
+"y": "alt kat fotoğrafları"
+}
+},
+"c": [
+10191.27,
+10369.2
+],
+"yigin": "muze-ic0",
+"kat": 0,
+"vitrin": [
+[
+"masa",
+-8.8,
+-6.4,
+2.8,
+1.6
+],
+[
+"masa",
+-3.3,
+-6.4,
+6.2,
+1.6
+],
+[
+"masa",
+3.8,
+-6.4,
+6.2,
+1.6
+],
+[
+"pano",
+9.4,
+-6.8,
+3.2,
+0.45
+],
+[
+"masa",
+-11.3,
+-2.5,
+1.0,
+5.2
+],
+[
+"masa",
+-11.3,
+3.3,
+1.0,
+5.3,
+"muzisyen"
+],
+[
+"masa",
+-11.3,
+7.8,
+1.0,
+3.3
+],
+[
+"masa",
+-7.8,
+11.0,
+5.2,
+1.6
+],
+[
+"masa",
+-0.2,
+11.0,
+6,
+1.6
+],
+[
+"masa",
+8.2,
+11.0,
+5.6,
+1.6
+],
+[
+"duvar",
+-0.4,
+0.2,
+8.6,
+2.7,
+"altin"
+],
+[
+"duvar",
+0.95,
+5.3,
+5.9,
+1.4
+],
+[
+"altikulac",
+-4.4,
+4.4,
+4.2,
+2.8
+],
+[
+"dedetepe",
+6.1,
+2.7,
+3.7,
+5.9
+]
+],
+"oturak": [
+[
+-8.2,
+0.5,
+0.85,
+2.5
+],
+[
+13.9,
+-6,
+0.85,
+1.7
+],
+[
+18.4,
+2.2,
+0.85,
+1.7
+],
+[
+18.4,
+4,
+0.85,
+1.7,
+1
+],
+[
+18.4,
+-8,
+0.85,
+1.7
+],
+[
+-14.2,
+20.6,
+1.7,
+0.85
+],
+[
+-12.4,
+20.6,
+1.7,
+0.85,
+1
+],
+[
+1,
+19.4,
+1.7,
+0.85
+],
+[
+2.8,
+19.4,
+1.7,
+0.85,
+1
+],
+[
+-15,
+-18.6,
+1.7,
+0.85
+]
+],
+"heykeller": [
+[
+-10.4,
+"yurttas",
+1.7
+],
+[
+-5.6,
+"kadin",
+1.35
+],
+[
+-0.6,
+"kadin",
+1.7
+],
+[
+4.8,
+"yurttas",
+1.7
+],
+[
+9.6,
+"zirhli",
+1.6
+]
+],
+"stel": [
+8.4,
+15.0
+],
+"baslik": [
+-4.4,
+4.4
+],
+"kupler": [
+8.2,
+20.4
+],
+"gemi": [
+-4.8,
+-18.9,
+8.6
+],
+"malzeme": "metal, cam, taş"
+},
+{
+"id": "B.muze.sergi1",
+"ad": {
+"tr": "Birinci kat: Tunç Çağı’nda Troya",
+"en": "First floor: Troy in the Bronze Age"
+},
+"tur": "muze_sergi",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2013,
+2018
+],
+"n": "Yapım 2013’te başladı, 2015–2017 arasında durdu; müze 10 Ekim 2018’de açıldı."
+},
+"olcu": {},
+"parca": {
+"vitrin": {
+"g": "ÇIKARIM",
+"tr": "Vitrinin yeri ve boyu yayımlanan kat planından ölçüldü. İçindekiler temsili: o vitrinde tam olarak ne durduğunu bilmiyoruz.",
+"en": "The place and size of this showcase were measured from the published floor plan. What is inside is only representative: we do not know exactly what stands in it.",
+"k": "muzedetail",
+"y": "sergi planları"
+},
+"katman": {
+"g": "ÇIKARIM",
+"tr": "Bu katta Troya’nın katmanları anlatılıyor. Buradaki katman bloğu kendi arazi verimizden: renkler kesit modundakiyle aynı.",
+"en": "This floor explains the layers of Troy. The block of layers here comes from our own terrain data: its colours match the cross-section view.",
+"k": "muzetan",
+"y": "1. kat"
+},
+"tezgah": {
+"g": "ÇIKARIM",
+"tr": "Dokuma tezgâhı canlandırması. Bu katta olduğu yazıyor; planda iki direkli bir çerçeve var.",
+"en": "A reconstruction of a loom. It is recorded on this floor, and the plan shows a frame with two posts.",
+"k": "muzetan",
+"y": "1. kat; DETAIL planı"
+},
+"asma": {
+"g": "ÇIKARIM",
+"tr": "Planda mercek biçiminde dizilmiş, tavandan asılı küçük parçalar görünüyor. Ne olduklarını bilmiyoruz; ağırşak olarak gösterdik.",
+"en": "The plan shows small pieces hung from the ceiling in a lens-shaped cloud. We do not know what they are; we drew them as spindle whorls.",
+"k": "muzedetail",
+"y": "sergi planları"
+}
+},
+"c": [
+10190.4,
+10366.33
+],
+"yigin": "muze-ic1",
+"kat": 1,
+"vitrin": [
+[
+"katman",
+-9.5,
+-6.4,
+3.1,
+1.6
+],
+[
+"oda",
+-5,
+-5.9,
+4.8,
+2.6
+],
+[
+"duvar",
+0.35,
+-5.65,
+5.3,
+3.1
+],
+[
+"pano",
+5.3,
+-7,
+3.8,
+0.5
+],
+[
+"duvar",
+8.5,
+-5.4,
+1.5,
+3.6
+],
+[
+"duvar",
+-8.85,
+4.45,
+1.5,
+10.7
+],
+[
+"duvar",
+-4.4,
+-0.05,
+6.8,
+1.7
+],
+[
+"duvar",
+1.6,
+0.25,
+4.8,
+1.7
+],
+[
+"kupler",
+6.3,
+1.45,
+3.8,
+2.3
+],
+[
+"duvar",
+0.6,
+4.1,
+2.4,
+5.8
+],
+[
+"tezgah",
+0.6,
+9.5,
+2.4,
+5.1
+],
+[
+"asma",
+-4.3,
+6,
+2.2,
+5.8
+],
+[
+"oda",
+10.3,
+5,
+4,
+6.6
+],
+[
+"pano",
+-2,
+12,
+2.4,
+0.5
+],
+[
+"pano",
+10,
+12,
+4,
+0.5
+]
+],
+"oturak": [
+[
+-8.8,
+-1.2,
+1.4,
+0.85
+],
+[
+5.4,
+-4.2,
+1.7,
+1.6
+],
+[
+12.9,
+-2.5,
+0.85,
+2.6
+],
+[
+-6.6,
+11.4,
+1.7,
+0.85
+],
+[
+6.6,
+11.4,
+2.5,
+0.85
+]
+],
+"tabure": [
+[
+4.3,
+5.9
+],
+[
+4.3,
+7.5
+],
+[
+6,
+5.9
+],
+[
+6,
+7.5
+]
+],
+"malzeme": "metal, cam"
+},
+{
+"id": "B.muze.sergi2",
+"ad": {
+"tr": "İkinci kat: Antik Çağ ve Homeros",
+"en": "Second floor: antiquity and Homer"
+},
+"tur": "muze_sergi",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2013,
+2018
+],
+"n": "Yapım 2013’te başladı, 2015–2017 arasında durdu; müze 10 Ekim 2018’de açıldı."
+},
+"olcu": {
+"figur": {
+"d": 37,
+"b": "adet",
+"k": "muzebrosur",
+"y": "2. kat",
+"g": "KANITLI"
+}
+},
+"parca": {
+"vitrin": {
+"g": "ÇIKARIM",
+"tr": "Vitrinin yeri ve boyu yayımlanan kat planından ölçüldü. İçindekiler temsili: o vitrinde tam olarak ne durduğunu bilmiyoruz.",
+"en": "The place and size of this showcase were measured from the published floor plan. What is inside is only representative: we do not know exactly what stands in it.",
+"k": "muzedetail",
+"y": "sergi planları"
+},
+"polyksena": {
+"g": "ÇIKARIM",
+"tr": "Polyksena lahdi, MÖ 6. yüzyıl. Üstünde 37 figür var; biz de 37 figür koyduk ama yüzleri ve hareketleri bizim. Yeri plandaki kaideden.",
+"en": "The Polyxena sarcophagus, 6th century BCE. It carries 37 figures; we made 37 too, but their faces and gestures are ours. Its place comes from the plinth on the plan.",
+"k": "muzebrosur",
+"y": "2. kat; DETAIL planı"
+},
+"hadrianus": {
+"g": "ÇIKARIM",
+"tr": "İmparator Hadrianus’un heykeli, 117–138. Bu katta sergileniyor. Buradaki zırhlı figür genel bir biçimdir, heykelin kopyası değil.",
+"en": "A statue of the emperor Hadrian, 117–138 CE. It is shown on this floor. The armoured figure here is a generic shape, not a copy.",
+"k": "muzebrosur",
+"y": "2. kat"
+},
+"bas": {
+"g": "ÇIKARIM",
+"tr": "Kaideler üstünde taş başlar. Aralarında Augustus’un başı da var. Biçimleri bizim.",
+"en": "Stone heads on pedestals, Augustus among them. The shapes are ours.",
+"k": "muzetan",
+"y": "2. kat"
+},
+"savas": {
+"g": "ÇIKARIM",
+"tr": "Troya Savaşı’nı anlatan model masası. Planda kare bir kaide, fotoğrafta çevresinde toplanmış ziyaretçiler var.",
+"en": "The model table that tells the story of the Trojan War. The plan shows a square plinth, a photograph the visitors gathered around it.",
+"k": "muzetan",
+"y": "2. kat; DETAIL planı"
+},
+"tup": {
+"g": "ÇIKARIM",
+"tr": "Çift katlı boşlukta tavandan sarkan bronz renkli çubuk lambalar. Sayıları tahmin.",
+"en": "Bronze-coloured rod lamps hanging in the double-height space. Their number is a guess.",
+"k": "muzedetail",
+"y": "fotoğraflar"
+}
+},
+"c": [
+10190.4,
+10366.33
+],
+"yigin": "muze-ic2",
+"kat": 2,
+"vitrin": [
+[
+"silindir",
+-8.1,
+-4.25,
+5.1,
+5.1
+],
+[
+"duvar",
+-8.5,
+1.3,
+3.5,
+1.1
+],
+[
+"duvar",
+-8.5,
+6.4,
+3.5,
+1.05
+],
+[
+"duvar",
+-8.5,
+11.2,
+3.5,
+0.7
+],
+[
+"duvar",
+-2.1,
+-6.9,
+3.6,
+0.6
+],
+[
+"duvar",
+-2.1,
+1.3,
+3.6,
+1.1
+],
+[
+"duvar",
+-2.1,
+6.4,
+3.6,
+1.05
+],
+[
+"duvar",
+-2.1,
+11.2,
+3.6,
+0.7
+],
+[
+"uzun",
+6.4,
+1.25,
+11.3,
+1.5
+],
+[
+"polyksena",
+5.6,
+6.1,
+2.9,
+4.6
+],
+[
+"savas",
+2.7,
+-3.3,
+2.5,
+2.7
+],
+[
+"bas",
+10,
+4.9,
+0.4,
+0.4
+],
+[
+"bas",
+10,
+6.1,
+0.4,
+0.4
+],
+[
+"bas",
+9.9,
+7.3,
+0.4,
+0.4
+],
+[
+"bas",
+12,
+6.8,
+0.4,
+0.4
+],
+[
+"pano",
+3,
+-7.2,
+4.8,
+0.6
+],
+[
+"pano",
+10.2,
+-7.2,
+3.8,
+0.6
+],
+[
+"duvar",
+4.2,
+11.3,
+3.1,
+0.7
+],
+[
+"duvar",
+8.2,
+11.3,
+3.3,
+0.7
+],
+[
+"sunak",
+2.2,
+7.3,
+0.9,
+0.9
+],
+[
+"sunak",
+2.1,
+3.9,
+0.7,
+0.7
+]
+],
+"oturak": [
+[
+-11.6,
+-6.6,
+1.0,
+2.6
+],
+[
+-11.6,
+0,
+1.0,
+2.6
+],
+[
+-11.6,
+7,
+1.0,
+2.6
+]
+],
+"tabure": [
+[
+6,
+-3.9
+],
+[
+6,
+-2.4
+],
+[
+7.6,
+-3.9
+],
+[
+7.6,
+-2.4
+]
+],
+"malzeme": "metal, cam, mermer"
+},
+{
+"id": "B.muze.sergi3",
+"ad": {
+"tr": "Üçüncü kat: kazıların öyküsü",
+"en": "Third floor: the story of the digs"
+},
+"tur": "muze_sergi",
+"evre": "Bugün",
+"zaman": {
+"yapim": [
+2013,
+2018
+],
+"n": "Yapım 2013’te başladı, 2015–2017 arasında durdu; müze 10 Ekim 2018’de açıldı."
+},
+"olcu": {},
+"parca": {
+"vitrin": {
+"g": "ÇIKARIM",
+"tr": "Bu katın planı yayımlanmamış. Adanın ve panoların yeri fotoğraflardan tahmin edildi.",
+"en": "No plan of this floor has been published. The places of the island and the panels were estimated from photographs.",
+"k": "muzedetail",
+"y": "sergi planları"
+},
+"kasa": {
+"g": "ÇIKARIM",
+"tr": "Kazılardan çıkan çanak çömlek parçaları ahşap kasalarla yere serilmiş. Kasaların sayısı tahmin.",
+"en": "Potsherds from the digs, laid out on the floor in wooden crates. The number of crates is a guess.",
+"k": "muzefoto",
+"y": "3. kat fotoğrafları"
+},
+"delikli": {
+"g": "ÇIKARIM",
+"tr": "Yurt dışındaki Troya eserlerini anlatan koyu duvar. Üstündeki deliklerden küçük resimlere bakılıyor. Fotoğraftan.",
+"en": "The dark wall about Trojan objects held abroad. Visitors look at small pictures through its openings. From a photograph.",
+"k": "muzefoto",
+"y": "3. kat fotoğrafları"
+},
+"korkuluk": {
+"g": "ÇIKARIM",
+"tr": "Alttaki salona bakan cam korkuluk.",
+"en": "The glass railing that looks down on the hall below.",
+"k": "muzedetail",
+"y": "fotoğraflar"
+}
+},
+"c": [
+10190.4,
+10366.33
+],
+"yigin": "muze-ic3",
+"kat": 3,
+"vitrin": [
+[
+"ada",
+-6.6,
+1.8,
+9.4,
+14.6
+],
+[
+"delikli",
+-1.5,
+-9.55,
+21,
+0.5
+],
+[
+"pano",
+-12,
+9,
+2.6,
+0.45
+],
+[
+"pano",
+10,
+11.9,
+4,
+0.45
+]
+],
+"oturak": [
+[
+-12,
+-6,
+0.85,
+2.6
+],
+[
+13.9,
+3,
+0.85,
+2.6
+]
+],
+"malzeme": "metal, ahşap"
 }
 ],
 "olcu_duzeltme": 10

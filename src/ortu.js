@@ -13,7 +13,7 @@ export class Ortu{
     const a=this.a,q=a.zemin(x,z),e=2.5,hx=a.zemin(x+e,z).h-a.zemin(x-e,z).h,hz=a.zemin(x,z+e).h-a.zemin(x,z-e).h,ny=2*e/Math.hypot(hx,2*e,hz),eg=1-ny;const g1=this.fbm(x*.0042,z*.0042),g2=this.fbmB(x*.021+7,z*.021+7),r0=Math.hypot(x,z),kiy=Math.max(-q.d,0),ova=q.ova?1:0,ir=this.irmak(x,z);
     const r=this.mask(x,z,0),bk=a.tarlaK||0,asf=bk?ss(.25,.75,this.mask(x,z,3))*bk:0,cip=Math.max(asf,ss(.12,.72,r+(g2-.5)*.34*(r>.02?1:0))),yas=this.mask(x,z,2),Tr=a.tarlaR??4600;
     let nem=ova*ss(1500,150,kiy)*.75+ss(.5,.72,g1)*.25;nem=Math.max(nem,ova*ss(130,8,ir));const bat=ova*ss(620,90,kiy);let tz=(1-yas)*ss(.115,.055,eg)*(1-ss(Tr*.65,Tr+1,r0))*(1-bat)*(1-cip);tz*=ss(.62+.20*bk,.54+.19*bk,g1)*(ova?.8:1);tz*=ss(12,26,ir);
-    const cal=ss(.47,.62,g1+.30*(g2-.5)+ss(.03,.16,eg)*.22+ss(1800,6000,r0)*.05)*(1-ova)*(1-cip)*(1-tz);return {y:q.h,ova,kiy,eg,cip,tz,cal,nem:kis(nem),ir,g1,g2,bat,su:q.h<a.deniz,hd:a.hendekUz(x,z)};}
+    const cal=ss(.47,.62,g1+.30*(g2-.5)+ss(.03,.16,eg)*.22+ss(1800,6000,r0)*.05)*(1-ova)*(1-cip)*(1-tz);return {y:q.h,ova,kiy,eg,cip,asf,tz,cal,nem:kis(nem),ir,g1,g2,bat,su:q.h<a.deniz,hd:a.hendekUz(x,z)};}
   otRengi(x,z,nem){const g2=this.fbmB(x*.021+7,z*.021+7),g=this.vg(x*.31,z*.31),M=this.ort.uMevsim.value,y=kis(M.x*.82+nem*.62-M.y*.34+(g-.5)*.22),m=(a,b,t)=>a+(b-a)*t;return [m(m(.37,.47,g2),m(.105,.175,g2),y),m(m(.285,.375,g2),m(.135,.195,g2),y),m(m(.145,.20,g2),m(.04,.065,g2),y)];}
   ekinRengi(t,w){const M=this.ort.uMevsim.value,m=(a,b,q)=>a.map((v,i)=>v+(b[i]-v)*q),k=.86+.28*w;const c=t<1.5?m([.13,.20,.045],[.62,.475,.215],M.z):t<2.5?m([.12,.19,.05],[.60,.42,.17],M.z*.85):t<3.5?[.275,.195,.122]:t<4.5?m([.11,.185,.05],[.25,.21,.09],M.y*.7):m([.13,.16,.05],[.41,.325,.165],M.y);return c.map(v=>v*k);}
 }

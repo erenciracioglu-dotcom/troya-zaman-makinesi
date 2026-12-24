@@ -157,6 +157,13 @@ Bunlar okunmadı ve hiçbir ölçü için kaynak gösterilmedi.
 - **Batı kutsal alanına inen yol** (yol güzergâhı): Yolun yeri hayalidir. (Jablonka 2014c, Abb. 51)
 - **Kuzey Yapısı’nın yıkıntısı** (yıkıntı döküntüsü): Dökülmüş taşlar ve kiremitler. Yerleri hayalidir. (Dörpfeld 1902, s. 588)
 
+### Bugün
+
+- **Müzenin alt katı** (eşyalar): Oturma yerleri, dükkân rafları, kafe masaları ve danışma masası. Yerleri planla uyumlu, biçimleri hayali. (DETAIL 2019, bodrum planı)
+- **Müzenin giriş rampası** (sergilenen parça): Nişteki parça. Gerçekte burada mezar taşları ve heykeller sergileniyor; hangisinin nerede durduğunu bulamadık, biçimi bizim. (Parlak – Şeker, s. 8)
+- **Müzenin bahçesi** (saklama küpleri): Hava fotoğrafında burada iki sıra yuvarlak nesne görünüyor. Biz onları büyük saklama küpü olarak gösterdik; ne olduklarını doğrulayamadık. (DETAIL 2019, hava fotoğrafı)
+- **Müzenin otoparkı** (park etmiş araçlar): Park etmiş araçlar ve lambalar hayali. (DETAIL 2019, hava fotoğrafı)
+
 ## 3. Sayısı bizim olan ölçüler
 
 Kaynakta sayı verilmediği için bunlar tahmindir; kartta mavi görünür.
@@ -299,7 +306,7 @@ Tek tek hepsi hayalidir. Aşağıda, türü için de kanıt bulunamayanlar var; 
 - **Eşek**: Okunan kaynaklarda Troya VI için eşek kemiği anılmıyor. Ama Tunç Çağı kervanları eşekle yürüyordu: kalayı Assur’dan Kültepe’ye eşekler taşıdı. Sahneye oradan girdi.
 - **Köpek**: Okunan kaynaklarda Troya VI için köpek kemiği anılmıyor. Blum, çöpe atılmış kemiklerin tipik işareti olarak köpek dişi izlerini sayar.
 - **Kuş**: Kuşlar bütünüyle hayalidir. Bunun için bir kaynak aranmadı.
-- **Ziyaretçi, Ziyaretçi, Ziyaretçi, Ziyaretçi**: Bu ziyaretçi hayalidir. Gezdiği yol değil: çizgisi haritadan alındı.
+- **Ziyaretçi**: Bu ziyaretçi hayalidir. Ören yerindeki yolların çizgisi haritadan alındı; müzenin içindeki yürüyüşler bizim tahminimiz.
 - **Balıkçı kayığı**: Kıyıya çekilmiş bu küçük kayık bütünüyle hayalidir. Yunan ve Roma çağının küçük tekneleri için bir kaynak okumadık.
 - **Tarla sınırları**: Tarlaların yeri ve sınırı hayalidir. Ürünler değil: Troya VI’dan başlayarak arpa öne çıkıyor, nohut ilk kez bu evrede görülüyor. Nemli yer otları, ırmağa yakın düzlüklerin de ekildiğini gösteriyor.
 - **Karamenderes (Skamandros)** (ÇIKARIM): Irmağın o günkü yatağı bilinmiyor. Çizgi, yükseklik modelinde izlenen yatağı koyun ucuna bağlar.
@@ -330,11 +337,6 @@ Bunlar için kaynak var; çelişki, belirsizlik ya da sadelik yüzünden çizilm
 - **F 4/5, C 8, zA 5, HJ 6/7 ve K 6’daki küçük sondajlar** (Troya III–V): Duvar parçaları bulundu ama ölçüleri ve planları elimizdeki kaynakta yok. Buralarda maket bloklar duruyor. (Blum 2012, s. 42–47)
 - **Troya IV’ün mutfak çukurları (“bothroi”)** (Troya III–V): E 6’da 0,8–1,3 m çapında çukurlar bulundu. Yeri evlerin tabanının içinde kaldığı için sahnede açılmadı. (Blum 2012, s. 102–105)
 - **Planda görünen kopuk duvar parçaları (Troya III)** (Troya III–V): Hiçbir odaya bağlanamayan yaklaşık yirmi parça. Hangi eve ait oldukları bilinmiyor. (Ünlüsoy 2010, Plan 13)
-- **Girişteki tahta at** (Troya Bugün): 1975’te yapılmış çağdaş bir sanat yapıtı (İzzet Senemoğlu). Telifli olduğu için modellemedik; yerinde boş alan ve panosu var. (OpenStreetMap, “Troya Atı” panosu)
-- **VI. evrenin kuzeybatı suru ile VI A ve VI B evleri** (Troya Bugün): 1890’larda açıldılar. Haritada ve bakabildiğimiz fotoğraflarda görünmüyorlar; bugünkü durumları okuduğumuz kaynaklarda yazmıyor. (Dörpfeld 1902, Levha V)
-- **Büyük tiyatronun ve kent surunun bugün açıkta duran taşları** (Troya Bugün): Kazıldıkları yazıyor, ama bugün ne kadarının göründüğünü gösteren bir plan ya da fotoğraf bulamadık. Tiyatronun yeri sahnede ağaçlı bir çukur. (Rose 2014, s. 195)
-- **Ören yerini çeviren tel çit** (Troya Bugün): 2007’de konduğu yazıyor; çizgisi haritada yok. (Jablonka – Pernicka 2009, s. 4–5)
-- **Küp bahçesi: girişteki büyük saklama küpleri ve su boruları** (Troya Bugün): Fotoğraflarda görünüyor, haritada yeri işaretli değil. (Ören yeri fotoğrafları, “Troy pithos garden 7671.jpg”)
 - **Tapınağın asıl metop kabartmaları (Helios ve savaş sahneleri)** (Troya VIII): Berlin’deki kabartmalar sahnede kopyalanmadı. Yerlerine konusu belirsiz, bizim kurduğumuz figürler kondu. (Dörpfeld 1902, s. 224)
 - **Batı kutsal alanının geç Arkaik tapınağı** (Troya VIII): Var olduğu yazıyor ama okuduğumuz kaynaklarda planı yok. (Rose 2014, böl. 2, s. 69)
 - **Kentin güney ucundaki Helenistik evler (C29, w28, y28/29)** (Troya VIII): Kazıldıkları biliniyor; planlarını veren makalelere ulaşılamadı. Yerlerinde hayali evler duruyor. (Rose 2014, s. 197)
@@ -346,6 +348,13 @@ Bunlar için kaynak var; çelişki, belirsizlik ya da sadelik yüzünden çizilm
 - **Kentin 14 km ötesindeki su kemeri** (Troya IX): Sahnenin dışında kalıyor. Kentin içindeki su boruları da toprağın altında olduğu için görünmüyor. (Dörpfeld 1902, s. 637)
 - **Batı terasının güneyindeki küçük odalı yapı** (Troya IX): Levha VII’de çizili, metinde anlatılmıyor. (Dörpfeld 1902, Levha VII)
 - **MS 500’den sonraki piskoposluk kenti** (Troya IX): İlion’un piskoposları 9. yüzyıla kadar anılıyor, ama kazıda bu dönemden yalnız mezarlar çıktı. (Dörpfeld 1902, s. 593)
+- **Girişteki tahta at** (Bugün): 1975’te yapılmış çağdaş bir sanat yapıtı (İzzet Senemoğlu). Telifli olduğu için modellemedik; yerinde boş alan ve panosu var. (OpenStreetMap, “Troya Atı” panosu)
+- **VI. evrenin kuzeybatı suru ile VI A ve VI B evleri** (Bugün): 1890’larda açıldılar. Haritada ve bakabildiğimiz fotoğraflarda görünmüyorlar; bugünkü durumları okuduğumuz kaynaklarda yazmıyor. (Dörpfeld 1902, Levha V)
+- **Büyük tiyatronun ve kent surunun bugün açıkta duran taşları** (Bugün): Kazıldıkları yazıyor, ama bugün ne kadarının göründüğünü gösteren bir plan ya da fotoğraf bulamadık. Tiyatronun yeri sahnede ağaçlı bir çukur. (Rose 2014, s. 195)
+- **Ören yerini çeviren tel çit** (Bugün): 2007’de konduğu yazıyor; çizgisi haritada yok. (Jablonka – Pernicka 2009, s. 4–5)
+- **Küp bahçesi: girişteki büyük saklama küpleri ve su boruları** (Bugün): Fotoğraflarda görünüyor, haritada yeri işaretli değil. (Ören yeri fotoğrafları, “Troy pithos garden 7671.jpg”)
+- **Müzenin amblemi, afişleri ve geçici sergideki çağdaş yapıtlar** (Bugün): Telifli oldukları için çizmedik. Duvarlardaki resimler bizim ürettiğimiz soyut desenler. (Müze fotoğrafları)
+- **Müzenin depoları, çalışma odaları ve teknik bölümleri** (Bugün): Ziyaretçiye kapalı; planda yerleri var, sahnede içlerini göstermiyoruz. (DETAIL 2019, bodrum planı)
 
 ## 6. Geçişlerde bizim kurduğumuz ayrıntılar
 

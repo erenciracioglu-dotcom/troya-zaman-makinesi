@@ -1,5 +1,5 @@
 # Taş ve tunç heykeller: işaretli uzaklık alanından üretilir (biçimleri hayalidir, bu projede yapıldı).
-# Kullanim: python heykel_uret.py <proje_kok> <node_modules>  ->  src/uretec/heykel_ag.js
+# Kullanim: python heykel_uret.py <proje_kok> <node_modules> [ad,ad]  ->  src/uretec/heykel_ag.js (ad verilirse yalniz onlar yeniden uretilir)
 import sys,os,base64
 KOK,NM=sys.argv[1:3]
 _s=open(os.path.join(KOK,'araclar','canli_uret.py'),encoding='utf-8').read();exec(compile(_s[:_s.index('YALNIZ=set(')],'canli','exec'))
@@ -81,5 +81,59 @@ def zirhli():   # zirhli imparator: sakalli, migfersiz, sol omuzda pelerin, sag 
     s.kap((.02,.0,-.10),(.03,.46,-.08),.080,.060,0,.03,0)   # bacagin arkasindaki kutuk destek
     s.kap((-.112,.035,-.045),(-.128,.028,.115),.040,.032,0,.02,0).kap((.150,.035,.03),(.190,.028,.180),.040,.032,0,.02,0);bitir(s,'zirhli',(3400,680))
 
-athena();yurttas();kadin_();savasci();zirhli()
-open(os.path.join(KOK,'src','uretec','heykel_ag.js'),'w').write('// araclar/heykel_uret.py uretti: heykel aglari. Sira: konum (int16, 1/10000 m), dizin (uint16), normal (int8)\nconst H='+__import__('json').dumps(AG,separators=(',',':'))+';\nconst on={};\nexport function heykelAg(ad,k){const q=ad+k;if(on[q])return on[q];const [n,m,b]=(H[ad]||H.yurttas)[k],s=atob(b),u=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);return on[q]={n,p:new Int16Array(u.buffer,0,n*3),ix:new Uint16Array(u.buffer,n*6,m),no:new Int8Array(u.buffer,n*6+m*2,n*3)};}\n')
+# --- mermer baslar (muze): yalniz bas ve boyun, tabani duz kesik, y=0 boynun alti. Yuzler hayalidir, kimsenin portresi degil
+TABAN=1.392
+def yuz(s,genc=0,kadin=0):
+    w=.93 if kadin else 1
+    s.el((0,1.612,-.006),(.070,.088,.090),0,.02,1).el((0,1.562,.024),(.053*w,.066,.060),0,.022,1).el((0,1.519,.040),(.040*w,.026,.045),0,.018,1).el((0,1.4985,.070),(.017*w,.013,.013),0,.014,1)   # kafa, yuz, cene kemigi, cene ucu
+    s.kap((0,1.30,-.026),(0,1.50,-.014),.050*w-.005*kadin,.043*w,0,.014,1).kap((.012,1.39,.018),(.043,1.505,-.024),.010,.009,0,.016,1).kap((-.012,1.39,.018),(-.043,1.505,-.024),.010,.009,0,.016,1)   # boyun ve yan kaslari
+    s.kap((0,1.607,.0815),(0,1.5655,.1015),.0080,.0115,0,.009,1).el((0,1.5605,.0965),(.0160,.0080,.0115),0,.007,1)   # burun sirti ve kanatlari
+    for x in(-1,1):
+        s.el((x*.040*w,1.561,.054),(.019,.016,.017),0,.024,1)   # elmacik
+        s.el((x*.0300*w,1.5900,.0738),(.0142,.0090,.0098),0,.0015,1)   # goz yuvarlagi
+        for a,b in(((.0140,1.5905,.0800),(.0240,1.5988,.0835)),((.0240,1.5988,.0835),(.0370,1.5975,.0792)),((.0370,1.5975,.0792),(.0465,1.5885,.0705))):s.kap((x*a[0]*w,a[1],a[2]),(x*b[0]*w,b[1],b[2]),.0032,.0032,0,.0016,1)   # ust kapak
+        for a,b in(((.0150,1.5875,.0800),(.0260,1.5818,.0818)),((.0260,1.5818,.0818),(.0420,1.5850,.0748))):s.kap((x*a[0]*w,a[1],a[2]),(x*b[0]*w,b[1],b[2]),.0025,.0025,0,.0016,1)   # alt kapak
+        for a,b in(((.0070,1.6085,.0835),(.0260,1.6135,.0835)),((.0260,1.6135,.0835),(.0480,1.6050,.0670))):s.kap((x*a[0]*w,a[1],a[2]),(x*b[0]*w,b[1],b[2]),.0060,.0052,0,.012,1)   # kas kemeri
+        s.kap((x*.0715*w,1.605,-.010),(x*.0690*w,1.566,.000),.0085,.0070,0,.003,1).kap((x*.0765*w,1.608,-.014),(x*.0735*w,1.572,-.004),.0036,.0036,0,.0015,1)   # kulak
+    s.kap((-.0205*w,1.5330,.0775),(-.005,1.5372,.0872),.0034,.0048,0,.003,1).kap((-.005,1.5372,.0872),(.005,1.5372,.0872),.0044,.0044,0,.003,1).kap((.005,1.5372,.0872),(.0205*w,1.5330,.0775),.0048,.0034,0,.003,1).kap((-.0150*w,1.5268,.0800),(0,1.5250,.0850),.0042,.0056,0,.003,1).kap((0,1.5250,.0850),(.0150*w,1.5268,.0800),.0056,.0042,0,.003,1)   # dudaklar
+def bukle(s,n,tohum,al,kes,r=(.012,.017),k=.004):   # sac: kafanin ustune dizilmis kucuk bukleler
+    g=np.random.default_rng(tohum)
+    for i in range(n):
+        z=1-(i+.5)/n*1.55;f=i*2.39996;R=np.sqrt(max(0,1-z*z));p=np.array([.0775*R*np.sin(f),z*.0945+1.613,.0935*R*np.cos(f)-.014])
+        if kes(p,f):continue
+        q=g.uniform(*r);s.el(p,(q*1.15,q*.86,q*1.05),0,k,1,don=(g.uniform(-.8,.8),'z'))
+def bas_bitir(s,ad):
+    s.L.append((s.P[...,1]*0+9,0,0,1,None));D=None
+    for d,m,k,kb,gor in s.L:
+        if D is None:D=d.copy()
+        elif k>0:h=np.clip(.5+.5*(D-d)/k,0,1);D=D+(d-D)*h-k*h*(1-h)
+        else:D=np.minimum(D,d)
+    s.L=[(np.maximum(D,TABAN-s.P[...,1]),0,0,1,None)];s.mn=s.mn-np.array([0,TABAN,0],np.float32);bitir(s,ad,(3000,800))
+def bas_e():   # sakalli, kisa bukleli erkek
+    s=S((-.13,1.36,-.15),(.13,1.75,.15),.0034);yuz(s);s.el((0,1.628,-.022),(.077,.080,.088),0,.006,1).el((0,1.568,-.056),(.070,.084,.052),0,.012,1)
+    bukle(s,230,3,0,lambda p,f:p[2]>.022 and p[1]<1.646 or p[1]<1.512 or p[2]>-.02 and p[1]<1.560,(.0095,.0130),.0028)
+    s.el((0,1.510,.040),(.044,.026,.036),0,.012,1);g=np.random.default_rng(5)   # sakal: cene boyunca kucuk bukleler
+    for i in range(130):
+        a=g.uniform(-1.42,1.42);y=g.uniform(1.478,1.556);u=(1.556-y)/.078;r=.0585+.004*u-.008*u*u;x=r*np.sin(a);z=.012+(.077-.010*u)*np.cos(a)
+        if abs(x)<.026 and y>1.518 or abs(x)<.040 and y>1.541:continue
+        q=g.uniform(.0072,.0102);s.el((x,y,z),(q*.8,q*1.45,q),0,.0014,1,don=(g.uniform(-.6,.6),'z'))
+    for x in(-1,1):s.kap((0,1.5455,.0905),(x*.024,1.5375,.0775),.0046,.0032,0,.003,1)   # biyik
+    bas_bitir(s,'bas_e')
+def bas_k():   # ortadan ayrilmis, ensede toplanmis sacli kadin
+    s=S((-.13,1.36,-.19),(.13,1.75,.15),.0034);yuz(s,kadin=1);s.el((0,1.624,-.022),(.074,.078,.088),0,.005,1).el((0,1.572,-.058),(.067,.076,.050),0,.010,1).el((0,1.590,-.122),(.036,.034,.036),0,.010,1)
+    for x in(-1,1):   # alnin ortasindan yana ve arkaya taranmis dalgali tutamlar
+        for i in range(8):
+            t=i/7;P=[np.array([x*(.003+.076*np.sin(u*1.5)*(1-.10*t)),1.6965-.006*t-(.128-.050*t)*(1-np.cos(u*1.5)),(.058-.085*t)-.080*u*u*(1-.35*t)+.0035*np.sin(u*13+i*1.7)])for u in np.linspace(0,1,8)]
+            for a,b in zip(P[:-1],P[1:]):s.kap(a,b,.0074,.0070,0,.0025,1)
+    s.kap((-.071,1.650,.018),(0,1.672,.064),.0042,.0042,0,.0015,1).kap((0,1.672,.064),(.071,1.650,.018),.0042,.0042,0,.0015,1);bas_bitir(s,'bas_k')   # sac bandi
+def bas_g():   # sakalsiz, kisa ve duz sacli genc erkek
+    s=S((-.13,1.36,-.15),(.13,1.75,.15),.0034);yuz(s,genc=1);s.el((0,1.626,-.022),(.075,.079,.088),0,.005,1).el((0,1.570,-.055),(.068,.082,.052),0,.010,1);g=np.random.default_rng(9)
+    for i in range(210):
+        z=1-(i+.5)/210*1.5;f=i*2.39996;R=np.sqrt(max(0,1-z*z));p=np.array([.0755*R*np.sin(f),z*.0925+1.614,.0915*R*np.cos(f)-.014])
+        if p[2]>.024 and p[1]<1.660 or p[1]<1.515 or p[2]>-.02 and p[1]<1.575:continue
+        d=np.array([np.sin(f)*.45,-.62,np.cos(f)*.8]);d/=np.linalg.norm(d);s.kap(p-d*.012,p+d*.012,.0060,.0036,0,.0022,1)
+    bas_bitir(s,'bas_g')
+HEP={'athena':athena,'yurttas':yurttas,'kadin':kadin_,'savasci':savasci,'zirhli':zirhli,'bas_e':bas_e,'bas_k':bas_k,'bas_g':bas_g};HD=os.path.join(KOK,'src','uretec','heykel_ag.js');SEC=sys.argv[3].split(',') if len(sys.argv)>3 else list(HEP)
+if len(sys.argv)>3:_q=open(HD).read();AG.update(__import__('json').loads(_q[_q.index('const H=')+8:_q.index('};',_q.index('const H='))+1]))
+for a in SEC:HEP[a]()
+open(HD,'w').write('// araclar/heykel_uret.py uretti: heykel aglari. Sira: konum (int16, 1/10000 m), dizin (uint16), normal (int8)\nconst H='+__import__('json').dumps(AG,separators=(',',':'))+';\nconst on={};\nexport function heykelAg(ad,k){const q=ad+k;if(on[q])return on[q];const [n,m,b]=(H[ad]||H.yurttas)[k],s=atob(b),u=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);const p=new Int16Array(u.buffer,0,n*3),ix=new Uint16Array(u.buffer,n*6,m),no=new Int8Array(u.buffer,n*6+m*2,n*3),ao=new Float32Array(n),c=new Uint16Array(n);/* cukurda kalan yerler karanlik: komsu noktalar yuzeyin onundeyse */for(let i=0;i<m;i+=3)for(let k=0;k<3;k++){const a=ix[i+k]*3;for(const j of[1,2]){const b=ix[i+(k+j)%3]*3,x=p[b]-p[a],y=p[b+1]-p[a+1],z=p[b+2]-p[a+2];ao[a/3]+=(x*no[a]+y*no[a+1]+z*no[a+2])/(127*(Math.hypot(x,y,z)||1));c[a/3]++;}}for(let i=0;i<n;i++)ao[i]=Math.min(1.06,Math.max(.36,1-1.9*ao[i]/(c[i]||1)));return on[q]={n,p,ix,no,ao};}\n')

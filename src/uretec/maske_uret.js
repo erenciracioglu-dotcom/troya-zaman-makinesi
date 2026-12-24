@@ -25,7 +25,7 @@ function maskeBugun(cevre,q){const v=cevre.v,O=v.osm,g=q.bugun,cik={},kap=A=>[..
     else{for(const p of g.ciplak||[]){H.poli(p.p,p.d??230,0,p.b??1);if(p.g)H.poli(p.p,p.g,1,p.b??1);}
       for(const w of O.yol){const ah=w.t==='ahsap'||w.ahsap,A=w.n;H.hat(A,ah?1.9:2.5,ah?235:250,0,ah?.35:.55);if(!ah)H.hat(A,2.5,w.t==='tas'?96:74,1,.5);H.hat(A,7,255,2,2);}
       for(const s of O.sokak){const as=s.t!=='toprak';H.hat(s.n,s.w+(as?2.6:.4),as?205:235,0,as?.9:.8);if(as)H.hat(s.n,s.w,255,3,.35);H.hat(s.n,s.w+7,255,2,2.4);}
-      for(const b of O.bina){const h={c:[b[0],b[1]],l:b[2],w:b[3],a:b[4]};if(Math.hypot(b[0]-9300,b[1]-10700)>1500)continue;H.poli(kose(h,1.6),190,0,1.4);H.poli(kose(h,7),105,0,3);H.poli(kose(h,9),255,2,5);}}
+      for(const b of O.bina){const h={c:[b[0],b[1]],l:b[2],w:b[3],a:b[4]};if(Math.hypot(b[0]-9300,b[1]-10700)>1500)continue;H.poli(kose(h,1.6),190,0,1.4);H.poli(kose(h,7),105,0,3);H.poli(kose(h,9),255,2,5);}for(const P of g.asfalt||[]){H.poli(P,235,0,.8);H.poli(P,255,3,.35);H.poli(P,255,2,3);}if(g.muze_kapsam){H.poli(g.muze_kapsam,118,0,2.2);H.poli(g.muze_kapsam,255,2,4);}}
     cik[ad]=H.d;}
   return cik;}
 export function maskeUret(cevre,id,asagi){

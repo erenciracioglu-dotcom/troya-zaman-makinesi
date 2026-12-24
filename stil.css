@@ -55,3 +55,10 @@ body.turda :is(.arac,.dil,.ipucu,.an,.turb,.elcubuk,.zipla,.oyna,.etk,.ust .alt)
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 body.karsi .ust{visibility:hidden}
 @media (max-width:900px){.kbas{top:62px;font-size:17px}}
+
+.yerler{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px;max-width:min(420px,70vw)}.yerler[hidden]{display:none}.yerler button{pointer-events:auto;padding:5px 13px 6px;border-radius:4px;border:1px solid rgba(245,236,217,.55);background:rgba(27,20,14,.46);color:#f7efdf;font-weight:600;font-size:15px;text-shadow:none;backdrop-filter:blur(3px);transition:background .15s,border-color .15s}.yerler button:hover{background:rgba(27,20,14,.72);border-color:#f7efdf}
+.yeret{position:absolute;left:0;top:0;pointer-events:auto;padding:4px 11px 5px;border-radius:3px;background:rgba(27,20,14,.62);color:#f7efdf;font-weight:600;font-size:14px;white-space:nowrap}.yeret::after{content:"";position:absolute;left:50%;top:100%;width:1px;height:16px;background:rgba(247,239,223,.8)}.yeret:hover{background:rgba(27,20,14,.85)}.yeret[hidden]{display:none}
+body.turda :is(.yerler,.yeret),body.karsi :is(.yerler,.yeret){display:none!important}
+@media(max-width:760px){.yerler{margin-top:9px;gap:6px}.yerler button{font-size:14px;padding:5px 10px}}@media(max-height:480px){.yerler{margin-top:6px}.yerler button{font-size:13px;padding:3px 9px}}
+/* araç çubuğu solda ortada durur: alçak ekranda başlık onun üstüne binmesin diye sağına geçer */
+@media(min-width:761px) and (min-height:481px) and (max-height:980px){.ust{left:86px}}
