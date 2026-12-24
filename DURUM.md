@@ -35,7 +35,7 @@ Açmak için `Troya Zaman Makinesi.bat` dosyasına çift tıkla. Siyah pencere s
    - `node test/erisim.mjs`: Yunan ve Roma çağının büyük yapılarında yürünerek varılabilen her yeri tarar. 30 yapının bütün döşemelerine varılıyor; hiçbirinde temelin içine girilemiyor.
    - `node test/muze.mjs`: Troya Müzesi'ni meydandan terasa ve bahçeye kadar yürür; her adımda basılan kotu veri dosyasıyla karşılaştırır, vitrinlerin ve duvarların geçirmediğine bakar.
    - `node test/gomulu.mjs`: toprak bir döşemenin üstüne çıkıyor mu, ev toprağa gömülmüş mü, her evrede bakar.
-   - `node test/insan.mjs`: on bir ayrı yılda ayakta duran herkese ve yürüyenlerin yollarına bakar; duvara gömülü ya da döşemenin altında kalan var mı.
+   - `node test/insan.mjs`: on bir ayrı yılda ayakta duran herkese ve yürüyenlerin yollarına bakar; duvara gömülü, döşemenin altında kalan ya da havada yürüyen var mı.
    - `node test/yuruyus.mjs`: yürüyüşü ölçer. Basan ayak kayıyor mu, havadaki ayak öne mi gidiyor, geri geri yürüyen var mı; her yılda bütün yürüyenleri 45 saniye izler.
    - `node test/cevre.mjs`: her evrenin tarla, yol ve ağaç üretimini tarayıcısız çalıştırır.
    - `node test/denetim.mjs`: bakış yönü, ters çevirme, zıplama ve fare kilidini gerçek sayfada dener.
@@ -108,7 +108,7 @@ Açılış: bu bilgisayarda, yerel sunucudan yaklaşık 8 saniye (müze eklenmed
 
 ## Alınan kararlar
 
-- **Bugünkü ören yerinin haritası OpenStreetMap'ten** (ODbL 1.0): yollar, panolar, ağaçlar, duvar çizgileri, köy. Kalıntıların kendisi haritadan değil, asıl kayıtların planından geliyor. Haritadaki yol doğu kapısında duvarın içinden geçiyordu; plandaki 2 metrelik geçidin ortasına çekildi (en çok 1,8 m). Harita orada tahta yol diyor, 2014 fotoğraflarında çakıl var; çakıl alındı.
+- **Bugünkü ören yerinin haritası OpenStreetMap'ten** (ODbL 1.0): yollar, panolar, ağaçlar, duvar çizgileri, köy. Kalıntıların kendisi haritadan değil, asıl kayıtların planından geliyor. Batı surunda haritadaki ahşap yol duvarın içinden geçiyordu; artık köprü gibi üstünden aşıyor (`kopru`, B.yol kaydı), yüksekliği tahmin. Haritadaki yol doğu kapısında duvarın içinden geçiyordu; plandaki 2 metrelik geçidin ortasına çekildi (en çok 1,8 m). Harita orada tahta yol diyor, 2014 fotoğraflarında çakıl var; çakıl alındı.
 - **Girişteki tahta at yok.** 1975'te yapılmış, telifli bir sanat yapıtı. Yerinde boş alan var, listede yazıyor.
 - **Kazıların sınırları** Dörpfeld'in planından ve metninden okundu; kenar çizgileri ve derinlikler yaklaşık.
 - **Koruma çatısının yılı** kaynaklarda farklı: pano ve Jablonka 2002–2003, Aslan 2001 diyor. Sahnede 2003; not kartında yazıyor.

@@ -42,6 +42,7 @@ export class Arayuz{
     if(a!==this._anA){this._anA=a;this._anS=s;this._anK=null;}
     if(a&&a!==this._an&&a!==this._anK&&(D.oynuyor||s-this._anS>170)){this._an=a;this._anT=s;const q=dil?'en':'tr';this._anO=a[q+'_o']*1000;this.an.className='an an-'+a.g;this.an.innerHTML=`<button class="kapa" type="button" aria-label="${t('kapat')}">×</button><h2>${kac(iki(a.bas))}</h2><p>${kac(iki(a))}</p><div class="an-k"><b>${t('an_'+a.g)}</b>${a.k?this.kaynakSatir(a.k,a.y):''}${a.tart?`<button type="button">${t('gorusler')}</button>`:''}</div>`;this.an.querySelector('.kapa').onclick=()=>{this._anK=a;this._an=null;this.an.hidden=true;};const b=this.an.querySelector('.an-k button');if(b)b.onclick=()=>this.tartisma(a.tart);this.an.hidden=false;}
     else if(!a&&this._an&&(D.oynuyor&&!D.karsi&&!D.tur?s-this._anT>this._anO:s-this._anS>120)){this._an=null;this.an.hidden=true;}}
+  haber(k){this.ipu.textContent=t(k);this.ipu.classList.remove('sol');clearTimeout(this._it);} // ip() çağrılana kadar durur
   ip(m){this.ipu.textContent=t((this.D.dokunmatik?'dk_':'ip_')+(m||this.D.mod));this.ipu.classList.remove('sol');clearTimeout(this._it);this._it=setTimeout(()=>this.ipu.classList.add('sol'),7000);}
   kay(k){const a=this.K[k];return a?(dil?{...a,kisa:a.kisa_en||a.kisa,tam:a.tam_en||a.tam}:a):{kisa:k,tam:k};}
   kaynakSatir(k,y){const a=this.kay(k);return `<span class="ks">${a.url?`<a href="${kac(a.url)}" target="_blank" rel="noopener">${kac(a.kisa)}</a>`:kac(a.kisa)}${y?', '+kac(dil?this.syf(y):y):''}</span>`;}

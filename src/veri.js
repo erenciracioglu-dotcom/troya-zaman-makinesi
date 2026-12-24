@@ -26,5 +26,6 @@ export async function yukle(ilerle=()=>{}){
   ilerle(.15);
   const [cek,orta,uzak,ufuk,kb,ova]=await Promise.all([['cekirdek',arazi.cekirdek.n],['orta',arazi.orta.n],['uzak',arazi.uzak.n],['ufuk',0],['kiyi',arazi.kiyi.n],['ova',arazi.kiyi.n]].map(a=>yari(...a)));
   ilerle(.4);
+  osm.kopru=yapilar.yapilar.find(e=>e.id==='B.yol')?.kopru||[]; // gezi yolunun bir kalıntının üstünden geçtiği yerler (gezi.js)
   return {yapilar:yapilar.yapilar,evreler:evreler.evreler,altevreler:evreler.altevreler||[],olaylar:evreler.olaylar,anlar:evreler.anlar||[],cevreTakvimi:evreler.cevre_takvimi,kiyi,kaynaklar,tartisma,arazi,doga,notEn:notEn.notlar,osm,ham:{cek,orta,uzak,ufuk,kiyi:kb,ova}};
 }
