@@ -1,5 +1,117 @@
 [
 {
+"ad": "mu01",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,saat:16.5,gun:158});MZ(130,-62,46,8,10,0,52);"
+},
+{
+"ad": "mu02",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({saat:10.5});MZ(106,19.4,1.7,30,19.4,1.2,64);"
+},
+{
+"ad": "mu03",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({saat:10.5});MZ(101,24.4,2.0,60,21,-1.4,58);"
+},
+{
+"ad": "mu04",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(17.5,17.5,-2.8,-14,17.5,-2.6,72);"
+},
+{
+"ad": "mu05",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(18.6,3,-2.8,27,-4,-3.0,74);"
+},
+{
+"ad": "mu06",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(11.6,-17.8,-2.8,11.4,-22,-2.7,66);"
+},
+{
+"ad": "mu07",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(11,6,-2.7,-8,-3,-3.2,72);"
+},
+{
+"ad": "mu08",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(8.6,-1.0,8.7,12.5,8,8.3,60);"
+},
+{
+"ad": "mu09",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(9.6,-3.2,8.95,3.4,8.0,8.3,66);"
+},
+{
+"ad": "mu10",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(-1.6,-7.9,14.7,-7.6,4,13.2,66);"
+},
+{
+"ad": "mu11",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(-5.6,-3.4,14.6,-7.4,.5,13.4,60);"
+},
+{
+"ad": "mu12",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(103,41,1.9,109,75,2.2,62);"
+},
+{
+"ad": "mu13",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(152,-24,16,132,44,0,60);"
+},
+{
+"ad": "mu14",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(-60,-50,9,-10,0,6,62);"
+},
+{
+"ad": "mu15",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({saat:20.9});MZ(66,60,9,0,2,5,56);"
+},
+{
+"ad": "mu16",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({saat:10.5});MZ(121.5,38.2,1.8,136,28,.8,66);"
+},
+{
+"ad": "mu17",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(70,33,2.6,66,44,.9,64);"
+},
+{
+"ad": "mu18",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(131,126.5,2.6,128.2,114.6,1.9,58);"
+},
+{
+"ad": "mu19",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(104,29.5,1.7,97,27.2,.9,62);"
+},
+{
+"ad": "mu21",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(8.3,8.1,8.75,11,6.2,8.35,46);"
+},
+{
+"ad": "mu22",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(-8.8,-6.0,14.8,-7.6,-2.6,13.4,56);"
+},
+{
+"ad": "mu23",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(120.5,8.6,1.7,124.5,13.4,.8,60);"
+},
+{
+"ad": "mu24",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(84,34,1.75,96,48,.6,60);"
+},
+{
+"ad": "mu25",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(64,20,-.9,46,15,-1.3,58);"
+},
+{
+"ad": "mu26",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:205,saat:17.2});MZ(88,38.5,1.25,0,3,7.4,50);"
+},
+{
+"ad": "mu27",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(75.6,46,3.4,84,60,2.0,62);"
+},
+{
+"ad": "mu28",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(66,101,4.4,30,140,8,60);"
+},
+{
+"ad": "mu29",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:17.5});MZ(150,60,30,30,190,2,50);"
+},
+{
 "ad": "mu30",
 "js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(18.6,18.6,-2.8,13.0,23.0,-3.5,62);"
 },
@@ -8,7 +120,15 @@
 "js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(6.8,7.4,3.0,1.2,9.6,2.3,64);"
 },
 {
-"ad": "mu26",
-"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:205,saat:17.2});MZ(88,38.5,1.25,0,3,7.4,50);"
+"ad": "mu32",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(14.2,20.2,-2.75,-14,17.0,-2.75,70);"
+},
+{
+"ad": "mu33",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(17.4,16.6,-2.7,-12,20.0,-2.6,72);"
+},
+{
+"ad": "mu20",
+"js": "globalThis.MZ=(u,v,h,a,b,c,fov=55)=>{const M=TROYA.arazi.muze,p=M.w(u,v),q=M.w(a,b),dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz);TROYA.ayarla({yil:2026,kam:{mod:'uc',x:p[0],y:M.sifir+h,z:p[1],yaw:Math.atan2(-dx,-dz),pit:Math.atan2(c-h,l),fov}});};TROYA.ayarla({yil:2026,gun:158,saat:10.5});MZ(104.6,50.2,1.6,110.2,55.8,1.1,52);"
 }
 ]
