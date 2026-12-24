@@ -1,20 +1,23 @@
 // Insanlar: agi okuma, govdeyi bukme, yuzu ve kumasi boyama. Aglar araclar/insan_uret.py ile uretilir; hepsi HAYALI figurlerdir.
 import {ORTAK,GOK_LUT,ISIK} from './glsl.js';
 import {ikili} from './veri.js';
-// etek ucu bordur (m), bayrak: 1 sakal, 2 kadin, 4 migfer ve mizrak, 8 kup, 32 kollari az sallanan (bas ortusu, manto), 64 bugunun ziyaretcisi, 128 kazi iscisi
-export const KISIM={erkek:[0,1],genc:[0,0],ihtiyar:[0,1],muhafiz:[0,5],kadin:[.095,2],testili:[.095,10],ortulu:[.095,34],isci:[0,1],yuklu:[0,1],gezgin:[0,64],gezgin2:[0,64],gezginK:[0,66],gezginE:[0,66],manto:[0,33],mantoK:[.095,34],amele:[0,128],ameleY:[0,128]};
+// etek ucu bordur (m), bayrak: 1 sakal, 2 kadin, 4 migfer ve mizrak, 8 kup, 32 kollari az sallanan (bas ortusu, manto), 64 bugunun ziyaretcisi, 128 kazi iscisi, 256 pantolonlu
+export const KISIM={erkek:[0,1],genc:[0,0],ihtiyar:[0,1],muhafiz:[0,5],kadin:[.095,2],testili:[.095,10],ortulu:[.095,34],isci:[0,1],yuklu:[0,1],gezgin:[0,320],gezgin2:[0,320],gezginK:[0,322],gezginE:[0,66],manto:[0,33],mantoK:[.095,34],amele:[0,384],ameleY:[0,384]};
 // kose 20 bayt: Int16 yer (1/8192 m), Int8 normal ve ikinci bez siniri, Uint8 malzeme ve kemik, Int8 malzeme sinirlari (sac, giysi, esya) ve islenmis golge
 export async function agOku(u){const b=await ikili(u),h=new Uint32Array(b,0,2),n=h[0],m=h[1];let o=8;const Q=new Int16Array(b,o,n*4);o+=n*8;const N=new Int8Array(b,o,n*4);o+=n*4;const K=new Uint8Array(b,o,n*4);o+=n*4;const C=new Int8Array(b,o,n*4);o+=n*4;const P=new Float32Array(n*3),A=new Float32Array(n*4),E=new Float32Array(n);
   for(let i=0;i<n;i++){P[i*3]=Q[i*4]/8192;P[i*3+1]=Q[i*4+1]/8192;P[i*3+2]=Q[i*4+2]/8192;A[i*4]=K[i*4];A[i*4+1]=K[i*4+1];A[i*4+2]=K[i*4+2];A[i*4+3]=K[i*4+3]/255;E[i]=N[i*4+3]/127;}return {P,N,A,C,E,I:new Uint16Array(b,o,m)};}
-export const VS=ORTAK+`in vec4 aK,aC;in float aE;in vec4 iP,iQ,iR,iS;out vec3 vP;out vec3 vN;out vec3 vL;out vec4 vC;out float vE;flat out vec4 vR;flat out vec4 vS;flat out vec4 vM; // iP xyz yon; iQ faz genlik olcek durus
+export const VS=ORTAK+`in vec4 aK,aC;in float aE;in vec4 iP,iQ,iR,iS,iB,iC;out vec3 vP;out vec3 vN;out vec3 vL;out vec4 vC;out float vE;flat out vec4 vR;flat out vec4 vS;flat out vec4 vM; // iP xyz yon; iQ faz genlik olcek durus; iB sol, iC sag bacak: kalca, diz, bilek, parmak (adim.js)
 vec3 rx(vec3 p,vec3 o,float a){vec3 q=p-o;float c=cos(a),s=sin(a);return o+vec3(q.x,q.y*c-q.z*s,q.y*s+q.z*c);}
 vec3 ry(vec3 p,float a){float c=cos(a),s=sin(a);return vec3(p.x*c+p.z*s,p.y,-p.x*s+p.z*c);}
 float bB;uniform vec2 uBd;
 // kazma vurusu: yavas kalkar, hizli iner (0 asagida, 1 yukarida)
 float vurus(float f){float t=fract(f/6.2832);return t<.62?smoothstep(0.,.62,t):1.-smoothstep(.62,.78,t);}
+// bacagin o yukseklikteki yeri (z) ve egimi: uzun giysi bacagi izler
+vec2 bacakZ(vec4 L,float y){float a=L.x+.0143,b=L.x-L.y-.0626;vec2 D=vec2(.42*sin(a),.92-.42*cos(a)),N=D+vec2(.4158*sin(b),-.4158*cos(b));if(y>D.y){float t=(.92-y)/max(.05,.92-D.y);return vec2(D.x*t,-D.x/max(.05,.92-D.y));}float t=clamp((D.y-y)/max(.05,D.y-N.y),0.,1.);return vec2(mix(D.x,N.x,t),t<1.?-(N.x-D.x)/max(.05,D.y-N.y):0.);}
+void etekBuk(inout vec3 p,inout vec3 n){vec2 a=(bacakZ(iB,p.y+.075)+bacakZ(iB,p.y-.075))*.5,b=(bacakZ(iC,p.y+.075)+bacakZ(iC,p.y-.075))*.5,c=mix(b,a,smoothstep(-.10,.10,p.x));float on=smoothstep(-.09,.09,p.z),k=on*(c.x>0.?1.:.32)+(1.-on)*(c.x<0.?1.:.32),z=c.x*k;p.z+=z;p.y+=.42*z*z/max(.12,.92-p.y);n=normalize(vec3(n.x,n.y-n.z*c.y*k,n.z));}
 void buk(inout vec3 p,inout vec3 n,float k,float f,float A,float d){float sol=(k==2.||k==4.||k==6.||k==8.)?1.:-1.;float s=sin(f)*sol;
-  if(k>5.5){float uy=s*A*.52;float dz=-A*.95*max(0.,sin(f*1.+(sol>0.?0.:3.14159)-1.35));if(k>7.5){vec3 o=vec3(sol*.092,.50,.006);p=rx(p,o,-dz);n=rx(n,vec3(0),-dz);}vec3 o=vec3(sol*.09,.92,0.);p=rx(p,o,-uy);n=rx(n,vec3(0),-uy);}
-  else if(k>1.5){float ku=-s*A*(uBd.y>31.&&uBd.y<63.?.13:.42),di=.18+A*.25,ic=0.;bool kazi=uBd.y>127.; // d: 1 basinda kup, 2 konusan, 3 yuk tasiyan, 4 egilmis calisan, 5 kollarini kavusturmus
+  if(k>5.5){vec4 L=sol>0.?iB:iC;if(k>7.5){float w=smoothstep(.074,.090,p.z)*smoothstep(.075,.055,p.y)*L.w;vec3 o=vec3(sol*.098,.012,.078);p=rx(p,o,-w);n=rx(n,vec3(0),-w);w=smoothstep(.128,.072,position.y)*L.z;o=vec3(sol*.094,.085,-.020);p=rx(p,o,-w);n=rx(n,vec3(0),-w);o=vec3(sol*.092,.50,.006);p=rx(p,o,L.y);n=rx(n,vec3(0),L.y);}vec3 o=vec3(sol*.09,.92,0.);p=rx(p,o,-L.x);n=rx(n,vec3(0),-L.x);}
+  else if(k>1.5){float ku=-s*A*(uBd.y>31.&&uBd.y<63.?.13:.42),di=.18+A*.25,ic=0.;bool kazi=mod(uBd.y,256.)>127.; // d: 1 basinda kup, 2 konusan, 3 yuk tasiyan, 4 egilmis calisan, 5 kollarini kavusturmus
     if(d>.5&&d<1.5&&sol<0.){ku=2.62;di=.55;}
     if(d>1.5&&d<2.5){float v=fract(iS.w*23.7+iR.w*5.1+sol*.31),e=smoothstep(.30,.42,v);ku=mix(.06,.35+.12*sin(f*.5+v*9.),e);di=mix(.25,1.05+.35*sin(f*.83+v*20.)*sin(f*.31),e);ic=.35*e;}
     if(d>2.5&&d<3.5){if(kazi){ku=.12;di=2.20;ic=.36;}else if(sol<0.){ku=1.92;di=1.58;}}
@@ -28,10 +31,12 @@ void main(){float f=iQ.x,A=iQ.y,d=iQ.w;vec3 r=fract(iS.w*vec3(37.1,61.7,89.3)+iR
   vec3 G=uGoz-iP.xyz;float u=length(G.xz),b=atan(G.x,G.z)-iP.w;b=atan(sin(b),cos(b));float w=smoothstep(7.,3.6,u)*smoothstep(2.4,1.7,abs(b))*step(abs(G.y-1.5),1.7),yuk=d>3.5&&d<4.5?0.:(d>.5&&d<1.5)||(d>2.5&&d<3.5)?.22:1.05;
   bB=mix(.26*sin(f*.23+iS.w*40.)*sin(f*.11+iR.w*17.),clamp(b*.85,-yuk,yuk),w);if(d>3.5&&d<4.5)bB=0.;
   vec3 p=position,n=normal;if(aK.y==1.||aK.z==1.){float t=smoothstep(1.46,1.51,p.y);vec3 o=vec3(0.,1.565,-.010);p=mix(p,o+(p-o)*(1.+r*vec3(.060,.045,.045)),t);p.z+=r.y*.0045*smoothstep(1.588,1.560,p.y)*smoothstep(1.530,1.552,p.y)*smoothstep(.080,.105,p.z);}
-  vec3 q=p,m=n;buk(p,n,aK.y,f,A,d);buk(q,m,aK.z,f,A,d);p=mix(p,q,aK.w);n=normalize(mix(n,m,aK.w));
-  if(d>3.5&&d<4.5&&aK.y<5.5){float e=uBd.y>127.?.85-.42*vurus(f):.92+.07*sin(f);e*=aK.y>1.5?1.:smoothstep(.85,1.1,position.y);p=rx(p,vec3(0.,.95,0.),e);n=rx(n,vec3(0),e);}
+  if((aK.y==6.||aK.y==7.)&&aK.w>.004&&position.y<.86)etekBuk(p,n);else{vec3 q=p,m=n;buk(p,n,aK.y,f,A,d);buk(q,m,aK.z,f,A,d);p=mix(p,q,aK.w);n=normalize(mix(n,m,aK.w));}
+  if(d>3.5&&d<4.5&&aK.y<5.5){float e=mod(uBd.y,256.)>127.?.85-.42*vurus(f):.92+.07*sin(f);e*=aK.y>1.5?1.:smoothstep(.85,1.1,position.y);p=rx(p,vec3(0.,.95,0.),e);n=rx(n,vec3(0),e);}
   // nefes ve agirlik degistirme
-  p.z+=.0022*sin(f*1.1+1.)*smoothstep(1.05,1.25,position.y)*smoothstep(1.45,1.35,position.y)*step(.03,position.z)*(1.-A);p.y+=abs(cos(f))*A*.028-A*.02;p.x+=sin(f)*A*.012+(1.-A)*.010*sin(f*.21+iS.w*9.)*smoothstep(.2,1.,position.y);
+  p.z+=.0022*sin(f*1.1+1.)*smoothstep(1.05,1.25,position.y)*smoothstep(1.45,1.35,position.y)*step(.03,position.z)*(1.-A);
+  if(A>.001){/* govde: omuzlar kalcaya ters doner, agirlik basan ayaga gecer, kalca iner cikar */float us=aK.y>1.5&&aK.y<5.5?1.:smoothstep(1.02,1.30,position.y)*smoothstep(1.55,1.46,position.y),w=.085*sin(f)*A*us;p=ry(p,w);n=ry(n,w);w=.045*A*(aK.y>1.5&&aK.y<5.5?1.:smoothstep(.88,1.12,position.y));p=rx(p,vec3(0.,.95,0.),w);n=rx(n,vec3(0),w);p.x-=cos(f)*A*.014*smoothstep(0.,.9,position.y);p.y-=A*(.0268+.0182*cos(2.*f-3.6));}
+  p.x+=(1.-A)*.010*sin(f*.21+iS.w*9.)*smoothstep(.2,1.,position.y);
   p*=iQ.z;p=ry(p,iP.w);n=ry(n,iP.w);vec3 W=iP.xyz+p;vP=W;vN=n;vL=position;vC=aC;vE=aE;vR=iR;vS=iS;
   float h=2.7+2.6*fract(iS.w*17.3+iR.w*7.),g=fract(uSaniye/h+iS.w*7.)*h;vM=vec4(aK.x,iP.w+(aK.y==1.?bB:0.),smoothstep(0.,.07,g)*smoothstep(.21,.12,g),clamp((b-bB)*.0052,-.0032,.0032)*w);gl_Position=projectionMatrix*viewMatrix*vec4(W,1.);}`;
 export const FS=ORTAK+GOK_LUT+ISIK+`in vec3 vP;in vec3 vN;in vec3 vL;in vec4 vC;in float vE;flat in vec4 vR;flat in vec4 vS;flat in vec4 vM;layout(location=0) out vec4 o;uniform vec2 uBd;
@@ -53,7 +58,7 @@ vec3 yuz(vec3 q,vec3 ten,vec3 kil,inout float ru){bool K=bayrak(2);float X=abs(q
 void main(){if(kesildi(vP))discard;if(kanitIci(vP)>.5){vec3 n=normalize(vN);float f=abs(dot(n,normalize(uGoz-vP)));float y=abs(fract(vL.y*5.)-.5);float h=step(.5-min(.5,fwidth(vL.y*5.)*.6),y);if(f>.30&&h<.5)discard;o=vec4(vec3(.62,.90,1.)*uSH[0].g*1.5,1.);return;}
   float yk=distance(vP,uGoz);if(yk<.95&&rast2(gl_FragCoord.xy)>smoothstep(.45,.95,yk))discard;vec3 N=normalize(vN);if(!gl_FrontFacing)N=-N;vec3 q=vL;float X=abs(q.x),m=floor(vM.x+.5),yo=smoothstep(26.,9.,yk);
   float tk=(vg3(q*vec3(240.,70.,240.))-.5)*.5*yo;
-  if(vC.w>0.)m=m>3.5?m:q.y<.4||bayrak(128)&&q.y<1.6||bayrak(4)&&q.y<1.5&&q.x>-.1?4.:5.;else if(vC.x+tk*smoothstep(.9,.2,abs(vC.x))>0.)m=3.;else if(vC.y>0.)m=vE>0.?2.:1.;else m=0.;
+  if(vC.w>0.)m=m>3.5?m:q.y<.4||bayrak(128)&&q.y<1.6||bayrak(4)&&q.y<1.5&&q.x>-.1?4.:5.;else if(vC.x+tk*smoothstep(.9,.2,abs(vC.x))>0.)m=3.;else if(vC.y>0.)m=vE>0.?2.:1.;else m=0.;if(bayrak(256)&&m<.5&&q.y>.075&&q.y<.93&&X<.185)m=2.;/* bukulen dizin ardinda ten gorunmesin */
   bool kumas=m>.5&&m<2.5;float g=vg3(q*24.),g2=vg3(q*7.+vS.w*30.),ru=.9,s0=vS.w;vec3 alb,kil=s0>.86?vec3(.36,.345,.32):s0<.34?vec3(.017,.013,.011):s0<.68?vec3(.034,.022,.014):vec3(.058,.032,.016);
   if(m<.5){alb=vec3(.46,.29,.19)*(.70+.5*vR.w)*(.92+.16*g)*(.95+.10*vg3(q*170.));ru=.56;
     if(q.y>1.46&&q.z>-.03){if(yk<20.)alb=yuz(q,alb,kil,ru);else alb*=mix(.30,1.,smoothstep(.006,.014,length((vec2(X-.031,q.y-1.592))*vec2(.9,1.8))+step(q.z,.05)));}
